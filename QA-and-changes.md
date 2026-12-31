@@ -69,3 +69,6 @@ Versioned assets and entrypoint, footer version, non-destructive network-optiona
 
 ## V1.7 (1 Jan 2027)
 29 original groups, 81 parts, 91 marks; total 154/396/488. All previous 125 records and previous versioned assets identical. 15 source references from 9 selected papers; 11 screened in total; 1 syllabus supplement. No 2026 P3 paper verified. 5 original graphs/diagrams with text alternatives. P5 germination/reproduction processes excluded; all seven syllabus animals covered. Automated data/schema, prior data equality, topic order, search/filter, tab navigation, selections, markup for student/teacher print, updates and deep-link tests. No live GitHub deployment or physical A4 print/cache verification performed.
+
+## V1.8 (1 Jan 2027)
+31 original groups, 89 parts, 94 marks; total 185/485/582. All previous 154 records and previous versioned assets identical. 13 source references from 9 selected papers; 11 screened in total. 1 syllabus supplements. No 2026 P3 paper verified. 4 original diagrams with text equivalents. Automated data/schema, prior data equality, topic order, search/filter, tab navigation, selections, student/teacher print markup, updates and deep links tested. No live GitHub deployment or physical print/cache verification performed.

@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -38,12 +38,13 @@
         "Diversity of Animals",
         "Fungi and Bacteria",
         "Diversity of Materials",
-        "Life Cycles"
+        "Life Cycles",
+        "Magnets"
       ]
     },
     "topicOrderBasis": {
       "url": "https://www.fengshanpri.moe.edu.sg/department/science/information-and-resources/",
-      "note": "Published MPAH 3rd Edition lower-block chapter order, matched to current module groupings. ZPS exact edition not independently verified; classification chapters combined with associated modules. Life Cycles follows the Diversity theme; animal and plant life cycles are combined into one module with subtopic tabs."
+      "note": "Published MPAH 3rd Edition lower-block chapter order, matched to current module groupings. ZPS exact edition not independently verified; classification chapters combined with associated modules. Life Cycles follows the Diversity theme; animal and plant life cycles are combined into one module with subtopic tabs. Magnets follows Life Cycles in the P3 sequence."
     }
   },
   "curriculum": [
@@ -155,6 +156,25 @@
       "sourceAudit": "life-cycles-source-audit.csv",
       "teacherReference": "life-cycles-teacher-reference.md",
       "topicData": "life-cycles-questions.json"
+    },
+    {
+      "level": "P3",
+      "theme": "Interactions",
+      "topic": "Magnets",
+      "questionGroups": 31,
+      "subquestions": 89,
+      "marks": 94,
+      "sourceYears": [
+        2024,
+        2025
+      ],
+      "sourcePaperCount": 9,
+      "sourceReferenceCount": 13,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "sourceReferences": "magnets-source-references.csv",
+      "sourceAudit": "magnets-source-audit.csv",
+      "teacherReference": "magnets-teacher-reference.md",
+      "topicData": "magnets-questions.json"
     }
   ],
   "requiresBackend": false,
@@ -163,11 +183,11 @@
   "studentDataCollected": false,
   "release": {
     "versionFile": "release.json",
-    "versionedEntrypoint": "index.v1.7.0.html",
+    "versionedEntrypoint": "index.v1.8.0.html",
     "assets": [
-      "styles.v1.7.0.css",
-      "bank.v1.7.0.js",
-      "app.v1.7.0.js"
+      "styles.v1.8.0.css",
+      "bank.v1.8.0.js",
+      "app.v1.8.0.js"
     ],
     "updatePolicy": "Unique filenames per release; network-optional update notification. No service worker or storage clearing."
   }

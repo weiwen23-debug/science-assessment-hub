@@ -113,10 +113,17 @@ Adds 22 original groups / 59 parts / 65 suggested marks. Combined bank: 125 grou
 - New direct entry: https://weiwen23-debug.github.io/science-assessment-hub/index.v1.6.0.html ; fallback root link https://weiwen23-debug.github.io/science-assessment-hub/?v=1.6.0. Verify footer Version 1.6.0 and 125 groups. Existing 1.5.0 pages should show the update notification on opening/focus as release.json refreshes. Older cached pre-1.5 pages need one initial visit to the new entrypoint. No localStorage clearing is needed.
 - Previous release section is retained for history; use the new filenames above.
 
-## Release 1.7 — Life Cycles (current)
+## Release 1.7 — Life Cycles (previous)
 Adds 29 original groups / 81 subquestions / 91 suggested marks. Combined: 154 groups, 396 parts, 488 marks. All previous 125 questions remain identical. Life Cycles follows the five Diversity topics, combining plant and animal cycles into six subtopic tabs. All seven named animals included. 15 verified references from 9 school-year-assessment papers; 1 original syllabus supplements. Germination processes/conditions are excluded in line with P3 syllabus.
 - Files: life-cycles-questions.json, life-cycles-source-references.csv/.json, life-cycles-source-audit.csv, life-cycles-teacher-reference.md.
 - Topic link: index.html?level=P3&topic=Life%20Cycles; sample question index.html?question=P3-LC-02.
 - Extract and upload the ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep older versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.7.0.html or root query https://weiwen23-debug.github.io/science-assessment-hub/?v=1.7.0; verify footer Version 1.7.0 and 154 groups. Existing releases from 1.5 onward should show an update notification when release metadata refreshes. Do not remove local storage.
 - Previous release sections are retained for history; use the new versioned filenames above.
+
+## Release 1.8 — Magnets (current)
+Adds 31 original groups / 89 subquestions / 94 suggested marks. Combined: 185 groups, 485 parts, 582 marks. All previous 154 records remain identical. Magnets follows Life Cycles, completing the P3 sequence in seven subtopic tabs. 13 verified references across 9 school-year-assessment papers. No eligible 2026 P3 paper verified.
+- Files: magnets-questions.json, magnets-source-references.csv/.json, magnets-source-audit.csv, magnets-teacher-reference.md.
+- Topic link: index.html?level=P3&topic=Magnets; sample question index.html?question=P3-MAG-05.
+- Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep older versioned files.
+- Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.8.0.html or root query https://weiwen23-debug.github.io/science-assessment-hub/?v=1.8.0; verify footer Version 1.8.0 and 185 groups. Existing releases from 1.5 onward should show an update notification when release metadata refreshes. Do not remove local storage.

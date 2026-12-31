@@ -1,0 +1,2527 @@
+[
+  {
+    "id": "P3-MAG-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic materials",
+    "title": "The sorting station",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil places a magnet near four objects: an iron washer, a copper strip, a wooden peg and an ordinary magnetic steel paper clip."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name two objects attracted to the magnet.",
+        "marks": 2,
+        "answer": "Iron washer [1]; steel paper clip [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the wooden peg is not attracted.",
+        "marks": 1,
+        "answer": "Wood is a non-magnetic material."
+      }
+    ],
+    "misconception": "Not all metals are magnetic; use a specified magnetic steel example.",
+    "concept": "Magnetic materials include iron and magnetic steel; copper non-magnetic",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q32(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=31",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Infer",
+        "Explain",
+        "Identify"
+      ],
+      "pattern": "Infer a possible magnetic material, identify north–south orientation and explain direction of interaction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG07"
+    },
+    "skills": [
+      "Classify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic materials"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic materials",
+    "title": "The mystery tokens",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Each token is tested close to the same magnet on a smooth surface."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Token",
+            "Moved towards known magnet?"
+          ],
+          [
+            "J",
+            "Yes"
+          ],
+          [
+            "K",
+            "No"
+          ],
+          [
+            "L",
+            "Yes"
+          ],
+          [
+            "M",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two tokens contain magnetic material?",
+        "marks": 1,
+        "answer": "J and L."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a material for K.",
+        "marks": 1,
+        "answer": "Wood, ordinary plastic or copper."
+      },
+      {
+        "label": "c",
+        "prompt": "What should be kept the same when testing the tokens?",
+        "marks": 1,
+        "answer": "Use the same magnet and test each token at the same small distance (any one)."
+      }
+    ],
+    "misconception": "No movement at a great distance alone is not evidence of non-magnetic material; assume suitable close testing.",
+    "concept": "Use attraction to classify materials",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q5(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_Rosyth_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_Rosyth_Exam_Papers.pdf#page=10",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Infer magnetic property from suspended object and contrast ordinary plastic.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG13"
+    },
+    "skills": [
+      "Interpret information",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic materials"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic materials",
+    "title": "A shiny metal strip",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A copper strip and an iron strip both look shiny. A magnet attracts the iron strip but not the copper strip when tested nearby."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "A pupil says all shiny metals are magnetic. Is this correct? Give evidence.",
+        "marks": 2,
+        "answer": "No [1]; copper is a shiny metal but is not attracted to the magnet [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the magnetic material in the test.",
+        "marks": 1,
+        "answer": "Iron."
+      }
+    ],
+    "misconception": "Distinguish magnetic from metallic.",
+    "concept": "Metallic appearance is insufficient evidence",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q25(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=31",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "State resting direction, infer magnet from repulsion and predict response of non-magnetic copper.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG09"
+    },
+    "skills": [
+      "Evaluate",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic materials"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic materials",
+    "title": "The material inside the tag",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two identical plastic name tags are tested. Tag P contains a small iron plate. Tag Q contains a wooden plate."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which tag will be attracted by a nearby magnet?",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "The iron plate inside P is made of a magnetic material and is attracted by the magnet."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is the other tag not attracted?",
+        "marks": 1,
+        "answer": "Both wood and ordinary plastic are non-magnetic."
+      }
+    ],
+    "misconception": "An object with a plastic exterior can still contain magnetic material.",
+    "concept": "Composite object can contain magnetic material",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q5(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_Rosyth_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_Rosyth_Exam_Papers.pdf#page=10",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Infer magnetic property from suspended object and contrast ordinary plastic.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG13"
+    },
+    "skills": [
+      "Infer",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic materials"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Poles and interactions",
+    "title": "Facing poles",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Magnet A left to right: N, S. Magnet B left to right: N, S. "
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the two poles facing each other.",
+        "marks": 1,
+        "answer": "South pole of A and north pole of B."
+      },
+      {
+        "label": "b",
+        "prompt": "Will the two magnets attract or repel?",
+        "marks": 1,
+        "answer": "Attract."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain your answer.",
+        "marks": 1,
+        "answer": "Unlike poles attract each other."
+      }
+    ],
+    "misconception": "Use facing poles, not the labels at the outer ends.",
+    "concept": "Unlike poles attract",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q32(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=31",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Infer",
+        "Explain",
+        "Identify"
+      ],
+      "pattern": "Infer a possible magnetic material, identify north–south orientation and explain direction of interaction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG07"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Poles and interactions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Poles and interactions",
+    "title": "Turn the second magnet",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Magnet A left to right: S, N. Magnet B left to right: N, S. "
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the interaction between A and B.",
+        "marks": 1,
+        "answer": "They repel."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "The two north poles face each other; like poles repel."
+      },
+      {
+        "label": "c",
+        "prompt": "Predict what happens if B is turned end for end.",
+        "marks": 1,
+        "answer": "They attract because unlike poles now face each other."
+      }
+    ],
+    "misconception": "Turning means swapping which pole faces the other magnet.",
+    "concept": "Like poles repel",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q31(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=26",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Infer magnets from repelling toy parts and explain movement away without contact.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG03"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Poles and interactions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Poles and interactions",
+    "title": "The unknown ends",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Magnet A left to right: N, S. Magnet B left to right: X, Y. The magnets repel."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify pole X.",
+        "marks": 1,
+        "answer": "South pole."
+      },
+      {
+        "label": "b",
+        "prompt": "Identify pole Y.",
+        "marks": 1,
+        "answer": "North pole."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain how you identified X.",
+        "marks": 1,
+        "answer": "S faces X and they repel, so X must also be a south pole."
+      }
+    ],
+    "misconception": "A bar magnet has a north and a south pole.",
+    "concept": "Infer both poles from observation",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q32(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=31",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Infer",
+        "Explain",
+        "Identify"
+      ],
+      "pattern": "Infer a possible magnetic material, identify north–south orientation and explain direction of interaction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG07"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Poles and interactions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Poles and interactions",
+    "title": "Where clips gather",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Bar magnet: P at left end, Q at centre, R at right end."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Position",
+            "Identical clips attracted"
+          ],
+          [
+            "P",
+            "11"
+          ],
+          [
+            "Q",
+            "1"
+          ],
+          [
+            "R",
+            "10"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two positions are the poles?",
+        "marks": 1,
+        "answer": "P and R."
+      },
+      {
+        "label": "b",
+        "prompt": "Use the results to support your answer.",
+        "marks": 1,
+        "answer": "P and R attracted more clips than Q."
+      },
+      {
+        "label": "c",
+        "prompt": "What conclusion can be drawn about the strength at the poles?",
+        "marks": 1,
+        "answer": "The magnet is strongest at its poles."
+      }
+    ],
+    "misconception": "Do not say there is no magnetic force at the middle.",
+    "concept": "Magnetic strength greatest at poles",
+    "source": {
+      "school": "CHIJ St Nicholas Girls’ (Primary)",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q18(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_StNicholas_Exam_Papers.pdf#page=16",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_StNicholas_Exam_Papers.pdf#page=18",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Infer pole positions from graph and explain movement away.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG12"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Poles and interactions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Poles and interactions",
+    "title": "A hanging compass magnet",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A bar magnet hangs freely from a thread, far from other magnets and nearby magnetic objects. It is turned gently and allowed to come to rest."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "In which direction will it come to rest?",
+        "marks": 1,
+        "answer": "Approximately north–south."
+      },
+      {
+        "label": "b",
+        "prompt": "Which pole points roughly towards geographic north?",
+        "marks": 1,
+        "answer": "North pole."
+      },
+      {
+        "label": "c",
+        "prompt": "What would happen if it was turned again and released?",
+        "marks": 1,
+        "answer": "It would return approximately to the north–south direction."
+      }
+    ],
+    "misconception": "Do not require exact geographic alignment or magnetic declination at P3.",
+    "concept": "Freely suspended magnet rests north–south",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q25(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=31",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "State resting direction, infer magnet from repulsion and predict response of non-magnetic copper.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG09"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Poles and interactions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic strength and fair tests",
+    "title": "Clip-count trials",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Magnet",
+            "Identical steel clips lifted"
+          ],
+          [
+            "H",
+            "6"
+          ],
+          [
+            "J",
+            "14"
+          ],
+          [
+            "K",
+            "9"
+          ],
+          [
+            "L",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Rank the magnets from strongest to weakest.",
+        "marks": 1,
+        "answer": "J, K, H, L."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why J is the strongest in this test.",
+        "marks": 1,
+        "answer": "It lifted the greatest number of identical steel clips (14)."
+      },
+      {
+        "label": "c",
+        "prompt": "State one variable that should be kept the same.",
+        "marks": 1,
+        "answer": "Type/size of clip or procedure for lifting clips."
+      }
+    ],
+    "misconception": "Use same clips and procedure; ranking is based on this test.",
+    "concept": "Compare magnet strength by identical clips",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q34(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=28",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Predict",
+        "Fair test"
+      ],
+      "pattern": "Rank using identical magnetic clips, estimate distance between results and identify control.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG05"
+    },
+    "skills": [
+      "Rank",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic strength and fair tests"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic strength and fair tests",
+    "title": "Measuring attraction distance",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Magnet",
+            "Distance at which same clip first moves (cm)"
+          ],
+          [
+            "R",
+            "7"
+          ],
+          [
+            "S",
+            "2"
+          ],
+          [
+            "T",
+            "5"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which magnet is the weakest in this test?",
+        "marks": 1,
+        "answer": "S."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using evidence.",
+        "marks": 1,
+        "answer": "It attracted the same clip from the shortest distance (2 cm)."
+      },
+      {
+        "label": "c",
+        "prompt": "State one other variable to keep the same besides the clip.",
+        "marks": 1,
+        "answer": "Same surface, orientation or method of moving the magnet (any one)."
+      }
+    ],
+    "misconception": "Distance is measured at first movement, not fixed as a control in this experiment.",
+    "concept": "Use greater attraction distance as evidence",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q25(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=27",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Rank",
+        "Fair test"
+      ],
+      "pattern": "Rank magnets using attraction distance and select variables for a fair test.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG11"
+    },
+    "skills": [
+      "Interpret information",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic strength and fair tests"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic strength and fair tests",
+    "title": "A misleading comparison",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Magnet",
+            "Test object",
+            "Number lifted"
+          ],
+          [
+            "P",
+            "Small steel clips",
+            "18"
+          ],
+          [
+            "Q",
+            "Large steel clips",
+            "8"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Can the pupil conclude P is stronger from these results? Explain.",
+        "marks": 2,
+        "answer": "No [1]; different clip sizes were used, so it is not a fair comparison [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one change to make the test fairer.",
+        "marks": 1,
+        "answer": "Use identical steel clips for both magnets."
+      }
+    ],
+    "misconception": "Many small clips may weigh less than fewer large clips.",
+    "concept": "Control clip type to compare strength",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q34(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=28",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Predict",
+        "Fair test"
+      ],
+      "pattern": "Rank using identical magnetic clips, estimate distance between results and identify control.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG05"
+    },
+    "skills": [
+      "Evaluate",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic strength and fair tests"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic strength and fair tests",
+    "title": "The missing measurement",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fair clip-count test ranks magnet Z between X (weakest) and Y (strongest). In a second fair test using the same clip and surface, assume the same ranking."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Magnet",
+            "Attraction distance (cm)"
+          ],
+          [
+            "X",
+            "3"
+          ],
+          [
+            "Y",
+            "9"
+          ],
+          [
+            "Z",
+            "?"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest a possible whole-number distance for Z.",
+        "marks": 1,
+        "answer": "Any whole number from 4 to 8 cm."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why your value is possible.",
+        "marks": 1,
+        "answer": "Z is stronger than X but weaker than Y, so its distance lies between 3 and 9 cm."
+      },
+      {
+        "label": "c",
+        "prompt": "Is exactly 6 cm guaranteed?",
+        "marks": 1,
+        "answer": "No, the information only gives a possible range."
+      }
+    ],
+    "misconception": "A midpoint is plausible, not guaranteed.",
+    "concept": "Predict a plausible result from relative strength",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q34(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=28",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Predict",
+        "Fair test"
+      ],
+      "pattern": "Rank using identical magnetic clips, estimate distance between results and identify control.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG05"
+    },
+    "skills": [
+      "Predict",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic strength and fair tests"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Magnetic strength and fair tests",
+    "title": "Which factor changed?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil compares three magnets by measuring the farthest distance from which each makes the same iron washer move on a smooth tray."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the changed variable.",
+        "marks": 1,
+        "answer": "The magnet used."
+      },
+      {
+        "label": "b",
+        "prompt": "State the measured variable.",
+        "marks": 1,
+        "answer": "Distance at which the iron washer first moves."
+      },
+      {
+        "label": "c",
+        "prompt": "State one controlled variable.",
+        "marks": 1,
+        "answer": "Same iron washer, tray surface or test procedure."
+      }
+    ],
+    "misconception": "Measured variable is a distance, not type of magnet.",
+    "concept": "Identify changed, measured and controlled variables",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q25(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=27",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Rank",
+        "Fair test"
+      ],
+      "pattern": "Rank magnets using attraction distance and select variables for a fair test.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG11"
+    },
+    "skills": [
+      "Fair test",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Magnetic strength and fair tests"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Distinguishing magnets",
+    "title": "Attracted at both ends",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A known magnet attracts end A of an unknown bar when its north pole is brought close. No other test has been done."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Can the pupil be certain that the bar is a magnet? Explain.",
+        "marks": 2,
+        "answer": "No [1]; an unmagnetised magnetic material can also be attracted to a magnet [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest an observation that would prove the bar is a magnet.",
+        "marks": 1,
+        "answer": "One end of the bar repels one pole of a known magnet."
+      }
+    ],
+    "misconception": "One attraction is not sufficient evidence.",
+    "concept": "Attraction alone is not proof of a magnet",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q25(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=31",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "State resting direction, infer magnet from repulsion and predict response of non-magnetic copper.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG09"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Distinguishing magnets"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Distinguishing magnets",
+    "title": "The three rods",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Each rod is either a magnet, an unmagnetised iron rod or an ordinary plastic rod. A known magnet is tested very close to the same end of each rod."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Rod",
+            "North pole",
+            "South pole"
+          ],
+          [
+            "P",
+            "Repels",
+            "Attracts"
+          ],
+          [
+            "Q",
+            "Attracts",
+            "Attracts"
+          ],
+          [
+            "R",
+            "No movement",
+            "No movement"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which rod is a magnet?",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "P repels a pole of a known magnet; repulsion occurs between like poles of magnets."
+      },
+      {
+        "label": "c",
+        "prompt": "Identify Q and R.",
+        "marks": 2,
+        "answer": "Q: unmagnetised iron [1]; R: ordinary plastic [1]."
+      }
+    ],
+    "misconception": "Magnetic material is not necessarily a magnet.",
+    "concept": "Distinguish magnet, magnetic material and non-magnetic material",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=27",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Infer",
+        "Explain",
+        "Suggest"
+      ],
+      "pattern": "Infer a magnet from movement away and suggest factors affecting electromagnet strength.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG04"
+    },
+    "skills": [
+      "Classify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Distinguishing magnets"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Distinguishing magnets",
+    "title": "A claim about a block",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small block moves away from a known bar magnet when brought close, without touching. The experiment confirms magnetic repulsion."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is the block?",
+        "marks": 1,
+        "answer": "A magnet."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain your answer.",
+        "marks": 1,
+        "answer": "It repels the known magnet, which shows that like poles face each other."
+      },
+      {
+        "label": "c",
+        "prompt": "Could the block be an unmagnetised piece of iron? Explain.",
+        "marks": 1,
+        "answer": "No; an unmagnetised piece of iron is attracted by a magnet, not repelled in this test."
+      }
+    ],
+    "misconception": "Use the more precise conclusion magnet, not just magnetic object.",
+    "concept": "Repulsion is conclusive under given conditions",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=27",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Infer",
+        "Explain",
+        "Suggest"
+      ],
+      "pattern": "Infer a magnet from movement away and suggest factors affecting electromagnet strength.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG04"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Distinguishing magnets"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Distinguishing magnets",
+    "title": "Finding both poles",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "End U of an unknown bar magnet repels the south pole of a known magnet."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What pole is U?",
+        "marks": 1,
+        "answer": "South."
+      },
+      {
+        "label": "b",
+        "prompt": "What pole is the opposite end?",
+        "marks": 1,
+        "answer": "North."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain your answer in (a).",
+        "marks": 1,
+        "answer": "Like poles repel each other."
+      }
+    ],
+    "misconception": "The opposite pole follows because this is a bar magnet.",
+    "concept": "Use known pole to label unknown magnet",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q25(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=31",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "State resting direction, infer magnet from repulsion and predict response of non-magnetic copper.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG09"
+    },
+    "skills": [
+      "Infer",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Distinguishing magnets"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Stroke method",
+    "title": "A magnetised strip",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher gives a pupil three cards: A – test the strip with steel clips after removing the magnet; B – stroke an iron strip with one pole from one end to the other; C – lift and return the magnet, repeating strokes in the same direction."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Arrange the cards in order.",
+        "marks": 1,
+        "answer": "B, C, A."
+      },
+      {
+        "label": "b",
+        "prompt": "Which pole should be used for each stroke?",
+        "marks": 1,
+        "answer": "The same pole."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is the magnet removed before testing the strip?",
+        "marks": 1,
+        "answer": "To check whether the strip itself has become a magnet."
+      }
+    ],
+    "misconception": "Do not stroke back and forth in contact.",
+    "concept": "Stroke method sequence",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q33(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=31",
+      "marks": "2",
+      "skills": [
+        "Sequence"
+      ],
+      "pattern": "Order the steps of stroking a magnetic material and testing it.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG08"
+    },
+    "skills": [
+      "Sequence",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Stroke method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Stroke method",
+    "title": "Comparing strokes",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Number of strokes",
+            "Identical clips lifted"
+          ],
+          [
+            "5",
+            "1"
+          ],
+          [
+            "15",
+            "6"
+          ],
+          [
+            "25",
+            "11"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe the relationship shown.",
+        "marks": 1,
+        "answer": "As the number of strokes increases, the number of clips lifted increases."
+      },
+      {
+        "label": "b",
+        "prompt": "What does this suggest about the strength of the magnetised strip?",
+        "marks": 1,
+        "answer": "It becomes stronger over the tested range."
+      },
+      {
+        "label": "c",
+        "prompt": "Predict a possible result for 20 strokes.",
+        "marks": 1,
+        "answer": "A whole number between 6 and 11, e.g. 8."
+      }
+    ],
+    "misconception": "No unlimited or linear relationship assumed.",
+    "concept": "More strokes can increase strength over observed range",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q30(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=26",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Interpret information",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Relate stroke number to clip count and explain inability to magnetise wood.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG02"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Stroke method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Stroke method",
+    "title": "Two strips",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher strokes an ordinary magnetic steel strip and a same-sized wooden strip using the same magnet and method. The original magnet is then removed. Before stroking, neither strip attracted steel clips."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which strip can become a magnet?",
+        "marks": 1,
+        "answer": "The steel strip."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the wooden strip cannot be magnetised by this method.",
+        "marks": 1,
+        "answer": "Wood is non-magnetic."
+      },
+      {
+        "label": "c",
+        "prompt": "How can the teacher check whether the steel strip has become a magnet?",
+        "marks": 1,
+        "answer": "Test whether it attracts small steel clips after the original magnet is removed."
+      }
+    ],
+    "misconception": "The clip test demonstrates acquired attraction if the strip did not attract clips beforehand.",
+    "concept": "Only suitable magnetic material becomes magnetised",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q30(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=26",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Interpret information",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Relate stroke number to clip count and explain inability to magnetise wood.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG02"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Stroke method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Stroke method",
+    "title": "Testing stroke direction",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two identical initially unmagnetised iron strips are stroked 20 times with the same pole of one magnet. P is stroked in one direction, lifting the magnet on return. Q is stroked back and forth in contact."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What variable is changed?",
+        "marks": 1,
+        "answer": "The stroke direction/method."
+      },
+      {
+        "label": "b",
+        "prompt": "Which strip is expected to become a stronger magnet?",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "c",
+        "prompt": "State one way the teacher could compare their strength after removing the original magnet.",
+        "marks": 1,
+        "answer": "Count the identical steel clips each strip can lift using the same procedure."
+      }
+    ],
+    "misconception": "Same direction and same pole are the standard stroke method.",
+    "concept": "Change one variable and keep others constant",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q33(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=31",
+      "marks": "2",
+      "skills": [
+        "Sequence"
+      ],
+      "pattern": "Order the steps of stroking a magnetic material and testing it.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG08"
+    },
+    "skills": [
+      "Fair test",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Stroke method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-23",
+    "number": 23,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Electrical method",
+    "title": "The teacher’s demonstration",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher uses a safe classroom electromagnet with insulated wire wound around an iron core. In each trial, the same approved low-voltage supply is switched on briefly."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Number of turns",
+            "Identical clips lifted"
+          ],
+          [
+            "10",
+            "2"
+          ],
+          [
+            "20",
+            "5"
+          ],
+          [
+            "30",
+            "8"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the changed variable.",
+        "marks": 1,
+        "answer": "Number of turns of wire around the core."
+      },
+      {
+        "label": "b",
+        "prompt": "State the measured variable.",
+        "marks": 1,
+        "answer": "Number of identical clips lifted."
+      },
+      {
+        "label": "c",
+        "prompt": "Describe the relationship shown.",
+        "marks": 1,
+        "answer": "More turns result in more clips lifted over the tested range."
+      }
+    ],
+    "misconception": "Use supplied data; no student wiring or unrestricted battery changes.",
+    "concept": "Electrical method and changed variable",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Identify changed variable, estimate a missing result within a trend and diagnose an incomplete electromagnet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG01"
+    },
+    "skills": [
+      "Identify",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Electrical method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-24",
+    "number": 24,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Electrical method",
+    "title": "Choose a core",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher tests otherwise identical classroom electromagnets made with an iron core or a wooden core. The iron-core model attracts more steel clips."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which core should be chosen to pick up more steel clips?",
+        "marks": 1,
+        "answer": "Iron."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "Iron is a magnetic material and can be magnetised using the electrical method."
+      },
+      {
+        "label": "c",
+        "prompt": "Name one variable the teacher should keep the same.",
+        "marks": 1,
+        "answer": "Number of turns, supply, core dimensions or clips (any one)."
+      }
+    ],
+    "misconception": "A coil itself can have a magnetic effect; do not claim that with wood it has absolutely none.",
+    "concept": "Iron is suitable for an electromagnet",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q36(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Raffles_Exam_Papers.pdf#page=33",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Raffles_Exam_Papers.pdf#page=36",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Explain",
+        "Interpret information"
+      ],
+      "pattern": "Justify non-magnetic core choice and select best-performing core from data.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG06"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Electrical method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-25",
+    "number": 25,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Electrical method",
+    "title": "The supply is off",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher shows a classroom electromagnet. When its safe power supply is switched on, it lifts steel clips. When switched off, the clips fall."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What happens to the magnetic strength when the supply is switched off?",
+        "marks": 1,
+        "answer": "It decreases greatly (in this setup, enough for clips to fall)."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the clips fall.",
+        "marks": 1,
+        "answer": "The electromagnet becomes too weak to hold the clips after the current stops."
+      },
+      {
+        "label": "c",
+        "prompt": "What observation shows the electromagnet was working when switched on?",
+        "marks": 1,
+        "answer": "It lifted the steel clips."
+      }
+    ],
+    "misconception": "Some cores retain weak magnetism; avoid claiming all electromagnets become perfectly non-magnetic.",
+    "concept": "Electrical method requires current",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Identify changed variable, estimate a missing result within a trend and diagnose an incomplete electromagnet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG01"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Electrical method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-26",
+    "number": 26,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Electrical method",
+    "title": "The number of cells",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "In an approved teacher-only low-voltage demonstration, identical cells in series are compared within safe limits. All other conditions are unchanged."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Number of cells",
+            "Identical clips lifted"
+          ],
+          [
+            "1",
+            "3"
+          ],
+          [
+            "2",
+            "7"
+          ],
+          [
+            "3",
+            "12"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe the relationship between cells and clips lifted.",
+        "marks": 1,
+        "answer": "Within the tested range, as the number of cells increases, more clips are lifted."
+      },
+      {
+        "label": "b",
+        "prompt": "Which trial produced the strongest electromagnet in this test?",
+        "marks": 1,
+        "answer": "Three cells."
+      },
+      {
+        "label": "c",
+        "prompt": "State one variable kept the same.",
+        "marks": 1,
+        "answer": "Number of turns, iron core or identical steel clips."
+      }
+    ],
+    "misconception": "Do not instruct pupils to add batteries; never use mains electricity.",
+    "concept": "Interpret teacher-controlled battery data",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Identify changed variable, estimate a missing result within a trend and diagnose an incomplete electromagnet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG01"
+    },
+    "skills": [
+      "Predict",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Electrical method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-27",
+    "number": 27,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Electrical method",
+    "title": "Why did it fail?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A classroom electromagnet model has a coil of insulated wire around an iron core. The teacher finds the approved supply is switched off and no clips are lifted."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why did the electromagnet fail to lift clips?",
+        "marks": 1,
+        "answer": "No current flowed because the supply was off."
+      },
+      {
+        "label": "b",
+        "prompt": "What should the teacher check before repeating the demonstration?",
+        "marks": 1,
+        "answer": "That the approved supply is switched on and the equipment is correctly connected."
+      },
+      {
+        "label": "c",
+        "prompt": "Name one material suitable for the core.",
+        "marks": 1,
+        "answer": "Iron."
+      }
+    ],
+    "misconception": "Only approved teacher-operated apparatus; no live wiring.",
+    "concept": "Diagnose model electromagnet",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Identify changed variable, estimate a missing result within a trend and diagnose an incomplete electromagnet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG01"
+    },
+    "skills": [
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Electrical method"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-28",
+    "number": 28,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Everyday applications",
+    "title": "The recycling model",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A recycling model has iron washers mixed with plastic caps and aluminium pieces. A teacher-operated electromagnet is used to separate the materials."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which objects are lifted by the electromagnet?",
+        "marks": 1,
+        "answer": "Iron washers."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the other objects are not lifted.",
+        "marks": 1,
+        "answer": "Ordinary plastic and aluminium are non-magnetic in this test."
+      },
+      {
+        "label": "c",
+        "prompt": "How can the teacher release the washers into a collection tray?",
+        "marks": 1,
+        "answer": "Switch off the electromagnet so it becomes too weak to hold them."
+      }
+    ],
+    "misconception": "Not all metal is magnetic, and magnetic separation is not separation of all metals.",
+    "concept": "Magnetic sorting of iron from non-magnetic materials",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q26(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=31",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Explain",
+        "Suggest"
+      ],
+      "pattern": "Explain attraction to a retrieval device and why a distant object is not picked up; suggest stronger electromagnet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG10"
+    },
+    "skills": [
+      "Apply concept",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Everyday applications"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-29",
+    "number": 29,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Everyday applications",
+    "title": "The cupboard catch",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A cupboard door has a magnet in its frame. A plate attached to the door is attracted to it, holding the door closed."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest a suitable material for the plate.",
+        "marks": 1,
+        "answer": "Iron or ordinary magnetic steel."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how the plate helps keep the door closed.",
+        "marks": 1,
+        "answer": "The magnet attracts the magnetic plate."
+      },
+      {
+        "label": "c",
+        "prompt": "Would an ordinary plastic plate work in the same way?",
+        "marks": 1,
+        "answer": "No, plastic is non-magnetic."
+      }
+    ],
+    "misconception": "The plate need not itself be a magnet.",
+    "concept": "Permanent magnet attracts a magnetic plate",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 62",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "marks": "Not applicable",
+      "skills": [
+        "Apply concept",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Apply concept",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Everyday applications"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-30",
+    "number": 30,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Everyday applications",
+    "title": "Retrieving a washer",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A magnetic pickup tool attracts one iron washer from a tray. An identical washer further away does not move."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why the more distant washer may not move.",
+        "marks": 1,
+        "answer": "The magnetic attraction is too weak at that distance to move it."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one change using the same tool to pick up the washer.",
+        "marks": 1,
+        "answer": "Bring the magnet closer to the washer."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is it incorrect to conclude that the distant washer is non-magnetic?",
+        "marks": 1,
+        "answer": "It is made of the same iron; distance affects the observable attraction."
+      }
+    ],
+    "misconception": "No movement may have several causes; use evidence about distance and material.",
+    "concept": "Distance affects observable attraction",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q26(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=31",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Explain",
+        "Suggest"
+      ],
+      "pattern": "Explain attraction to a retrieval device and why a distant object is not picked up; suggest stronger electromagnet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG10"
+    },
+    "skills": [
+      "Apply concept",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Everyday applications"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAG-31",
+    "number": 31,
+    "level": "P3",
+    "topic": "Magnets",
+    "subtopic": "Everyday applications",
+    "title": "A magnetic display",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher holds a magnet just above a thin cardboard sheet. A steel paper clip below the sheet moves towards the magnet without touching it."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What force causes the clip to move?",
+        "marks": 1,
+        "answer": "Magnetic force (attraction)."
+      },
+      {
+        "label": "b",
+        "prompt": "What does the observation show about contact?",
+        "marks": 1,
+        "answer": "A magnet can attract a magnetic object without touching it."
+      },
+      {
+        "label": "c",
+        "prompt": "Would replacing the clip with an ordinary plastic clip give the same observed movement? Explain.",
+        "marks": 1,
+        "answer": "No; plastic is non-magnetic."
+      }
+    ],
+    "misconception": "Do not require terminology about magnetic shielding or induction.",
+    "concept": "Magnetic force acts without contact",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q5(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_Rosyth_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_Rosyth_Exam_Papers.pdf#page=10",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Infer magnetic property from suspended object and contrast ordinary plastic.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "MG13"
+    },
+    "skills": [
+      "Apply concept",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Interactions",
+      "topic": "Interaction of Forces (Magnets) (P3)",
+      "properties": [
+        "Everyday applications"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=63",
+      "printedPage": 62,
+      "scope": "Identify magnetic materials and magnet properties, compare magnetic strength, distinguish magnets and magnetic materials, make magnets by stroking and electrical methods, and explain everyday uses. No recall of nickel/cobalt, induction or shielding required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  }
+]
