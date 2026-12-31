@@ -1,0 +1,38 @@
+{
+  "manifestVersion": "1.0.0",
+  "moduleId": "zps-science-assessment",
+  "version": "1.1.0",
+  "title": "ZPS Science Assessment Hub",
+  "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
+  "audience": "teacher",
+  "entrypoint": "index.html",
+  "data": "questions.json",
+  "dataSchema": "question-schema.json",
+  "inventory": "resource-inventory.csv",
+  "releaseNotes": "QA-and-changes.md",
+  "integrationGuide": "README.md",
+  "storageKey": "zps-science-assessment-v1",
+  "publicHostingWarning": "All answer keys are accessible to anyone who can retrieve the hosted files. Do not host confidential assessment items here.",
+  "navigation": {
+    "recommendedMount": "science-assessment/",
+    "queryParameters": ["level", "topic", "subtopic", "skill", "difficulty", "marks", "verb", "search", "question"],
+    "example": "index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength"
+  },
+  "curriculum": [
+    {
+      "level": "P3",
+      "theme": "Diversity",
+      "topic": "Diversity of Materials",
+      "questionGroups": 33,
+      "subquestions": 79,
+      "marks": 104,
+      "sourceYears": [2024, 2025],
+      "sourcePaperCount": 16,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40"
+    }
+  ],
+  "requiresBackend": false,
+  "requiresNetwork": false,
+  "externalLinksRequireNetwork": true,
+  "studentDataCollected": false
+}

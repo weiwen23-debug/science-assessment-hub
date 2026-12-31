@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ZPS Science Assessment question bank",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^P[3-6]-[A-Z0-9]+-[0-9]+$"
+      },
+      "number": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "level": {
+        "enum": [
+          "P3",
+          "P4",
+          "P5",
+          "P6"
+        ]
+      },
+      "topic": {
+        "type": "string",
+        "minLength": 1
+      },
+      "subtopic": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "marks": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "difficulty": {
+        "enum": [
+          "Foundation",
+          "Standard",
+          "Challenging"
+        ]
+      },
+      "origin": {
+        "type": "string",
+        "minLength": 1
+      },
+      "stimulus": {
+        "type": "array",
+        "items": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "const": "text"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "type",
+                "text"
+              ],
+              "additionalProperties": true
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "const": "table"
+                },
+                "rows": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 1
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "type",
+                "rows"
+              ],
+              "additionalProperties": true
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "const": "image"
+                },
+                "src": {
+                  "type": "string",
+                  "pattern": "^data:image/"
+                },
+                "alt": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "type",
+                "src",
+                "alt"
+              ],
+              "additionalProperties": true
+            }
+          ]
+        },
+        "minItems": 1
+      },
+      "parts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "pattern": "^[a-z]+$"
+            },
+            "prompt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "marks": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "answer": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "label",
+            "prompt",
+            "marks",
+            "answer"
+          ],
+          "additionalProperties": true
+        },
+        "minItems": 1
+      },
+      "concept": {
+        "type": "string",
+        "minLength": 1
+      },
+      "skills": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "misconception": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "object",
+        "properties": {
+          "school": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 2000
+          },
+          "exam": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "marks": {
+            "type": "string"
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "pattern": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "origin": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "school",
+          "year",
+          "exam",
+          "question",
+          "url",
+          "marks",
+          "skills",
+          "pattern",
+          "status",
+          "origin"
+        ],
+        "additionalProperties": true
+      },
+      "syllabus": {
+        "type": "object",
+        "properties": {
+          "theme": {
+            "type": "string"
+          },
+          "topic": {
+            "type": "string"
+          },
+          "properties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "reference": {
+            "type": "string",
+            "format": "uri"
+          },
+          "printedPage": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "scope": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "theme",
+          "topic",
+          "properties",
+          "reference",
+          "printedPage",
+          "scope"
+        ],
+        "additionalProperties": true
+      },
+      "questionType": {
+        "type": "string"
+      },
+      "moduleId": {
+        "const": "zps-science-assessment"
+      },
+      "schemaVersion": {
+        "const": "1.0.0"
+      },
+      "difficultyStatus": {
+        "type": "string"
+      },
+      "misconceptionStatus": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "number",
+      "level",
+      "topic",
+      "subtopic",
+      "title",
+      "marks",
+      "difficulty",
+      "origin",
+      "stimulus",
+      "parts",
+      "concept",
+      "skills",
+      "misconception",
+      "source",
+      "syllabus",
+      "questionType",
+      "moduleId",
+      "schemaVersion",
+      "difficultyStatus",
+      "misconceptionStatus"
+    ],
+    "additionalProperties": true
+  },
+  "minItems": 1
+}

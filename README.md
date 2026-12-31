@@ -1,1 +1,52 @@
-# assessment-hub
+# ZPS Science Assessment Hub — Final integration release 1.1.0
+
+## Start here
+
+This is the approved P3 Diversity of Materials pilot, finalised for the future ZPS Science Master Portal. The standalone teacher workspace retains its original design, filters, previews, selection, worksheet builder and separate print modes. No student accounts, analytics, API or backend are required.
+
+- Existing standalone destination: https://weiwen23-debug.github.io/science-assessment-hub/
+- For a standalone update, extract this ZIP and upload its files to the existing repository root, replacing the four runtime files (index.html, styles.css, app.js, bank.js). Preserve unrelated repository files. Upload the JSON, inventory, manifest and docs alongside them. Do not upload the ZIP itself.
+- For the future Master Portal, keep these files together in a dedicated folder (e.g. science-assessment/) and link from the parent navigation to science-assessment/index.html. Relative paths make the module work at a root or in a subfolder. No global parent CSS or JavaScript is required.
+- Double-click index.html for a local preview. All four runtime files must remain together. Source links need internet access.
+
+## Integration contract
+
+| Resource | Purpose |
+|---|---|
+| index.html | Standalone module entry point |
+| styles.css | Existing responsive and print styling |
+| app.js | Filter, preview, worksheet builder and print logic |
+| bank.js | Offline-compatible generated data bundle |
+| questions.json | Canonical machine-readable question data; answers included |
+| question-schema.json | JSON Schema Draft 2020-12 for validation |
+| module-manifest.json | Master Portal module metadata, entry point, counts, integration paths |
+| resource-inventory.csv | One record per question group; searchable in a spreadsheet |
+| revision-log.csv | Item-level substantive text changes from V1 |
+| QA-and-changes.md | Syllabus mapping, QA results and known limitations |
+| validate-module.js | Dependency-free validation and functional regression test |
+
+The Master Portal can read the manifest and JSON independently of the existing interface. Each question ID is stable and unique (P3-MAT-01 through P3-MAT-33). Preserve IDs when updating wording; create new IDs for new question groups. Use new ID prefixes for future topics. Each question includes level, topic, subtopic, concept, process skills, suggested difficulty, marks, stimulus blocks, parts, answers, local assessment caution, source metadata and curriculum tags. A single stimulus is shared by its question parts; parts must not be separated from their necessary evidence.
+
+Use the existing teacher workspace as a self-contained module to avoid style conflicts. Future master navigation may use query parameters:
+- index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength
+- index.html?question=P3-MAT-10
+- index.html?skill=Fair%20test
+- index.html?difficulty=Challenging&marks=3-4
+
+The teacher filter and selected-question data are kept entirely in the browser. The module uses the namespaced key zps-science-assessment-v1, with read-only fallback to the prior V1 key. Selections are not synced across devices.
+
+## Maintain the bank
+
+Edit questions.json as the canonical source, then regenerate bank.js with Node:
+
+    node -e "const fs=require('fs'); const a=JSON.parse(fs.readFileSync('questions.json','utf8')); fs.writeFileSync('bank.js','/* Generated from questions.json. Do not edit separately. */\nwindow.SCIENCE_BANK = '+JSON.stringify(a,null,2)+';\n')"
+
+Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory is a complete pilot, not a complete P3–P6 bank.
+
+## Teacher workflow and data safety
+
+Choose questions based on learning needs. Use the builder to set order/title, print the student worksheet, and print the separate teacher guide. In the browser's print dialog use Save as PDF if required. No student personal data are collected, and the app does not upload worksheet selections. The teacher guide contains links to source papers and suggested marking points.
+
+**Important:** GitHub Pages is public if its site is publicly accessible. The JSON and JavaScript contain the teacher answers; hiding answers in the interface and excluding them from student printouts is not access control. Do not use this repository for confidential assessment items. Distribute only student printouts to students for practice or use a school-approved restricted system if confidentiality is needed.
+
+The original exam references are preserved from the teacher source-reference bank; no copied school paper or official answer key is included. The original Word documents remain archived as the earlier approved version; the reviewed JSON in this package is authoritative for the final web module.
