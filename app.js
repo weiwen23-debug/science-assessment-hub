@@ -7,13 +7,15 @@ const safeUrl=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.pr
 let selected=[],expanded=new Set(),teacherExpanded=new Set(),mode='browse', filtered=[];
 let navMode='catalog', catalogLevel='P3', page=1;
 const pageSize=12, levels=['P3','P4','P5','P6'];
-const planned={P3:['Diversity of Animals','Diversity of Plants','Fungi and Bacteria']};
+const topicOrder={P3:["Diversity of Living and Non-living Things", "Diversity of Plants", "Diversity of Animals", "Fungi and Bacteria", "Diversity of Materials"]};
+const planned={P3:['Fungi and Bacteria']};
+const orderedTopics=(topics,level)=>{const preferred=level?(topicOrder[level]||[]):Object.values(topicOrder).flat();return [...preferred.filter(t=>topics.includes(t)),...topics.filter(t=>!preferred.includes(t))]};
 const storage='zps-science-assessment-v1'; const legacyStorage='zps-assessment-hub-v1';
 try{let s=JSON.parse(localStorage.getItem(storage)||localStorage.getItem(legacyStorage)||'{}');selected=unique((s.selected||[]).filter(id=>byId.has(id)));if(typeof s.title==='string')$('worksheetTitle').value=s.title;if(typeof s.showMarks==='boolean')$('showMarks').checked=s.showMarks;if(typeof s.answerLines==='boolean')$('answerLines').checked=s.answerLines;}catch{}
 function save(){try{localStorage.setItem(storage,JSON.stringify({selected,title:$('worksheetTitle').value,showMarks:$('showMarks').checked,answerLines:$('answerLines').checked}))}catch{}}
 function fill(id,values,first){let el=$(id),old=el.value;el.replaceChildren(new Option(first,''),...values.map(v=>new Option(v,v)));if(values.includes(old))el.value=old;}
 const scope=()=>bank.filter(q=>(!$('level').value||q.level===$('level').value)&&(!$('topic').value||q.topic===$('topic').value));
-function options(){fill('level',unique([...levels,...bank.map(x=>x.level)]),'All levels');fill('topic',unique(bank.filter(q=>!$('level').value||q.level===$('level').value).map(x=>x.topic)),'All topics');fill('subtopic',unique(scope().map(x=>x.subtopic)),'All subtopics');fill('skill',unique(scope().flatMap(q=>q.skills)).sort(),'All process skills');}
+function options(){fill('level',unique([...levels,...bank.map(x=>x.level)]),'All levels');fill('topic',orderedTopics(unique(bank.filter(q=>!$('level').value||q.level===$('level').value).map(x=>x.topic)),$('level').value),'All topics');fill('subtopic',unique(scope().map(x=>x.subtopic)),'All subtopics');fill('skill',unique(scope().flatMap(q=>q.skills)).sort(),'All process skills');}
 const verbs={identify:/\b(state|name|identify|what property|which property|what is the|what other property)\b/i,explain:/\b(explain|reason[s]?)\b/i,suggest:/\bsuggest\b/i,compare:/\b(compare|similarity|difference)\b/i,rank:/\b(rank|arrange)\b/i,classify:/\b(classify|match|groups)\b/i,evaluate:/\b(agree|evaluate)\b/i,conclude:/\b(conclusion|relationship)\b/i};
 function query(){const term=$('search').value.trim().toLowerCase(),sub=$('subtopic').value,skill=$('skill').value,diff=$('difficulty').value,mr=$('marks').value,verb=$('verb').value;const [lo,hi]=mr?mr.split('-').map(Number):[0,Infinity];return scope().filter(q=>(!sub||q.subtopic===sub)&&(!skill||q.skills.includes(skill))&&(!diff||q.difficulty===diff)&&q.marks>=lo&&q.marks<=hi&&(!verb||q.parts.some(p=>verbs[verb].test(p.prompt)))&&(!term||[q.id,q.title,q.concept,q.topic,q.subtopic,q.source.school,q.source.year,...q.skills,...q.parts.map(p=>p.prompt),...q.stimulus.filter(s=>s.type==='text').map(s=>s.text)].join(' ').toLowerCase().includes(term)));}
 function stimulus(q){return '<div class="stimulus">'+q.stimulus.map(s=>s.type==='text'?'<p>'+esc(s.text)+'</p>':s.type==='table'?'<div class="table-wrap"><table class="data-table"><thead><tr>'+s.rows[0].map(c=>'<th scope="col">'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+s.rows.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':s.type==='image'?'<img class="graph" src="'+esc(s.src)+'" alt="'+esc(s.alt)+'">':'').join('')+'</div>'}
@@ -33,10 +35,10 @@ function renderNavigation(){
   $('globalSearch').classList.toggle('active',navMode==='global');$('globalSearch').setAttribute('aria-pressed',String(navMode==='global'));
   $('topicPanel').hidden=navMode!=='catalog';$('questionPanel').hidden=navMode==='catalog';
   if(navMode==='catalog'){
-    const qs=bank.filter(q=>q.level===catalogLevel),topics=unique(qs.map(q=>q.topic)),future=(planned[catalogLevel]||[]).filter(t=>!topics.includes(t));
+    const qs=bank.filter(q=>q.level===catalogLevel),topics=orderedTopics(unique(qs.map(q=>q.topic)),catalogLevel),future=(planned[catalogLevel]||[]).filter(t=>!topics.includes(t)),display=orderedTopics([...topics,...future],catalogLevel);
     $('topicHeading').textContent='Primary '+catalogLevel.slice(1)+' topics';
     $('levelSummary').textContent=topics.length+' available · '+qs.length+' question groups';
-    $('topicCards').innerHTML=topics.map(t=>{const arr=qs.filter(q=>q.topic===t),sub=unique(arr.map(q=>q.subtopic));return '<button class="topic-card" data-topic="'+esc(t)+'"><div class="topic-card-main"><h4>'+esc(t)+'</h4><span aria-hidden="true" class="topic-arrow">→</span></div><p>'+arr.length+' question groups · '+sum(arr,q=>q.marks)+' marks</p><div class="topic-meta">'+sub.length+' subtopics</div></button>'}).join('')+future.map(t=>'<article class="topic-card planned"><div class="topic-card-main"><h4>'+esc(t)+'</h4></div><p>Planned</p></article>').join('');
+    $('topicCards').innerHTML=display.map(t=>{if(!topics.includes(t))return '<article class="topic-card planned"><div class="topic-card-main"><h4>'+esc(t)+'</h4></div><p>Planned</p></article>';const arr=qs.filter(q=>q.topic===t),sub=unique(arr.map(q=>q.subtopic));return '<button class="topic-card" data-topic="'+esc(t)+'"><div class="topic-card-main"><h4>'+esc(t)+'</h4><span aria-hidden="true" class="topic-arrow">→</span></div><p>'+arr.length+' question groups · '+sum(arr,q=>q.marks)+' marks</p><div class="topic-meta">'+sub.length+' subtopics</div></button>'}).join('');
     if(!topics.length&&!future.length)$('topicCards').innerHTML='<div class="empty catalog-empty">No question bank for '+esc(catalogLevel)+' yet. Search all available questions or choose another level.</div>';
     return;
   }
@@ -52,7 +54,7 @@ function renderNavigation(){
 function renderResults(){
   renderNavigation();
   if(navMode==='catalog'){filtered=[];$('resultsList').innerHTML='';$('resultCount').textContent='0 question groups';$('resultMarks').textContent='';$('addVisible').disabled=true;$('pagination').hidden=true;return;}
-  filtered=query();const count=filtered.length,pages=Math.max(1,Math.ceil(count/pageSize));page=Math.min(Math.max(1,page),pages);const first=(page-1)*pageSize,shown=filtered.slice(first,first+pageSize);
+  filtered=query();if(navMode==='global'){const ranks=orderedTopics(unique(filtered.map(q=>q.topic)),$('level').value);filtered.sort((a,b)=>levels.indexOf(a.level)-levels.indexOf(b.level)||ranks.indexOf(a.topic)-ranks.indexOf(b.topic));}const count=filtered.length,pages=Math.max(1,Math.ceil(count/pageSize));page=Math.min(Math.max(1,page),pages);const first=(page-1)*pageSize,shown=filtered.slice(first,first+pageSize);
   $('resultCount').textContent=count+' question group'+(count===1?'':'s');$('resultMarks').textContent=sum(filtered,q=>q.marks)+' marks · '+sum(filtered,q=>q.parts.length)+' subquestions';
   $('addVisible').disabled=!filtered.some(q=>!selected.includes(q.id));$('addVisible').textContent='Add all '+count+' results';
   $('resultsList').innerHTML=shown.length?shown.map(card).join(''):'<div class="empty">No matching questions. Try changing the filters or resetting the search.</div>';
@@ -102,4 +104,18 @@ $('selectedList').addEventListener('click',e=>{const b=e.target.closest('button[
 $('clearSelection').addEventListener('click',()=>{if(confirm('Remove all selected questions from this worksheet?')){selected=[];update()}});
 $('printStudent').addEventListener('click',()=>printWorksheet(false));$('printTeacher').addEventListener('click',()=>printWorksheet(true));
 update();
+
+ // Release freshness: unique asset files prevent mixed-version scripts; check latest metadata only on hosted pages.
+ const currentRelease='1.5.0';
+ const isNewer=(latest,current)=>{if(!/^\d+\.\d+\.\d+$/.test(latest))return false;const a=latest.split('.').map(Number),b=current.split('.').map(Number);for(let i=0;i<3;i++){if(a[i]!==b[i])return a[i]>b[i];}return false;};
+ if(window.fetch&&/^https?:$/.test(window.location.protocol)){
+   let checkTime=0;
+   const checkRelease=async()=>{if(Date.now()-checkTime<60000)return;checkTime=Date.now();try{
+      const response=await window.fetch('release.json?check='+Date.now(),{cache:'no-store'});if(!response.ok)return;const latest=await response.json();
+      if(!isNewer(latest.version,currentRelease)||latest.entrypoint!=='index.v'+latest.version+'.html')return;
+      const fresh=new URL(latest.entrypoint,window.location.href);fresh.search=window.location.search;fresh.searchParams.set('v',latest.version);
+      $('releaseLink').href=fresh.href;$('releaseBanner').hidden=false;
+   }catch{/* Offline or network unavailable: keep current bank working. */}};
+   checkRelease();window.addEventListener('focus',checkRelease);
+ }
 })();

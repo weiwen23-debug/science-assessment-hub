@@ -1,0 +1,8740 @@
+/* Generated from questions.json. Do not edit separately. */
+window.SCIENCE_BANK = [
+  {
+    "id": "P3-MAT-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Strength",
+    "title": "A shelf for art supplies",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four strips of equal length, width and thickness are placed across the same supports. Identical weights are added one at a time until each strip breaks."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Strip",
+            "Number of weights needed to break it"
+          ],
+          [
+            "A",
+            "7"
+          ],
+          [
+            "B",
+            "3"
+          ],
+          [
+            "C",
+            "9"
+          ],
+          [
+            "D",
+            "5"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What property is being investigated?",
+        "marks": 1,
+        "answer": "Strength."
+      },
+      {
+        "label": "b",
+        "prompt": "Which strip is most suitable for a shelf holding heavy art supplies? Explain using the results.",
+        "marks": 1,
+        "answer": "C; it takes the most weights to break, so it is the strongest in this test. Choice and reason for 1 mark."
+      }
+    ],
+    "misconception": "Do not use bending or appearance as evidence of strength. Compare the load each sample can take before breaking under the same test conditions.",
+    "concept": "Resistance to breaking under load",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q23",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_AiTong.pdf#page=21",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify property",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Breaking-load comparison → choose tray material.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Strength",
+    "title": "Making a hanging planter sling",
+    "marks": 5,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two equal-size strips are tested by hanging identical loads. Strip D remains intact; strip E tears."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the property being tested.",
+        "marks": 1,
+        "answer": "Strength."
+      },
+      {
+        "label": "b",
+        "prompt": "What conclusion can be made about the samples?",
+        "marks": 1,
+        "answer": "D is stronger than E in this test."
+      },
+      {
+        "label": "c",
+        "prompt": "Which strip should be used to make a sling that holds a heavy planter? Explain.",
+        "marks": 2,
+        "answer": "D [1]; it does not tear under the same load that tears E, so it is more suitable for holding the planter without breaking [1]."
+      },
+      {
+        "label": "d",
+        "prompt": "State one other property the sling needs so that it can bend around the planter.",
+        "marks": 1,
+        "answer": "Flexibility."
+      }
+    ],
+    "misconception": "Do not use bending or appearance as evidence of strength. Compare the load each sample can take before breaking under the same test conditions.",
+    "concept": "Resistance to tearing; flexibility as additional criterion",
+    "source": {
+      "school": "St. Hilda’s",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q30",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_StHilda.pdf#page=24",
+      "marks": "5 (1+1+2+1)",
+      "skills": [
+        "Identify property",
+        "compare",
+        "conclude",
+        "justify"
+      ],
+      "pattern": "Compare loaded strips and select bag material; name another suitable property.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Compare",
+      "Conclude",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength",
+        "Flexibility"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Strength",
+    "title": "Strength of model crane cords",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three cords of the same length and thickness are tested by adding identical masses until they break."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Cord",
+            "Mass added at breaking (g)"
+          ],
+          [
+            "J",
+            "500"
+          ],
+          [
+            "K",
+            "900"
+          ],
+          [
+            "L",
+            "700"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the measured variable in the investigation.",
+        "marks": 1,
+        "answer": "Total mass added when the cord breaks."
+      },
+      {
+        "label": "b",
+        "prompt": "Which cord is most suitable for lifting a heavy model crane load? Explain.",
+        "marks": 2,
+        "answer": "K [1]; it breaks at the greatest mass (900 g), so it withstands the greatest load before failure [1]."
+      }
+    ],
+    "misconception": "Do not use bending or appearance as evidence of strength. Compare the load each sample can take before breaking under the same test conditions.",
+    "concept": "Load at failure",
+    "source": {
+      "school": "Rosyth",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/05/2024-P3-Science-EOY-Rosyth-with-Answer.pdf#page=25",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify variables",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Breaking-load measurements → material choice for laptop trolley.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify variables",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Strength",
+    "title": "Repairing a torn banner",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four equal-size strips are tested using identical masses. The greatest mass each can hold without tearing is recorded."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Strip",
+            "Greatest mass held before tearing (g)"
+          ],
+          [
+            "W",
+            "240"
+          ],
+          [
+            "X",
+            "480"
+          ],
+          [
+            "Y",
+            "160"
+          ],
+          [
+            "Z",
+            "320"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Rank the strips from the weakest to the strongest.",
+        "marks": 1,
+        "answer": "Y, W, Z, X."
+      },
+      {
+        "label": "b",
+        "prompt": "Which is most suitable for reinforcement at a banner attachment point under load? Explain.",
+        "marks": 1,
+        "answer": "X, because it holds the greatest mass before tearing. Both for 1 mark."
+      }
+    ],
+    "misconception": "Do not use bending or appearance as evidence of strength. Compare the load each sample can take before breaking under the same test conditions.",
+    "concept": "Mass supported before tearing",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q22",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/05/2024-P3-Science-EOY-Tao-Nan-with-Answer.pdf#page=20",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Rank",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Load-test results → select material for drum. Continues on PDF p. 21.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Rank",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Strength",
+    "title": "A platform for a classroom robot",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three material sheets of the same dimensions are supported at the same spacing. Identical weights are added one at a time; the greatest number held before breaking is recorded."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sheet",
+            "Greatest number of weights held before breaking"
+          ],
+          [
+            "A",
+            "12"
+          ],
+          [
+            "B",
+            "21"
+          ],
+          [
+            "C",
+            "16"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the property being investigated.",
+        "marks": 1,
+        "answer": "Strength."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare the strength of A and C based on the results.",
+        "marks": 1,
+        "answer": "C is stronger than A (it holds more weights before breaking)."
+      },
+      {
+        "label": "c",
+        "prompt": "Which sheet should be used for a platform supporting the robot? Explain.",
+        "marks": 2,
+        "answer": "B [1]; it holds the greatest number of weights before breaking (21), so it can support the greatest load in this test [1]."
+      }
+    ],
+    "misconception": "Do not use bending or appearance as evidence of strength. Compare the load each sample can take before breaking under the same test conditions.",
+    "concept": "Load supported before breaking",
+    "source": {
+      "school": "Maris Stella High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q27",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/03/P3_Science_EOY_2024_MarisStella_Exam_Papers.pdf#page=20",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify property",
+        "compare",
+        "justify"
+      ],
+      "pattern": "Compare load-test data → select bed-frame material. Continues on PDF p. 21.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Compare",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Flexibility",
+    "title": "A model bridge deck",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four strips have equal length, width and thickness. Each is clamped at one end with the same length extending beyond the clamp. An identical weight is hung from the free end. None of the samples breaks during the test."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Strip",
+            "Downward distance bent (cm)"
+          ],
+          [
+            "P",
+            "8"
+          ],
+          [
+            "Q",
+            "2"
+          ],
+          [
+            "R",
+            "12"
+          ],
+          [
+            "S",
+            "5"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What property is being compared?",
+        "marks": 1,
+        "answer": "Flexibility (ability to bend without breaking)."
+      },
+      {
+        "label": "b",
+        "prompt": "Which strip is most suitable for a bridge deck that should stay as level as possible? Explain.",
+        "marks": 2,
+        "answer": "Q [1]; it bends the least (2 cm) under the same load, so it stays closest to level [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Name another property the bridge deck should have to carry loads without breaking.",
+        "marks": 1,
+        "answer": "Strength."
+      }
+    ],
+    "misconception": "Do not judge flexibility by the load a sample supports before breaking. Use how much it bends without breaking under the same load.",
+    "concept": "Bending under equal load; rigidity",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_Rosyth.pdf#page=26",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Identify property",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Bending-distance data → choose serving tray material and suggest another useful property.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Flexibility",
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Flexibility",
+    "title": "A rigid garden marker",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four rods of equal dimensions are clamped in the same way. An identical load is hung from each rod, and the distance bent is measured. None of the samples breaks during the test."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Rod",
+            "Distance bent (cm)"
+          ],
+          [
+            "E",
+            "1"
+          ],
+          [
+            "F",
+            "13"
+          ],
+          [
+            "G",
+            "4"
+          ],
+          [
+            "H",
+            "7"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which property is being tested?",
+        "marks": 1,
+        "answer": "Flexibility."
+      },
+      {
+        "label": "b",
+        "prompt": "State one variable, other than the rod dimensions, that must stay the same.",
+        "marks": 1,
+        "answer": "Mass of the load OR length extending from the clamp OR position of the hanging load."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why F is unsuitable for a garden marker that needs to stay upright and straight.",
+        "marks": 1,
+        "answer": "F bends the most under the same load, so it may bend too easily."
+      },
+      {
+        "label": "d",
+        "prompt": "Suggest one material commonly used for a rigid garden marker.",
+        "marks": 1,
+        "answer": "Metal, wood or suitably rigid plastic."
+      }
+    ],
+    "misconception": "Do not judge flexibility by the load a sample supports before breaking. Use how much it bends without breaking under the same load.",
+    "concept": "Bending distance; fair-test controls",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q23",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/05/2024-P3-Science-EOY-Tao-Nan-with-Answer.pdf#page=22",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Identify property",
+        "fair test",
+        "evaluate"
+      ],
+      "pattern": "Rod bending → assess rigid walking-aid component. Continues on PDF p. 23.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Fair test",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Flexibility"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Flexibility",
+    "title": "A board for a model ramp",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four equal-size strips are supported across the same gap. The same weight is placed at the centre of each strip. The distance bent is shown. None of the samples breaks during the test."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Strip",
+            "Distance bent (cm)"
+          ],
+          [
+            "A",
+            "2"
+          ],
+          [
+            "B",
+            "6"
+          ],
+          [
+            "C",
+            "0"
+          ],
+          [
+            "D",
+            "9"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What property is being investigated?",
+        "marks": 1,
+        "answer": "Flexibility."
+      },
+      {
+        "label": "b",
+        "prompt": "Which sample should be used for a ramp that must remain straight as a toy rolls down it? Explain.",
+        "marks": 2,
+        "answer": "C [1]; it does not bend under the test load, making it least flexible in this test [1]."
+      }
+    ],
+    "misconception": "Do not judge flexibility by the load a sample supports before breaking. Use how much it bends without breaking under the same load.",
+    "concept": "Deflection under fixed load",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/03/P3_Science_EOY_2024_MahaBodhi_Exam_Papers.pdf#page=27",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify property",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Bending data → cupboard material selection.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Flexibility"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Transparency",
+    "title": "Choosing shade for an outdoor reading corner",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A class tests four panels using the same lamp and light sensor. Each panel has the same thickness and is placed at the same position."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Panel",
+            "Light detected (units)"
+          ],
+          [
+            "J",
+            "18"
+          ],
+          [
+            "K",
+            "70"
+          ],
+          [
+            "L",
+            "42"
+          ],
+          [
+            "M",
+            "5"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the property of the panels that the class is investigating.",
+        "marks": 1,
+        "answer": "Transparency (ability to allow light through)."
+      },
+      {
+        "label": "b",
+        "prompt": "Arrange the panels from the least to the most light transmitted.",
+        "marks": 1,
+        "answer": "M, J, L, K."
+      },
+      {
+        "label": "c",
+        "prompt": "The children want a shade panel that blocks as much light as possible. Which panel should they choose? Give a reason.",
+        "marks": 1,
+        "answer": "M, as it allows the least light through (5 units). Both choice and reason for 1 mark."
+      },
+      {
+        "label": "d",
+        "prompt": "State one other variable that should be kept constant.",
+        "marks": 1,
+        "answer": "Brightness of the lamp OR distance from lamp to sensor."
+      }
+    ],
+    "misconception": "Use the light-test evidence provided. For questions about seeing through a material, use clear-view evidence when provided.",
+    "concept": "Light transmission",
+    "source": {
+      "school": "ACS (Junior)",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q30",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_ACSJunior.pdf#page=23",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Interpret data",
+        "rank",
+        "apply",
+        "fair test"
+      ],
+      "pattern": "Light sensor results → select light-blocking material and identify a control.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret data",
+      "Rank",
+      "Apply",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Transparency",
+    "title": "Viewing a display of insects",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three sheets of the same thickness are tested using a lamp and light sensor. The graph shows the results. All three sheets allow a clear view; the test compares how much light passes through them."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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ywKEc+fOqUyZMqpYsWKu8999950Mw9CECRPs58aNGydJ2rNnj1XlFahBgwaqVauWJGnjxo159rl06ZJ27NghSeratWuutnvuuce++0J+4yMjI3X06NE8xwMAAAAA4GqWBQiJiYny9vbOdS42NlZRUVGqXLlyrt+6BwUFKSAgQGfPnrWqvAIZhqFhw4ZJklauXKmIiIir+nz00UdKTk6Wu7u7Bg8enKvN19dXffr0kSTNnTtXCQkJV41/++23JV1Z/6B3797F+wAAAAAAAFwnywKEwMBAJSQk5FpI8IcffpAktWvXLs8x/xs4FIf4+HidO3fO/rHZbJKuLGCY83xycnKucc8++6yCg4OVkpKiBx98UHv37pUkZWRkaO7cuXr11VclSWPHjlWDBg2uuu9rr70mX19fxcbGqmfPnjp27JikKzMXXnvtNX3yySeSpFdeeUVBQUHF/twAAAAAAFwPwzRN04obhYSEaPv27VqwYIFGjBghSerRo4c2bdqkOXPm5HqFISEhQUFBQWrQoIF+//33Yq2jTp06ioyMdNhv+PDhV63BsHfvXj3wwAM6f/68pCuzBdLS0nT58mVJV149WLduncqUKZPnNdevX69+/frZQ5TAwEAlJycrKytLkjRy5EgtWLBAhmFc6+PlKyoqSjVr1pR0ZctHdm0AAAAAABSFZTMQBg4cKNM0NW7cOD355JN65JFHtHHjRnl5eal///65+v7000+SpPr161tVXqG0atVKR44c0T//+U/Vr19fly9flq+vr+655x7Nnz9fGzZsyDc8kK4EJgcPHlRoaKjq1KmjtLQ0BQUF6f7779fq1av1+eefOyU8AAAAAADgelk2AyErK0vdu3e3L5pomqYMw9CsWbM0adKkXH1Hjx6tRYsW6e2339azzz5rRXk3PGYgAAAAAACuh4dVN3J3d9fGjRu1YsUK/fjjjypXrpx69Ohx1baOGRkZio2N1b333qvu3btbVR4AAAAAACiAZTMQ4FrMQAAAAAAAXA/L1kDYvn27fv7550L33717t7Zv3+7EigAAAAAAQGFZNgPBzc1NVatWVXR0dKH6161bV6dOnVJmZqaTK7s5MAMBAAAAAHA9LJuBIElFzSp4uwIAAAAAgJLB0gChKC5duiRPT09XlwEAAAAAAFRCA4Q//vhD586dU+XKlV1dCgAAAAAAkBO3cVy7dq3Wrl2b61xCQoJGjRqV7xjTNHXx4kXt2LFDhmGoQ4cOzioPAAAAAAAUgdMChAMHDmjRokUyDMO+lkFqaqoWLVpUqPGVKlXS1KlTnVUeAAAAAAAoAqcFCM2bN9fw4cPtXy9evFhly5ZV//798x3j5uamgIAANWnSRH369FG5cuWcVR4AAAAAACgCS7dxDA4OVkxMjBW3w/9gG0cAAAAAwPVw2gyE/7V161Z5eXlZdTsAAAAAAFCMLAsQ7rvvPqtuBQAAAAAAilmJ3MYRAAAAAACULE6ZgdCpUydJUu3atbVw4cJc54rCMAyFh4cXa20AAAAAAKDonBIgbNu2TZLUsGHDq84VhWEYxVQRAAAAAAC4Hk4JEKZOnSpJqlix4lXnAAAAAABA6WPZNo5wLbZxBAAAAABcDxZRBAAAAAAADhEgAAAAAAAAhwgQAAAAAACAQ5YGCKZpatGiRXrggQdUtWpVlSlTRu7u7vl+PDycssYjAAAAAAAoIst+Qk9PT9eDDz6orVu3inUbAQAAAAAoXSwLEN5++219//33kqRHH31UvXr1UrVq1ZhlAAAAAABAKWDZT+8rV66UYRiaMmWKpk6datVtAQAAAABAMbBsDYQTJ07IMAxNmjTJqlsCAAAAAIBiYtkMBH9/f2VlZcnPz8+qWwIAAAAAgGJi2QyEO++8UwkJCbpw4YJVtwQAAAAAAMXEsgDhmWeekWmamjNnjlW3BAAAAAAAxcSyVxg6d+6st99+Wy+++KK8vLw0adIk+fj4WHV7AAAAAABwHQzTNE0rbtSpUydJ0oEDB5SQkKAyZcqocePG8vf3z784w1B4eLgV5d3woqKiVLNmTUnSqVOnVKNGDRdXBAAAAAAoTSwLENzciv62hGEYysrKckI112fLli2aP3++du3apTNnzsgwDFWtWlVt27bV2LFjdd999+U7NikpSe+++67WrFmjEydOyN3dXQ0aNNCAAQM0fvx4eXl5OaVmAgQAAAAAwPWwLECYPn36NY2bOnVqMVdy7UzT1JNPPql58+bZz5UtW1aSlJqaaj/3z3/+U//617+uGh8ZGamOHTsqIiJCkuTj46OsrCylp6dLklq0aKHw8HAFBQUVe+0ECAAAAACA62FZgHAjWLhwoUaNGiVJ6tu3r9544w3Vr19fkvTHH3/o+eef19q1ayVJX375pR555BH72MzMTLVs2VKHDh1S1apVtWTJEnXp0kU2m01hYWEKDQ1VUlKSevTooW+//bbYaydAAAAAAABcD8t2YbgRLFmyRJJUr149rVixwh4eSNJtt92msLAw3XLLLZKkVatW5Rq7ePFiHTp0SJK0Zs0adenSRdKVVzsee+wx+6yG9evXs+4DAAAAAKDEIUAogtjYWElSs2bN5OFx9QYWnp6eat68uSQpOTk5V9vixYslSSEhIWrbtu1VYwcMGKC6detK+v+DCgAAAAAASgoChCLInl3w66+/KjMz86r2y5cv68CBA5Kk1q1b28+npKRo586dkqTu3bvneW3DMNStWzdJ0ubNm4uzbAAAAAAArptlAYK7u3uRP3n9lt+VnnzySUnSX3/9pYEDB+qvv/6yt/3xxx/q37+/jh8/rltvvVX//Oc/7W1Hjx6VzWaTJDVp0iTf62e3nT59WhcuXChSbVFRUQV+smdPAAAAAABwLSz7Cf1GWKuxZ8+emjNnjp5//nmtXr1aq1evzrULQ7ly5fTkk09qxowZCggIsI+LiYmxH1evXj3f6+dsi4mJUfny5QtdW/YCiQAAAAAAOINlAcLWrVsLbE9ISNCuXbs0f/58maapjz76SFWqVLGousKbOHGi6tevr1GjRikuLi7X9o0ZGRlKTk5WQkJCrh/+k5KS7Mc+Pj75XjtnW84xAAAAAAC4mmUBwn333eewz8MPP6ynn35aISEhmjp1qvbs2WNBZYWXkpKikSNHatWqVWrdurWWLVumFi1aSJL279+vl156SUuXLtWGDRsUHh6uO+64w7LaTp06VWB7bGys2rRpY1E1AAAAAIAbTclaZEBS5cqV9dFHH6lTp0568803NWPGDFeXZDd58mStWrVKt912m3bs2CFvb2972/3336977rlHzZs3159//qlx48Zpx44dkiR/f397v5SUlHyvn7Mt55jCqFGjRpH6AwAAAABQFCVyF4b77rtP3t7eWr16tatLsUtKStKnn34qSRo3blyu8CBb2bJl9dRTT0mS/vvf/youLk6SVK1aNXuf6OjofO+Rsy3nGAAAAAAAXK1EBgiGYcjNzU0nT550dSl2f/75p33rxltvvTXffvXr17cfnzhxQpLUqFEjubld+aM+fPhwvmOz24KDg4u0gCIAAAAAAM5WIgOEvXv3KiUlpcAFB62WHQBIUmRkZL79zpw5Yz/Ofg3Bx8dH7du3lyRt3Lgxz3GmaWrTpk2SpK5du153vQAAAAAAFKcSFyD88ssvGjp0qAzDsP/QXRI0bNjQvmXjZ599Zp+NkFNWVpb9NYegoCDddttt9rbhw4dLurIbxa5du64aGxYWpuPHj0uShg0bVuz1AwAAAABwPSxbRLFTp04FtqelpenUqVOKiYmRaZry8vLSK6+8YlF1jpUtW1ZjxozRBx98oH379qlnz56aNWuWGjduLOnK6weTJ0/Wjz/+KOnKdo/u7u728cOHD9e///1vHTp0SH369NHixYvVuXNn2Ww2rVmzRqGhoZKk7t27q3PnztY/IAAAAAAABTBM0zStuFHOVwAcqV27tubNm1fipvKnpqbq0UcfzfUaQpkyZSRJ6enp9nMDBw7U0qVLcwUIkhQREaGQkBBFRERIuvJqg81mU1pamiSpRYsWCg8PV1BQULHXHhUVpZo1a0q6suUjuzYAAAAAAIrCsgBh+vTpBbZ7eHgoKChIzZo1U7t27WQYhhVlFZlpmlqzZo2WLVumvXv3Ki4uToZhqHLlymrTpo1GjhypBx98MN/xSUlJmj17tr788kudOHFCbm5uatCggQYOHKjx48fLy8vLKXUTIAAAAAAArodlAQJciwABAAAAAHA9StwiigAAAAAAoOQhQAAAAAAAAA45JUCIjo52xmUVGxvrlOsCAAAAAICCOSVAqFevniZMmKCYmJhiud7q1at1xx13aP78+cVyPQAAAAAAUDROCRCqVaumDz/8UPXq1dOAAQP0n//8R1lZWUW6xt9//63XXntNDRo00GOPPabffvtNderUcUa5AAAAAADAAafswnD58mW9//77mjlzpi5evCjDMFSuXDndddddatOmjZo1a6ZKlSqpfPnyKlOmjOLj43XhwgUdP35cu3fv1q5du/T7779LurJtYteuXTV79mw1adKkuEu9abALAwAAAADgejh1G8f4+HjNmzdP8+fP14kTJ67c0DAcjjNNU56ennrkkUc0btw4dejQwVkl3jQIEAAAAAAA18OpAUJO3333nTZu3Kjt27dr//79eb7SEBwcrHvvvVcdO3ZUnz59VKlSJStKuykQIAAAAAAArodlAUJOly9fVlxcnM6ePau0tDRVqFBBlSpVUrly5awu5aZBgAAAuBElJiZq7ty5Wrt2rY4dO6bExERVqlRJ9evX13333aeJEyfm+vfFvn379J///Ed79+7Vn3/+qbNnzyoxMVEBAQFq2LChevTooSeffFLly5d33UMBAFBCuSRAgPUIEAAAN5qtW7dq4MCBOnPmjCTJy8tLPj4+unjxor3P/v371bx5c/vXTz31lD766CP7197e3vL09FRSUpL9XMWKFbVu3Tq1bdvW6c8AAEBp4pRdGAAAAJxp586devDBB3XmzBk9+uij+uWXX5SWlqb4+HhdunRJu3fv1ssvv6zAwMBc49q0aaN33nlHP/30k+Lj45WamqrExEQlJSVp8eLFqlSpks6dO6fevXsrISHBRU8HAEDJxAyEmwQzEAAAN4qUlBQ1bdpUx48f1/jx4/X+++8X27U3b96sBx54QJK0bNkyDR48uNiuDQBAaccMBAAAUKosXbpUx48fV3BwsGbNmlWs17777rvtx1FRUcV6bQAASjsCBAAAUKosWbJEktSvXz95e3sX67V37NhhP7711luL9doAAJR2BAgAAKDUSE9P1549eyRJrVq10smTJzV27FjVrFlTXl5eqlKlinr27Klvv/22SNeMiIjQhx9+qKFDh0qS6tWrp549ezrlGQAAKK08XF0AAABAYUVERCgjI0OS7GsgJCUlycvLS76+voqLi9M333yjb775RmPGjNGnn34qwzDyvJa3t7fS09OvOt++fXt98cUXKlOmjFOfBQCA0oYZCAAAoNSIj4+3H8+YMUOenp4KCwtTcnKy4uPjFRkZqX79+kmSPvvsM82ZMyffawUHB6tKlSry9fW1nwsJCdF7772nWrVqOe8hAAAopQgQAABAqWGz2XIdL1iwQH379pWnp6ckqVatWlq5cqWaNWsmSXrjjTeUmZmZ57UiIiJ0+vRpJScn68yZM5o9e7YOHDigNm3aaMqUKc5/GAAAShkCBAAAUGr4+/vbj+vXr6/evXtf1cfNzU3PPvusJOn8+fPau3evw+tWrlxZkyZN0saNG2UYhl5//XV98803xVY3AAA3AgIEAABQalSvXt1+3LBhw3z73X777fbjyMjIQl+/TZs2uueeeyRJn3766TVUCADAjcspiyhmb69UHIYNG1Zs1wIAAKVb+fLlVb16dUVHRxfYzzRN+3F+iyjmJzuk+Ouvv4peIAAANzCnBAgjRowo8v+s82IYBgECAADIpWvXrlq4cKGOHj2ab5/ffvvNfly3bt0iXf/48eOScr8uAQAAnBQg1KpVK98A4ezZs0pJSblycw8PVahQQdKVdxSzFzny9fVVxYoVnVEaAAAo5UaOHKmFCxfqr7/+0tdff33VOgg2m02zZ8+WdGU2QcuWLSVJWVlZcnNzK/CXHOHh4dq9e7ckqWPHjk6pHwCA0sopayBEREToxIkTV32ef/55Xb58Wffcc482bdqkpKQkxcbGKjY2VsnJydq0aZM6dOigy5cv6/nnn9eJEyecUR4AACjFOnTooL59+0qSxowZozVr1th/CXHy5EkNHDhQBw8elCTNnDlTbm5X/rlz6tQptWjRQvPmzdPx48dzveZw6tQpvfXWW+rVq5dM01T58uX1z3/+0+InAwCgZDPMnP/3dKLvv/9eXbt2Ve/evbVq1Sr7/8z/l2ma6t+/v7766it99913pP/FJCoqSjVr1pR05R9JNWrUcHFFAABcu0uXLqlHjx7avn27JKlMmTLy8fFRfHy8vc/UqVM1bdo0+9cRERG5Xmfw8vJSQECAUlNTdenSJfv5unXras2aNWrRooXzHwQAgFLEsgDhwQcf1MaNGxUREWH/QTY/J0+eVJ06ddSjRw+2UComBAgAgBuNzWbT559/rqVLl+rw4cNKSkpS5cqV1aFDB40fP17t2rXL1T8jI0Pr1q3Ttm3btGvXLsXExOjcuXNyd3dXpUqV1KxZM/Xq1UuDBg1S2bJlXfRUAACUXJYFCFWqVFFmZqbOnz9fqP7ly5eXp6enzpw54+TKbg4ECAAAAACA6+GURRTzkpSUpKysLGVkZMjLy6vAvhkZGbp06ZLc3d0tqg4AAAAAABTEKYso5qVu3brKzMzUkiVLHPZdsmSJLl++XORtlwAAAAAAgHNYFiAMHDhQpmlqwoQJWrx4cb79lixZogkTJsgwDA0cONCq8gAAAAAAQAEsWwMhLS1N7dq104EDB2QYhmrWrKmOHTuqevXqkqTo6Gj98MMPOnnypEzTVPPmzfXjjz/K29vbivKKLDExUXPnztXatWt17NgxJSYmqlKlSqpfv77uu+8+TZw4UeXKlbtqXFJSkt59912tWbNGJ06ckLu7uxo0aKABAwZo/PjxDl/vuFasgQAAN46hQ4cWek0h4FpVqFBBS5cudXUZAIASxLIAQZLi4+M1evRoff3111dubhi52rNLefjhh/X555+rfPnyVpVWJFu3btXAgQPtCzx6eXnJx8dHFy9etPfZv3+/mjdvnmtcZGSkOnbsqIiICEmSj4+PsrKylJ6eLklq0aKFwsPDFRQUVOw1EyAAwI2jR48eiouLc3UZuMFVrlxZ69evd3UZAIASxLJFFCUpKChIX375pX755RetXLlSe/bssf8DqHLlymrdurUee+wxtWnTxsqyimTnzp168MEHlZqaqkcffVQvvviiWrVqJcMwlJKSoiNHjmjt2rUKDAzMNS4zM1M9e/ZURESEqlatqiVLlqhLly6y2WwKCwtTaGio9u/fryFDhujbb7910dMBAEoXQx5l2G4QxSszPVWSZb9fAgCUIpYGCNnuvPNO3Xnnna649XVJSUnRsGHDlJqaqvHjx+v999/P1e7j45Pvsy1evFiHDh2SJK1Zs0Zt27aVJLm5uemxxx6TzWbToEGDtH79eoWHh6tz587OfyAAQKnmUaasGt7bx9Vl4Abz+/Y1ykxPcXUZAIASyLJFFG8ES5cu1fHjxxUcHKxZs2YVaWz2wpEhISH28CCnAQMG2HedKMxOFQAAAAAAWMklAYLNZtMvv/yi1atXl6oflrNr7devX5EWd0xJSdHOnTslSd27d8+zj2EY6tatmyRp8+bN11kpAAAAAADFy/IA4YMPPlDVqlV1991367HHHtPIkSNztcfHx6tJkyZq2LChfZHCkiA9PV179uyRJLVq1UonT57U2LFjVbNmTXl5ealKlSrq2bNnnusXHD16VDabTZLUpEmTfO+R3Xb69GlduHDBCU8BAAAAAMC1sTRAGDdunCZOnKizZ8/K39//ql0YpCsLLbZs2VLHjh1TWFiYleUVKCIiQhkZGZKk48ePq0mTJpo/f77i4uLk6+uruLg4ffPNN3rooYcUGhqqnJtbxMTE2I+zt63MS862nGMKIyoqqsBPbGxska4HAAAAAEBOlgUIGzdu1Ny5c+Xn56evvvpKFy9eVKVKlfLsO2jQIJmmqe+++86q8hyKj4+3H8+YMUOenp4KCwtTcnKy4uPjFRkZqX79+kmSPvvsM82ZM8fePykpyX7s4+OT7z1ytuUcUxg1a9Ys8FOSd7YAAAAAAJR8lgUIn3zyiQzD0GuvvaZevXoV2Dd7kcHsXQtKguxXELKPFyxYoL59+8rT01OSVKtWLa1cuVLNmjWTJL3xxhvKzMx0Sa0AAAAAABQ3y7Zx3LVrlyRp1KhRDvsGBgYqICBAp0+fdnZZhebv728/rl+/vnr37n1VHzc3Nz377LMaOnSozp8/r7179+quu+7KNTYlJf9tkXK25RxTGKdOnSqwPTY2llkIAAAAAIBrZlmAcOHCBQUGBhb6B2M3N7dcv/V3tZzrEzRs2DDffrfffrv9ODIyUnfddZeqVatmPxcdHa077rgjz7HR0dH245xjCqNGjRpF6g8AAAAAQFFY9gpDQECAEhMTdfnyZYd9L1y4oISEBFWsWNGCygqnfPnyBS6AmC3n4onZi0Q2atRIbm5X/qgPHz6c79jstuDgYJUvX/56ygUAAAAAoFhZFiA0bdpUpmnaX2UoyIoVK2Saplq3bm1BZYXXtWtXSVe2ZczPb7/9Zj+uW7eupCuLI7Zv317SlcUk82KapjZt2pTrPgAAAAAAlBSWBQh9+/aVaZqaNm1aga8m/Prrr3rllVdkGIYGDhxoVXmFMnLkSEnSX3/9pa+//vqqdpvNptmzZ0u68spDy5Yt7W3Dhw+XJG3dujXPECUsLEzHjx+XJA0bNqy4SwcAAAAA4LpYFiCEhobq9ttv19atW3X//ffrm2++UVZWliTp2LFj2rJliyZMmKB27dopISFBd999t31bxJKiQ4cO6tu3ryRpzJgxWrNmjX2nhZMnT2rgwIE6ePCgJGnmzJn21xakKwFC9iyMPn36KDw8XNKV0CEsLEyhoaGSpO7du6tz585WPhYAAAAAAA5Ztoiip6envv32W3Xr1k1bt27Vtm3b7G05FyU0TVNNmzbVmjVr7GsIlCSLFi1SXFyctm/frr59+6pMmTLy8fFRfHy8vc/UqVPtMw6yeXh4aN26dQoJCVFERIS6dOkiHx8f2Ww2paWlSZJatGih5cuXW/o8AAAAAAAUhmUzECSpdu3a2rt3r6ZPn65atWrJNM1cn2rVqmnatGn68ccfFRwcbGVphebr66utW7dq/vz5uvfee+Xr66vk5GRVr15dAwYM0M6dOzVt2rQ8x9apU0cHDx7UlClT1KRJExmGIU9PT7Vq1UqzZ8/Wzz//rKCgIGsfCAAAAACAQjDMnNsGWCwmJkYxMTHKyspScHCwateu7apSbnhRUVGqWbOmJOnUqVNs+wgApViPHj0UFxcnjzI+anhvH1eXgxvM79vXKDM9RZUrV9b69etdXQ4AoASx7BWGvFSrVk3VqlVzZQkAAAAAAKAQLHuFoVOnTkVaFHHgwIEsJggAAAAAQAlh2QyEbdu2FWldg59//lknT550YkUAAAAAAKCwLF1EsShsNluJ3IUBAAAAAICbUYkMELKyshQXFydfX19XlwIAAAAAAOTEVxgSExN18eLFXOeysrJ06tQp5bfxg2maunjxohYuXKj09HTdcccdzioPAAAAAAAUgdMChDlz5ui1117Lde7cuXOqU6dOocYbhqGhQ4c6oTIAAAAAAFBUTl1EMedMA8Mw8p158L+qV6+uJ554Qk899ZSzSgMAAAAAAEXgtABh4sSJGjFihKQrQcItt9yiSpUqaffu3fmOcXNzU0BAgAIDA51VFgAAAAAAuAZOCxACAwNzBQH33nuvKlasqNq1azvrlgAAAAAAwEmc+gpDTtu2bbPqVgAAAAAAoJhZuo1jYmKikpOTHfZLTk5WYmKiBRUBAAAAAIDCsCxA+PLLLxUUFKSxY8c67DtkyBAFBQVp3bp1FlQGAAAAAAAcsSxACAsLkySNHj3aYd/Q0FCZpqlVq1Y5uywAAAAAAFAIlgUI+/fvl5ubm9q3b++wb6dOneTm5qZ9+/ZZUBkAAAAAAHDEsgAhOjpa5cqVk7e3t8O+ZcuWVbly5RQdHW1BZQAAAAAAwBHLdmEwDEMpKSmF7p+amirDMJxYEQAAAAAAKCzLZiDUrFlTaWlpOnTokMO+v/76q1JTU1W9enULKgMAAAAAAI5YFiB07NhRpmlq6tSpDvtOmzZNhmEoJCTEgsoAAAAAAIAjlgUI48ePl5ubm9auXashQ4bozJkzV/U5c+aMBg0apLVr18rNzU0TJkywqjwAAAAAAFAAy9ZAaNiwoWbOnKkXX3xRK1as0OrVq9WqVSvVrl1bkhQZGak9e/YoMzNTkjRjxgzdfvvtVpUHAAAAAAAKYFmAIEnPP/+8AgIC9MILLygpKUk//fSTfv75Z0mSaZqSpICAAM2aNUtjx461sjQAAAAAAFAASwMESXryySc1cOBArV69Wj/++KNOnz4twzAUHBysdu3aqV+/fgoICLC6LAAAAAAAUADLAwRJKleunMaMGaMxY8a44vYAAAAAAKCILFtEEQAAAAAAlF4umYFw7tw5bd26VZGRkUpJSdGUKVNcUQYAAAAAACgkSwOEzMxMPf/88/r444+VkZFhP58zQIiPj9ctt9yi1NRU/f7776pTp46VJQIAAAAAgDxY+gpDv3799N577ykjI0ONGzeWh8fV+UVQUJAGDRqkjIwMrVq1ysryAAAAAABAPiwLEFauXKm1a9eqcuXK2rNnjw4ePKjy5cvn2bdfv36SpK1bt1pVHgAAAAAAKIBlAcLChQtlGIbeeecdtWjRosC+bdq0kWEY+u233yyqDgAAAABuLPv27dP06dP18MMPq2HDhqpQoYI8PT1VoUIFtW/fXjNnztSFCxfyHDtt2jQZhuHw89dff1n8VHAly9ZA2L9/vySpT58+Dvv6+PgoMDBQcXFxzi4LAAAAAG5In3/+uT766CP7197e3ipbtqwuXLigH3/8UT/++KPee+89rVu3Tm3bts3zGp6envnOHJeU52vpuHFZNgMhISFBgYGBKlu2bKH622w2GYbh5KqKx1tvvZUrhStIUlKSpk2bpqZNm8rPz0+BgYG688479e677+ZaWBIAAAAArkebNm30zjvv6KefflJ8fLxSU1OVmJiopKQkLV68WJUqVdK5c+fUu3dvJSQk5HmNdu3a6fTp0/l+WPT+5mJZXBQUFKSzZ88qLS1N3t7eBfaNjY1VYmKiateubVF11+6PP/7Q9OnTC9U3MjJSHTt2VEREhKQrMy3S09O1Z88e7dmzR8uXL1d4eLiCgoKcWDEAAACAm8GwYcPyPO/n56dhw4YpODhYDzzwgOLi4vTNN99o8ODBFleI0sayGQgtW7aUVLiFET///HNJyncaTUlhs9k0atQopaWlOaw1MzNTPXv2VEREhKpWraotW7bo0qVLSklJ0cqVK+Xv76/9+/dryJAhFlUPAAAA4GZ2991324+joqJcWAlKC8sChMGDB8s0Tb366qtKTk7Ot9/GjRv1+uuvyzAMDR8+3KryrskHH3ygH3/8UYMHD1bXrl0L7Lt48WIdOnRIkrRmzRp16dJFkuTm5qbHHntM8+bNkyStX79e4eHhzi0cAAAAwE1vx44d9uNbb73VhZWgtLAsQBg0aJA6dOigffv26e6779aHH35of+d/y5Ytmj9/vh5++GE99NBDysjI0EMPPaQHHnjAqvKK7MSJE3r55ZdVoUIFzZkzx2H/xYsXS5JCQkLynK0wYMAA1a1bV5K0ZMmS4i0WAAAAACSlp6crIiJCH374oYYOHSpJqlevnnr27Jln/yNHjqhJkyby8fGRn5+fbrvtNoWGhtoXycfNxbI1EAzD0Ndff61HHnlE27dv19NPP21v69atm/3YNE116dJFy5cvt6q0axIaGqpLly7p448/VqVKlQrsm5KSop07d0qSunfvnmcfwzDUrVs3zZ07V5s3by72egEAAADcvLy9vZWenn7V+fbt2+uLL75QmTJl8hx37tw5XbhwQeXKlVNiYqL+/PNP/fnnn1qwYIFeeuklzZgxw9mlowSxbAaCdGUhxe+//16LFy9Whw4d5OXlJdM0ZZqm3N3d1bZtWy1atEgbN26Un5+flaUVyfz58xUeHq4uXbrkuzBJTkePHpXNZpMkNWnSJN9+2W2nT5/Odz9WAAAAACiq4OBgValSRb6+vvZzISEheu+991SrVq2r+tevX1+zZs3SH3/8obS0NJ0/f16XLl3Spk2b1KpVK5mmqZkzZ+rdd9+18jHgYpZv2unm5qahQ4dq6NChstlsunDhgrKyslShQoVSsYdodHS0Jk+erLJly9rXLXAkJibGfly9evV8++Vsi4mJKXC/1f/laNGT2NjYQl8LAAAAwI0leyc4SYqLi9PSpUs1c+ZMtWnTRq+88opee+21XP3z2pHBy8tLXbt21b333qt7771Xv/zyi6ZNm6YxY8YoMDDQ2Y+AEsClP7G7ubmpYsWKriyhyB5//HElJCTo7bff1i233FKoMUlJSfZjHx+ffPvlbMs5pjBq1qxZpP4AAAAAbk6VK1fWpEmT1KFDB7Vt21avv/662rRpo4ceeqhQ4729vfXGG2/o/vvvV3JyssLDw/Xoo486uWqUBJa9wnDLLbfk2ibEkQ4dOpS4lUCXLVumb7/9Vs2bN9czzzzj6nIAAAAA4Jq1adNG99xzjyTp008/LdLYnAvDHz9+vFjrQsll2QyEiIgIpaWlFbp/VFSUTp486cSKiubMmTOaOHGi3N3dNX/+/CK9buHv728/TklJybdfzracYwrj1KlTBbbHxsaqTZs2RbomAAAAgBtb9mvUf/31l4srQWlQYhcdyMzMlJubpWs8FuiFF17Q+fPn9eSTT6phw4ZKTk7O1Z69JaUke5uXl5e8vLxUrVo1e1t0dLTuuOOOPO8RHR1tP845pjBq1KhRpP4AAAAAkD17oKi/wPz555/tx9nb0ePGV3J+Qs8hNTVVcXFxRf6P2JlOnDghSZo7d678/f2v+rz55pv2vtnnnnvuOUlSo0aN7GHI4cOH871HdltwcHCRFlAEAAAAgJyysrJkmmaBfcLDw7V7925JUseOHe3nHY1LT0/Xyy+/LEny9fVV586dr69YlBpOm4Fw8uTJXCt9Sld+S79jx458/4M0TVMXL17U8uXLdfnyZTVt2tRZ5VnKx8dH7du3144dO7Rx40ZNnjz5qj6maWrTpk2SpK5du1pdIgAAAIAbyKlTp9S7d289+eSTuv/++1W3bl0ZhmFvW758uWbMmCHTNFW+fHn985//tI/dvn27Xn/9dQ0fPlwhISH22c6XL1/W9u3b9eKLL+qXX36RJE2ZMkXlypWz/PngGk4LEBYuXHjVViDx8fG5kq38mKYpwzD0+OOPO6m6otu2bVuB7dOmTdP06dMl5Z3YDR8+XDt27NDWrVu1a9cu3XXXXbnaw8LC7NOHhg0bVjxFAwAAALhp/frrr3riiSckXXm9OiAgQKmpqbp06ZK9T926dbVmzRoFBwfbz5mmqfDwcIWHh0uSypYtK19fXyUkJOjy5cuSruyo98ILL9hnXePm4NRXGEzTtH8Mw8j1dV4fSQoICFD79u21ZMkSDRo0yJnlWWr48OFq2rSpTNNUnz597H8ZbTabwsLCFBoaKknq3r07U4AAAAAAXJdq1aopLCxM48aNU+vWrVWxYkUlJibKZrOpVq1a6tmzpz777DMdOXJELVq0yDW2adOmmj17tvr06aMGDRqobNmyunjxosqWLatmzZrpqaee0oEDBzRz5kwXPR1cxWkzEKZOnaqpU6fav3Zzc1NwcLBiYmKcdcsSzcPDQ+vWrVNISIgiIiLUpUsX+fj4yGaz2XenaNGihZYvX+7iSgEAAACUdl5eXurbt6/69u1b5LEVKlTQpEmTnFAVSjvLdmEYNmzYTf9uTJ06dXTw4EHNnj1bX375pU6cOCFPT081btxYAwcO1Pjx4+Xl5eXqMgEAAAAAuIphOlpiEzeEqKgo1axZU9KVRVPY9hEASq8ePXooLi5OHmV81PDePq4uBzeY37evUWZ6iipXrqz169e7uhwAQAli2QyEnGw2m/bu3avIyEilpKSwaCAAAAAAACWc5QHCBx98oBkzZujcuXP2czkDhPj4eHXo0EGZmZn64YcfVKVKFatLBAAAAFDKDR06VOfPn3d1GbgJVKhQQUuXLnV1GZawNEAYN26cPvnkE5mmqYCAACUnJ1+15WFQUJBatmyp5cuXKywsTE899ZSVJQIAAAC4AZw/f15xcXGuLgO4oVgWIGzcuFFz586Vv7+/lixZol69eqlq1ap5/qUeNGiQli1bpu+++44AAQAAAMB1MORRpqyri8ANKDM9VdLNtaSgZQHCJ598IsMw9Nprr6lXr14F9m3btq0k6dChQ1aUBgAAAOAG5VGmLAvOwimyF529mbhZdaNdu3ZJkkaNGuWwb2BgoAICAnT69GlnlwUAAAAAAArBsgDhwoULCgwMlL+/f6H6u7m5yWazObkqAAAAAABQGJYFCAEBAUpMTNTly5cd9r1w4YISEhJUsWJFCyoDAAAAAACOWBYgNG3aVKZp2l9lKMiKFStkmqZat25tQWUAAAAAAMARywKEvn37yjRNTZs2rcBXE3799Ve98sorMgxDAwcOtKo8AAAAAABQAMsChNDQUN1+++3aunWr7r//fn3zzTfKysqSJB07dkxbtmzRhAkT1K5dOyUkJOjuu+9Wv379rCoPAAAAAAAUwLJtHD09PfXtt9+qW7du2rp1q7Zt22Zva9iwof3YNE01bdpUa9askWEYVpUHAAAAAAAKYNkMBEmqXbu29u7dq+nTp6tWrVoyTTPXp1q1apo2bZp+/PFHBQcHW1kaAAAAAAAogGUzELL5+Pjo1Vdf1auvvqqYmBjFxMQoKytLwcHBql27ttXlAAAAAACAQrA8QMipWrVqqlatmitLAAAAAAAAhWDpKwwAAAAAAKB0csoMhJMnTxbbtWrVqlVs1wIAAAAAANfGKQFC3bp1i+U6hmEoMzOzWK4FAAAAAACunVMCBNM0S9R1AAAAAADA9XFKgHDixIk8z+/evVuPP/64DMPQE088oU6dOqlGjRqSpOjoaH3//ff65JNPZJqm5s2bpzvvvNMZ5QEAAAAAgCJySoCQ13aMf//9t8aOHauaNWtqy5YtqlKlSq722267TZ06ddKECRPUpUsXhYaGat++fc4oDwAAAAAAFJFluzDMnDlTiYmJmj9//lXhQU6VK1fW/PnzlZCQoBkzZlhVHgAAAAAAKIBlAcKWLVvk5+enu+66y2Hfu+66S35+ftqyZYsFlQEAAAAAAEcsCxDOnj2rrKysQve32Ww6e/asEysCAAAAAACFZVmAULlyZaWmpur777932Pf7779XSkqKKlWqZEFlAAAAAADAEcsChO7du8s0TY0ePVp//vlnvv2OHTumMWPGyDAMde/e3aryAAAAAABAAZyyC0Nepk6dqtWrV+vkyZNq1qyZ+vXrp06dOql69eqSrmzjuHXrVoWFhSktLU1BQUGaMmWKVeUBAAAAAIACWBYgVKtWTVu2bNEjjzyiU6dOafny5Vq+fPlV/UzTVI0aNfTVV1/ZwwUAAAAAAOBalr3CIEktW7bUkSNH9NZbb6l58+Zyd3eXaZoyTVNubm5q3ry53nrrLR05ckStWrWysjQAAAAAAFAAy2YgZPPz89Nzzz2n5557TpcvX9aFCxckSeXLl5enp6fV5QAAAAAAgEKwPEDIydPTU1WqVHFlCQAAAAAAoBAsfYWhtDt//rwWLlyoIUOG6Pbbb5evr6/KlCmjGjVqqHfv3vrqq68cXiMpKUnTpk1T06ZN5efnp8DAQN1555169913lZGRYcFToCRLSUnRhg0bNGPGDD366KOqXbu2DMOQYRiaNm3aNV3ziSeesF+jTp06xVovAAAAgJuHS2cglDbBwcHKzMy0f+3t7S1PT09FR0crOjpaa9euVffu3bV69Wr5+PhcNT4yMlIdO3ZURESEJMnHx0fp6enas2eP9uzZo+XLlys8PFxBQUFWPRJKmN27d6tHjx7Fdr2tW7fq008/LbbrAQAAALh5MQOhCDIzM9WmTRt9/PHH+vvvv5Wamqrk5GSdOHFCo0ePliRt2LBBjz/+eJ5je/bsqYiICFWtWlVbtmzRpUuXlJKSopUrV8rf31/79+/XkCFDrH4slDBBQUHq3LmzJk+erBUrVig4OPiarpOSkqLQ0FB5eHiodevWxVwlAAAAgJsNMxCK4Pvvv1dISMhV5+vUqaPPPvtMHh4emjdvnpYtW6Y33nhDNWvWtPdZvHixDh06JElas2aN2rZtK0lyc3PTY489JpvNpkGDBmn9+vUKDw9X586drXkolCgdOnSwLyya7YUXXrima7388sv6+++/9fLLLysqKkp79uwpjhIBAAAA3KSYgVAEeYUHOWXPQpB01Q9rixcvtl8jOzzIacCAAapbt64kacmSJddbKkopd3f3YrnOzz//rPfff18NGjTQK6+8UizXBAAAAHBzI0AoRt7e3vbjrKws+3FKSop27twpSerevXueYw3DULdu3SRJmzdvdmKVuNGlp6dr1KhRMk1Tn376aa7/LgEAAADgWvEKQzHatm2b/bhp06b246NHj8pms0mSmjRpku/47LbTp0/rwoULKl++fKHvHRUVVWB7bGxsoa+F0u21117T0aNHNWbMGN13332uLgcAAADADYIAoZhcvHhRb775pqQr77Hfdttt9raYmBj7cfXq1fO9Rs62mJiYIgUIOddbwM1r//79mjVrlqpUqaJ33nnH1eUAAAAAuIFY9grDLbfcorvvvrvQ/Tt06KBbb73ViRUVH5vNpqFDhyo2Nlbe3t768MMPc7UnJSXZj/Pa3jGvtpxjgMLIzMzUqFGjlJmZqffff1/lypVzdUkAAAAAbiCWzUCIiIhQWlpaoftHRUXp5MmTTqyo+Dz99NP65ptvJEkfffSR7rjjDstrOHXqVIHtsbGxatOmjUXVwBXeeustHThwQA899JD69+/v6nIAAAAA3GBK7CsMmZmZcnMr+Ws8Pvvss/YZB3PmzNGoUaOu6uPv728/TklJyfdaOdtyjimMGjVqFKk/biy//fabXn/9dfn5+enjjz92dTkAAAAAbkAl8if01NRUxcXFFfmHaKs999xzevfddyVJs2fP1sSJE/PsV61aNftxdHR0vtfL2ZZzDODIuHHjlJGRoZdffllBQUFKTk7O9cnMzJQkmaZpP3f58mUXVw0AAACgNHHaDISTJ08qIiIi17mMjAzt2LFDpmnmOcY0TV28eFHLly/X5cuXc+1kUNJMnjxZs2fPliTNmjVLkyZNyrdvo0aN5ObmJpvNpsOHD+e7lePhw4clScHBwUVaQBE4ceKEJOnFF1/Uiy++mG+/kydP2oO5OXPm5Bt6AQAAAMD/clqAsHDhQr322mu5zsXHx6tjx44Ox5qmKcMw9Pjjjzupuuvz7LPP2mcezJo1S5MnTy6wv4+Pj9q3b68dO3Zo48aNefY3TVObNm2SJHXt2rX4iwYAAAAA4Do49RUG0zTtH8Mwcn2d10eSAgIC1L59ey1ZskSDBg1yZnnXJGd4MHv2bIfhQbbhw4dLkrZu3apdu3Zd1R4WFqbjx49LkoYNG1ZM1eJmERERUeDfrez//mrXrm0/x+wDAAAAAEXhtABh6tSpstls9o9pmgoODs517n8/WVlZio+P144dOzR48GBnlXbNcq558K9//avA1xb+1/Dhw9W0aVOZpqk+ffooPDxc0pUtIMPCwhQaGipJ6t69uzp37lz8xaPUiI+P17lz5+wfm80m6coimznPJycnu7hSAAAAADcTyxZRHDZsWKneWu7kyZN65513JElubm56++23FRwcnO8ne32EbB4eHlq3bp3q1Kmj6OhodenSRb6+vvL19VX//v2VmJioFi1aaPny5a54PJQgLVq0UKVKleyf7C0633nnnVznn3rqKRdXCgAAAOBmYtk2josWLbLqVk6R/Vvg7OMzZ84U2D+v3w7XqVNHBw8e1OzZs/Xll1/qxIkT8vT0VOPGjTVw4ECNHz9eXl5exV47AAAAAADXy7IAobSrU6dOvrtHFIW/v7+mT5+u6dOnF0NVuBH97+4lxWHRokWlPsQDAAAA4FqWBwhJSUn65ptvdPDgQV24cKHAvegNw9CCBQssrA4AAAAAAOTF0gBh0aJFevrpp3NN78/rt/rZOzYQIAAAAAAAUDJYFiBs2rRJo0ePlmma8vb2Vtu2bVWtWjV5ePAWBQAAAAAAJZ1lP73PmjVLpmmqbdu2Wrt2rSpWrGjVrVGKDB06VOfPn3d1GbjBVahQQUuXLnV1GQAAAECpYlmAsHfvXhmGoUWLFhEeIF/nz59XXFycq8sAAAAAAPwPywKEzMxM+fn5qX79+lbdEqWaIY8yZV1dBG4wmempkq5/NxUAAADgZmRZgHDrrbfqjz/+UFZWltzd3a26LUopjzJl1fDePq4uAzeY37evUWZ6iqvLAAAAAEolN6tuNGTIEF2+fFkbNmyw6pYAAAAAAKCYWBYgTJw4UXfeeaf+8Y9/6NixY1bdFgAAAAAAFAOnvMKwZMmSPM8PHTpUU6ZMUbNmzdS3b1/ddddd8vf3L/Baw4YNc0aJAAAAAACgCJwSIIwYMUKGYeTbbpqmli9fruXLlxd4HcMwCBAAAAAAACgBnBIg1KpVq8AAAQAAAAAAlC5OCRAiIiKccVkAAAAAAOAili2iCAAAAAAASi8CBAAAAAAA4BABAgAAAAAAcMgpayDkZdSoUUXq7+3trXLlyqlx48bq0qWLqlSp4qTKAAAAAACAI5YFCIsWLSrSzgymadr7e3h4aPjw4frXv/4lPz8/Z5UIAAAAAADyYVmAMGzYMBmGoXXr1ik+Pl4+Pj5q1aqVqlevLkmKjo7W3r17lZKSovLly+uhhx7SxYsXtW/fPkVFRWnBggU6duyYvvvuO7m7u1tVNgAAAAAAkIVrICxatEgZGRm6ePGipk2bptOnT+uHH37QF198oS+++EI//PCDzpw5o+nTp+vixYuSpK+//lonT57UokWL5Onpqe3bt2vZsmVWlQwAAAAAAP4fywKE+fPna+XKlXrjjTc0ZcqUPF9F8PX11auvvqqZM2dq6dKlWrRokaQrsxemTZsm0zS1YsUKq0oGAAAAAAD/j2UBwoIFC+Tm5qZx48Y57Dtu3Di5ublp/vz59nPZizAeOHDAWSUCAAAAAIB8WBYg/P777woMDCzUIoh+fn4KCAjQkSNH7OcqV66swMBA++sNAAAAAADAOpYFCDabTRcvXlR8fLzDvvHx8UpISJDNZst1/vLly+zCAAAAAACAC1gWIDRp0kSmaerNN9902Pett96SzWZT48aN7efOnz+vlJQUVa5c2ZllAgAAAACAPFgWIISGhso0Tb377rt6/PHHFRkZeVWfkydP6oknntDs2bNlGIbGjh1rb9u2bZskqUWLFlaVDAAAAAAA/h8Pq240cuRIbdq0SatWrdJnn32mzz77TLVq1VK1atVkGIZiYmLsoYJpmurXr59GjhxpH79mzRoFBgaqe/fuVpUMAAAAAAD+H8sCBEn64osv1Lx5c7311ltKTExUZGTkVTMRAgIC9Pzzz+u55567aiwAAAAAAHANSwMENzc3vfDCC5owYYI2b96sffv26ezZs5KkSpUqqWXLluratat8fHysLAsAAAAAADhgaYCQzcfHR71791bv3r1dcXsAAAAAAFBEli2iCAAAAAAASi8CBBdISkrStGnT1LRpU/n5+SkwMFB33nmn3n33XWVkZLi6PAAAAAAAruKUVxhGjRolSapatapmzpyZ61xRGIahBQsWFGttrhYZGamOHTsqIiJC0pXXOdLT07Vnzx7t2bNHy5cvV3h4uIKCglxbKAAAAAAAOTglQFi0aJEMw9Btt91mDxCyz5mm6XB8dr8bLUDIzMxUz549FRERoapVq2rJkiXq0qWLbDabwsLCFBoaqv3792vIkCH69ttvXV0uAAAAAAB2TgkQhg0bJsMwVLVq1avO3cwWL16sQ4cOSZLWrFmjtm3bSrqyO8Vjjz0mm82mQYMGaf369QoPD1fnzp1dWS4AAAAAAHZOm4FQmHM3m8WLF0uSQkJC7OFBTgMGDNDLL7+sEydOaMmSJQQIAAAAAIASg0UULZKSkqKdO3dKkrp3755nH8Mw1K1bN0nS5s2bLasNAAAAAABHnDID4XolJCQoJCREhmFo7969ri6nWBw9elQ2m02S1KRJk3z7ZbedPn1aFy5cUPny5Qt1/aioqALbT506ZT+OjY0t1DVdITU1VRkZGcqSuy4lXnR1ObjBpKenKysjQ6mpqQ7/zgAlGd8r4Ux8r8SNgu+VcLbS9P0yODhYHh7X/+N/iQwQMjMzdeDAgRtqzYSYmBj7cfXq1fPtl7MtJiam0AFCzZo1C11LmzZtCt3XlQ7s3e3qEnADK8rfGaAk43slnInvlbhR8L0SzlbSv1+eOnVKNWrUuO7r8AqDRZKSkuzHPj4++fbL2ZZzDAAAAAAArlQiZyCg6HK+opCXtLQ0/f7776pSpYoqVapULNNX4FqxsbH22SS7d+/OtesJAOAKvlcCQOHw/fLGFhwcXCzX4adIi/j7+9uPU1JS8u2Xsy3nGEcKMx2lXr16hb4eSpeqVasWy5QkALiR8b0SAAqH75fID68wWKRatWr24+jo6Hz75WzLOQYAAAAAAFciQLBIo0aN5OZ25Y/78OHD+fbLbgsODi70AooAAAAAADgbAYJFfHx81L59e0nSxo0b8+xjmqY2bdokSeratatltQEAAAAA4AgBgoWGDx8uSdq6dat27dp1VXtYWJiOHz8uSRo2bJiltQEAAAAAUBCnBQju7u7X/KlcubKzynKp4cOHq2nTpjJNU3369FF4eLgkyWazKSwsTKGhoZKk7t27q3Pnzq4sFQAAAACAXJy2C4Npms66dKnl4eGhdevWKSQkRBEREerSpYt8fHxks9mUlpYmSWrRooWWL1/u4koBAAAAAMjNaQHC1KlTnXXpUq1OnTo6ePCgZs+erS+//FInTpyQp6enGjdurIEDB2r8+PHy8vJydZkAAAAAAORimEwVAAAAAAAADrCIIgAAAAAAcIgAAQAAAAAAOESAAAAAAAAAHCJAAAAAAAAADhEgAAAAAAAAhwgQAAAAAACAQwQIAAAAAADAIQIEAAAAAADgEAECAAAAAABwiAABKAVOnDghf39/GYahZ555psC+sbGxqlChggzD0OjRoy2qEABcyzRN3X///TIMQ7fccouSk5Mdjunfv78Mw1BwcLDOnTtnQZUA4HojRoyQYRhF/nTs2NHVpaMEIEAASoG6devqnXfekST9+9//1o4dO/LtO2bMGF24cEG1a9fWnDlzrCoRAFzKMAx9/vnnCgwM1IkTJzRp0qQC+69YsUJhYWGSpM8++0wVK1a0okwAcLnAwEBVqVKlUJ+AgAD7OG9vbxdWjZLCME3TdHURAAqna9eu2rJli2655RYdPHhQvr6+udrnz5+vsWPHyjAMfffdd+rUqZOLKgUA11iyZImGDx8uSVq/fr26d+9+VZ/Y2Fg1adJEFy5c0KhRo7RgwQKrywSAEi89PV0dOnTQL7/8Il9fX/30009q2rSpq8uCizEDAShFFixYoICAAB0/flyTJ0/O1RYREWH/jds//vEPwgMAN6Vhw4bpkUcekXRlRlZ8fPxVfUJDQ3XhwgXVqVNH7733nsUVAkDp8MQTT+iXX36RJC1atIjwAJIIEIBSpWbNmvZ/7H7yySfasmWLpCvv/o4YMUJJSUmqV6+eZs2a5cIqAcC15s2bp0qVKikmJkbjxo3L1bZgwQJ9++23MgxDCxculL+/v4uqBICS6/3339eiRYskSS+99JL69u3r2oJQYvAKA1AKPfTQQ/r2229Vs2ZNHT58WAsWLNAzzzwjNzc3bd++Xe3bt3d1iQDgUl9//bV9JsKqVavUr18/RUZG6o477lBiYqImTpzIOjEAkIcffvhBXbp0UWZmpnr06KH//Oc/cnPj9864ggABKIViY2PVuHFjxcfHq3v37tq2bZtSU1P17LPP2hdbBICb3YgRI7R48WJVqFBBhw4d0pAhQ/T999+rUaNG2rdvHwuCAcD/OHnypFq3bq2zZ8+qQYMG2r17twIDA11dFkoQAgSglPriiy80ePBg+9e333679u3bpzJlyriwKgAoORISEtS0aVOdOnVKNWrUUFRUlDw8PPTTTz+pdevWri4PAEqU1NRU3XPPPdq3b5/8/f21a9cuNWrUyNVloYRhLgpQSvXr109VqlSxfz1nzhzCAwDIITAwUAsXLpRhGIqKipJ05V1ewgMAuNrYsWO1b98+GYahZcuWER4gTwQIQCk1c+ZMnTlzxv71Z5995sJqAKBk6ty5s3r16iVJqlSpkl599VUXVwQAJc+cOXO0bNkySdLUqVP18MMPu7gilFQECEAptG/fPs2cOVOS1KNHD0lSWFiYwsLCXFkWAJRI2e/v+vj4yMPDw8XVAEDJ8v3339u3B+/du7emTJni4opQkhEgAKVMenq6hg8frszMTN11111at26dBg4cKEkaN26czp496+IKAQAAUBpERESof//+ysrK0u23364lS5bIMAxXl4USjAABKGWmTp2qw4cPy9vbW4sXL5a7u7s++OADValSRWfPntU//vEPV5cIAACAEi4lJUW9e/fW+fPnVa5cOa1du1b+/v6uLgslHAECUIr8/PPPmj17tiTpjTfe0G233SZJqlChgubNmydJWr16tVatWuWyGgEAAFDyjR49Wr/++qvc3Ny0YsUK1atXz9UloRQgQABKidTUVA0fPlxZWVnq0KGDnn766VztvXr1sm/rOG7cOMXFxbmiTAAAAJRw77zzjlauXCnpysLc3bp1c3FFKC0IEIBS4qWXXtKff/4pX19fLVy4UG5uV//1ff/991W1alWdO3eOVxkAAABwlc2bN+vFF1+UJPXv318vvPCCiytCacJSxEApsH37dv373/+WJM2aNUu33nprnv3Kly+vefPm6eGHH9aaNWv0f//3f3rsscesLBUAAAAl2IQJE5SVlSVJ+u677xQcHFzosadPn3ZWWSglCBCAEu7SpUsaOXKkTNNU586d9eSTTxbYv2fPnho6dKiWLl2qp556SiEhIapcubJF1QIAAKAkS0tLsx9fuHDBhZWgNDJM0zRdXQQAAAAAACjZWAMBAAAAAAA4RIAAAAAAAAAcIkAAAAAAAAAOESAAAAAAAACHCBAAAAAAAIBDBAgAAAAAAMAhAgQAAAAAAOAQAQIAAAAAAHCIAAEAAAAAADhEgAAAAAAAABwiQAAAAAAAAA4RIAAAAAAAAIcIEAAAAAAAgEMECAAAAAAAwCECBAAAAAAA4BABAgAAAAAAcIgAAQAAoJhs27ZNhmHIMAxXlwIAQLHzcHUBAACgdDJNU6tXr9YXX3yhffv2KS4uTu7u7qpSpYqqVq2qNm3aqEOHDurcubMCAgJcXS4AALhOhmmapquLAAAApcvFixfVu3dv/fDDD/ZzHh4eCggIUGJiojIzM+3nFy5cqBEjRrigSutt27ZNISEhkq4ELAAA3Eh4hQEAABTZsGHD9MMPP8jd3V2TJk3Sn3/+qfT0dJ0/f16pqan69ddf9fbbb6tZs2auLhUAABQTZiAAAIAiOXbsmBo0aCBJevPNN/XCCy8U2D81NVVly5a1ojSXYwYCAOBGxgwEAABQJAcOHLAf9+rVy2H//w0PTp8+rQ8++EC9evVSo0aNFBgYqLJly6pevXoaM2aMjhw5ku+1RowYIcMw7K9ELFq0SG3btlVgYKCCgoLUpUsXbd++3d4/MzNTH3zwgVq1aqWAgAAFBgaqR48e2rdvX57X/99FEPfs2aO+ffuqatWq8vb2Vr169TR58mRdvHjR4XPnJyMjQx9//LFCQkJUsWJFeXl5KTg4WL169dKGDRuu+boAADgbMxAAAECRhIWFqX///pKkzZs36/777y/S+BEjRmjx4sWS8l43oUyZMlq+fLn69OmT79jhw4dLkhYvXiwPDw+VLVtWSUlJ9mt+9dVXuv/++/Xwww9r8+bN8vLykqenpy5duiRJ8vHx0fbt29WqVatc1885g+Drr79W//79lZGRoYCAAKWlpSkjI0OSVLt2bW3btk116tTJd3xe/8SKjIzUgw8+aA9JDMNQQECAEhIS7H2eeOIJzZ07twh/ogAAWIMZCAAAoEjuvPNO+2/os9c/KIp69erpnXfe0aFDh5Samqrz588rPT1dhw8f1uDBg5Wenq7hw4crJiYm32usXbtWq1at0rx585SYmKjExET9/vvvatWqlTIzMzV+/Hg9++yz2rNnj1atWqXk5GQlJSVpz549uvXWW5WSkqKnn366wDqHDx+udu3a6bffflNCQoIuXbqk//u//1NQUJAiIyPVv39/ZWVlFfq5L126pG7duunIkSPq2LGjtm3bptTUVF28eFEXL17Uv/71L/n5+emTTz7Rv//970JfFwAAqzADAQAAFNnYsWM1f/58SVd+i968eXO1bdtWrVq1Ups2bdS4cWN7yFBUDz30kL799lu9/vrreuWVV3K15Zy9sGzZMg0ePDhX+99//6169erZv96xY4fuueeeXH2+//57de7cWZJ06tQp1ahRw96WcwZBgwYNdODAgatewfjuu+/ssy5WrVqlfv365Tn+f/+J9frrr2vKlCm67777tGXLFnl6el717F999ZUeffRRVaxYUbGxsfLwYMdtAEDJwQwEAABQZB9//LFeffVV+fr6yjRN7d+/Xx9//LFGjx6tpk2bKjg4WM8884zOnDlT5Gs/+OCDkqT//ve/+fapVauWBg0adNX5W2+91R4gdOjQ4arwQJLuu+8+lSlTRpJ08ODBfO8xefLkPBd/7NKli9q1aydJWrlyZQFPktuCBQskSc8880ye4YEk9e7dWwEBATp37pz27t1b6GsDAGAFAgQAAFBkHh4eeu211xQdHa2lS5dqzJgxatasmby8vCRJcXFxmjNnjpo0aaLdu3dfNf7XX3/VP/7xD91xxx0KCAiQm5ubffHCf/zjH5KkqKiofO/funXrfGc4VKlSRdKVVy3y4u7urooVK0qS4uPj871Hp06dHLbt2bMn3z45RUdHKzIyUpI0evRoBQcH5/mpWrWqkpOTJcneHwCAkoJ5cQAA4JoFBgZqyJAhGjJkiCQpLS1N//3vf/X+++/rP//5j86dO6c+ffro2LFj8vb2liR9+OGHevrpp2Wz2SRdeQUiMDDQPisgNTVViYmJ9gUP8+Lv759vW/a0/8L0uXz5cr59qlev7rAtLi4u3z455VzP4dy5c4Uak5KSUqh+AABYhRkIAACg2Hh7e6tLly5at26dfaeEqKgobdy4UZJ09OhRTZw4UTabTf369dPu3buVlpam+Ph4nT59WqdPn9a//vUvSXnvYlBa5Vxs8ejRozJN0+Ene6tKAABKCgIEAADgFGPHjrUf//HHH5Kk1atXKysrS40aNdLKlSt155132l97yHb69GlL68xPdHS0w7bKlSsX6lrBwcH2Y15NAACUVgQIAADAKfz8/OzH2a8nnDp1SpLUrFkzubnl/c+Q7777zvnFFcLWrVsdtrVu3bpQ16pTp479tYf//Oc/118cAAAuQIAAAACK5MSJE/rzzz8d9sveblGSWrZsKenKmgmSdOjQoTxfUdiwYYO2bdtWPIVep9mzZystLe2q81u3btXOnTslSY899lihrxcaGirpym4M+/fvL7DvhQsXilApAADWIEAAAABFcuTIETVq1EgPPviglixZooiICHvb5cuXtX//fo0cOdK+lkGbNm3s2yl269bNfo1x48bZf1C+dOmS5s2bp759+6pChQrWPlA+YmNj9eCDD9pfv8jMzNTq1avVt29fSVdCkUcffbTQ15s0aZKaNm2qtLQ0hYSE6MMPP9T58+ft7RcvXtSGDRs0bNgwdejQoXgfBgCAYsAuDAAAoEg8PT1ls9m0fv16rV+/XpLk5eUlPz8/xcfH55pZ0LJlS3311Vf21xU6d+6sAQMGaOXKlZo7d67mzp2rcuXKKSkpSVlZWWrVqpVGjBih8ePHu+TZclq8eLH69eunhg0bKjAwUGlpaUpPT5ck1apVS6tXr7bv5lAYfn5+2rhxo/r06aOff/5Z48eP14QJExQYGCibzabExER733r16hX78wAAcL2YgQAAAIrkgQce0LFjx/Tvf/9b/fr1U6NGjVSmTBldvHhRPj4+ql+/vvr376+VK1fql19+UbVq1XKNX758ud577z3dcccdKlOmjLKystS0aVO9+eab2rlzZ661E1ypV69e+vHHH9WnTx95e3vLNE3VrVtXkyZN0oEDB1S3bt0iX7NatWr673//qxUrVujhhx9W1apVlZKSooyMDNWpU0c9e/bUe++9p+3btzvhiQAAuD6GeSPtkQQAAHAdtm3bppCQEEk31jaSAAAUB2YgAAAAAAAAhwgQAAAAAACAQwQIAAAAAADAIQIEAAAAAADgEIsoAgAAAAAAh5iBAAAAAAAAHCJAAAAAAAAADhEgAAAAAAAAhwgQAAAAAACAQwQIAAAAAADAIQIEAAAAAADgEAECAAAAAABwiAABAAAAAAA4RIAAAAAAAAAcIkAAAAAAAAAOESAAAAAAAACHCBAAAAAAAIBDBAgAAAAAAMAhAgQAAAAAAOAQAQIAAAAAAHCIAAEAAAAAADhEgAAAAAAAABwiQAAAAAAAAA4RIAAAAAAAAIcIEAAAAAAAgEMECAAAAAAAwCECBAAAAAAA4ND/B7m3BATAfDAWAAAAAElFTkSuQmCC",
+        "alt": "Bar chart: light detected (units), X 14, Y 63, Z 35.",
+        "data": {
+          "axis": "Light detected (units)",
+          "values": {
+            "X": 14,
+            "Y": 63,
+            "Z": 35
+          }
+        }
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sheet would be the most suitable for a viewing window on an insect display, based on light transmission?",
+        "marks": 1,
+        "answer": "Y."
+      },
+      {
+        "label": "b",
+        "prompt": "Give a reason for your choice.",
+        "marks": 1,
+        "answer": "Y allows the most light through among the three sheets."
+      }
+    ],
+    "misconception": "Use the light-test evidence provided. For questions about seeing through a material, use clear-view evidence when provided.",
+    "concept": "Light transmission and visibility",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q30",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_MahaBodhi.pdf#page=23",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret graph",
+        "justify"
+      ],
+      "pattern": "Light transmission chart → choose viewing panel.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret graph",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Transparency",
+    "title": "Light through display filters",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A light sensor measures the light passing through each filter of the same size and thickness, with the lamp and sensor kept in the same positions. In a second test, more identical sheets of filter F are stacked together."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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Vq5cqR9//FHnzp2TxWJRcHCwOnbsqEGDBikgIMDssgAAAAAAQDFMDxAkqVKlSnr88cf1+OOPu+L2AAAAAACglExbRBEAAAAAANy8XDID4eLFi9q6datiYmJktVo1ffp0V5QBAAAAAABKyNQAIScnRy+++KI++OADZWVl2c/nDxASExN1++23Kz09XceOHVPdunXNLBEAAAAAABTC1FcYBg0apHfffVdZWVlq2rSpPDyuzS+CgoI0bNgwZWVlacWKFWaWB5TYvn37NGvWLD300ENq1KiRqlSpIk9PT1WpUkWdOnXS66+/rsuXLzu8zrlz5/TKK6+obdu2qly5snx9fVWnTh317t1bb775prKzs014GgAAAABwzLQAYfny5Vq7dq2qVaumPXv26ODBg6pcuXKhfQcNGiRJ2rp1q1nlAaXyn//8RzNnztRXX32l48ePy2q1ytfXV5cvX9aPP/6ol19+WXfeead27txZ5DX+97//6c4779Ts2bO1b98+paeny8vLS6dPn9amTZv0t7/9TWlpaSY+FQAAAAAUzbQA4bPPPpPFYtHbb7+t1q1bF9u3ffv2slgsOnLkiEnVAaXTvn17vf3229q5c6cSExOVnp6u5ORkpaSkaPHixapataouXryo/v37Kykp6Zrx4eHhGjZsmJKTkzVhwgQdPnxY6enpSkpKUnJysrZt26YpU6bI09PTBU8HAAAAANcybQ2E/fv3S5IGDBjgsK+fn58CAwOVkJDg7LKA6zJy5MhCz/v7+2vkyJEKDg7W/fffr4SEBH399dd67LHH7H3i4+P1xBNPyGazad68eXruuecKXKNixYrq0qWLunTp4tRnAAAAAIDSMG0GQlJSkgIDA+Xr61ui/jabTRaLxclVlY0333xTFovF/ilOSkqKZs6cqebNm8vf31+BgYFq166d5s2bV2BhSdzc7rnnHvvx2bNnC7T961//UmJiolq3bq0pU6aYXRoAAAAAXBfTZiAEBQXpwoULysjIkI+PT7F94+PjlZycrDp16phU3fU7fvy4Zs2aVaK+MTEx6tatm6KjoyVdnWmRmZmpPXv2aM+ePVq2bJkiIiIUFBTkxIphhu3bt9uP77jjjgJtS5YskSQNHz78pgnJAAAAAMC0GQht2rSRVLKFEf/zn/9Ikjp06ODUmm6UzWbT2LFjlZGR4bDWnJwc9evXT9HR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9PRU06ZNNXToUE2aNEleXl6uLhMAAAAAgAIsBlMFAAAAAACAAyyiCAAAAAAAHCJAAAAAAAAADhEgAAAAAAAAhwgQAAAAAACAQwQIAAAAAADAIQIEAAAAAADgEAECAAAAAABwiAABAAAAAAA4RIAAAAAAAAAcIkAAytjMmTNlsVhK/AHgWqX5mQXgWjabTWvWrNHYsWPVpEkTValSRZ6engoKClKzZs00YsQILVu2TMnJya4uFfhTyv/fVEeio6PtfRctWuT84lAmPFxdAHArq169uqtLAFAK/MwC5deuXbs0atQoHT9+3H7O3d1dgYGBSktL0+HDh3X48GF9/vnnCggI0MyZMzVlyhQXVgwAtx4CBMCJzp075+oSAJQCP7NA+fTll19q8ODBysrKUpUqVfTss8/qL3/5i5o0aWL/TWdCQoK2b9+upUuX6quvvtL//vc/AgQAKGMECAAAACi3jh07puHDhysrK0stWrTQhg0bFBoaek2/atWqacCAARowYIAOHz6sTz75xAXVAsCtjTUQAAAAUG69/PLLSktLU4UKFbRmzZpCw4M/atq0qebPn29CdQDw50KAAAAAgHIpPj5eq1evliSNGDFCt99+u4srAoA/NwIEAAAAlEtbt26VYRiSpIceesjF1QAAWAMBcKLg4OBi2wcPHqx//vOfJlUDwJHifmYjIiLUtGlTE6sBcOTIEftxq1atXFcIgFJz9Pfg3NxckypBWSJAAJzo/PnzxbYnJSWZVAmAkijuZzY7O9vESgBI0qVLl+zHlStXLrTPb7/9ps6dOxfatnr1anXs2NEptQEonqO/B+PmRIAAOFHetEsANwd+ZoGbT05OTpFfVLKyskyuBkAeR/9NjY6OVr169UyqBmWFNRAAAABQLlWpUsV+fPny5UL7NGrUSIZh2D9RUVFmlQcAfzoECAAAACiXmjRpYj8+cOCA6woBAEgiQAAAAEA5FRYWJovFIklat26di6sBABAgAAAAoFwKCQnRI488IklaunQprycAgIsRIAAAAKDcmj17tipUqKC0tDT1799fcXFxri4JAP60CBAAAABQbjVq1Eiff/65vLy8dPDgQbVo0UKzZ8/W4cOHC6zynpycrI0bN2rSpEkurBYAbm1s4wg4UXBwsMM+7FENAEDx+vfvr++//16jR4/W8ePH9corr+iVV16Ru7u7KlWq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",
+        "alt": "Bar chart: light detected (units), E 36, F 52, G 11, H 80.",
+        "data": {
+          "axis": "Light detected (units)",
+          "values": {
+            "E": 36,
+            "F": 52,
+            "G": 11,
+            "H": 80
+          }
+        }
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Rank E, F, G and H from most to least light transmitted.",
+        "marks": 1,
+        "answer": "H, F, E, G."
+      },
+      {
+        "label": "b",
+        "prompt": "Which filter is most suitable for a clear viewing window if the only criterion is the amount of light transmitted? Explain using data.",
+        "marks": 2,
+        "answer": "H [1]; the highest reading (80 units) indicates that the most light passes through [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "In the second test, one, two and three sheets of F give readings of 52, 29 and 16 units respectively. State the relationship.",
+        "marks": 1,
+        "answer": "As the number of sheets increases, the amount of light passing through decreases."
+      }
+    ],
+    "misconception": "Use the light-test evidence provided. For questions about seeing through a material, use clear-view evidence when provided.",
+    "concept": "Transmission decreases with additional layers",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q31",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_NanHua.pdf#page=24",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Rank",
+        "interpret graph",
+        "identify relationship",
+        "justify"
+      ],
+      "pattern": "Compare sensor readings, choose protective viewing material and infer layer effect. Continues on PDF p. 25.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Rank",
+      "Interpret graph",
+      "Identify relationship",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Absorbency / waterproofness",
+    "title": "Keeping seed packets dry",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three sheets of equal size are placed in separate dishes, each with 50 mL of water. After the same time, the sheets are removed and the remaining water is measured. No water is lost by spills or evaporation. A separate test confirms sheet R does not allow water through."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sheet",
+            "Water remaining (mL)"
+          ],
+          [
+            "P",
+            "22"
+          ],
+          [
+            "Q",
+            "38"
+          ],
+          [
+            "R",
+            "50"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Arrange the sheets from the most to the least absorbent.",
+        "marks": 1,
+        "answer": "P, Q, R."
+      },
+      {
+        "label": "b",
+        "prompt": "Which sheet should line an outdoor seed-packet holder to keep the packets dry? Explain.",
+        "marks": 1,
+        "answer": "R; it does not absorb water (50 mL remains), and the separate test shows water does not pass through it. This helps keep the packets dry. Choice and reason for 1 mark."
+      }
+    ],
+    "misconception": "For P3, a waterproof material does not absorb water. In these investigations, more water left behind or less mass gained means less water absorbed.",
+    "concept": "Water remaining versus water taken up",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q24",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_AiTong.pdf#page=22",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Rank",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Before-and-after water volumes → choose protective casing. Continues on PDF p. 23.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Rank",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Absorbency / waterproofness",
+    "title": "Water-resistant picnic mat",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Identical-size pieces of three materials are weighed dry and again after soaking for the same time. Extra surface water is removed in the same way. A separate test shows V does not let water pass through."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Material",
+            "Increase in mass (g)"
+          ],
+          [
+            "T",
+            "12"
+          ],
+          [
+            "U",
+            "6"
+          ],
+          [
+            "V",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What property is being compared in the soaking test?",
+        "marks": 1,
+        "answer": "Absorbency."
+      },
+      {
+        "label": "b",
+        "prompt": "Which material should be used for the underside of a picnic mat on wet grass? Explain using the findings.",
+        "marks": 2,
+        "answer": "V [1]; it does not absorb water (no increase in mass) and the separate test confirms that water does not pass through it, so the mat can stay dry [1]."
+      }
+    ],
+    "misconception": "For P3, a waterproof material does not absorb water. In these investigations, more water left behind or less mass gained means less water absorbed.",
+    "concept": "Wetting of material strips",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q31",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_MahaBodhi.pdf#page=24",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify property",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Coloured-water test → rainwear material selection.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Absorbency / waterproofness",
+    "title": "Cleaning a spilled drink",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four identical-size samples are soaked in water for equal time, then weighed after surface water is removed. The increase in mass is shown."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sample",
+            "Increase in mass (g)"
+          ],
+          [
+            "A",
+            "9"
+          ],
+          [
+            "B",
+            "0"
+          ],
+          [
+            "C",
+            "14"
+          ],
+          [
+            "D",
+            "4"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Arrange the samples from least to most absorbent.",
+        "marks": 1,
+        "answer": "B, D, A, C."
+      },
+      {
+        "label": "b",
+        "prompt": "Which sample would be most suitable for a reusable cleaning cloth? Explain using results and purpose.",
+        "marks": 2,
+        "answer": "C [1]; it has the greatest increase in mass (14 g), so it takes up the most water and removes more spilled liquid [1]."
+      }
+    ],
+    "misconception": "For P3, a waterproof material does not absorb water. In these investigations, more water left behind or less mass gained means less water absorbed.",
+    "concept": "Relative water uptake in strips",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q35",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_RafflesGirls.pdf#page=30",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Rank",
+        "interpret diagram",
+        "justify"
+      ],
+      "pattern": "Coloured-water observations → mop-head material. Continues on PDF p. 31.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Rank",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Absorbency / waterproofness",
+    "title": "An absorbent art sponge",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four identical-size swatches are immersed to the same depth in equal amounts of coloured water for five minutes. The results show how far the colour travelled above the waterline. Assume the swatches have the same structure apart from their material."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Swatch",
+            "Distance colour travelled (cm)"
+          ],
+          [
+            "A",
+            "2"
+          ],
+          [
+            "B",
+            "8"
+          ],
+          [
+            "C",
+            "0"
+          ],
+          [
+            "D",
+            "5"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is the changed variable?",
+        "marks": 1,
+        "answer": "Type of material/swatches."
+      },
+      {
+        "label": "b",
+        "prompt": "Which swatch best draws water upwards for a paint-water wick? Explain.",
+        "marks": 2,
+        "answer": "B [1]; the colour travelled the furthest (8 cm), showing the greatest water movement up the swatch in this test [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "State two properties of a sheet used to cover a wet paint tray, which must bend without breaking and not absorb water.",
+        "marks": 1,
+        "answer": "Flexible and waterproof. Both for 1 mark."
+      }
+    ],
+    "misconception": "For P3, a waterproof material does not absorb water. In these investigations, more water left behind or less mass gained means less water absorbed.",
+    "concept": "Water movement up materials; flexibility and waterproofness",
+    "source": {
+      "school": "Catholic High",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q29",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/05/2024-P3-Science-EOY-Catholic-High-with-Answer.pdf#page=22",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Identify variable",
+        "interpret data",
+        "justify"
+      ],
+      "pattern": "Capillary-rise data → towel choice and properties of protective gloves.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify variable",
+      "Interpret data",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof",
+        "Flexibility"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Absorbency / waterproofness",
+    "title": "Materials for a wet weather map holder",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three equal-size sheets are soaked for equal time in separate cups, each initially containing 80 mL of water. No water is lost other than through absorption. A separate test confirms sheet S does not let water pass through."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sheet",
+            "Water remaining (mL)"
+          ],
+          [
+            "Q",
+            "42"
+          ],
+          [
+            "R",
+            "61"
+          ],
+          [
+            "S",
+            "80"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sheet absorbs the most water?",
+        "marks": 1,
+        "answer": "Q."
+      },
+      {
+        "label": "b",
+        "prompt": "Which sheet should form the outside of the map holder? Explain.",
+        "marks": 2,
+        "answer": "S [1]; it does not absorb water (80 mL remains) and water does not pass through it, so the map stays dry [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "What other property should the front of the holder have so the map can be read without opening it?",
+        "marks": 1,
+        "answer": "Transparency."
+      }
+    ],
+    "misconception": "For P3, a waterproof material does not absorb water. In these investigations, more water left behind or less mass gained means less water absorbed.",
+    "concept": "Volume remaining; transparency",
+    "source": {
+      "school": "Rosyth",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q32",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/05/2024-P3-Science-EOY-Rosyth-with-Answer.pdf#page=26",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Interpret data",
+        "apply",
+        "justify"
+      ],
+      "pattern": "Water uptake test → protective phone container and visibility requirement.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret data",
+      "Apply",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof",
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Float / sink",
+    "title": "Two model boats",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two solid samples, A and B, are released under the surface of water. A rises to the surface and B remains at the bottom. A toy boat also stays at the surface."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sample sinks in water?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the property being investigated.",
+        "marks": 1,
+        "answer": "Ability to float or sink in water."
+      },
+      {
+        "label": "c",
+        "prompt": "Ming says the toy boat must be made of the same material as A. Do you agree? Explain.",
+        "marks": 1,
+        "answer": "No. Different materials or objects can float; this observation does not establish the same material."
+      }
+    ],
+    "misconception": "Do not conclude that two floating objects are made of the same material. Use the observed position of each object in the water.",
+    "concept": "Floating is not unique to one material",
+    "source": {
+      "school": "ACS (Junior)",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q31",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_ACSJunior.pdf#page=24",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Observe",
+        "infer",
+        "evaluate"
+      ],
+      "pattern": "Water-tank observations → challenge a claim of identical material.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Observe",
+      "Infer",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Ability to float or sink in water"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Float / sink",
+    "title": "A floating marker",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A marker is used to show the location of a school pond observation site. It has a floating body and a handle used to lift it. Test results are shown."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Material",
+            "Property"
+          ],
+          [
+            "A",
+            "Resists breaking under load"
+          ],
+          [
+            "B",
+            "Floats on water"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Match the body and handle to A or B.",
+        "marks": 1,
+        "answer": "Body B and handle A. Both for 1 mark."
+      },
+      {
+        "label": "b",
+        "prompt": "State another property needed for the floating body so that it does not absorb water.",
+        "marks": 1,
+        "answer": "Waterproof."
+      }
+    ],
+    "misconception": "Do not conclude that two floating objects are made of the same material. Use the observed position of each object in the water.",
+    "concept": "Floating, strength, waterproofness",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_NanHua.pdf#page=26",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret table",
+        "apply"
+      ],
+      "pattern": "Match materials to swimming float components and identify another required property.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret table",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Ability to float or sink in water",
+        "Strength",
+        "Waterproof"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Float / sink",
+    "title": "Testing model rafts",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil wants to compare two model raft materials. Both samples are the same size and initially float. The pupil has a basin, water and two identical loads."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Put these actions in a sensible order: A observe the position after release; B fill the basin with water; C place a sample under water and release it.",
+        "marks": 1,
+        "answer": "B, C, A."
+      },
+      {
+        "label": "b",
+        "prompt": "When one identical load is placed on each sample, sample P remains at the surface while Q becomes fully submerged and sinks. Which is more suitable for a loaded raft? Explain.",
+        "marks": 2,
+        "answer": "P [1]; it stays afloat with the same load whereas Q sinks [1]."
+      }
+    ],
+    "misconception": "Do not conclude that two floating objects are made of the same material. Use the observed position of each object in the water.",
+    "concept": "Floating under load",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q31",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_Rosyth.pdf#page=24",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Sequence procedure",
+        "observe",
+        "justify"
+      ],
+      "pattern": "Order test steps and compare load-bearing floating objects. Continues on PDF p. 25.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Sequence procedure",
+      "Observe",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Ability to float or sink in water"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Float / sink",
+    "title": "Sorting the science corner objects",
+    "marks": 4,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Six objects are released in a tank of water. The results record where each object ends up. A cork block, sealed empty plastic bottle and foam ball stay at the surface. A steel nut, glass marble and ceramic tile settle at the bottom."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Create two groups with suitable headings. Classify all six objects into the groups.",
+        "marks": 4,
+        "answer": "Headings: floats on water [1], sinks in water [1]. All three floating objects correct [1]; all three sinking objects correct [1]."
+      }
+    ],
+    "misconception": "Do not conclude that two floating objects are made of the same material. Use the observed position of each object in the water.",
+    "concept": "Object position in water",
+    "source": {
+      "school": "St. Hilda’s",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q28",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_StHilda.pdf#page=22",
+      "marks": "4",
+      "skills": [
+        "Observe",
+        "classify"
+      ],
+      "pattern": "Group objects by their observed floating or sinking.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Observe",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Ability to float or sink in water"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Float / sink",
+    "title": "A floating water-play toy",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three similar-sized solid samples are tested. Each sample is checked to see whether it floats and whether it absorbs water. In a separate test, water passes through A and C but not B."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sample",
+            "Floats in water",
+            "Absorbs water"
+          ],
+          [
+            "A",
+            "No",
+            "Yes"
+          ],
+          [
+            "B",
+            "Yes",
+            "No"
+          ],
+          [
+            "C",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State two properties of A.",
+        "marks": 1,
+        "answer": "Sinks in water and is not waterproof. Both for 1 mark."
+      },
+      {
+        "label": "b",
+        "prompt": "Which sample is suitable for the body of a toy that must float and keep its contents dry? Explain.",
+        "marks": 2,
+        "answer": "B [1]; it floats and does not absorb water (is waterproof). The separate test confirms that water does not pass through it, so it stays at the surface and keeps its contents dry [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "If the toy needs to bend without breaking, name the additional property needed.",
+        "marks": 1,
+        "answer": "Flexibility."
+      }
+    ],
+    "misconception": "Do not conclude that two floating objects are made of the same material. Use the observed position of each object in the water.",
+    "concept": "Floating, waterproofness and flexibility",
+    "source": {
+      "school": "Maris Stella High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q28",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/03/P3_Science_EOY_2024_MarisStella_Exam_Papers.pdf#page=22",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Interpret table",
+        "apply",
+        "justify"
+      ],
+      "pattern": "Match properties to a floating bath toy; identify an additional property.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret table",
+      "Apply",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Ability to float or sink in water",
+        "Waterproof",
+        "Flexibility"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "Materials for a classroom organiser",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A class uses a simple decision key. If a material bends easily, it is E (strong) or F (not strong). If it does not bend easily, it is G (strong) or H (not strong)."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State two properties of material F.",
+        "marks": 1,
+        "answer": "Flexible and not strong. Both for 1 mark."
+      },
+      {
+        "label": "b",
+        "prompt": "Which material is suitable for a rigid organiser base holding heavy books? Explain.",
+        "marks": 2,
+        "answer": "G [1]; it is strong to support the books and not flexible so the base does not bend easily [1]."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Strength and flexibility",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_HenryPark.pdf#page=30",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Classify",
+        "infer",
+        "justify"
+      ],
+      "pattern": "Read a branching chart and select suitable tray material.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Classify",
+      "Infer",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength",
+        "Flexibility"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-23",
+    "number": 23,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A bicycle accessory",
+    "marks": 4,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A bicycle has a rear-view mirror with a clear protective cover, and a flexible strap used to hold a small bag in place."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest a material for the protective cover and explain why it is suitable.",
+        "marks": 2,
+        "answer": "Clear plastic or glass [1]; transparent so the mirror can be seen through the cover [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest two properties that make rubber suitable for the strap.",
+        "marks": 2,
+        "answer": "Flexible [1]; strong enough not to tear while securing the bag [1]."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Transparency, flexibility, strength",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_HenryPark.pdf#page=31",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Apply",
+        "explain"
+      ],
+      "pattern": "Match car components to useful properties.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Apply",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Transparency",
+        "Flexibility",
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-24",
+    "number": 24,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A portable garden cover",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A cover protects young plants from rain and must be folded when stored. A support rod must stay straight. The table shows results for these particular samples."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Material",
+            "Waterproof",
+            "Flexible"
+          ],
+          [
+            "Rubber sheet",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Cardboard",
+            "No",
+            "No"
+          ],
+          [
+            "Aluminium strip",
+            "Yes",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which material is best for the folding cover? Explain your answer.",
+        "marks": 2,
+        "answer": "Rubber sheet [1]; waterproof to keep rain out and flexible so it can be folded [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Which material from the table is suitable for the rigid support rod?",
+        "marks": 1,
+        "answer": "Aluminium strip (as tested)."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Waterproofness, flexibility, rigidity",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q30",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_NanHua.pdf#page=23",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Interpret table",
+        "apply",
+        "justify"
+      ],
+      "pattern": "Choose materials for different tent components.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret table",
+      "Apply",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof",
+        "Flexibility"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-25",
+    "number": 25,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "Sorting objects using a decision key",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A key sorts objects: first check whether it bends easily without breaking. If yes, check if it allows light through (yes: A; no: B). If no, check if it breaks easily when struck (yes: C; no: D)."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one difference between objects A and D using the key.",
+        "marks": 1,
+        "answer": "A bends easily without breaking but D does not."
+      },
+      {
+        "label": "b",
+        "prompt": "Match a clear flexible plastic sheet and a rigid metal ruler that does not break easily to the letters.",
+        "marks": 2,
+        "answer": "Plastic sheet A [1]; metal ruler D [1]."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Breaking, bendability, light transmission",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q29",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_Nanyang.pdf#page=22",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Compare",
+        "classify"
+      ],
+      "pattern": "Use a branching chart to distinguish and identify everyday objects. Second subpart is mislabelled (a) on source; key calls it (b).",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Compare",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Flexibility",
+        "Transparency",
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-26",
+    "number": 26,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A viewing panel for a sports hall",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A school wants a viewing panel that allows people to see through it and will not break easily when struck by a ball."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Panel",
+            "Allows clear view",
+            "Does not break easily in impact test"
+          ],
+          [
+            "A",
+            "Yes",
+            "No"
+          ],
+          [
+            "B",
+            "No",
+            "Yes"
+          ],
+          [
+            "C",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which property makes A useful for viewing?",
+        "marks": 1,
+        "answer": "Transparency."
+      },
+      {
+        "label": "b",
+        "prompt": "A pupil says A is the best choice because people can see through it. Do you agree? Explain.",
+        "marks": 2,
+        "answer": "No [1]; A breaks easily in the impact test, so it does not meet both requirements (C is more suitable) [1]."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Compare transparency and resistance to breaking when struck",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q34",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_RafflesGirls.pdf#page=29",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Interpret table",
+        "evaluate",
+        "justify"
+      ],
+      "pattern": "Evaluate material suitability for an observation capsule.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret table",
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Transparency",
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-27",
+    "number": 27,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A protective storage pouch",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A material key classifies samples. If it absorbs water: J. If it does not absorb water, check whether it breaks easily: yes, K; no, check whether it allows a clear view: yes, L; no, M."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State both properties of K shown by the key.",
+        "marks": 1,
+        "answer": "It does not absorb water (waterproof) and breaks easily. Both for 1 mark."
+      },
+      {
+        "label": "b",
+        "prompt": "Which material category could a clear, strong plastic sheet belong to, if it is waterproof?",
+        "marks": 1,
+        "answer": "L."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why L would be unsuitable for a pouch intended to hide its contents from view.",
+        "marks": 1,
+        "answer": "L allows a clear view, so others can see the contents."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Waterproofness, breaking and light transmission",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q30",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_Rosyth.pdf#page=23",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "infer",
+        "justify"
+      ],
+      "pattern": "Branching chart → identify properties and evaluate privacy requirements.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Classify",
+      "Infer",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof",
+        "Strength",
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-28",
+    "number": 28,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "Choosing parts for a model playground",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three samples are tested."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sample",
+            "Floats in water",
+            "Bends easily",
+            "Does not break easily"
+          ],
+          [
+            "A",
+            "Yes",
+            "No",
+            "Yes"
+          ],
+          [
+            "B",
+            "No",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "C",
+            "No",
+            "No",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Match the samples to these three items: rigid floating platform; flexible connector; display tile that breaks easily.",
+        "marks": 3,
+        "answer": "Floating platform A [1]; flexible connector B [1]; display tile that breaks easily C [1]."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Breaking, floating and bending",
+    "source": {
+      "school": "St. Hilda’s",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q29",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_StHilda.pdf#page=23",
+      "marks": "3",
+      "skills": [
+        "Interpret table",
+        "match"
+      ],
+      "pattern": "Match everyday objects to recorded property profiles.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Interpret table",
+      "Match"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Ability to float or sink in water",
+        "Flexibility",
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-29",
+    "number": 29,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A window for an outdoor observation box",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A decision key sorts panels into four groups: if waterproof, a clear panel is A and a panel that cannot be seen through is B. If not waterproof, a flexible panel is C and a rigid panel is D."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which panel should be used for a window in the observation box?",
+        "marks": 1,
+        "answer": "A."
+      },
+      {
+        "label": "b",
+        "prompt": "Give two reasons for your answer.",
+        "marks": 2,
+        "answer": "Waterproof (does not absorb water), suitable for use in the rain [1]; transparent so pupils can see the contents [1]."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Waterproofness and transparency",
+    "source": {
+      "school": "CHIJ St Nicholas Girls’",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32",
+      "url": "https://files.sgexamprep.org/Singapore_Primary_Exam_Papers_2025/Primary_3/Science/P3_Science_SA2_2025_StNicholas.pdf#page=24",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Read flowchart",
+        "justify"
+      ],
+      "pattern": "Select underwater mask material and explain two criteria.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Read decision key",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof",
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-30",
+    "number": 30,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A pair of garden kneeling pads",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The bottom of a kneeling pad touches wet soil. The strap must bend around the rolled pad and hold it securely."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the property needed for the bottom of the pad so that it does not absorb water.",
+        "marks": 1,
+        "answer": "Waterproof (or waterproofness)."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a material for the strap and explain a useful property.",
+        "marks": 2,
+        "answer": "Rubber or suitable fabric/webbing [1]; flexible to wrap around the pad OR strong enough to hold it securely [1]."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Waterproofness and strength or flexibility of a strap",
+    "source": {
+      "school": "Rosyth",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q30",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/05/2024-P3-Science-EOY-Rosyth-with-Answer.pdf#page=24",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify property",
+        "apply",
+        "justify"
+      ],
+      "pattern": "Select suitable footwear component materials.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Identify property",
+      "Apply",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof",
+        "Flexibility",
+        "Strength"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-31",
+    "number": 31,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A rainproof display",
+    "marks": 2,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The sorting key separates materials first by whether they absorb water. If yes, the material is P (flexible) or Q (not flexible). If no, it is R (allows a clear view) or S (does not allow a clear view)."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State two properties of P.",
+        "marks": 1,
+        "answer": "Not waterproof and flexible. Both for 1 mark."
+      },
+      {
+        "label": "b",
+        "prompt": "Which category should be used for a window on a rainproof display? Explain.",
+        "marks": 1,
+        "answer": "R; it does not absorb water (waterproof) and is transparent, so it is suitable for a display in the rain and allows the display to be seen. Choice and reason for 1 mark."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Waterproofness, flexibility and transparency",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q24",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/05/2024-P3-Science-EOY-Tao-Nan-with-Answer.pdf#page=24",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Read flowchart",
+        "classify",
+        "justify"
+      ],
+      "pattern": "Branching chart → display material selection.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Read decision key",
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Waterproof",
+        "Flexibility",
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-32",
+    "number": 32,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A bag for wet sports equipment",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A class compares two tested bag samples."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sample",
+            "Tears easily",
+            "Absorbs water"
+          ],
+          [
+            "A",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "B",
+            "No",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one difference between A and B.",
+        "marks": 1,
+        "answer": "A tears easily but B does not OR A absorbs water but B does not."
+      },
+      {
+        "label": "b",
+        "prompt": "Which bag is better for carrying heavy wet sports gear? Explain.",
+        "marks": 1,
+        "answer": "B; does not tear easily under normal use OR does not absorb water so it is less likely to become soaked. Choice and reason for 1 mark."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Resistance to tearing and water uptake",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q30",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/03/P3_Science_EOY_2024_MahaBodhi_Exam_Papers.pdf#page=26",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "apply",
+        "justify"
+      ],
+      "pattern": "Compare bag properties and select material for wet contents.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Compare",
+      "Apply",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength",
+        "Waterproof"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-MAT-33",
+    "number": 33,
+    "level": "P3",
+    "topic": "Diversity of Materials",
+    "subtopic": "Multiple properties",
+    "title": "A classification key for materials",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The key asks if a material breaks easily when struck. If yes, it is J (allows a clear view) or K (does not allow a clear view). If no, it is L (waterproof) or M (not waterproof)."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Match a fragile clear glass tile and a tough waterproof plastic sheet to the appropriate letters.",
+        "marks": 1,
+        "answer": "Glass tile J and plastic sheet L. Both for 1 mark."
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity between J and K.",
+        "marks": 1,
+        "answer": "Both break easily when struck."
+      },
+      {
+        "label": "c",
+        "prompt": "Suggest a material that could belong to M.",
+        "marks": 1,
+        "answer": "Untreated fabric that absorbs water and does not break easily when struck (accept suitable materials with both properties)."
+      }
+    ],
+    "misconception": "Check each stated requirement separately. Link each chosen property to the object’s intended use.",
+    "concept": "Breaking, waterproofness and transparency",
+    "source": {
+      "school": "CHIJ St Nicholas Girls’",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q32",
+      "url": "https://thelearningspace.sg/wp-content/uploads/2025/03/P3_Science_EOY_2024_StNicholas_Exam_Papers.pdf#page=24",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "compare",
+        "infer"
+      ],
+      "pattern": "Identify utensils and compare properties using a branching chart.",
+      "status": "Carried forward from previously verified reference bank; not newly reverified",
+      "origin": "School examination reference; practice question newly authored"
+    },
+    "skills": [
+      "Classify",
+      "Compare",
+      "Infer"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Materials (P3)",
+      "properties": [
+        "Strength",
+        "Waterproof",
+        "Transparency"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40",
+      "printedPage": 39,
+      "scope": "Compare properties and relate uses to those properties"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Living and non-living classification",
+    "title": "Sorting the eco-garden finds",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "At the eco-garden, pupils record A: a living snail, B: a ceramic ornament, C: a healthy grass plant and D: a metal watering can."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Classify A, B, C and D into living and non-living things.",
+        "marks": 2,
+        "answer": "Living A and C [1]; non-living B and D [1]. Both correctly placed per group."
+      },
+      {
+        "label": "b",
+        "prompt": "Give one characteristic shared by A and C.",
+        "marks": 1,
+        "answer": "They grow / reproduce / respond to changes / need air, water and food to survive. Accept one valid characteristic."
+      }
+    ],
+    "misconception": "Classify by life characteristics, not colour or location.",
+    "concept": "Classify by living status",
+    "source": {
+      "school": "Anglo-Chinese School (Junior)",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q1",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=2",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Apply criteria"
+      ],
+      "pattern": "Name groups and add examples to the appropriate groups.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=9",
+      "referenceId": "S01"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Living and non-living classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Living and non-living classification",
+    "title": "The moving windmill",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A windmill turns when the wind blows. A caterpillar feeds on leaves and becomes larger as days pass."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which is a living thing?",
+        "marks": 1,
+        "answer": "The caterpillar."
+      },
+      {
+        "label": "b",
+        "prompt": "Use two observations about the caterpillar to support your answer.",
+        "marks": 2,
+        "answer": "It feeds on leaves (needs food) [1]; it becomes larger over days (grows) [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why movement alone cannot be used to decide whether something is living.",
+        "marks": 1,
+        "answer": "Non-living things can move too, such as the windmill moved by wind."
+      }
+    ],
+    "misconception": "Movement alone is not evidence that something is alive.",
+    "concept": "Movement is not enough to identify living things",
+    "source": {
+      "school": "Ai Tong School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_AiTong_Exam_Papers.pdf#page=5",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Classify",
+        "Justify"
+      ],
+      "pattern": "Sort unfamiliar things using a trait table; justify a plant classification.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_AiTong_Exam_Papers.pdf#page=7",
+      "referenceId": "S06"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Living and non-living classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Living and non-living classification",
+    "title": "On the museum shelf",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A museum display contains A: a live beetle in a suitable enclosure, B: a dry dead flower, C: a toy beetle and D: a healthy fern."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Classify the four things as living or non-living.",
+        "marks": 2,
+        "answer": "Living A and D [1]; non-living B and C [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why B is not a living thing now.",
+        "marks": 1,
+        "answer": "It is dead and no longer carries out life processes (e.g. it no longer grows or needs food to survive)."
+      }
+    ],
+    "misconception": "Dead material was once living but is no longer alive; avoid assuming every dry seed is dead.",
+    "concept": "Formerly living material is not currently alive",
+    "source": {
+      "school": "Raffles Girls’ Primary School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q1(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=3",
+      "marks": "2",
+      "skills": [
+        "Classify"
+      ],
+      "pattern": "Sort living examples and objects including formerly living material.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "referenceId": "S10"
+    },
+    "skills": [
+      "Classify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Living and non-living classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Living and non-living classification",
+    "title": "A table of unfamiliar things",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four things were observed over time. The results are shown below."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Thing",
+            "Moves from place to place",
+            "Grows over time",
+            "Can reproduce"
+          ],
+          [
+            "K",
+            "Yes",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "L",
+            "Yes",
+            "No",
+            "No"
+          ],
+          [
+            "M",
+            "No",
+            "No",
+            "No"
+          ],
+          [
+            "N",
+            "No",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two things are living?",
+        "marks": 1,
+        "answer": "K and N; both required."
+      },
+      {
+        "label": "b",
+        "prompt": "Give two pieces of evidence from the table that support your choice.",
+        "marks": 2,
+        "answer": "Both K and N grow by themselves over time [1] and can produce young/new living things [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is L not necessarily living even though it moves?",
+        "marks": 1,
+        "answer": "Movement alone is not sufficient; L does not grow or reproduce as shown in the table."
+      }
+    ],
+    "misconception": "Use evidence provided instead of assuming unnamed things are animals or plants.",
+    "concept": "Use multiple life characteristics",
+    "source": {
+      "school": "Ai Tong School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_AiTong_Exam_Papers.pdf#page=5",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Classify",
+        "Justify"
+      ],
+      "pattern": "Sort unfamiliar things using a trait table; justify a plant classification.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_AiTong_Exam_Papers.pdf#page=7",
+      "referenceId": "S06"
+    },
+    "skills": [
+      "Interpret data",
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Living and non-living classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Living and non-living classification",
+    "title": "The garden sorting key",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A key for four known things uses these steps: 1. Is it alive? Yes: go to step 2. No: go to step 3. 2. Does it have leaves? Yes: A. No: B. 3. Is it made of metal? Yes: C. No: D. The things are a healthy mint plant, a live ant, a steel spoon and a rubber ball."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Match the four things to A, B, C and D.",
+        "marks": 2,
+        "answer": "A mint plant and B ant [1]; C steel spoon and D rubber ball [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity between A and B.",
+        "marks": 1,
+        "answer": "Both are living / need air, water and food / can grow / can reproduce / respond to changes."
+      },
+      {
+        "label": "c",
+        "prompt": "State the difference between C and D used in this key.",
+        "marks": 1,
+        "answer": "C is made of metal while D is not."
+      }
+    ],
+    "misconception": "Follow the key in order; do not treat leaf presence as a universal test of life.",
+    "concept": "Apply successive binary criteria",
+    "source": {
+      "school": "Nan Hua Primary School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=6",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Follow a decision key, identify characteristics and a common feature across groups.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "referenceId": "S07"
+    },
+    "skills": [
+      "Classify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Living and non-living classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Living and non-living classification",
+    "title": "Two ways to group the collection",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The teacher lists four things: A green plastic leaf, B green living plant, C brown wooden block and D brown living snail. The colours refer to these particular examples."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Group the four items by colour. Name both groups.",
+        "marks": 2,
+        "answer": "Green: A and B [1]; brown: C and D [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Now regroup them by whether they are living.",
+        "marks": 2,
+        "answer": "Living B and D [1]; non-living A and C [1]."
+      }
+    ],
+    "misconception": "An item can be classified differently when the criterion changes.",
+    "concept": "Observable criteria determine grouping",
+    "source": {
+      "school": "Nanyang Primary School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=5",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "General classification process: re-sort non-living pencil cases using observable features; transferred to mixed examples.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=7",
+      "referenceId": "S13"
+    },
+    "skills": [
+      "Classify",
+      "Apply criteria"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Living and non-living classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Living and non-living classification",
+    "title": "The old branch and the new shoot",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "J is a dry dead branch. K is a new shoot on a living plant. L is a plastic replica of a shoot."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which of J, K and L is living?",
+        "marks": 1,
+        "answer": "K."
+      },
+      {
+        "label": "b",
+        "prompt": "State why J should be classified as non-living even though it came from a plant.",
+        "marks": 1,
+        "answer": "It is dead and no longer carries out life processes."
+      }
+    ],
+    "misconception": "Do not classify solely by origin or resemblance.",
+    "concept": "Distinguish living from formerly living",
+    "source": {
+      "school": "Raffles Girls’ Primary School",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q1(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=3",
+      "marks": "2",
+      "skills": [
+        "Classify"
+      ],
+      "pattern": "Sort living and non-living things including a formerly living example.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "referenceId": "S17"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Living and non-living classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Growth",
+    "title": "Tracking a seedling",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil measures the same healthy bean seedling every week."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Week",
+            "Height (cm)"
+          ],
+          [
+            "1",
+            "4"
+          ],
+          [
+            "2",
+            "8"
+          ],
+          [
+            "3",
+            "11"
+          ],
+          [
+            "4",
+            "16"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe how the height changes from week 1 to week 4.",
+        "marks": 1,
+        "answer": "The height increases over the four weeks."
+      },
+      {
+        "label": "b",
+        "prompt": "Which characteristic of living things is shown?",
+        "marks": 1,
+        "answer": "Living things grow."
+      }
+    ],
+    "misconception": "An observation describes the measured change; the characteristic is growth.",
+    "concept": "Describe a trend and infer growth",
+    "source": {
+      "school": "Tao Nan School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=6",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret data",
+        "Identify characteristic"
+      ],
+      "pattern": "Describe a plant height trend and infer growth.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "referenceId": "S12"
+    },
+    "skills": [
+      "Interpret data",
+      "Identify characteristic"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Growth"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Growth",
+    "title": "The school garden measurements",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A gardener records the height of a young plant. The plant continues to receive suitable care."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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/4uKsYoN0hi1fv16AP0r/gx07tw5vTFEZBzl5eUAAGtr62HOhGhs2LBhAwAgIyPjsve6u7uRm5uLSZMmwdHR0dSpEZmNkydPAgAefvjhYc7EeNggjVGbNm3CggUL8M033yAxMVF5XaPR4He/+x1sbGzw6KOPDl+CRGNEeno62traLnu9ra0NL774IgBgx44dpk6LaExauHAhXF1dkZubi6NHj+q9d/jwYTQ2NsLNzY17IRENAUPPz3p6euLLL7/E3XffDXd392HIyjQstFqtdriTIOMICAjA1q1bYWtri4cffhiTJ0+Gl5cXioqKcOTIEbz00kvDnSLRqPf222/jo48+wtq1azFv3jzY29ujrKwMfn5+qKurw7p163Du3Dm9jfaI6Prl5eXh3nvvRXV1NXbu3Ilbb70VCQkJ8Pf3x9y5cxEZGQknJ6fhTpNo1Fu6dClmz56NpUuXwtbWFtHR0QgMDMSCBQuU+TZWsUEa46Kjo3Ho0CGEh4eju7sby5cvx4svvoiHHnpouFMjGhNiY2Px+eefIzw8HGVlZWhpaYGDgwNuv/12PPzww3jiiSf4bTbRECspKcFbb72F77//HnV1dXBycsKuXbvw1ltvjekHx4lM6e2334a3tzcKCwvR3d2N+fPnY+/evXj55ZeVlezGKjZIREREREREF/EZJCIiIiIioovYIBEREREREV3EBomIiIiIiOgiNkhEREREREQXsUEiIiIiIiK6iA0SERERERHRRWyQiIiIiIiILmKDREREREREdBEbJCIiIiIioovYIBEREREREV3EBomIiIiIiOgiNkhEREREREQXsUEiIqJRrbCwEBYWFnq/Jk6ciJkzZ2LTpk146623kJeXN9xpEhHRKGGh1Wq1w50EERHR9SosLMT8+fOxcOFC7Nu3DwDQ2dmJ6upqREdHIzU1FVZWVnjllVfw/vvvw8LCYpgzJiKikWzccCdAREQ0FBYtWoS33377stdDQ0Pxy1/+Er///e9hZWWFd9991/TJERHRqMFb7IiIaExbu3Ytvv/+e4wfPx4ffvghSkpKAAAajQYffPAB1q9fj5kzZ8LGxgYzZ87Eo48+etkteW+88QYsLCygVqsNfsaXX34JCwsL/P73vzf674eIiIyLDRIREY15S5YsgUqlQldXF3x8fAAAGRkZeOuttzBhwgS4ubnh+eefx6pVq/DNN99g9erVKCoqUn7+ySefhKWlJY4ePWrw+F988QXGjRuHxx9/3BS/HSIiMiLeYkdERGbh/vvvx9dff42YmBgAwNKlS1FRUYEbb7xRb1xAQAA2b96M9957D1988QUAYO7cudi6dSu+//57FBYWYt68ecr4tLQ0REZGYs+ePXBycjLZ74eIiIyDV5CIiMgszJw5EwBQW1sLAHBwcLisOQKADRs24LbbbsOFCxf0Xn/qqaeg1Wrxz3/+U+913VWlJ5980hhpExGRibFBIiIisxUYGIg9e/ZgxowZsLa2VpYJT0lJQXl5ud7YnTt3YtasWTh27Bh6e3sBAF1dXfj6668xe/ZsbNu2bTh+C0RENMR4ix0REZkFXcPj6OgIAJBlGQ899BDs7OywdetWzJs3DxMnToSFhQWOHz+u9wwSAFhZWeHAgQP47W9/Cz8/PzzwwAM4deoU6urq8Oyzz8LSkt85EhGNBWyQiIjILAQGBgIA7r77bgDA22+/DVtbW8TFxWHx4sV6Y//3f//X4DEOHDigPJv0wAMP4OjRo7C0tMQTTzxh1NyJiMh0+HUXERGNednZ2VCr1Rg/fjzc3NwAAHl5eVi6dOllzVFFRQXy8/MNHufmm2/Gzp07cfbsWYSHh0MIga1bt2LOnDlG/z0QEZFpsEEiIqIxLSwsDFu3bkVnZyf++7//G7NmzQLQvzJdbm4uqqqqlLEdHR14+umn0d3dPejxDh48iJ6eHkiSBK1Wy8UZiIjGGAutVqsd7iSIiIiuV2FhIebPn4+FCxdi3759APoXT6iurkZ0dDRSUlJgZWWF1157De+88w4sLCwAAH/5y1/w3HPPYcaMGfDw8EBPTw9++OEHaLVa2NnZISkpCYb+iuzr68OCBQtQVFQEJycnlJSUYNw43rFORDRWsEEiIqJRTdcg/acJEyZgypQpuPXWW7F27Vo89thjWLhwod4YrVaLzz//HJ9++iny8vIwZcoU7Ny5E7///e8hSRKCgoIMNkgA8Oabb+K9997Df//3f+P3v/+90X5vRERkemyQiIiIrtEDDzyAs2fPIjs7G4sWLRrudIiIaAjxGSQiIqJrkJ6ejrNnz2LLli1sjoiIxiDeNE1ERHQVvvnmG2RlZeFf//oXAODQoUPDnBERERkDGyQiIqKr8PnnnyMkJARz587FP//5T9x7773DnRIRERkBn0EiIiIiIiK6iM8gERERERERXcQGiYiIiIiI6CI2SERERERERBexQSIiIiIiIrqIDRIREREREdFFbJCIiIiIiIguYoNERERERER0ERskIiIiIiKii9ggERERERERXcQGiYiIiIiI6CI2SERERERERBexQSIiIiIiIrqIDRIREREREdFFbJCIiIiIiIguYoNERERERER0ERskIiIiIiKii9ggERERERERXcQGiYiIiIiI6CI2SERERERERBexQSIiIiIiIrro/wPTKbIKN5CrjgAAAABJRU5ErkJggg==",
+        "alt": "Line graph of plant height: day 0: 1 cm; day 3: 4 cm; day 6: 7 cm; day 9: 10 cm.",
+        "data": {
+          "day": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "heightCm": [
+            1,
+            4,
+            7,
+            10
+          ]
+        },
+        "origin": "Newly authored data and graph"
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is the difference in height between day 3 and day 9?",
+        "marks": 1,
+        "answer": "6 cm."
+      },
+      {
+        "label": "b",
+        "prompt": "Predict a possible height on day 12 if the same pattern continues.",
+        "marks": 1,
+        "answer": "13 cm (pattern increases by 3 cm each three days)."
+      },
+      {
+        "label": "c",
+        "prompt": "State the characteristic shown by the measurements.",
+        "marks": 1,
+        "answer": "Living things grow."
+      }
+    ],
+    "misconception": "Prediction assumes the trend continues; living things do not always grow at a constant rate.",
+    "concept": "Interpret a time series of growth",
+    "source": {
+      "school": "Anglo-Chinese School (Junior)",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=8",
+      "marks": "1",
+      "skills": [
+        "Interpret data",
+        "Predict"
+      ],
+      "pattern": "Estimate growth value from a graph.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=9",
+      "referenceId": "S05"
+    },
+    "skills": [
+      "Interpret data",
+      "Predict",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Growth"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Growth",
+    "title": "Growth of a young animal",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A wildlife keeper records the body length of a young rabbit during routine health checks."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Week",
+            "Body length (cm)"
+          ],
+          [
+            "1",
+            "12"
+          ],
+          [
+            "3",
+            "18"
+          ],
+          [
+            "5",
+            "24"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the change in its body length.",
+        "marks": 1,
+        "answer": "Its body length increases (from 12 cm to 24 cm)."
+      },
+      {
+        "label": "b",
+        "prompt": "Use the results to explain which characteristic is shown.",
+        "marks": 2,
+        "answer": "The body length increased from 12 cm to 24 cm [1], showing that living things grow [1]."
+      }
+    ],
+    "misconception": "State the measured variable, not just that the animal changed.",
+    "concept": "Use a measured change as evidence",
+    "source": {
+      "school": "Raffles Girls’ Primary School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q1(b–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=4",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Fair test",
+        "Explain",
+        "Identify characteristic"
+      ],
+      "pattern": "Select a fair pair for water, explain lack of food and link mass change to growth.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "referenceId": "S11"
+    },
+    "skills": [
+      "Interpret data",
+      "Identify characteristic"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Growth"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Growth",
+    "title": "Comparing growth records",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two young plants of the same kind are measured at the start and end of two weeks. Both receive suitable care."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Start height (cm)",
+            "End height (cm)"
+          ],
+          [
+            "A",
+            "10",
+            "15"
+          ],
+          [
+            "B",
+            "5",
+            "13"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant grew more in height? Show how you know.",
+        "marks": 2,
+        "answer": "Plant B [1]; B increased by 8 cm while A increased by 5 cm [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "What characteristic do both plants show?",
+        "marks": 1,
+        "answer": "Living things grow."
+      }
+    ],
+    "misconception": "Compare the increase in height, not only the final height.",
+    "concept": "Compare growth using numerical evidence",
+    "source": {
+      "school": "Maha Bodhi School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=6",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret data",
+        "Identify characteristic"
+      ],
+      "pattern": "Read height trend from bars and connect to growth.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "referenceId": "S08"
+    },
+    "skills": [
+      "Compare",
+      "Interpret data"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Growth"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Response to changes",
+    "title": "A plant beside the window",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A healthy potted plant stands on a desk. Light enters mainly through a window on one side. Several days later, the young shoot has bent to the right."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "On which side of the plant is the window most likely to be?",
+        "marks": 1,
+        "answer": "Right."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain your answer using the characteristic of living things.",
+        "marks": 2,
+        "answer": "The shoot grew towards the light from the right [1], showing living things respond to changes around them [1]."
+      }
+    ],
+    "misconception": "Plants can respond even though they do not usually move from place to place.",
+    "concept": "Infer light direction from response",
+    "source": {
+      "school": "Anglo-Chinese School (Junior)",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q4",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=5",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Identify characteristic"
+      ],
+      "pattern": "Infer light direction from shoot orientation and identify response to surroundings.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=9",
+      "referenceId": "S02"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Response to changes"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Response to changes",
+    "title": "Turning the young plant",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A young plant is placed near a window and its shoot grows towards the window. The pot is then turned so that the shoot points away from the window. All other care remains the same."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "After several days, in which direction is the new shoot growth likely to bend?",
+        "marks": 1,
+        "answer": "Towards the window."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain your prediction.",
+        "marks": 1,
+        "answer": "The shoot responds to light by growing towards it."
+      }
+    ],
+    "misconception": "The shoot responds by growing towards light; do not say the whole pot moves.",
+    "concept": "Predict a response to a change in light",
+    "source": {
+      "school": "Catholic High School (Primary)",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q11",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Predict"
+      ],
+      "pattern": "Infer direction of light from plant orientation and predict effect of lack of light.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=11",
+      "referenceId": "S14"
+    },
+    "skills": [
+      "Predict",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Response to changes"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Response to changes",
+    "title": "Observations during recess",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Pupils observe two things: a bird flies away as someone approaches; a young sunflower is taller a week later."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which characteristic of living things is shown by the bird?",
+        "marks": 1,
+        "answer": "Living things respond to changes around them."
+      },
+      {
+        "label": "b",
+        "prompt": "Which characteristic is shown by the sunflower?",
+        "marks": 1,
+        "answer": "Living things grow."
+      }
+    ],
+    "misconception": "Name the characteristic rather than repeating the observation.",
+    "concept": "Match observations to characteristics",
+    "source": {
+      "school": "Raffles Girls’ Primary School",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q1(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=2",
+      "marks": "2",
+      "skills": [
+        "Observe",
+        "Identify characteristic"
+      ],
+      "pattern": "Match two everyday observations to response and growth.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "referenceId": "S16"
+    },
+    "skills": [
+      "Observe",
+      "Identify characteristic"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Response to changes"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Response to changes",
+    "title": "A snail and a shaded path",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "During a garden walk, a snail is observed moving from an exposed sunny path into a shaded area. The snail is seen again under the shade a few minutes later."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one observation about the snail’s position.",
+        "marks": 1,
+        "answer": "It moved from the exposed path to the shaded area."
+      },
+      {
+        "label": "b",
+        "prompt": "Which characteristic of living things may be shown?",
+        "marks": 1,
+        "answer": "Living things respond to changes around them."
+      },
+      {
+        "label": "c",
+        "prompt": "Why should we not conclude from this observation alone that the snail needs shade to survive?",
+        "marks": 1,
+        "answer": "Only its movement was observed; survival was not investigated / there is insufficient evidence."
+      }
+    ],
+    "misconception": "Distinguish observation from inference; do not claim a survival requirement based only on movement.",
+    "concept": "Link a changing condition to a response",
+    "source": {
+      "school": "Nan Hua Primary School",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=5",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Observe",
+        "Infer"
+      ],
+      "pattern": "Describe change in animal location, infer two characteristics including air needs and response.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "referenceId": "S19"
+    },
+    "skills": [
+      "Observe",
+      "Infer"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Response to changes"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Basic needs",
+    "title": "Check the animal care plan",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Before a class visit to an animal care centre, pupils check a proposed rabbit enclosure. It has clean drinking water, a suitable shelter and openings for ventilation. No animal has been placed inside."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the basic need provided by the openings.",
+        "marks": 1,
+        "answer": "Air."
+      },
+      {
+        "label": "b",
+        "prompt": "Which basic need is missing from the plan?",
+        "marks": 1,
+        "answer": "Food (suitable food)."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the missing item must be provided before an animal is brought in.",
+        "marks": 1,
+        "answer": "Living things need food to survive."
+      }
+    ],
+    "misconception": "Never withhold food, water or air from live animals to test survival.",
+    "concept": "Identify all basic needs",
+    "source": {
+      "school": "Anglo-Chinese School (Junior)",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q5",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=6",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Explain",
+        "Predict",
+        "Classify"
+      ],
+      "pattern": "Connect ventilation and food availability to survival; classify an item.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=9",
+      "referenceId": "S03"
+    },
+    "skills": [
+      "Explain",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Basic needs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Basic needs",
+    "title": "A garden plant needs care",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil finds a potted plant with drooping leaves. Its soil is very dry. A similar healthy plant nearby has moist soil and both have enough light and air."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What basic need is most likely insufficient for the drooping plant?",
+        "marks": 1,
+        "answer": "Water."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why supplying this need is important.",
+        "marks": 1,
+        "answer": "Living things need water to survive."
+      }
+    ],
+    "misconception": "Refer to the dry soil; do not list unrelated needs or claim that wilting always proves lack of water.",
+    "concept": "Relate wilting to insufficient water",
+    "source": {
+      "school": "Maha Bodhi School",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=7",
+      "marks": "2",
+      "skills": [
+        "Explain",
+        "Infer"
+      ],
+      "pattern": "Relate a wilted plant to missing water; use the relevant evidence rather than unrelated needs.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "referenceId": "S09"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Basic needs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Basic needs",
+    "title": "Preparing the school display",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher checks a proposed care plan for a class pet. The plan includes suitable food, a clean water bowl and a well-ventilated habitat. This is a paper exercise only."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is a well-ventilated habitat needed?",
+        "marks": 1,
+        "answer": "To provide air for the animal to breathe/survive."
+      },
+      {
+        "label": "b",
+        "prompt": "State the other two basic needs provided by the plan.",
+        "marks": 2,
+        "answer": "Food [1] and water [1]."
+      }
+    ],
+    "misconception": "Use air, water and food; shelter is important for animal care but not the three syllabus basic needs.",
+    "concept": "Match care items to survival needs",
+    "source": {
+      "school": "Maha Bodhi School",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q9",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=6",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Explain",
+        "Identify characteristic",
+        "Predict"
+      ],
+      "pattern": "Explain ventilation, identify an observed response, infer survival effect of missing water.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "referenceId": "S15"
+    },
+    "skills": [
+      "Explain",
+      "Apply criteria"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Basic needs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Fair tests",
+    "title": "The model plant study",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A digital simulation models identical young plants. Only the listed conditions differ. These are simulated plans, not instructions to harm living things."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plan",
+            "Water",
+            "Light",
+            "Air"
+          ],
+          [
+            "A",
+            "Enough",
+            "Enough",
+            "Enough"
+          ],
+          [
+            "B",
+            "Less",
+            "Enough",
+            "Enough"
+          ],
+          [
+            "C",
+            "Enough",
+            "Less",
+            "Enough"
+          ],
+          [
+            "D",
+            "Less",
+            "Less",
+            "Enough"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two plans allow the effect of water on growth to be investigated?",
+        "marks": 1,
+        "answer": "A and B; both required."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why this is a fair comparison.",
+        "marks": 2,
+        "answer": "Only the amount of water differs [1]; light and air remain the same [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "What is the aim when comparing A and C?",
+        "marks": 1,
+        "answer": "To find out how light affects plant growth."
+      }
+    ],
+    "misconception": "Choose a pair differing only in the factor being investigated. A simulation illustrates experimental design; its output is not independent biological evidence.",
+    "concept": "Select a fair comparison for water",
+    "source": {
+      "school": "Anglo-Chinese School (Junior)",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=7",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Fair test",
+        "Identify aim"
+      ],
+      "pattern": "Select comparisons that isolate water or air; infer the aim of a food comparison.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_ACSJ_Exam_Papers.pdf#page=9",
+      "referenceId": "S04"
+    },
+    "skills": [
+      "Fair test",
+      "Identify variables",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Fair tests"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Fair tests",
+    "title": "Checking a virtual habitat",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A computer simulation compares identical model animals. The table lists the conditions for each model habitat. No animals are used."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Model",
+            "Air",
+            "Water",
+            "Food"
+          ],
+          [
+            "P",
+            "Enough",
+            "Enough",
+            "Enough"
+          ],
+          [
+            "Q",
+            "Less",
+            "Less",
+            "Enough"
+          ],
+          [
+            "R",
+            "Less",
+            "Enough",
+            "Enough"
+          ],
+          [
+            "S",
+            "Enough",
+            "Enough",
+            "Less"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two models compare the effect of air availability fairly?",
+        "marks": 1,
+        "answer": "P and R."
+      },
+      {
+        "label": "b",
+        "prompt": "Name two factors that must be kept the same for this comparison.",
+        "marks": 2,
+        "answer": "Food availability [1]; water availability [1]."
+      }
+    ],
+    "misconception": "Avoid choosing a pair in which both air and food or water change. This is a model comparison, not an animal experiment.",
+    "concept": "Isolate air as the changed factor",
+    "source": {
+      "school": "Raffles Girls’ Primary School",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q1(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=4",
+      "marks": "1",
+      "skills": [
+        "Fair test"
+      ],
+      "pattern": "Select two conditions differing in air availability only.",
+      "status": "Question, printed marks and website answer key inspected (31 Dec 2026)",
+      "origin": "School examination reference; practice question newly authored",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "referenceId": "S18"
+    },
+    "skills": [
+      "Fair test",
+      "Identify variables"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Fair tests"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Reproduction",
+    "title": "New living things in the garden",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A bird lays eggs, and later chicks hatch from the eggs. In another part of the garden, new seedlings grow from seeds produced by a plant."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which characteristic of living things is shown by both examples?",
+        "marks": 1,
+        "answer": "Living things reproduce."
+      },
+      {
+        "label": "b",
+        "prompt": "What evidence shows that the bird has reproduced?",
+        "marks": 1,
+        "answer": "New chicks hatch from its eggs / new living things are produced."
+      }
+    ],
+    "misconception": "Reproduction is production of new living things, not simply growing larger. Do not require detailed life-cycle stages.",
+    "concept": "Reproduction produces new living things",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Observe",
+        "Identify characteristic"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Observe",
+      "Identify characteristic"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Reproduction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LNT-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Diversity of Living and Non-living Things",
+    "subtopic": "Reproduction",
+    "title": "Growth or reproduction?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Observation A: a young dog becomes larger over several months. Observation B: an adult dog gives birth to puppies."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the characteristic shown by A.",
+        "marks": 1,
+        "answer": "Growth (living things grow)."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the characteristic shown by B.",
+        "marks": 1,
+        "answer": "Reproduction (living things reproduce)."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain the difference between the two observations.",
+        "marks": 1,
+        "answer": "In A the same living thing grows larger; in B new living things are produced. Both for 1 mark."
+      }
+    ],
+    "misconception": "Avoid saying that becoming an adult is reproduction. Not every individual needs to reproduce to be alive.",
+    "concept": "Distinguish growth from reproduction",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Identify characteristic"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Identify characteristic"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (General characteristics and classification) (P3)",
+      "properties": [
+        "Reproduction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Characteristics of living things and non-living things; classification by observable characteristics"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Mammals",
+    "title": "A nocturnal visitor",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A camera records an animal that flies at night. It has hair on its body. Its young feed on milk from the mother."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal group does it belong to?",
+        "marks": 1,
+        "answer": "Mammals."
+      },
+      {
+        "label": "b",
+        "prompt": "State two observations that support your answer.",
+        "marks": 2,
+        "answer": "It has hair [1]; its young feed on milk from the mother [1]."
+      }
+    ],
+    "misconception": "Flight alone does not identify a bird.",
+    "concept": "Hair and feeding young with milk",
+    "source": {
+      "school": "Rulang",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q12",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rulang_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rulang_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Classify"
+      ],
+      "pattern": "Infer mammal despite ability to fly and provide an additional characteristic.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A14"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Mammals"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Mammals",
+    "title": "Two animals at the aquarium",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Body features",
+            "How it feeds its young"
+          ],
+          [
+            "A",
+            "Smooth skin, flippers",
+            "Young drink milk"
+          ],
+          [
+            "B",
+            "Scales, fins",
+            "Young find small food in water"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Animal B breathes through gills; animal A breathes using lungs."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify the group of A and B.",
+        "marks": 2,
+        "answer": "A: mammals [1]; B: fish [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why living in water is not enough to place both in the fish group.",
+        "marks": 1,
+        "answer": "Both live in water, but A feeds its young with milk / uses lungs while B has gills. Accept a valid distinguishing comparison."
+      }
+    ],
+    "misconception": "Habitat and body shape are not sufficient for classification.",
+    "concept": "Milk as distinguishing mammal feature",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (½+½+1)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Classify two entries from covering and evaluate another proposed group.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A06"
+    },
+    "skills": [
+      "Classify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Mammals"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Birds",
+    "title": "A bird that runs",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Animal K has feathers, a beak and two legs. It lays eggs but cannot fly."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the animal group K belongs to.",
+        "marks": 1,
+        "answer": "Birds."
+      },
+      {
+        "label": "b",
+        "prompt": "Which observation about its body covering supports your answer?",
+        "marks": 1,
+        "answer": "It has feathers."
+      },
+      {
+        "label": "c",
+        "prompt": "Does the inability to fly mean K cannot belong to that group? Explain.",
+        "marks": 1,
+        "answer": "No. K has feathers even though it cannot fly."
+      }
+    ],
+    "misconception": "Not all birds can fly.",
+    "concept": "Feathers versus ability to fly",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q11(a)(i–ii)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Recall"
+      ],
+      "pattern": "Name a group and supply a further characteristic.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A08"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Birds"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Birds",
+    "title": "Two winged animals",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Feature",
+            "P",
+            "Q"
+          ],
+          [
+            "Wings",
+            "Present",
+            "Present"
+          ],
+          [
+            "Body covering",
+            "Feathers",
+            "No feathers"
+          ],
+          [
+            "Legs",
+            "2",
+            "6"
+          ],
+          [
+            "Antennae",
+            "Absent",
+            "Present"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Give one similarity between P and Q.",
+        "marks": 1,
+        "answer": "Both have wings."
+      },
+      {
+        "label": "b",
+        "prompt": "Identify the animal group of each.",
+        "marks": 2,
+        "answer": "P: birds [1]; Q: insects [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Compare their number of legs.",
+        "marks": 1,
+        "answer": "P has two legs while Q has six."
+      }
+    ],
+    "misconception": "Compare the same feature in both animals.",
+    "concept": "Compare coverings and legs",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q2(d–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Evaluate"
+      ],
+      "pattern": "Identify a shared feature; use leg count to assess a grouping claim.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A12"
+    },
+    "skills": [
+      "Compare",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Birds"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Fish",
+    "title": "A pond survey",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil observes an animal swimming in a pond. It has fins and breathes through gills throughout its life."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the animal group it belongs to.",
+        "marks": 1,
+        "answer": "Fish."
+      },
+      {
+        "label": "b",
+        "prompt": "Give two observed features supporting your answer.",
+        "marks": 2,
+        "answer": "It has fins [1]; it breathes through gills throughout its life [1]."
+      }
+    ],
+    "misconception": "Water habitat alone is not a distinguishing feature.",
+    "concept": "Gills and fins",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q11(b)(i–ii)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Classify"
+      ],
+      "pattern": "Compare paths with and without gills and choose a matching animal.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A09"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Fish"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Fish",
+    "title": "A tank observation",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Feature",
+            "X",
+            "Y"
+          ],
+          [
+            "Lives in water",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Breathes using",
+            "Gills",
+            "Lungs"
+          ],
+          [
+            "Young feed on milk from mother",
+            "No",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal is a fish? Give evidence.",
+        "marks": 2,
+        "answer": "X [1]; it breathes using gills and does not feed its young milk [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare how X and Y breathe.",
+        "marks": 1,
+        "answer": "X uses gills whereas Y uses lungs."
+      }
+    ],
+    "misconception": "Distinguish habitat from breathing organs and other recorded evidence.",
+    "concept": "Fish compared with air-breathing mammal",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (½+½+1)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Classify two entries from covering and evaluate another proposed group.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A06"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Fish"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Amphibians",
+    "title": "A sheltered pond edge",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A frog-like animal has moist bare skin. It lays eggs in a pond; its young live in water. The adult lives on land and in water."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify its animal group.",
+        "marks": 1,
+        "answer": "Amphibians."
+      },
+      {
+        "label": "b",
+        "prompt": "State two observations that support the classification.",
+        "marks": 2,
+        "answer": "Moist bare skin [1]; eggs are laid in water / young live in water / adult lives on land and in water [1]."
+      }
+    ],
+    "misconception": "Use multiple recorded features, not water habitat alone.",
+    "concept": "Moist skin and amphibian development",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q2(d–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Evaluate",
+        "Classify"
+      ],
+      "pattern": "Evaluate proposed reptile classification using covering, then name an example.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A05"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Amphibians"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Amphibians",
+    "title": "Sorting pond animals",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Skin",
+            "Adult observed in"
+          ],
+          [
+            "A",
+            "Moist, without scales",
+            "Water and land"
+          ],
+          [
+            "B",
+            "Dry, with scales",
+            "Land and water"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal is more likely to belong to the amphibians? Explain.",
+        "marks": 2,
+        "answer": "A [1]; it has moist skin without scales [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "A pupil says A and B are in the same animal group because both live on land and in water. Explain why this is not sufficient evidence.",
+        "marks": 1,
+        "answer": "Their skin differs: A has moist skin without scales whereas B has dry scaly skin."
+      }
+    ],
+    "misconception": "A shared habitat does not establish the same animal group.",
+    "concept": "Moist skin versus dry scaly skin",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q2(d–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Evaluate",
+        "Classify"
+      ],
+      "pattern": "Evaluate proposed reptile classification using covering, then name an example.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A05"
+    },
+    "skills": [
+      "Compare",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Amphibians"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Reptiles",
+    "title": "On a sunny rock",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "An animal rests on a rock. It has dry scales on its skin, four legs and breathes using lungs."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify the most likely animal group.",
+        "marks": 1,
+        "answer": "Reptiles."
+      },
+      {
+        "label": "b",
+        "prompt": "Which body-covering feature helps you identify the group?",
+        "marks": 1,
+        "answer": "Dry scales on its skin / dry scaly skin."
+      }
+    ],
+    "misconception": "Some reptiles have no legs; do not classify by leg count alone.",
+    "concept": "Dry scaly skin and lungs",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q2(d–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Evaluate",
+        "Classify"
+      ],
+      "pattern": "Evaluate proposed reptile classification using covering, then name an example.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A05"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Reptiles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Reptiles",
+    "title": "Animals with no legs",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Feature",
+            "M",
+            "N"
+          ],
+          [
+            "Legs",
+            "None",
+            "None"
+          ],
+          [
+            "Body covering",
+            "Dry scales",
+            "Wet skin with scales"
+          ],
+          [
+            "Breathing organ",
+            "Lungs",
+            "Gills"
+          ],
+          [
+            "Fins",
+            "Absent",
+            "Present"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Classify M and N.",
+        "marks": 2,
+        "answer": "M: reptiles [1]; N: fish [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Give one similarity.",
+        "marks": 1,
+        "answer": "Both have no legs / both have scales."
+      },
+      {
+        "label": "c",
+        "prompt": "Compare how they breathe.",
+        "marks": 1,
+        "answer": "M uses lungs while N uses gills."
+      }
+    ],
+    "misconception": "Both fish and reptiles may have scales. Use the supplied distinguishing features.",
+    "concept": "Compare skin and breathing, not shape",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q2(d–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Evaluate"
+      ],
+      "pattern": "Identify a shared feature; use leg count to assess a grouping claim.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A12"
+    },
+    "skills": [
+      "Compare",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Reptiles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Insects",
+    "title": "Garden observations",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Adult animal",
+            "Number of legs",
+            "Main body sections",
+            "Antennae"
+          ],
+          [
+            "R",
+            "6",
+            "3",
+            "Present"
+          ],
+          [
+            "S",
+            "8",
+            "2",
+            "Absent"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal is an insect?",
+        "marks": 1,
+        "answer": "R."
+      },
+      {
+        "label": "b",
+        "prompt": "Give two observed features supporting your answer.",
+        "marks": 2,
+        "answer": "It has six legs [1]; three main body sections [1]. Accept antennae as an alternative recorded feature with six legs or three sections."
+      }
+    ],
+    "misconception": "Count legs, not wings; spiders are not insects.",
+    "concept": "Adult insects have six legs and three main body sections",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q12",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+½+½)",
+      "skills": [
+        "Classify",
+        "Interpret information",
+        "Justify"
+      ],
+      "pattern": "Read a path and choose a matching animal; support insect identification.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A07"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Insects"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Insects",
+    "title": "Wings or legs?",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Adult animal",
+            "Legs",
+            "Wings",
+            "Main body sections"
+          ],
+          [
+            "A",
+            "6",
+            "No",
+            "3"
+          ],
+          [
+            "B",
+            "8",
+            "No",
+            "2"
+          ],
+          [
+            "C",
+            "6",
+            "Yes",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two animals are insects?",
+        "marks": 1,
+        "answer": "A and C."
+      },
+      {
+        "label": "b",
+        "prompt": "State two shared features that support the choice.",
+        "marks": 2,
+        "answer": "Both have six legs [1] and three main body sections [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why having wings is not a suitable rule for identifying all the insects shown.",
+        "marks": 1,
+        "answer": "A is an insect but has no wings."
+      }
+    ],
+    "misconception": "Not every adult insect has wings.",
+    "concept": "Wing presence not essential to insect classification",
+    "source": {
+      "school": "Rosyth",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q13",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rosyth_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rosyth_Exam_Papers.pdf#page=15",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Identify insect, give comparative reasons, state reproduction similarity.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A13"
+    },
+    "skills": [
+      "Evaluate",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Insects"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Comparing animals",
+    "title": "Eggs in three enclosures",
+    "marks": 5,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Body covering",
+            "Legs",
+            "Lays eggs"
+          ],
+          [
+            "A",
+            "Feathers",
+            "2",
+            "Yes"
+          ],
+          [
+            "B",
+            "Dry scales",
+            "4",
+            "Yes"
+          ],
+          [
+            "C",
+            "Moist bare skin",
+            "4",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State a similarity among A, B and C.",
+        "marks": 1,
+        "answer": "All three lay eggs."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the group each most likely belongs to.",
+        "marks": 3,
+        "answer": "A: birds [1]; B: reptiles [1]; C: amphibians [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why laying eggs alone cannot identify one animal group here.",
+        "marks": 1,
+        "answer": "All three lay eggs despite belonging to different groups."
+      }
+    ],
+    "misconception": "Do not equate a shared feature with the same animal group.",
+    "concept": "Shared reproduction not group identity",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q10",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Identify different animal by group and give shared reproductive feature.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A15"
+    },
+    "skills": [
+      "Compare",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Comparing animals"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Comparing animals",
+    "title": "Two animals near a school garden",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Feature",
+            "D",
+            "E"
+          ],
+          [
+            "Legs",
+            "6",
+            "4"
+          ],
+          [
+            "Main body sections",
+            "3",
+            "Not recorded"
+          ],
+          [
+            "Covering",
+            "Hard outer covering",
+            "Dry scales"
+          ],
+          [
+            "Lays eggs",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity in how D and E reproduce.",
+        "marks": 1,
+        "answer": "Both lay eggs."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare their number of legs and their body coverings.",
+        "marks": 2,
+        "answer": "D has six legs but E has four [1]; D has a hard outer covering while E has dry scales [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Which animal is the insect? Explain.",
+        "marks": 1,
+        "answer": "D, because it has six legs and/or three main body sections."
+      }
+    ],
+    "misconception": "Do not write two unrelated features as a comparison.",
+    "concept": "Matched comparison of two features",
+    "source": {
+      "school": "Rosyth",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q13",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rosyth_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rosyth_Exam_Papers.pdf#page=15",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Identify insect, give comparative reasons, state reproduction similarity.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A13"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Comparing animals"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Comparing animals",
+    "title": "A class display of animal cards",
+    "marks": 4,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Card",
+            "Recorded features"
+          ],
+          [
+            "W",
+            "Feathers; beak"
+          ],
+          [
+            "X",
+            "Fins; gills"
+          ],
+          [
+            "Y",
+            "Hair; young feed on milk"
+          ],
+          [
+            "Z",
+            "Six legs; three main body sections"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the animal group for each card.",
+        "marks": 4,
+        "answer": "W: birds [1]; X: fish [1]; Y: mammals [1]; Z: insects [1]."
+      }
+    ],
+    "misconception": "Classify by recorded features rather than memorising an unusual animal’s name.",
+    "concept": "Recognise groups using recorded characteristics",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q12",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_HenryPark_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_HenryPark_Exam_Papers.pdf#page=15",
+      "marks": "2",
+      "skills": [
+        "Observe",
+        "Classify"
+      ],
+      "pattern": "Match four pictured animals to groups; short response rather than extended explanation.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A02"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Comparing animals"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Comparing animals",
+    "title": "Odd one out",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Recorded features"
+          ],
+          [
+            "J",
+            "Feathers; two legs; lays eggs"
+          ],
+          [
+            "K",
+            "Feathers; two legs; lays eggs"
+          ],
+          [
+            "L",
+            "Dry scales; four legs; lays eggs"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal does not belong to the same broad group as the other two?",
+        "marks": 1,
+        "answer": "L."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using a distinguishing body feature.",
+        "marks": 1,
+        "answer": "L has dry scales while J and K have feathers."
+      },
+      {
+        "label": "c",
+        "prompt": "State one feature common to all three that is shown in the table.",
+        "marks": 1,
+        "answer": "All three lay eggs / all three have legs."
+      }
+    ],
+    "misconception": "State the criterion for an odd-one-out response.",
+    "concept": "Group and scientific sorting criterion",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q10",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Identify different animal by group and give shared reproductive feature.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A15"
+    },
+    "skills": [
+      "Classify",
+      "Justify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Comparing animals"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Comparing animals",
+    "title": "Changing a sorting rule",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Covering",
+            "Legs"
+          ],
+          [
+            "A",
+            "Feathers",
+            "2"
+          ],
+          [
+            "B",
+            "Dry scales",
+            "4"
+          ],
+          [
+            "C",
+            "Dry scales",
+            "0"
+          ],
+          [
+            "D",
+            "Feathers",
+            "2"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Sort A to D into two groups using body covering. Write both groups.",
+        "marks": 2,
+        "answer": "Feathers: A and D [1]; dry scales: B and C [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one other recorded feature to separate B from C.",
+        "marks": 1,
+        "answer": "Number of legs."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the second rule does not place B and C in the same group.",
+        "marks": 1,
+        "answer": "B has four legs while C has none."
+      }
+    ],
+    "misconception": "A classification criterion must separate entries consistently; it need not always describe a scientific animal group.",
+    "concept": "Different observable sorting criteria",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q11(a)(i–ii)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Recall"
+      ],
+      "pattern": "Name a group and supply a further characteristic.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A08"
+    },
+    "skills": [
+      "Classify",
+      "Apply criteria"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Comparing animals"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Classification keys",
+    "title": "Follow the path",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The key sorts four recorded adult animals A to D. Answer using this key only."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Has legs? Yes: Has six legs? Yes → A; No → B. No: Has fins? Yes → C; No → D."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal has legs but does not have six legs?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "b",
+        "prompt": "State all recorded characteristics of C shown by its path.",
+        "marks": 2,
+        "answer": "Has no legs [1]; has fins [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "State one feature shared by A and B.",
+        "marks": 1,
+        "answer": "Both have legs."
+      }
+    ],
+    "misconception": "Read every branch on a path, including negative answers.",
+    "concept": "Branching key and inherited features",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_AiTong_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_AiTong_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Follow a branching key and identify a common feature.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A01"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Classification keys",
+    "title": "Which card fits?",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A key is used only for these four animals."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA8AAAAFoCAIAAAAXZAVmAAA0K0lEQVR4nO3dZ1xT9/v/8Q9TQHGCggPrRtyrimIVF7SI4l511VFbV1v3xlotrdbRuuporbW2bhwoiogo7r1Qsai4GCLiQmUk/xvpL/98ATEHQk4SXs8bfSQnJ8mV9MrlOyfnHMyUSqUAAAAAoB1zuQsAAAAAjAkBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABARoAAAAQAICNAAAACABARoAAACQgAANAAAASGApdwEA8srNx1PuEgBIExkUJncJAHLPTKlUyl0DgFwiOgNGjRgNGCkCNGCsNNNzxJZA+QoBII1HDz/1ZTI0YIwI0IBRUqdnojNgpNQxmgwNGB0CNGB8VOmZ6AyYAFWMJkMDxoWzcABGhv2eAdPD5xowLgRowCix+RkwDXyWAWNEgAaMCZupAFPFpxswIgRowPiwyQowJXyiAaNDgAYAAAAkIEADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABJZyFwAApubmv7cWrVh+/vKl5y9eCCF2//VPtSpV9Pbsrs2aWJibXzt+Sm/PCAAFDVugARixj3t1d23WZP+h0Gxv7TVksGuzJlt2BeqzpORnzwaO/OLwsQhVei7g3qam7gs9OGrSBK8eXeu38mjZ8eMhY0efPHtG7roAIE/YAg0AuhQcejD52bO6brUWz/veuYyTmZlZfjxLA8+PXr9+fenIsULW1vnx+LqydWfgnJ/mq6++efv2cWLisVMnp48b/2mPXjIWBgB5wRZoANCl6Lt3hRA+HbzKOjnnU3o2IoUKFfJu227ZjwuO7dt/+eixHev/atqosRBi0YrlaWlpclcHALnEFmgA0KU3b94IIezsbOUuxCB079S5e6fO6qs1q1efN31m2y6dXqWkJCUnl3F0lLE2AMg1AjSAgiU2Pj7owP6wiKP3Hj54mpxcvFix+rXrDOzdp0mDhpqr3Xv4YOXvv506dzYhMdHO1rack7OHu3ufLt2cnZze9chL16xauma16vKMeXNnzJsrhPD18p4/e44Q4lVKyobNm/aHHYq5fy8jI6NC+fI+7TsM6tPPplAhSeX9s32b/48Bqsv1PmqhvmNEULBDqVKaDxW4N+ivrZtv3b5tYW5er1btMcNH1K9TJ1PN2lSlOirx6rGTW3bt3LJzx+27d1+lpKj2HsnFu3TrdrQQwqFUqUzVAoARIUADKFhGTZpw7cZ19dXEJ08Ohh8OPRI+e/LUnp39VAvvxMT0HDLoxcuXqqvP0tKePX8eGXXzwuXLf674NRdP+jA29rMxI2Pu31cvuRUdvTh6ReiR8D+WrbCztZNUnja++2nBhi2b1FePnzl99uLFv35dXcfNLRdVCSFmBczbvDNQfVWpUOTiXTpz4fxE/5nm5uazJky2MGcfQgDGigANoGApX7Zsu1atWjVvUdbJ2cbGJjYublfwvl//+P37xQu927Qpal9UCLF+0z8vXr5sVK/+xNFjqlauIoS4//Dh0ZPHo+/cyeGRRw0dPmro8Onzvtu6a+ecqdN6dPJTLVcoFKMnTYi5f79m9epjh4+oU6uWtZX15WtXA35efCUycsHSX2ZOmKR9eb27duvdtVvOBxFmKBR/b986rP/A7p06l3F0vHX79syAudejopb9tmblgoW5qCpDodi6e9egPn17+nWpWL6ChYVFLt6lQ0ePfDV1ikKpmO//bfvWrbX/XwYAhoYADcDojZ06WfuVl8wL0LxaqWLFsZ+PiH+csH3P7hNnzni1aSuESEx6IoQY+/mIerX/2+fBtVo112rVclde6JHwyKibLuXKr1/+q32RIqqFLZo2W7P4l459em7dtWv8qNHqzb3alKeNEYMGjx72uepyHTe3gJn+nT/te/rcOaVSqTq0UVJVQog+3bpPHvu15lNIepcib94YM2WSpYXFygVLmjf5UMtXAQCGiQANoGDJyMjYtnvXngP7b92Ofv78eYZCob7pYWys6kItV9eQw2GbdwZWq1ylRPHieXzG8OPHhBB+Pj7qnKpSxtGxUb36h49FXLtxQ72LszblaaO7b2fNqzWqVrOxsUl5nZLy+nVhOzupVQkh+nbrnukpJL1LG7dtTU9PHzlkKOkZgAkgQAMwekvmBWS7abbXkMGXrl3VXJKhUAz7aszxM6ezfZy3qW9VFwb17htx8uSe/cH7Qg7UqFqtds2ajRs09PRomSlraunBo0dCiKVrVi9bs1oIoRRCqVSK//uvECIxKUlSee9lbm7uVKZMpoWF7ezevHmTmpqqCtDaVyWEMDMzq1CuXKYHlPQuxcbHCyGqVqqs5UsAAENGgAZQgOzZH3z8zGn7IkUmj/36w4aNHB0cCllbm5mZLVy+bNX6derVbGxsNqxcderc2cPHjl2+dnX3gf2bdwba2drNHD/Bz6ej1CdVKBTq/2ZLfUZkLct7LzMh3nsKau2rEkKYm5lZW2Xe2VrSu6RQZAgtqgIAo0CABlCAnD5/Tggxetjn3Xw7aS6PvpvNcW9NGzVW/dWPjIyM8OPHJvrPnP793Eb1G2TdFpsz5zJlhBAzxk/s172HrsozE3lNotpXlTMt36Xff1mel2cBAIPCWYQAFCCpqalCCBsbG82Ft6KjVTsEv4uFhUWblh81qlc/PT39yvVIqU/6kXtzIcSWnTtev36tq/Ksra2EEK9SXkktJhdVaSmP7xIAGBECNIACpGb1GkKIpatXRZw8kfI6JSHx8c59ewePGZmenq652hfjv5m/9OczFy7EJSSkp6c/SUravDPw1LmzQgjHUg5Sn9S7XfsaVavduHWr34jh+0IPxsbFpaalJiQ+vnjlytI1q/p9PkxqeUKIsmWchBBbd+1MeZ0i/W2QVtW7SHqXug0a4NqsyY6gPbmrFgAMCrtwAChAunfq9OeWTbFxcUO/GqNeWLxYsY5e3nv2B6uXxMbHhUUcXbvhz0x3b/tRq8b160t9Ugtz85ULFg77ZmzkzRtfT5uS6dZSJUtKLU8I4dWmbWTUzYXLly1cvky1JOtfItRVVe+i23cJAIwIARpAAVLUvujfq9YuXL706MkTL16+dCxVqkXTZiOHDNu2e6fmait/WrwvNCTs6NGY+/eeJj8rVbLEBy4u3X07e7drn7vD4JydnLb+vn7rrsDg0NCo6OiU1ykOJUuWdXJu6e7u076D1PKEEEM+7Z+alhoUcuBRbFxqWmouStK+qnfR+bsEAMbCTH3GIgCGz83HUwgRsSVQ7kIA6JJHDz8hRGRQmNyFANAK+0ADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABARoAAAAQAICNAAAACABARoAAACQgAANGB+PHn5ylwBAZ/hEA0aHAA0Yk8igMLlLAJAv+HQDRoQADRglNlkBpoHPMmCMCNCAkWEzFWB6+FwDxsVMqVTKXQMAydx8PFUXIrYEyloIgFxSb3smPQNGhwANGCt1hhbEaMCoaO62QXoGjBEBGjBimhkagNEhPQNGigANGD1iNGB0iM6AUSNAA4AhUn8vImkBgKHhLBwAAACABARoAAAAQAICNAAAACABARoAAACQgAANAAAASECABgAAACQgQAMAAAASEKABAAAACQjQAAAAgAQEaAAAAEACAjQAAAAgAQEaAAAAkIAADQAAAEhAgAYAAAAkIEADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJDATKlUyl0DoDNuPp5ylwAAyF5kUJjcJQC6wRZomA7SMwAYMqY0TAYBGgAAAJDAUu4CAN3jV0IAMChse4aJYQs0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoFGAjPx2mpuPZ+iJiKw3feE/xc3HM+zUcf1XBQAQQtx79NDNx9PNx3PCj99lumn1lo1uPp57jxySpTAgKwI0ChD/Ud8ULWLvv3ThsxcvNJcHhu4PP3PS17O9Z9PmctUGAFDZe+TQzTu35a4CyAkBGgWIY8lSUz8f9ST56dyVS9QLHyc9CVi1zLFkqWkjRstYGwBACFG+jLNSqVyyfo3chQA5IUCjYOnUpoNn0+Z7DoceOnlMtcR/6cLnL1+oNk7LWxsAoHqlyu2btzx8+sTFG9fkrgV4J/4SIQoc/1HfnLt2xX/pwka16h45ezLs1HFVqhZCKJXKHSHBW/cHRcXczsjI+KBc+R7evn18OpuZmanum6FQ/BMUuCMk+H5crBBKF+dyPq3b9f6kk02hQrK+JgAwHWMHDAk9EbF43Zp1AYvetc6b1Ldrt/6zL/zQg/hYayurWtVqDOnex6NhE33WiYKMAI0CR7W3xqQF86YuCjgfeUW1X4cQQqlUTvpp3p6wg+o1b965/d2KJTfvRM8ePU61ZNG61b9t+0e9wrV/o679G2VladnPt4ueXwUAmKrKFSr6tmm/M/TA8QtnmzdonHWFtPT0odPGn4+8qrqampZ26tKF05cvzvzyq16fdNJvsSigCNAoiHw92wcfPaw658aymXNVO2/sDgvZE3aw+geVxw0eXreGm7WV1bV/o+au/HlL8J4u7b3ru9YSQoSeiLC1sQkYN7VZvYZWlpYxjx7sOhRiZ2sr8+sBANMyqt/gveGHFq9fm22A/mv3jvORV50dS8/48qvGteu9fPVyW8i+FRv/CFi9rK27h0OJkvovGAUN+0CjgBo7YIgQok51V/WZN3aEBFuYm6+e82PLxk2L2dvb2tg0rl13wcQZQohDJ/7bYdrJwbF0SYc2TZvbFy5sU6hQjUpVJgwZ0aWdt1yvAgBMUrkyTj28O16NuhFy/GjWW/dHHBZCLJw8q/WH7kXs7JwcS4/sO7C7l8/b1NRDnI0UesEWaBgxNx9PbZZHBoVlXcfGupAQQnPf5Vv37mQoFG0G9hRCKJVKpRCqC0KI2McJqnUmDx85Zu5Mr6H9PBo2qVG5an1Xt5pVqunipQCAScnLfFYZ0bv/9pB9P/+5tq27R6ab7j16WNy+aD1XN82FrT503xy8596jh7ktGZCALdAwYjlMXknrqCgVSiFEhkKRoVAolP9R3ZSWnqa6UKNSlb2/rg8YN7Wck/O5q5eHzZzo+8WgqLucrxQA/kfe57NDiZKf+naNvhez+1BI1lvVx3YDsmALNPCfShVcXv8bFf7nNvvChXNYzcLConHtuo1r1xVCvHn79uPh/acvmb950Qp9lQkABcXQHn027du17K91Xdr/z55yLmXLXboReSXqRp3qruqFR86eUt2k7ypRILEFGsYt5w0Y2m9+FkJ06/DJm7dvh0wbd/j0iaRnyWnp6Y8S4sPPnBw7d+bJi+dV6/QdN2rT3l3R92LepL598erV0XOnnz1//iD2UZ5eAwCYorzP56JF7Ad37fUgPjbwYLDmci+P1kKIbwJmHzlz6mVKSnzi4xV/r9+yb7e1lVUb/qAs9IIt0MB//Np6nb1yacfB4C9nT810Uw/vjqoLkdFRWc/t393bRx/1AUDBM6Bz9w27t9+Pi9Vc2M+3S8ix8AvXr43wn6y5fMrwUZyCA/rBFmgYvXdtxpC0+VkIYWZmNvfrSQsnz3Kv36hoEXsrS8sKTs5t3T1+mT7HvX4j1TqbFq3o29GviktFG+tCJYoWa+hWe87YCZOHj8rrawAAU5T3+Wxna/t5z08zLbSytFw776eRfQdWKl/BytKysK1d07oNVn37AyeBht6YqQ+TAoxXtod7Sw3QAACdYz7DJLEFGqYg6yxmOgOAIWA+wyQRoAEAAAAJCNAwEZqbNNi8AQCGg/kM00OABgAAACQgQAMAAAAScBaO98v2CGIAecePucgj5jOQT5jPOSNA54TRDOgBYxq5wHwG9ID5/C4E6HfSnM4RWwLlKwQwTR49/NSXmdGQhPkM5Cvm83sRoLOnns6MZiBfqcc0MxpaYj4D+sF8zgEBOhuq6cxoBvRGNaaZ0Xgv5jOgZ8znbHEWjszYrw6QC58+5IwOAeTCpy8TAnT22LwB6BOfOGiPbgH0iU9ctgjQ/4MvWIC8+AziXegNQF58BjURoLPBly1A//jcQRv0CaB/fO6yIkADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABARoAAAAQAJLuQsA9OR6VNTilcsvXLn8/MULzeW1XGtuW7derqoAwJQ082qX/OzZ+bBwO1s7Q3s0QIcI0Mgvh44e2Xcw5OLVK4lJSUqlsmwZpxZNm/Xv2dOlfAX9F5OU/HTgyC+ev3iuk0d7m5p66OiRoAP7b92Ojk9IsLe3r16l6rD+A5o1bqKTxwcAIcTHvbrfiYlZMi/Aq03brLf2GjL40rWrc6ZO69HJT++lFSAMfGSLAA3dS0h8PHbK5AtXLmsuvB1z93bM3Y1bN48Y/NnIIcPMzfW6+9C+gwefv3he163W4nnfO5dxMjMzE0Jcj4rqMqBfLh5t687AOT/NV1998/bt48TEY6dOTh83/tMevXRWNABAbgx8ZIsADR1Lfvasz7AhD2NjbW1t+/fo1cGzzQcuLlZWVvGPE46fOvXn5k3L1q7xbtOuWpUq+qzqTkyMEMKng1dZJ+e8P1qhQoW827bz9fKuX6eOfZEi0XfuBixZdOrc2UUrlvfy62plZZX3pwAAY3Ry/0G5S9AxBj6yRYCGjvn/GPAwNrZk8RLrl6+sWrmyerlLufIuXcv39Ouyav06cwt9H7369u1bIYSdna1OHq17p87dO3VWX61Zvfq86TPbdun0KiUlKTm5jKOjTp4FACA7Bj6yRYCGLt2Jidl/KFQIMWviJM30rGZubj5i0Gfqq7Hx8UEH9odFHL338MHT5OTixYrVr11nYO8+TRo0zHRH12ZNLMzNrx0/Fbg36K+tm2/dvm1hbl6vVu0xw0fUr1Mnh5KWrlm1dM1q1eUZ8+bOmDdXCOHr5T1/9pxMa8bcv+/ds1vxYsXCdwdZW1lr3pSent7K1+fJ06S9m7ZUrvhB1me5dTtaCOFQqpRDqVI5FAMA+UrLoXrv4YOVv/926tzZhMREO1vbck7OHu7ufbp0c3Zyyvnx33vHTIf9zQyYtzlwh0cz99WLlqj2nVOZPGd2YNCe1h4tV8z/SXO5Nl6lpGzYvGl/2KGY+/cyMjIqlC/v077DoD79bAoVyrTmlcjIZWtXn798KTUtrZKLS0+/Lj06+dX2cLe2sr589Fiu3w0GPgQBGrp1+NhRpVLpVLp0+9ae2qw/atKEazeuq68mPnlyMPxw6JHw2ZOn9uzsl3X9735asGHLJvXV42dOn7148a9fV9dxc8tz7aJihQruTT48fvpUSFiYTwcvzZtCwg8/eZrUpEGDbNPzmQvnJ/rPNDc3nzVhsoV+9+0GAE3aDNU7MTE9hwx68fKl6uqztLRnz59HRt28cPnynyt+zeHBc3HHad+Mv3ztasTJE6vX/zF84CDVwsCgPYFBe5zLlPlhpr/U9PwwNvazMSNj7t9XL7kVHb04ekXokfA/lq3QPFnH4WMRoyZNSE9PV129HhU1+8cfrkdF5fFFMfChQoCGLl29cUMI0aBOXS2PESxftmy7Vq1aNW9R1snZxsYmNi5uV/C+X//4/fvFC73btClqX1Rz5QyF4u/tW4f1H9i9U+cyjo63bt+eGTD3elTUst/WrFyw8F1PMWro8FFDh0+f993WXTvfe7h6n67dj58+9c+O7ZkC9ObA7UKInn5ds97l0NEjX02dolAq5vt/2751a21eNQDkE22G6vpN/7x4+bJRvfoTR4+pWrmKEOL+w4dHTx6PvnMn5wfPxR0LWVsvnhvQdWD/JatWNm7QoGHdetF37/jP/8HCwuKnOXOLFS36rjtmS6FQjJ40Ieb+/ZrVq48dPqJOrVrWVtaXr10N+HnxlcjIBUt/mTlhkmrNFy9fTpkzOz09vVXzFuNGjqrkUjHxyZM/Nv297u+NeXlRDHyoEaChS0+fPhVCODo4aLn+knkBmlcrVaw49vMR8Y8Ttu/ZfeLMmaxnbhoxaPDoYZ+rLtdxcwuY6d/5076nz51TKpVSN2Nkq81HH5VxdDxz4fydmJhKFSuqFt57+ODk2bPFixXzatMm0/qRN2+MmTLJ0sJi5YIlzZt8mPcCACCTsVMna7+yNkM1MemJEGLs5yPq1f5v/zfXatVcq1V774Pn7o4fuLh8O3nK+Fkzvpk+9e/Vv42dOvnNmzfjRo5qWLee9q9LJfRIeGTUTZdy5dcv/9W+SBHVwhZNm61Z/EvHPj237to1ftRo1UbooAP7nyYnly9bdtmPCywtLYUQzk5Ok8d+HZeQEBz6P4c5av+iGPjQxK8P0D3ts2xGRsbmwB0Dvhzh7t2+VvOmrs2auDZrsn3PbiHEw9jYrOt39+2sebVG1Wo2NjYpr1NSXr/Oe9lCCAtz8x6duwghNgfuUC/cEhioVCr9PvHJtGO0EGLjtq3p6emfDxrMMAVgCLQZqrVcXYUQm3cGPk1OlvTgub5jRy/vnp394hISOvXr/e/t2y2buQ/9dICkR1AJP35MCOHn46NOzyplHB0b1aufmpZ67cYN1ZKzly4KIXp36aZKz2oDevXO9JjavygGPjSxBRq6VKJECSFEwuPH2qycoVAM+2rM8TOns731berbTEvMzc2dypTJtLCwnd2bN29SU1ML2+nm71T19PNb8fvaHXv3fP3ll9ZW1unp6ap/e3r6dcm6cmx8vBCiaqVsDpcEAJ3I+Q+paC7RcqgO6t034uTJPfuD94UcqFG1Wu2aNRs3aOjp0TJTKs0q13cUQkwbNyHi1KlHcbGlSpT80f/b3P1m+ODRIyHE0jWrl61ZLYRQCqFUKsX//VcIkZiUpLoQn5AghPjAxSXTI2Rdov2LYuBDE1ugoUu1XV2FEBeuXFYoFO9dec/+4ONnTtsXKTJ32oyQbYEXwyOunzh94+SZ4QMGZbu+mZRt27lW2sGx7Uetkp89O3DokBDiYI6HDyoUGUIvVQHAe2k5VG1sbDasXPXHshUDeve1tbXdfWD/RP+ZrXx9AoP25Pz4ub6jEOLshfOx8XFCiOTnzzQPAZRE9S+LQqHIUCgyFAqFQqFUKtXpWQiRlpYm9TG1f1EMfGhiCzR0qXWLlj/+8nNcQsLB8MMdPDPvMZzJ6fPnhBCjh33ezbeT5vLou+85kCW/9ena/UDYoU2B2zt6eav25eiV3eGDQojff1mu39IA4J0kDdWmjRo3bdRYCJGRkRF+/NhE/5nTv5/bqH6DCuXK5fwsubjj48TEif6zlEpl146+2/fs/nrG1J1//pXpMHFtOJcpI4SYMX5iv+49cl6zTOnSQoi79+5lWp51iYo2L4qBD01sgYYuVapYUfVTo/8PAf/evp11BYVCsXLdb6ppnpqaKoSwsbHRXOFWdLRqLzcZNWvc+AMXlzMXLhw+FnHi7JnixYp1yHL4IAAYmtwNVQsLizYtP2pUr356evqV65HaP52Wd1QoFONnzXjyNGlAr97zps/0+8QnNi5uypxvtX8itY/cmwshtuzc8fp9x700rldfCPHPjm3q09iprN/0T853zPW7gYKGAA0d8584uZyzc1Ly055DBi9csSzy5o2U1ympaan3Hj7YtGN7p369F69cochQCCFqVq8hhFi6elXEyRMpr1MSEh/v3Ld38JiRmead/pmZmfXu0k0IMWHWDKVS2eWTjlkPH1TpNmiAa7MmO7T4+RIA8puWQ/WL8d/MX/rzmQsX4hIS0tPTnyQlbd4ZeOrcWSGEY6mczqGUuzsu/23NqXNna9esOWHUGCHErAmTKlf8IPRI+HuzbFbe7drXqFrtxq1b/UYM3xd6MDYuLjUtNSHx8cUrV5auWdXv82HqNX06eBUvVuzBo0ejJk24FR2dnp4eGx//w5LFmU7BIelFMfChiV04oGPFixX7e/XaMVMmXbxyZdUf61b9sU7zVgsLi1FDh1WpVEkI0b1Tpz+3bIqNixv61RjNu3f08t6zP1jPZWfStWPHxSuXq06tn+3hgwBgaLQcqrHxcWERR9du+DPT3dt+1Kpx/fo5PH4u7njq3Nnlv60tUrjwwu/mWVlZCSFsbW0Xz/u+x+CB85f+3LBuvdo1a2r/Ai3MzVcuWDjsm7GRN298PW1KpltLlSypvmxfpEjATP9RkyYcPhZx+FiEenlPvy6bA3donpoj1+8GCjgCNHSvtIPj36vWhkUcDQo5cOnqlcSkJKFUlnVybtG0Wf9evVzKlVetVtS+6N+r1i5cvvToyRMvXr50LFWqRdNmI4cM27Z7p7z1q2rzbtsucG9QkwYN1SeEBgBDpuVQXfnT4n2hIWFHj8bcv/c0+VmpkiU+cHHp7tvZu137nI+Qk3rHJ0+Txs+aoVAo5kydrp78QojqVapO/XrcrB++/3r6lO1/bNDmJB5qzk5OW39fv3VXYHBoaFR0dMrrFIeSJcs6Obd0d/dp30FzzdYtPDauWrNszerzly+lpaVVqlixp18XrzZtNwfuKFK4cN7fDRRwZpqHr8LNx1MIEbElUO5CIL9Bo748efbMgtlzOnp5y11LQeHRw08IERkUJnchMETMZ+Td8TOnPxs9skmDhjn/0XJkxXzOhH2ggWzciYk5de5ssaJFOXwQAEzGH39vFEI0adBQ7kJg9NiFA8gs/vFj/x8DlEplN99O7zp8EABgyA5HHD1y4rhPB6/KFT8oXNju39u3f/1jXfjxY9ZW1l07+spdHYweARr4/1S/7qkuF7W3H9Kvv7z1AABy521q6sZtWzdu26q50MzMbPr4CeXLlpWrKpgMAjSQWSFra7carlO+/kbzmG4AgBHxbNly9qQpew+G3L0X8+Tp02L2RRvUrTu4b79G9erLXRpMAQEa+P+aN/nwxskzclcBAMgrayvrXl269uqS/d+RBfKIgwgBAAAACQjQAAAAgAQEaAAAAEACAjQAAAAgAQEaAAAAkIAADQAAAEhAgAYAAAAkIEADAAAAEhCgAQAAAAkI0Nnw6OEndwlAgcPnDtqgTwD943OXFQH6f0QGhcldAlCg8RnEu9AbgLz4DGoiQGePL1uAPvGJg/boFkCf+MRliwCdGV+wALnw6UPO6BBALnz6MjFTKpVy12CI3Hw8VRcitgTKWghg4tTbNpjO0BLzGdAP5nMOCNDvpJ7RgjEN5APNnwWZzpCE+QzkK+bzexGgc6I5owHkE6YzcoH5DOgB8/ldCNDvx5gG8gmjGXnEfAbyCfM5ZwRomA71P6V87AHAoDCfYWI4CwcAAAAgAQEaAAAAkIAADQAAAEhAgAYAAAAkIEADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABARoAAAAQAICNAAAACABARoAAACQgAANAAAASECABgAAACQwUyqVctdQILj5eMpdAqBLkUFhcpcA6AbzGSaG+awHbIHWB6YzTA9dDdNAJ8P00NV6QIAGAAAAJLCUu4CChV9VYALYtgGTxHyGCWA+6w1boAEAAAAJCNAAAACABARoAAAAQAICNAAAACABARoAAACQgABtEEZ+O83NxzP0RETWm77wn+Lm4xl26rj+qwJy7d6jh24+nm4+nhN+/C7TTau3bHTz8dx75JAshQFSMZ9hYpjPOkGANgj+o74pWsTef+nCZy9eaC4PDN0ffuakr2d7z6bN5aoNyIu9Rw7dvHNb7iqA3GM+w1Qxn/OCAG0QHEuWmvr5qCfJT+euXKJe+DjpScCqZY4lS00bMVrG2oBcK1/GWalULlm/Ru5CgNxjPsMkMZ/ziABtKDq16eDZtPmew6GHTh5TLfFfuvD5yxeqjR/y1gbkTvVKlds3b3n49ImLN67JXQuQe8xnmB7mcx7xlwgNiP+ob85du+K/dGGjWnWPnD0Zduq4amoLIZRK5Y6Q4K37g6JibmdkZHxQrnwPb98+Pp3NzMxU981QKP4JCtwREnw/LlYIpYtzOZ/W7Xp/0smmUCFZXxMKurEDhoSeiFi8bs26gEXvWudN6tu1W//ZF37oQXystZVVrWo1hnTv49GwiT7rBHLGfIbpYT7nBQHagKh+DZy0YN7URQHnI6+ofjcUQiiVykk/zdsTdlC95s07t79bseTmnejZo8eplixat/q3bf+oV7j2b9S1f6OsLC37+XbR86sANFWuUNG3TfudoQeOXzjbvEHjrCukpacPnTb+fORV1dXUtLRTly6cvnxx5pdf9fqkk36LBd6J+QzTw3zOCwK0YfH1bB989LDqmO5lM+eqfhzcHRayJ+xg9Q8qjxs8vG4NN2srq2v/Rs1d+fOW4D1d2nvXd60lhAg9EWFrYxMwbmqzeg2tLC1jHj3YdSjEztZW5tcDCDGq3+C94YcWr1+b7YD+a/eO85FXnR1Lz/jyq8a167189XJbyL4VG/8IWL2srbuHQ4mS+i8YyBbzGaaH+Zxr7ANtcMYOGCKEqFPdVX1k946QYAtz89VzfmzZuGkxe3tbG5vGtesumDhDCHHoxH875Dk5OJYu6dCmaXP7woVtChWqUanKhCEjurTzlutVAGrlyjj18O54NepGyPGjWW/dH3FYCLFw8qzWH7oXsbNzciw9su/A7l4+b1NTD3F2MBgY5jNMDPM519gCbXBsrAsJITT3jbt1706GQtFmYE8hhFKpVAqhuiCEiH2coFpn8vCRY+bO9Braz6NhkxqVq9Z3datZpZreaweyN6J3/+0h+37+c21bd49MN9179LC4fdF6rm6aC1t96L45eM+9Rw/1WCPwfsxnmB7mc+6wBdoIKBVKIUSGQpGhUCiU/1HdlJaeprpQo1KVvb+uDxg3tZyT87mrl4fNnOj7xaCou5zfEQbBoUTJT327Rt+L2X0oJOut6mOtAKPDfIaxYz7nDlugjUClCi6v/40K/3ObfeHCOaxmYWHRuHbdxrXrCiHevH378fD+05fM37xohb7KBHIytEefTft2LftrXZf2//PLtUvZcpduRF6JulGnuqt64ZGzp1Q36btKQCLmM0wA8zkX2AJtBLp1+OTN27dDpo07fPpE0rPktPT0Rwnx4WdOjp078+TF86p1+o4btWnvruh7MW9S37549eroudPPnj9/EPtI3soBtaJF7Ad37fUgPjbwYLDmci+P1kKIbwJmHzlz6mVKSnzi4xV/r9+yb7e1lVUb/sAbDB7zGSaA+ZwLbIE2An5tvc5eubTjYPCXs6dmuqmHd0fVhcjoqKznQu/u7aOP+gDtDOjcfcPu7ffjYjUX9vPtEnIs/ML1ayP8J2sunzJ8VAE/xBtGgfkM08B8looAbQTMzMzmfj2pZeOmW4L3XPs36vWb104OjtUrVfFr6+Vev5FqnU2LVmwJ3nPq8oWHcXG2NjaVylfo0v7jLu0/lrdyQJOdre3nPT/9ftVSzYVWlpZr5/20dsvfe48cehAXa21lXbtajSHde3s0+lCuOgHtMZ9hGpjPUpmpD3dA/nHz8VRdiAwKk7cSIO/oZ5gS+hmmhH7WG/aBBgAAACQgQAMAAAASEKABAAAACQjQAAAAgAQEaAAAAEACAjQAAAAgAQEaAAAAkIAADQAAAEhAgAYAAAAkIEADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAjOlUil3DSbIzcdTm9Uig8LyuxIg7+hnmBL6GaaEfpYLW6DzhTadSjfDWNDPMCX0M0wJ/SwXAjQAAAAgAQE6v+T8hY+vgzAu9DNMCf0MU0I/y4IADQAAAEhAgM5H7/rax9dBGCP6GaaEfoYpoZ/1jwANAAAASECAzl9Zv/zxdRDGi36GKaGfYUroZz0jQAMAAAASEKDzneZXQL4OwtjRzzAl9DNMCf2sTwRoAAAAQAICNAAAACCBmVKpzNcn0PKvtKPgMOrflehnZEI/w5TQzzAl+drP+RigaWXkwOjGNP2MHNDPMCX0M0xJPvVzfgVozW6O2BKYH08BY+TRw0992YhmNP2MbNHPMCX0M0xJfvdzvgRodTfTysiWuq2NYkbTz8gZ/QxTQj/DlORfP+s+QKu6mVbGe6na2sBnNP0MLdHPMCX0M0xJfvSzjs/CwX5IkMqQe8aQa4NhMuSeMeTaYJgMuWcMuTYYJt32TL6cxo6vg9CGsfSJsdQJeRlLnxhLnZCXsfSJsdQJeeVHn+gyQPN1ELljmJ1jmFXB8Blm5xhmVTB8htk5hlkVDJ8OO0f3W6D5OgjtGX63GH6FMByG3y2GXyEMh+F3i+FXCMOh827hLxECAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABARoAAAAQAICNAAAACCBpdwFmKyPe3W/ExOjvmptZV3a0aFxg4af9e1XvUpVGQsDciFDodi9b2/wodBrN28kP3tmZ2vrUr78R+7N+/XoWbJ4CbmrAyTINJytrKxKFi9ex61WT78uH7k3l7EwINei797545+/T58/Fxcfb25uUaa0Y8UKLm08WrZp+ZFDqVJyV2eaCNB6kpqW+uDRowePHgUd2L9wzrz2rVvLXRGgrQePHn05YVxU9L/qJc/S0q5ERl6JjPx948Z502d4t20nY3lAXqSlpcU/fhwffvhg+OEvPxs6ZvjnclcESLNnf/CU775NS0tTL7kTE3MnJuZwxNFtu3dtWvu7jLWZMAJ0/loyL8CrTVshxPMXLy5evTJv0U93792bNneOe5MmRQoXlrs64P2eJCX1HT40IfFxUXv74QMGdWjTxrl0mZevXp29eGH5b2uuR0V9PX2qhYUl3wlhXNTD+VVKyr+3oxeuWH7q3NmV637z9fKuVLGi3NUB2oqNj58+77u0tLQmDRp+MfizGtWqFSlcJD4h/s69e4eOHnmSlCR3gSaLAK0nRe3tP3JvXqFsuY59ej5/8Tzi5Ak22sEozPrh+4TEx6VKlNywcpU6WJQoXrx9a89WLVqMmjjhyInj0+Z+27RRw6L2ReUtFciFwnZ29WrXWT7/p486fvwqJeX4mdMEaBiR0COH37x9W87Zec2SXwpZW6sWupSv4FK+QqvmLeStzbRxEKFeVapYsUL58kKImPv35a4FeL/bMXdDj4QLIaaPn5A1VVhbWf/o/619kSLPX7z4Z/t2OQoEdKOwnV2FcuWEEM9fPJe7FkCChMREIUQt15rq9Az9IEDLw8zMTO4SgPc7HBGhVCpLOzh6ebbJdoXixYp18v5YCBEWcVS/pQG69PLVq3sPHgohyjo5y10LIEEZB0chxJXIay9fvZK7loKFAK1Xd2Ji7j94IIRwKV9e7lqA97t247oQomG9eubm75wVjeo3EEJcj7qpv7IA3XmVknLhyuUvxn+d8jqlRPHi7Vq1lrsiQIIOnm1sbW1j4+P9+vddtnbNqXNnn794IXdRBQL7QOvJi5cvL1y5/P3ihRkKRVF7+xZNm8ldEfB+T5OThRClHRxyWEd165u3b9+8eWNjY6OfwoA8Gjt1cqYllSt+sGDOd4Xt7GSpB8gdRweHFfN/muA/88GjR7+s/lW1sGKFCh7N3Pt07V61UiV5yzNhBOj8lXVGW1pazpkyzb5IEVnqAXJByz2OFEpFflcC5BNrK+svPhviVr2G3IUAkjVr3OTg9p0hYYeOnDh+OfLavQcPYu7fj7l//59tW8ePHjO4Tz+5CzRNBGg9sbKycizl0KRBg8F9P3WtVk3ucgCtlCheXAiR8PhxDuuoDmGxtbW1s2XTHYyG6jR2SqUy8cmTnfv2Llq5fKL/zCKFC3t6tJS7NECyQtbWHb28O3p5CyFevHx56tzZNRvWX7xy5Ycli2vVcP2wYSO5CzRBBOj8pT7VKGCMarnWDAo5cO7SJYVC8a7doM9dvCCEqFXDVb+lATpgZmbm6OAwtP8ACwvzH35eMjNgXsjWHeyJBKNmX6RIu1atW7fw6D54wI1bt3YHBxOg8wMHEQJ4p9YeHmZmZgmJj/eHHcp2heRnz3bvDxZCeLfliyKM2IBefT5wcXmcmLhhy2a5awF0wNLSsnH9hkKI+McJctdimgjQAN6pcsUP2n7USgjx3YL5d2JiMt2alpY2afas5y9elHVy7u7bWY4CAd2wsLAYMXCwEOK3vza8efNG7nKAvFIqlVcirwkhHEqVkrsW00SABpCT2ZOmODo4PHma1GvoZ2s3/Hn/4cP09PTkZ89CDh/uNWRw+PFjdrZ2K39ayK/eMHa+3h+XL1s2KfnppsAdctcCaOv3jRuGfTVmw5ZNlyOvxSUkpKWlPXmadPz0qeFfj7107aoQ4uN27eWu0TSxDzSAnJQqWXLjr2u+nDjuVnT0/KU/z1/6s+atNatXnzNlevUqVeUqD9AVCwuLYf0Hzvrh+7Ub/uzTrZu1FX/XDUbgzdu3R0+eOHryRLa3Dvm0f8tm7nouqYAgQAN4jwrlygX+uXHXvr3BoQev3bzxNDk5IyNDCFGyeIm/fl3NyTdgMrp29F3x+9q4hIRtu3f16dpd7nKA9/usX//aNd2Onjh+6erV+McJiUlJlpaWzmXK1K9dp0dnv4Z168ldoMkiQOeXfZu2yl0CoDMW5uZdfDp28emouhobH99tYP+k5KdzFsz/fsYseWsDJMlhOFtZWR3eFaTPYoA8KmRt3bKZO5uZ9Y99oAFI5lymzOJ531tYWOwI2rN5Z6Dc5QAAoFcEaAC58WHDRhNGjRFCfLdg/tXr1+UuBwAA/WEXDgC5NKhP30F9+spdBQAA+sYWaAAAAEACAjQAAAAgAQEaAAAAkIAADQAAAEhAgAYAAAAkIEADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJBA9wHao4efzh8Tpsrwu8XwK4ThMPxuMfwKYTgMv1sMv0IYDp13iy4DdGRQmA4fDQWHYXaOYVYFw2eYnWOYVcHwGWbnGGZVMHw67Jx82YWDL4XQhrH0ibHUCXkZS58YS52Ql7H0ibHUCXnlR5/oOEDzpRBSGXLPGHJtMEyG3DOGXBsMkyH3jCHXBsOk254xUyqVOnw4FTcfT9WFiC2BOn9wmAD1d0GjmID0M3JGP8OU0M8wJfnXz/kSoIVGTwvaGho0f0YxiumsQj8jW/QzTAn9DFOS3/2cXwFa/G9PA5kY0XRWoZ+RA/oZpoR+hinJp37OxwCtQlsjE6MbzZroZ2RCP8OU0M8wJfnaz/keoAEAAABTwl8iBAAAACQgQAMAAAASEKABAAAACQjQAAAAgAQEaAAAAEACAjQAAAAgAQEaAAAAkIAADQAAAEhAgAYAAAAkIEADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABARoAAAAQAICNAAAACABARoAAACQgAANAAAASECABgAAACQgQAMAAAASEKABAAAACQjQAAAAgAQEaAAAAEACAjQAAAAgAQEaAAAAkIAADQAAAEhAgAYAAAAkIEADAAAAEhCgAQAAAAkI0AAAAIAEBGgAAABAAgI0AAAAIAEBGgAAAJCAAA0AAABIQIAGAAAAJCBAAwAAABIQoAEAAAAJCNAAAACABP8PRpEhnPxMHnUAAAAASUVORK5CYII=",
+        "alt": "Has feathers? Yes: Can fly? Yes → P; No → Q. No: Has six legs? Yes → R; No → S."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Card",
+            "Features"
+          ],
+          [
+            "1",
+            "Feathers; cannot fly"
+          ],
+          [
+            "2",
+            "No feathers; six legs"
+          ],
+          [
+            "3",
+            "No feathers; four legs"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which card matches Q?",
+        "marks": 1,
+        "answer": "Card 1."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using both features along the path.",
+        "marks": 2,
+        "answer": "Has feathers [1]; cannot fly [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Which letter represents card 2?",
+        "marks": 1,
+        "answer": "R."
+      }
+    ],
+    "misconception": "Do not stop after the first branch.",
+    "concept": "Use all path criteria",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q11",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Classify",
+        "Compare",
+        "Justify"
+      ],
+      "pattern": "Read a chart, compare two entries and justify a representative using two features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A03"
+    },
+    "skills": [
+      "Classify",
+      "Justify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Classification keys",
+    "title": "Comparing paths",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The key shows observations of four animals."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA8AAAAFoCAIAAAAXZAVmAAAt+0lEQVR4nO3dd1RT9//H8U9AFFCcUMHVuhEXoihYbIuj0uJsUat2+XO2zrrrQGyrpa11tK46Wr92OStuFBEVVBS3goiiFQfuKgIqkOT3R9ocREQ+EHKT8HycHk9y703yDuedd1+5ublRabVaAQAAACB/rJQuAAAAADAnBGgAAABAAgEaAAAAkECABgAAACQQoAEAAAAJBGgAAABAAgEaAAAAkECABgAAACQQoAEAAAAJBGgAAABAAgEaAAAAkFBC6QIAFJabv6/SJQCQE7c1QukSABScSqvVKl0DgAIiOgNmjRgNmCkCNGCusqfnqLUhyhUCQI5Pj276y2RowBwRoAGzpE/PRGfATOljNBkaMDsEaMD86NIz0RmwALoYTYYGzAtn4QDMDMc9A5aH1zVgXgjQgFli9zNgGXgtA+aIAA2YE3ZTAZaKVzdgRgjQgPlhlxVgSXhFA2aHAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AFs6rY3tXL8/0R+lKFwIAFoIADcDCvdUrwNXLc8fu8FzX9urfz9XLc+2mEOMWZSGeZGRsD981bMK4jj3ecX/dp02nt/qPHB59JEbpugCgaJVQugAAgLlatzHky++/0199/OTJ7Tt39h+KnjJm7Ps9eilYGAAUKfZAAwAKqFSpUn7t2i/4dtb+7TtORe7fsPL3Vs1bCCHmLFqYmZmpdHUAUFTYAw0AKKCALl0DunTVX21Qr97MKYHtundJS0+/d/9+ZScnBWsDgKJDgAaAnJJv3ty6c0dEVGTStav/3L9fvlw590aNP3qvt2czj+ybJV27uviXnw8dPXLrzh17O7uqzi4+3t69u7/r4uyc9/3n54Zp6el/rF8bFhFxKelyZlZW9apVfVp5f9izl36bfBb5PGnp6b+tWb0jYvflK0lqtbp6tWr+Hd78uHdf21KlCvMEz19MFEI4VqrkWKlSfsoAAHNEgAaAnIZNGBcbf1Z/9c7du7v27gnft3f6xEk9u3bTLbx0+XLP/h8/TE3VXX2QmfkgJSUu4dzxU6d+XfRTHneenxsmXbs6YOSIpKtX9Lc6n5h4PjEx/vy5X35cmP8in+dacvL/jRh6+cpT9z83cVH4vr3/W7DI3s6+YE8w5vix8UGBVlZW08ZNtLbiEEEAFosADQA5VatSpf3rr7/e+tUqzi62trbJN25sCt3+0/9++XrubL+2bcs6lBVCrFy96mFqavOm7uOHj6hTq7YQ4sq1a5HRBxIvXcr7zl94Q7Va/em4MUlXr1R1cRn96bDWni3t7OyuXL0adejghWx3np8ic6XRaIZPGHf5ypUG9eqNHDSkccOGJW1Knoo9E/zD3NNxcbPm/xg4bkIBnuDuyH2jJn2u0Wq+C/qiwxtvyPy9AcDMEKABFAsjJ03M/8bzZgZnv1rz5ZdHDh5y8/atv7ZsPhgT07FtOyHEnXt3hRAjBw9p2qixbjPXunVd69Z94Z2/8Iah4bsuXLxYvly5P5Ys1x9GXLd27bq1a8sWmavwfXvjEs7VqFpt5cKfHMqU0S18tZXXsrk/durdc92mTWOHDbe3s5d6gnHn4kd8PqGEtfXiWfNae7Z84R8BAMwaARoAclKr1es3b9qyc8f5i4kpKSlqjUa/6lpysu5CQ1fXsD0RazaG1K1Vu0L58vm/8xfeMPJQtBCiZ9fueX8JLz9F5mrvgf1CiG7+/vr0rFPZyal5U/c9+6Ni4+M9m3lIPcE/1q/Lysoa2n8A6RlAcUCABlAszJsZnOtO2V79+52MPZN9iVqjGThqxIGYw7nez5OMJ7oLH7/XJyo6esuO0O1hO+vXqduoQYMWzTx8fdrkSKXPeuENrycnCyHc6tfP407yWWSurl6/LoSYv2zpgmVLhRBaIbRarfjvXyHEnXv3ZJ9g8s2bQog6NWvl/dwBwDIQoAHgKVt2hB6IOexQpszEkZ+19Gju5OhYqmRJlUo1e+GCJStX6DeztbX9bfGSQ0eP7Nm//1Tsmc07d6zZGGJvZx84dlw3/0553H+Bb1iAInOl0Wj0/+ZKdwpnqTo1GrUQQqVS5bN+ADBrBGgAeMrhY0eFEMMHDn63c5fsyxP/zuXLc62at9D9dIhard57YP/4oMApX89o7t6setWqeT9KHjes4uIihIhLOOfXrr1BiszBpXJlIcTUseP7BvR44cb5fIL6c4MAQHHAaYYA4CkZGRlCCFtb2+wLzycm6g4dfh5ra+u2bV5r3tQ9Kyvr9Nm4/D/cszds4+UthFi7MeT2nTuGLVLnNe/WQoi1Gzc8evSoMHUCQLFFgAaApzSoV18IMX/pkqjog+mP0m/dub1x+7Z+I4ZmZWVl3+yTsaO/m/9DzPHjN27dysrKunvv3pqNIYeOHhFCOFVyzOP+X3hDv7bt6tSq9c/9+30GD9gevuv+gwdPMjIuXLz4yx+/TZ7xpVSRufJr36F+nbrx58/3HTJoe/iu5Bs3MjIzbt25feL06fnLlvQdPLAAT/Ddjz909fLcsHVLvv7EAGDmOIQDAJ4S0KXLr2tXJ9+4MWDUCP3C8uXKderot2VHqH5J8s0bEVGRy3/7NcfN2732egt39zzu/4U3tLa2XvjtrP4jh1+5du2zyZ9n38bb01OqyFxZW1ktnjV74OiRcefic9y/EKJSxYqFfIIAYPEI0ADwlLIOZf9csnz2wvmR0QcfpqY6Var0aiuvof0Hrt+8Mftmi7+fuz08LCIy8vKVpH/uP6hUscIrNWoEdO7q175D3t+ly88Na1SrvmHl77+uWRUWEXHpSpJKqKpVqdLG2/v9gJ5SRT6Pi7Pzul9WrtsUEhoenpCYmP4o3bFixSrOLm28vf07vFnIJwgAFk+lP28RANPn5u8rhIhaG6J0IQAMyadHNyFE3NYIpQsBkC8cAw0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQgPnx6dFN6RIAGAyvaMDsEKABcxK3NULpEgAUCV7dgBkhQANmiV1WgGXgtQyYIwI0YGbYTQVYHl7XgHlRabVapWsAIM3N31d3IWptiKKFACgg/b5n0jNgdgjQgLnSZ2hBjAbMSvbDNkjPgDkiQANmLHuGBmB2SM+AmSJAA2aPGA2YHaIzYNYI0ABgivTvi0haAGBqOAsHAAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABJVWq1W6BsBg3Px9lS4BAJC7uK0RSpcAGAZ7oGE5SM8AYMqY0rAYBGgAAABAQgmlCwAMj08JAcCksO8ZFoY90AAAAIAEAjQAAAAggQANAAAASCBAAwAAABII0AAAAIAEAjSKkaFfTHbz9w0/GPXsqk+CPnfz9404dMD4VQEAhBBJ16+5+fu6+fuO+/arHKuWrv3Dzd93277dihQGPIsAjWIkaNjosmUcgubPfvDwYfblIeE79sZEd/bt4NuqtVK1AQB0tu3bfe7SRaWrAPJCgEYx4lSx0qTBw+7e/2fG4nn6hbfv3Q1essCpYqXJQ4YrWBsAQAhRrbKLVqudt3KZ0oUAeSFAo3jp0vZN31att+wJ3x29X7ckaP7slNSHup3TytYGAKhXs1aH1m32HD54Ij5W6VqA5+KXCFHsBA0bfTT2dND82c0bNtl3JDri0AFdqhZCaLXaDWGh63ZsTbh8Ua1Wv1K1Wg+/zr39u6pUKt1t1RrNqq0hG8JCr9xIFkJbw6Wq/xvt33u7i22pUoo+JwCwHCM/7B9+MGruimUrguc8b5vHGU+Wr1u1fe/uqzeTS9rYNKxbv39Abx8PT2PWieKMAI1iR3e0xoRZMyfNCT4Wd1p3XIcQQqvVTvh+5paIXfotz126+NWieecuJU4fPka3ZM6KpT+vX6XfIPZCQuyFBJsSJfp27m7kZwEAlqpW9Zc7t+2wMXzngeNHWjdr8ewGmVlZAyaPPRZ3Rnc1IzPz0Mnjh0+dCPx0VK+3uxi3WBRTBGgUR519O4RG7tGdc2NB4AzdwRubI8K2ROyq90qtMf0GNanvVtLGJvZCwozFP6wN3dK9g5+7a0MhRPjBKDtb2+Axk7yaetiUKHH5+tVNu8Ps7ewUfj4AYFmG9e23be/uuSuX5xqgf9+84VjcGRenl6Z+OqpFo6apaanrw7Yv+uN/wUsXtPP2caxQ0fgFo7jhGGgUUyM/7C+EaFzPVX/mjQ1hodZWVku//LZNi1blHBzsbG1bNGoya/xUIcTug/8eMO3s6PRSRce2rVo7lC5tW6pU/Zq1x/Uf0r29n1LPAgAsUtXKzj38Op1JiA87EPns2h1Re4QQsydOe6Oldxl7e2enl4b2+Sigo/+TjIzdnI0URsEeaJgxN3/f/CyP2xrx7Da2JUsJIbIfu3w+6ZJao2n7UU8hhFar1QqhuyCESL59S7fNxEFDR8wI7Digr4+HZ/1addxd3RrUrmuIpwIAFqUw81lnyHsf/BW2/Ydfl7fz9smxKun6tfIOZZu6umVf+HpL7zWhW5KuXytoyYAE9kDDjOUxeaW20dFqtEIItUaj1mg02n/pVmVmZeou1K9Ze9tPK4PHTKrq7HL0zKmBgeM7f/Jxwt+crxQAnlL4+exYoeL7nd9JTLq8eXfYs2v13+0GFMEeaOBfNavXeHQhYe+v6x1Kl85jM2tr6xaNmrRo1EQI8fjJk7cGfTBl3ndr5iwyVpkAUFwM6NF79fZNC35f0b3DU0fK1ahS9WR83OmE+Mb1XPUL9x05pFtl7CpRLLEHGuYt7x0Y+d/9LIR49823Hz950n/ymD2HD957cD8zK+v6rZt7Y6JHzgiMPnFMt02fMcNWb9uUmHT5ccaTh2lpkUcPP0hJuZp8vVDPAQAsUeHnc9kyDv3e6XX1ZnLIrtDsyzv6vCGEGB08fV/ModT09Jt3bi/6c+Xa7ZtL2ti05QdlYRTsgQb+1a1dxyOnT27YFfrp9Ek5VvXw66S7EJeY8Oy5/QP8/I1RHwAUPx92Dfht819XbiRnX9i3c/ew/XuPn40dEjQx+/LPBw3jFBwwDvZAw+w9bzeG1O5nIYRKpZrx2YTZE6d5uzcvW8bBpkSJ6s4u7bx9fpzypbd7c902q+cs6tOpW+0aL9uWLFWhbDkPt0Zfjhw3cdCwwj4HALBEhZ/P9nZ2g3u+n2OhTYkSy2d+P7TPRzWrVbcpUaK0nX2rJs2WfPENJ4GG0aj0X5MCzFeuX/eWDdAAAINjPsMisQcaluDZWcx0BgBTwHyGRSJAAwAAABII0LAQ2XdpsHsDAEwH8xmWhwANAAAASCBAAwAAABI4C8eL5foNYgCFx4e5KCTmM1BEmM95I0DnhdEMGAFjGgXAfAaMgPn8PATo58o+naPWhihXCGCZfHp0019mRkMK8xkoUsznFyJA504/nRnNQJHSj2lmNPKJ+QwYB/M5DwToXOimM6MZMBrdmGZG44WYz4CRMZ9zxVk4cuK4OkApvPqQNzoEUAqvvhwI0Llj9wZgTLzikH90C2BMvOJyRYB+Cm+wAGXxGsTz0BuAsngNZkeAzgVvtgDj43WH/KBPAOPjdfcsAjQAAAAggQANAAAASCBAAwAAABII0AAAAIAEAjQAAAAggQANAAAASCBAAwAAABII0AAAAIAEAjQAAAAggQANAAAASCBAAwAAABII0AAAAICEEkoXABje30lJ383/4XRc3K07t4UQm39flaVWd/+wb0PXButXrFS6OgAwJ+cunJ+zaOGxUydTHj4UQmz+fVXd2rWN9uiuXp7WVlaxBw4Z7RGB/CBAo1De6hVw6fLleTODO7Zt9+zaXv37nYw98+WkyT26dDNaSffu/9Ozf7+UhylGe8QnGRm7I/dt3bnj/MXEm7duOTg41KtdZ+AHH3q18DRaDQAsgAlO1PsPHnw09JP7Dx4Y7RFNGdMeegRoWJrtu3alPExp4tZw7syvXSo7q1QqIcTZhISie8R1G0O+/P47/dXHT57cvnNn/6HoKWPGvt+jV9E9LgAUtdDwXfcfPMgxUQ2ume9rjx49Orlvf6mSJYvi/g2FaQ89AjQszcXLfwsh/N/sWMXZRb+wQb168dExRfSIpUqV8mvXvnNHP/fGjR3KlEm89HfwvDmHjh6Zs2hhr27v2NjYFNHjAkBRS/z7b/HMRC22mPbQI0DD0mQ8yRBC2NvbGe0RA7p0DejSVX+1Qb16M6cEtuveJS09/d79+5WdnIxWCQAY1uPHj4VxJ6opY9pDjwANY0u+eXPrzh0RUZFJ167+c/9++XLl3Bs1/ui93p7NPLJvlnTt6uJffj509MitO3fs7eyqOrv4eHv37v6ui7Pz8+55/rIl85ct1V2eOnPG1JkzcmyQ/UuE+i+mhGzb+vu6NecvXrS2smrasNGIQUPcGzcuZCXnLyYKIRwrVXKsVEnmbwMAcow8UTt39Ptu+pdCiLT09N/WrN4RsfvylSS1Wl29WjX/Dm9+3LuvbalSUuWt+mt90LfBustNX3tVf8OoraE55ucLZ3U+q9IN/zP7o9du2rh244aLf/+dlp6uO3qEaY/8I0DD2IZNGBcbf1Z/9c7du7v27gnft3f6xEk9u3bTLbx0+XLP/h8/TE3VXX2QmfkgJSUu4dzxU6d+XfSTAYv56vtZv61drb96IObwkRMnfv9paWM3twJXEnP82PigQCsrq2njJlpbcaZIAEVIkYl6LTn5/0YMvXzlin7J+cTEuYmLwvft/d+CRfZ29lLl5ccLZ7VUVUKIacEz12wM0V/VajRMe0ghQMPYqlWp0v71119v/WoVZxdbW9vkGzc2hW7/6X+/fD13tl/btmUdygohVq5e9TA1tXlT9/HDR9SpVVsIceXatcjoA4mXLuVxz8MGDBo2YNCUmV+t27QxxxfVzyYkdP+wb47t1RrNn3+tG/jBRwFdulZ2cjp/8WJg8IyzCQkLfl62eNZs3TayleyO3Ddq0ucarea7oC86vPFGgf9KAJAfxp+oGo1m+IRxl69caVCv3shBQxo3bFjSpuSp2DPBP8w9HRc3a/6PgeMm5L+8995597133s37S4T5mdVSVak1mnWbN33cu0/Pbt1frlbd2tq6AH8lpn0xR4CGAYycNDH/G8+bGZz9as2XXx45eMjN27f+2rL5YEyM7uRNd+7dFUKMHDykaaN/P6FzrVvXtW5dw5X8ryEf9xs+cLDucmM3t+DAoK7v9zl89KhWq9V92Vyqkrhz8SM+n1DC2nrxrHmtPVsavFoAxYGJT9TwfXvjEs7VqFpt5cKfHMqU0S18tZXXsrk/durdc92mTWOHDdfv7s1PefnxwlktVZUQove7ARNHfpb9IZj2kEKAhrGp1er1mzdt2bnj/MXElJQUtUajX3UtOVl3oaGra9ieiDUbQ+rWql2hfPmiKyagc9fsV+vXqWtra5v+KD390aPS9vaylfyxfl1WVtbQ/gOYpwCMw/gTde+B/UKIbv7++pyqU9nJqXlT9z37o2Lj4/WHOOenvPx44ayWqkoI0efdgBwPwbSHFAI0DCDv0/5nX6LWaAaOGnEg5nCu9/Mk44nuwsfv9YmKjt6yI3R72M76deo2atCgRTMPX582OSZjIVlZWTlXrpxjYWl7+8ePH2dkZOiGslQlyTdvCiHq1KxlwCIBFDcmPlGvXr8uhJi/bOmCZUuFEFohtFqt+O9fIcSde/ekynuh/Mzq/FclhFCpVNWrVs1xh0x7SCFAw6i27Ag9EHPYoUyZiSM/a+nR3MnRsVTJkiqVavbCBUtWrtBvZmtr+9viJYeOHtmzf/+p2DObd+5YszHE3s4+cOy4bv6dDFWMSogX/iiAVCUajVrk4z4BwCAUmagajUb/b64yMzOlynuh/Mzq/FclhLBSqUra5DzYmmkPKQRoGNXhY0eFEMMHDn63c5fsyxP/zuVbGq2at2jVvIUQQq1W7z2wf3xQ4JSvZzR3b/bsnoOils9KfvlxoZELA1CcKTJRXSpXFkJMHTu+b0APQ5WnEoVNovmvKm9Me+QTZ12BUWVkZAghbG1tsy88n5ioO3zteaytrdu2ea15U/esrKzTZ+OKtsQ8mU4lAKDIRH3Nu7UQYu3GDY8ePTJUeSVL2ggh0tLTZIspQFX5xLRH3gjQMKoG9eoLIeYvXRIVfTD9UfqtO7c3bt/Wb8TQrKys7Jt9Mnb0d/N/iDl+/MatW1lZWXfv3VuzMeTQ0SNCCKdKjsYsWKqSdz/+0NXLc8PWLcasEECxpchE9WvfoX6duvHnz/cdMmh7+K7kGzcyMjNu3bl94vTp+cuW9B08ULY8IUSVys5CiHWbNqY/Spf/M8hV9TxMe0jhEA4YVUCXLr+uXZ1848aAUSP0C8uXK9epo9+WHaH6Jck3b0RERS7/7dccN2/32ust3N2NU6qpVQIAOSgyUa2trBbPmj1w9Mi4c/GfTf48x9pKFSvKlieE6Ni2XVzCudkLF8xeuEC35NlfIjRUVc/DtIcUAjSMqqxD2T+XLJ+9cH5k9MGHqalOlSq92spraP+B6zdvzL7Z4u/nbg8Pi4iMvHwl6Z/7DypVrPBKjRoBnbv6te9g5C9tmE4lAJCDUhPVxdl53S8r120KCQ0PT0hMTH+U7lixYhVnlzbe3v4d3pQtTwjR//0PMjIztobtvJ58IyMzowAl5b+q52HaQ4pKf4YXCCHc/H2FEFFrQ5QuBCiOfHp0E0LEbY1QuhCYIuYzoCDmcw4cAw0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQufDp0U3pEoBih9cd8oM+AYyP192zCNBPidsaoXQJQLHGaxDPQ28AyuI1mB0BOne82QKMiVcc8o9uAYyJV1yuCNA58QYLUAqvPuSNDgGUwqsvB5VWq1W6BlPk5u+ruxC1NkTRQgALp9+3wXRGPjGfAeNgPueBAP1c+hktGNNAEcj+sSDTGVKYz0CRYj6/EAE6L9lnNIAiwnRGATCfASNgPj8PAfrFGNNAEWE0o5CYz0ARYT7njQANy6H/XykvewAwKcxnWBjOwgEAAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACCBAA0AAABIIEADAAAAEgjQAAAAgAQCNAAAACBBpdVqla6hWHDz91W6BMCQ4rZGKF0CYBjMZ1gY5rMRsAfaGJjOsDx0NSwDnQzLQ1cbAQEaAAAAkFBC6QKKFz5VgQVg3wYsEvMZFoD5bDTsgQYAAAAkEKABAAAACQRoAAAAQAIBGgAAAJBAgAYAAAAkEKBNwtAvJrv5+4YfjHp21SdBn7v5+0YcOmD8qoACS7p+zc3f183fd9y3X+VYtXTtH27+vtv27VakMEAW8xkWhvlsEARokxA0bHTZMg5B82c/ePgw+/KQ8B17Y6I7+3bwbdVaqdqAwti2b/e5SxeVrgIoOOYzLBXzuTAI0CbBqWKlSYOH3b3/z4zF8/QLb9+7G7xkgVPFSpOHDFewNqDAqlV20Wq181YuU7oQoOCYz7BIzOdCIkCbii5t3/Rt1XrLnvDd0ft1S4Lmz05Jfajb+aFsbUDB1KtZq0PrNnsOHzwRH6t0LUDBMZ9heZjPhcQvEZqQoGGjj8aeDpo/u3nDJvuOREccOqCb2kIIrVa7ISx03Y6tCZcvqtXqV6pW6+HXubd/V5VKpbutWqNZtTVkQ1jolRvJQmhruFT1f6P9e293sS1VStHnhOJu5If9ww9GzV2xbEXwnOdt8zjjyfJ1q7bv3X31ZnJJG5uGdev3D+jt4+FpzDqBvDGfYXmYz4VBgDYhuk8DJ8yaOWlO8LG407rPDYUQWq12wvczt0Ts0m957tLFrxbNO3cpcfrwMbolc1Ys/Xn9Kv0GsRcSYi8k2JQo0bdzdyM/CyC7WtVf7ty2w8bwnQeOH2ndrMWzG2RmZQ2YPPZY3Bnd1YzMzEMnjx8+dSLw01G93u5i3GKB52I+w/IwnwuDAG1aOvt2CI3co/tO94LAGboPBzdHhG2J2FXvlVpj+g1qUt+tpI1N7IWEGYt/WBu6pXsHP3fXhkKI8INRdra2wWMmeTX1sClR4vL1q5t2h9nb2Sn8fAAhhvXtt23v7rkrl+c6oH/fvOFY3BkXp5emfjqqRaOmqWmp68O2L/rjf8FLF7Tz9nGsUNH4BQO5Yj7D8jCfC4xjoE3OyA/7CyEa13PVf7N7Q1iotZXV0i+/bdOiVTkHBztb2xaNmswaP1UIsfvgvwfkOTs6vVTRsW2r1g6lS9uWKlW/Zu1x/Yd0b++n1LMA9KpWdu7h1+lMQnzYgchn1+6I2iOEmD1x2hstvcvY2zs7vTS0z0cBHf2fZGTs5uxgMDHMZ1gY5nOBsQfa5NiWLCWEyH5s3PmkS2qNpu1HPYUQWq1WK4TughAi+fYt3TYTBw0dMSOw44C+Ph6e9WvVcXd1a1C7rtFrB3I35L0P/grb/sOvy9t5++RYlXT9WnmHsk1d3bIvfL2l95rQLUnXrxmxRuDFmM+wPMzngmEPtBnQarRCCLVGo9ZoNNp/6VZlZmXqLtSvWXvbTyuDx0yq6uxy9MypgYHjO3/yccLfnN8RJsGxQsX3O7+TmHR58+6wZ9fqv2sFmB3mM8wd87lg2ANtBmpWr/HoQsLeX9c7lC6dx2bW1tYtGjVp0aiJEOLxkydvDfpgyrzv1sxZZKwygbwM6NF79fZNC35f0b3DU59c16hS9WR83OmE+Mb1XPUL9x05pFtl7CoBScxnWADmcwGwB9oMvPvm24+fPOk/ecyewwfvPbifmZV1/dbNvTHRI2cERp84ptumz5hhq7dtSky6/DjjycO0tMijhx+kpFxNvq5s5YBe2TIO/d7pdfVmcsiu0OzLO/q8IYQYHTx9X8yh1PT0m3duL/pz5drtm0va2LTlB95g8pjPsADM5wJgD7QZ6Nau45HTJzfsCv10+qQcq3r4ddJdiEtMePZc6AF+/saoD8ifD7sG/Lb5rys3krMv7Nu5e9j+vcfPxg4Jmph9+eeDhhXzr3jDLDCfYRmYz7II0GZApVLN+GxCmxat1oZuib2Q8OjxI2dHp3o1a3dr19Hbvblum9VzFq0N3XLo1PFrN27Y2drWrFa9e4e3und4S9nKgezs7ewG93z/6yXzsy+0KVFi+czvl6/9c9u+3VdvJJe0Kdmobv3+Ae/5NG+pVJ1A/jGfYRmYz7JU+q87oOi4+fvqLsRtjVC2EqDw6GdYEvoZloR+NhqOgQYAAAAkEKABAAAACQRoAAAAQAIBGgAAAJBAgAYAAAAkEKABAAAACQRoAAAAQAIBGgAAAJBAgAYAAAAkEKABAAAACQRoAAAAQAIBGgAAAJBAgAYAAAAkqLRardI1WCA3f9/8bBa3NaKoKwEKj36GJaGfYUnoZ6WwB7pI5KdT6WaYC/oZloR+hiWhn5VCgAYAAAAkEKCLSt5v+Hg7CPNCP8OS0M+wJPSzIgjQAAAAgAQCdBF63ts+3g7CHNHPsCT0MywJ/Wx8BGgAAABAAgG6aD375o+3gzBf9DMsCf0MS0I/GxkBGgAAAJBAgC5y2d8C8nYQ5o5+hiWhn2FJ6GdjIkADAAAAEgjQAAAAgASVVqst0gfI56+0o/gw68+V6GfkQD/DktDPsCRF2s9FGKBpZeTB7MY0/Yw80M+wJPQzLEkR9XNRBejs3Ry1NqQoHgLmyKdHN/1lM5rR9DNyRT/DktDPsCRF3c9FEqD13UwrI1f6tjaLGU0/I2/0MywJ/QxLUnT9bPgAretmWhkvpGtrE5/R9DPyiX6GJaGfYUmKop8NfBYOjkOCLFPuGVOuDabJlHvGlGuDaTLlnjHl2mCaDNszRXIaO94OIj/MpU/MpU4oy1z6xFzqhLLMpU/MpU4oqyj6xJABmreDKBjT7BzTrAqmzzQ7xzSrgukzzc4xzapg+gzYOYbfA83bQeSf6XeL6VcI02H63WL6FcJ0mH63mH6FMB0G7xZ+iRAAAACQQIAGAAAAJBCgAQAAAAkEaAAAAEACARoAAACQQIAGAAAAJBCgAQAAAAkEaAAAAEACARoAAACQQIAGAAAAJBCgAQAAAAkEaAAAAEACARoAAACQQIA2jKSrV1y9PBu2bpWalpZj1ZKVK1y9PF29PE/Gnsmxak9UpKuXp4+/n7HKBKRFRR909fL0bO9749atZ9dO/CLI1ctzyNjRxi8MKIDBo0e5enlO+uqLXNfGnYtv+KpXkzavnk9MNHJhQAH0GTRAFzDy+O+tXgFKl2mZCNCGUaNadeeXXlJrNEdOHM+x6vCxY/9dOJpj1aFjx4QQrZq3MEKFQMH4eHkHdOn6MDU18OsZOVaF7YkI2ba1QvnyMyZNUaQ2QNZXk6aUdSj715bNe/ZH5ViVmZk54YsgtVo9fNCgurVrK1IeYHAOpcsoXYJlIkAbjGczD/FMSlar1cdOnqxTq1aJEiUOH80ZoGOOHxVCtPJobrQigQKYOPIzl8qV9x088NeWzfqFd+/dCwyeKYT4YuKkShUrKlcdIMHJ0XHq2HFCiKlfz3iQkpJ91Y9Ll5xPTGzaqPH/9f1AoeoAOX8sWRYfHZPrf4u/n2NlZWVvZz9j8lSly7RMBGiDadm8uXgmQJ+JP5v+KL2NV+vGDdyOnTqpVqv1q1LT0s6eOyfYAw2TV6Z06a8mTRFCfD139s3bt3ULJ8/86p/797u97d/hDV9FqwPkdO7o1+EN39t37nwx61v9wlNxsct/W2lbqtQ3gUHWVvyfEeYt8e9LYwOnaLXab4Om83FKEWFMGIwuB589dy77YdAxx44JIVp6eHg280hLTz8Tf1a/6ujJE2qN5iVHp5erVzd+tYCUV1t59ejS7WFq6tSZXwkh1oRs2BMV6eLsPHn0WKVLA6RNn/h5xfIVtu7csTNitxAiIzPj8y+mqzWa0Z8Oe6VGDaWrAwol5WHKJ2PHpKaljRg0uP3rbyhdjsUiQBtMjarVXCpXznEY9OFjR62srJo3berpkfMAD93lVs05fgPmYcLIUboDOX5Y8lPwvLkqlSp46jSHMhxdB/NTsXyFoAkThRBB3wTfu//P3MWLEv++5NnM44OevZQuDSgUtUYzavKkpKtX/Nq1/6Rff6XLsWQEaEPSHQYdc/zfbw2qNZpjp07Wr1OnrENZjyZNra2sYv77QqHQ75wmQMNM6A/kWPjzsvRH6R/2eo+jj2C+3vRt26mj3737/3wyZvSKP/+wt7P/euo0lUqldF1AoXwzb86Bw4fc6tUPnjpN6VosHAHakFp6PHUYdFx8fGpaWgt3DyFEaXv7BvXr6w7bEEKkP0qPPRcvOAAaZuXVVl6vt35VCOFQpsxnnwxVuhygUALHjnNydDwZe0aj0UwYMbJalSpKVwQUyl9bNq9cvapShYoLvp1la2urdDkWjgBtSLo0rMvN4r8k3dLDQ7fW090jLT09Nv6sEOLIiRNqtdr5pZdqVK2mXL2AnITECwdjYoQQD1NTt+wIVbocoFDKOpQd8lE/IUSNatV7dX9H6XKAQjl++tS0b762sbH58ZtvXZydlS7H8hGgDal61aouzs5qjeboyRNCiJjjx1QqVQv3Zrq1/x4GffSo+O/4DXY/w4xkZmaODwrMyMzw9WkjhAieNyfXn1YBzIi9vb0Qwt6OfXUwb8k3bw6bMC4zMzNw3HiPJk2VLqdYIEAbWMv/zgati9G1a9asUL68blULd3eVSqXbLf3fzmkOgIbZmLdkcfz5800bNpr/7ayALl1T09J0Z+QAACjo8ZMnQ8ePvXvv3vs9evXo0k3pcooLArSB6Q+Djk849zA11dPdQ7+qrEPZerXrHD154mFqqu58duyBhrk4evLEz7//Zmtr+8206dZWVrqfVomMPrhu00alSwOAYm3Sl9PjzsV7e3p+PuozpWspRgjQBqY/DDoiKlL8d9iGXotmzdLS039ds0qtVrs4O/OdFZiFtPT0CdOnaTSa8cNH6s6Sqz8jBwdyAICCFq/4eduusBpVq82dEWxtba10OcUIAdrAqlWpUsXZRa3RrFy9Wgjh+d8B0Dq6AzxW/PmnYPczzMfMOd9fvX7dx8u7z7sB+oW6n1bhQA4AUMruyH3zflpc2t5+4azZ5cqWVbqc4qWE0gVYoJYeHiHbtqY8THmlRg0nR8fsq1o0ayaESHmYIoRoxQHQMAe7I/et37yprEPZmVOm5lg1YeSoqEMHdQdyBHTpqkh5AFA8aTSacdOmarXatPT0Tr175rHlwdAw/dexYCjsgTY8/a7l7AdA61SqULHWy6/oLvMNQpi+e/f/mTpzhhBi2vgJLzk65Vib/UCO5Js3FagPAIorXXRWuoriiz3Qhtfdv1N3/07PW7tt9VpjFgMURsXyFfZv35HHBq+28oqPjjFaPYBh5T2uAVNmbW3N+FUQe6ABAAAACQRoAAAAQAIBGgAAAJBAgAYAAAAkEKABAAAACQRoAAAAQAIBGgAAAJBAgAYAAAAkEKABAAAACQRoAAAAQAIBGgAAAJBAgAYAAAAkEKABAAAACQRoAAAAQILhA7RPj24Gv09YKtPvFtOvEKbD9LvF9CuE6TD9bjH9CmE6DN4thgzQcVsjDHhvKD5Ms3NMsyqYPtPsHNOsCqbPNDvHNKuC6TNg5xTJIRy8KUR+mEufmEudUJa59Im51AllmUufmEudUFZR9ImBAzRvCiHLlHvGlGuDaTLlnjHl2mCaTLlnTLk2mCbD9oxKq9Ua8O503Px9dRei1oYY/M5hAfTvBc1iAtLPyBv9DEtCP8OSFF0/F0mAFtl6WtDWyCb7xyhmMZ116Gfkin6GJaGfYUmKup+LKkCLp3sayMGMprMO/Yw80M+wJPQzLEkR9XMRBmgd2ho5mN1ozo5+Rg70MywJ/QxLUqT9XOQBGgAAALAk/BIhAAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACABAI0AAAAIIEADQAAAEggQAMAAAASCNAAAACAhP8Hbff87aSQAKwAAAAASUVORK5CYII=",
+        "alt": "Has scales? Yes: Has fins? Yes → W; No → X. No: Has feathers? Yes → Y; No → Z."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State all features of X shown in the key.",
+        "marks": 2,
+        "answer": "Has scales [1]; does not have fins [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity between W and X.",
+        "marks": 1,
+        "answer": "Both have scales."
+      },
+      {
+        "label": "c",
+        "prompt": "Compare whether Y and Z have feathers.",
+        "marks": 1,
+        "answer": "Y has feathers while Z does not."
+      }
+    ],
+    "misconception": "A key lists features of these recorded animals, not every animal in a scientific group.",
+    "concept": "Complete path and common features",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q2(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=5",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Compare",
+        "Justify"
+      ],
+      "pattern": "Explain a sorting decision, list characteristics and compare animals.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A04"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Classification keys",
+    "title": "Complete a table from a key",
+    "marks": 5,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The key represents four observed animals."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Has legs? Yes: Has two legs? Yes → J; No → K. No: Has dry scales? Yes → L; No → M."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which letter has no legs and dry scales?",
+        "marks": 1,
+        "answer": "L."
+      },
+      {
+        "label": "b",
+        "prompt": "Give one feature common to J and K.",
+        "marks": 1,
+        "answer": "Both have legs."
+      },
+      {
+        "label": "c",
+        "prompt": "State all features of M shown in the key.",
+        "marks": 2,
+        "answer": "Has no legs [1]; does not have dry scales [1]."
+      },
+      {
+        "label": "d",
+        "prompt": "Can the key tell whether K has feathers? Explain.",
+        "marks": 1,
+        "answer": "No; feathers are not recorded anywhere in its path."
+      }
+    ],
+    "misconception": "Do not infer features omitted from a classification key.",
+    "concept": "Translate branching diagram into table evidence",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q6",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Compare",
+        "Classify"
+      ],
+      "pattern": "List complete path features, compare entries and match examples.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A10"
+    },
+    "skills": [
+      "Interpret information",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Classification keys",
+    "title": "Choose a useful question",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Body covering",
+            "Legs"
+          ],
+          [
+            "P",
+            "Feathers",
+            "2"
+          ],
+          [
+            "Q",
+            "Feathers",
+            "2"
+          ],
+          [
+            "R",
+            "Hair",
+            "4"
+          ],
+          [
+            "S",
+            "Hair",
+            "2"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A pupil first separates P and Q from R and S using the question “Does it have feathers?”"
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Write the letters in the Yes branch and No branch.",
+        "marks": 2,
+        "answer": "Yes: P and Q [1]; No: R and S [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a yes/no question using a recorded feature that separates R from S.",
+        "marks": 1,
+        "answer": "Does it have four legs? / Does it have two legs?"
+      },
+      {
+        "label": "c",
+        "prompt": "Can any recorded feature separate P from Q? Explain.",
+        "marks": 1,
+        "answer": "No; both recorded features are the same for P and Q."
+      }
+    ],
+    "misconception": "Questions in a two-branch key must have clear yes/no answers based on available evidence.",
+    "concept": "Binary sorting criterion",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q12",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+½+½)",
+      "skills": [
+        "Classify",
+        "Interpret information",
+        "Justify"
+      ],
+      "pattern": "Read a path and choose a matching animal; support insect identification.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A07"
+    },
+    "skills": [
+      "Classify",
+      "Apply criteria"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-23",
+    "number": 23,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Evaluating classification",
+    "title": "A misleading animal name",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "An animal is commonly called a sea lion. It has flippers and breathes with lungs. The mother feeds its young with milk."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal group does it belong to?",
+        "marks": 1,
+        "answer": "Mammals."
+      },
+      {
+        "label": "b",
+        "prompt": "A pupil puts it in the fish group because it swims. Explain using one clear observation why the pupil should change the classification.",
+        "marks": 2,
+        "answer": "Swimming is not limited to fish [1]; the sea lion feeds its young with milk, a characteristic of mammals [1]."
+      }
+    ],
+    "misconception": "No prior knowledge of a named species is needed.",
+    "concept": "Evidence overrides everyday labels",
+    "source": {
+      "school": "Rulang",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q12",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rulang_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Rulang_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Classify"
+      ],
+      "pattern": "Infer mammal despite ability to fly and provide an additional characteristic.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A14"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-24",
+    "number": 24,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Evaluating classification",
+    "title": "A rule about scales",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Covering",
+            "Other recorded features"
+          ],
+          [
+            "A",
+            "Scales",
+            "Fins, gills"
+          ],
+          [
+            "B",
+            "Dry scales",
+            "Lungs, no fins"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "A pupil says that both are fish because they have scales. Do you agree? Explain.",
+        "marks": 2,
+        "answer": "No [1]; A has fins and gills while B has lungs and no fins [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the most likely group for B.",
+        "marks": 1,
+        "answer": "Reptiles."
+      }
+    ],
+    "misconception": "Having scales alone is not sufficient to identify fish.",
+    "concept": "Insufficient evidence from single feature",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (½+½+1)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Classify two entries from covering and evaluate another proposed group.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A06"
+    },
+    "skills": [
+      "Evaluate",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-25",
+    "number": 25,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Evaluating classification",
+    "title": "More information needed",
+    "marks": 2,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil has recorded only that animal Z has two legs and can move on land. He says it must be a bird."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Is the information enough to confirm that Z is a bird? Explain.",
+        "marks": 1,
+        "answer": "No; two legs and moving on land are not unique to birds."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one observation of Z’s body covering that would help confirm it is a bird.",
+        "marks": 1,
+        "answer": "Check whether it has feathers."
+      }
+    ],
+    "misconception": "A conclusion should not go beyond the available evidence.",
+    "concept": "Insufficient evidence; seek distinguishing information",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q2(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=5",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Justify",
+        "Interpret information"
+      ],
+      "pattern": "Select a mammal with reason, list characteristics and name an example.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A11"
+    },
+    "skills": [
+      "Infer",
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-ANI-26",
+    "number": 26,
+    "level": "P3",
+    "topic": "Diversity of Animals",
+    "subtopic": "Evaluating classification",
+    "title": "A revised group chart",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Legs",
+            "Body covering",
+            "Other features"
+          ],
+          [
+            "A",
+            "4",
+            "Hair",
+            "Young feed on milk"
+          ],
+          [
+            "B",
+            "4",
+            "Dry scales",
+            "Lungs"
+          ],
+          [
+            "C",
+            "2",
+            "Feathers",
+            "Beak"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A pupil calls A and B mammals, and C a bird, because A and B have the same number of legs."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which classification is incorrect?",
+        "marks": 1,
+        "answer": "B as a mammal."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the correct group for B and give evidence.",
+        "marks": 2,
+        "answer": "Reptiles [1]; dry scales [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "State a better recorded feature to distinguish A from B.",
+        "marks": 1,
+        "answer": "Body covering: A has hair while B has dry scales. Accept the feature body covering alone."
+      }
+    ],
+    "misconception": "Reject the incorrect rule without rejecting correct classifications.",
+    "concept": "Test a claim with counterexample",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q2(d–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Evaluate"
+      ],
+      "pattern": "Identify a shared feature; use leg count to assess a grouping claim.",
+      "status": "Question, printed marks and accompanying website answer key inspected (31 Dec 2026)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "A12"
+    },
+    "skills": [
+      "Evaluate",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Animals) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Classify animals into amphibians, birds, fish, insects, mammals and reptiles based on observable characteristics; specific species recall not required"
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "A garden fruit label",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "During a garden visit, Rina observed plant P bearing small fruits. There were no flowers on the plant that day."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which broad group of plants does P belong to?",
+        "marks": 1,
+        "answer": "Flowering plants."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using the observation.",
+        "marks": 1,
+        "answer": "P bears fruits, and fruits develop from flowers."
+      }
+    ],
+    "misconception": "Even when flowers are not visible, fruits show that the plant has produced flowers.",
+    "concept": "Fruit develops from a flower",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q10(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Justify",
+        "Compare"
+      ],
+      "pattern": "Classify a fruit-bearing plant and explain; compare reproduction with a fern.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL06"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "A plant across two visits",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Visit",
+            "Observation of plant R"
+          ],
+          [
+            "March",
+            "Leaves and pink flowers"
+          ],
+          [
+            "May",
+            "Leaves and fruits; no flowers seen"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which group does R belong to?",
+        "marks": 1,
+        "answer": "Flowering plants."
+      },
+      {
+        "label": "b",
+        "prompt": "Give one observation that supports your answer.",
+        "marks": 1,
+        "answer": "It had flowers in March / it had fruits in May, which develop from flowers."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why it still belongs to the same group in May.",
+        "marks": 1,
+        "answer": "It produced flowers earlier; a flowering plant does not have flowers all the time."
+      }
+    ],
+    "misconception": "Flowering status does not change just because flowers have fallen.",
+    "concept": "Flower production identifies flowering plants",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Compare"
+      ],
+      "pattern": "Infer flowering status despite absence of blooms; compare habitat.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL10"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "Plant cards for an exhibition",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Recorded observations"
+          ],
+          [
+            "A",
+            "White flowers"
+          ],
+          [
+            "B",
+            "Fern with spore-bearing structures"
+          ],
+          [
+            "C",
+            "Fruits containing seeds"
+          ],
+          [
+            "D",
+            "Moss with spore capsules"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two plants belong to the flowering group?",
+        "marks": 1,
+        "answer": "A and C."
+      },
+      {
+        "label": "b",
+        "prompt": "Give a reason for each choice.",
+        "marks": 2,
+        "answer": "A has flowers [1]. C has fruits; fruits develop from flowers [1]."
+      }
+    ],
+    "misconception": "Do not classify by leaf shape or plant size; use flowers or fruit.",
+    "concept": "Identify flowering plants using two forms of evidence",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q3(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Name groups from drawings, then assess four statements on recorded features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL02"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "An inconspicuous flower",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plant X has small green flowers. Plant Y has large orange flowers. A pupil says only plant Y is a flowering plant because its flowers are colourful."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Do you agree with the pupil? Explain.",
+        "marks": 1,
+        "answer": "No. X also produces flowers, even though they are small and green."
+      },
+      {
+        "label": "b",
+        "prompt": "State a similarity between the two plants based on the information.",
+        "marks": 1,
+        "answer": "Both have flowers."
+      }
+    ],
+    "misconception": "Flowers need not be large or colourful to be flowers.",
+    "concept": "Flowering status not based on flower size or colour",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Follow a key and interpret food-making / fruit-bearing criteria.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL01"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "Inside the fern garden",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "On the underside of the mature leaves of a fern, a pupil sees brown structures. His teacher explains that these structures produce spores. The fern does not produce flowers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which broad plant group does the fern belong to?",
+        "marks": 1,
+        "answer": "Non-flowering plants."
+      },
+      {
+        "label": "b",
+        "prompt": "State how this fern reproduces.",
+        "marks": 1,
+        "answer": "By spores."
+      },
+      {
+        "label": "c",
+        "prompt": "Which observation supports this answer?",
+        "marks": 1,
+        "answer": "It has spore-producing structures on the underside of its leaves."
+      }
+    ],
+    "misconception": "Distinguish spores from the structures that produce them; do not call every brown dot a spore.",
+    "concept": "Fern spore structures as evidence",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "1",
+      "skills": [
+        "Justify",
+        "Infer"
+      ],
+      "pattern": "Use recorded spore evidence to support non-flowering classification.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL11"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "A moss and a flowering plant",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plant M is a moss that produces spores in capsules. Plant N produces flowers followed by fruits containing seeds."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the broad group of M and N.",
+        "marks": 2,
+        "answer": "M: non-flowering plants [1]. N: flowering plants [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare how these two plants reproduce.",
+        "marks": 1,
+        "answer": "M reproduces by spores while N can reproduce by seeds."
+      }
+    ],
+    "misconception": "Use specified examples rather than saying every non-flowering plant reproduces by spores.",
+    "concept": "Compare reproduction in specified plants",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q10(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Justify",
+        "Compare"
+      ],
+      "pattern": "Classify a fruit-bearing plant and explain; compare reproduction with a fern.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL06"
+    },
+    "skills": [
+      "Compare",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "A plant without visible flowers",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two plants K and L have no flowers today. During later observations, K produces flowers while L, a fern, produces spores and never produces flowers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant belongs to the non-flowering group?",
+        "marks": 1,
+        "answer": "L."
+      },
+      {
+        "label": "b",
+        "prompt": "Give two pieces of information that support your choice.",
+        "marks": 2,
+        "answer": "L produces spores [1]; it does not produce flowers [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is the first visit insufficient to identify the non-flowering plant?",
+        "marks": 1,
+        "answer": "Neither had visible flowers that day; K produces flowers later."
+      }
+    ],
+    "misconception": "Absence of flowers at one time is not proof.",
+    "concept": "Evidence from spore production, not a snapshot",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Name two groups and assess a conclusion based on absence of visible flowers.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL03"
+    },
+    "skills": [
+      "Infer",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "Seeds or spores?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Mature plant observation"
+          ],
+          [
+            "P",
+            "Spore-bearing fern leaves"
+          ],
+          [
+            "Q",
+            "Fruit containing seeds"
+          ],
+          [
+            "R",
+            "Flowers"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify the non-flowering plant.",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why Q and R are in the same broad group.",
+        "marks": 1,
+        "answer": "Q bears fruit which develops from flowers, and R has flowers, so both are flowering plants."
+      },
+      {
+        "label": "c",
+        "prompt": "Name what P uses to reproduce.",
+        "marks": 1,
+        "answer": "Spores."
+      }
+    ],
+    "misconception": "Do not use seeds alone to identify all flowering plants; fruit/flowers provide direct evidence.",
+    "concept": "Interpret recorded reproductive feature",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "1",
+      "skills": [
+        "Justify",
+        "Infer"
+      ],
+      "pattern": "Use recorded spore evidence to support non-flowering classification.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL11"
+    },
+    "skills": [
+      "Interpret information",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "Two plants on the school grounds",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A hibiscus and a fern both make their own food. The hibiscus produces flowers and seeds. The fern does not produce flowers and reproduces by spores."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one shared characteristic shown by both plants.",
+        "marks": 1,
+        "answer": "Both make their own food."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare whether each produces flowers.",
+        "marks": 1,
+        "answer": "The hibiscus produces flowers while the fern does not."
+      },
+      {
+        "label": "c",
+        "prompt": "Compare how they reproduce.",
+        "marks": 1,
+        "answer": "The hibiscus can reproduce by seeds whereas the fern reproduces by spores."
+      }
+    ],
+    "misconception": "A difference must refer to both plants and the same feature.",
+    "concept": "Shared food-making; compare distinguishing features",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q8(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Compare",
+        "Justify"
+      ],
+      "pattern": "Justify both are plants, compare reproduction and describe observable difference.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL07"
+    },
+    "skills": [
+      "Compare",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "Field notebook",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Recorded feature",
+            "Plant A",
+            "Plant B"
+          ],
+          [
+            "Habitat",
+            "Soil on land",
+            "Soil on land"
+          ],
+          [
+            "Flowers seen today",
+            "Yes",
+            "No"
+          ],
+          [
+            "Leaf shape",
+            "Oval",
+            "Long and narrow"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity using habitat.",
+        "marks": 1,
+        "answer": "Both grow on land / in soil."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare the observation of flowers.",
+        "marks": 1,
+        "answer": "Flowers were seen on A, but none were seen on B that day."
+      },
+      {
+        "label": "c",
+        "prompt": "Can you conclude B is non-flowering from this table? Explain.",
+        "marks": 1,
+        "answer": "No; B may be a flowering plant that has not produced flowers at the time of observation."
+      }
+    ],
+    "misconception": "Keep the observation separate from the conclusion.",
+    "concept": "Observable features versus inference",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q3(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "2",
+      "skills": [
+        "Observe",
+        "Compare"
+      ],
+      "pattern": "Compare two illustrated plants using features other than size, colour and shape.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL08"
+    },
+    "skills": [
+      "Observe",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "Two water plants",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Feature",
+            "Plant J",
+            "Plant K"
+          ],
+          [
+            "Habitat",
+            "Pond",
+            "Pond"
+          ],
+          [
+            "Position",
+            "Floating on surface",
+            "Fully submerged"
+          ],
+          [
+            "Flowering status",
+            "Flowering",
+            "Flowering"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity in habitat.",
+        "marks": 1,
+        "answer": "Both grow in water / in a pond."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare where J and K are found in the pond.",
+        "marks": 1,
+        "answer": "J floats on the surface while K is fully submerged."
+      },
+      {
+        "label": "c",
+        "prompt": "Which broad group do both plants belong to?",
+        "marks": 1,
+        "answer": "Flowering plants."
+      }
+    ],
+    "misconception": "Not all water plants float; habitat is different from the flowering group.",
+    "concept": "Common habitat; compare recorded growth position",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Interpret information"
+      ],
+      "pattern": "Follow two-level branching chart and compare matching features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL05"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "What is shared?",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Characteristic",
+            "Fern F",
+            "Flowering plant G"
+          ],
+          [
+            "Makes own food",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Needs water",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Produces flowers",
+            "No",
+            "Yes"
+          ],
+          [
+            "Reproduces by spores",
+            "Yes",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Give two similarities based on the table.",
+        "marks": 2,
+        "answer": "Both make their own food [1]; both need water [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "State a difference in whether they produce flowers.",
+        "marks": 1,
+        "answer": "F does not produce flowers while G does."
+      },
+      {
+        "label": "c",
+        "prompt": "Why can both still belong to the broad group of plants?",
+        "marks": 1,
+        "answer": "Both share plant characteristics, such as making their own food."
+      }
+    ],
+    "misconception": "Both flowering and familiar non-flowering plants such as ferns make their own food.",
+    "concept": "Identify evidence of shared plant characteristics",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q8(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Compare",
+        "Justify"
+      ],
+      "pattern": "Justify both are plants, compare reproduction and describe observable difference.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL07"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Land and water plants",
+    "title": "Two planting areas",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plants A and B are growing in the pond. Plants C and D have their roots in soil in the garden bed on land."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest a heading for the group containing A and B.",
+        "marks": 1,
+        "answer": "Water plants."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a heading for the group containing C and D.",
+        "marks": 1,
+        "answer": "Land plants."
+      }
+    ],
+    "misconception": "These headings describe where the plants were growing; they are not the two broad flowering groups.",
+    "concept": "Habitat classification headings",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q3(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "1",
+      "skills": [
+        "Classify"
+      ],
+      "pattern": "Supply subheadings for plants drawn growing on land or in water.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL09"
+    },
+    "skills": [
+      "Classify",
+      "Apply criteria"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Land and water plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Land and water plants",
+    "title": "A mixed collection",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Habitat",
+            "Group"
+          ],
+          [
+            "P",
+            "Land",
+            "Flowering"
+          ],
+          [
+            "Q",
+            "Water",
+            "Flowering"
+          ],
+          [
+            "R",
+            "Land",
+            "Non-flowering"
+          ],
+          [
+            "S",
+            "Water",
+            "Non-flowering"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "List the plants in each group when sorted by habitat.",
+        "marks": 2,
+        "answer": "Land: P and R [1]; water: Q and S [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "List the two flowering plants.",
+        "marks": 1,
+        "answer": "P and Q."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the same plant may be in different groups when sorted by different features.",
+        "marks": 1,
+        "answer": "Habitat and flowering status are different criteria; e.g. P is both a land plant and a flowering plant."
+      }
+    ],
+    "misconception": "A plant can fit different classifications when the criteria are different.",
+    "concept": "Independent sorting criteria",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q5(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use a two-stage chart, read data, identify a missing heading.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL04"
+    },
+    "skills": [
+      "Classify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Land and water plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Land and water plants",
+    "title": "Choosing a better heading",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Group A",
+            "Group B"
+          ],
+          [
+            "Plant P: grows on land, flowers",
+            "Plant R: grows in water, flowers"
+          ],
+          [
+            "Plant Q: grows on land, no flowers ever",
+            "Plant S: grows in water, no flowers ever"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Give the best headings for A and B, based on habitat.",
+        "marks": 2,
+        "answer": "A: land plants [1]; B: water plants [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "A pupil calls group B non-flowering plants. Give one reason why this is incorrect.",
+        "marks": 1,
+        "answer": "R in group B has flowers."
+      }
+    ],
+    "misconception": "Water plants can be flowering plants.",
+    "concept": "Interpret a habitat grouping",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q3(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "1",
+      "skills": [
+        "Classify"
+      ],
+      "pattern": "Supply subheadings for plants drawn growing on land or in water.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL09"
+    },
+    "skills": [
+      "Classify",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Land and water plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Follow both branches",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A key sorts four known plants using their recorded characteristics."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Produces flowers? Yes: Grows in water? Yes → A; No → B. No: Grows in water? Yes → C; No → D."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which letter represents a flowering plant growing on land?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "b",
+        "prompt": "Which letter represents a non-flowering plant growing in water?",
+        "marks": 1,
+        "answer": "C."
+      },
+      {
+        "label": "c",
+        "prompt": "State one similarity between A and C.",
+        "marks": 1,
+        "answer": "Both grow in water."
+      },
+      {
+        "label": "d",
+        "prompt": "Compare whether B and D produce flowers.",
+        "marks": 1,
+        "answer": "B produces flowers while D does not."
+      }
+    ],
+    "misconception": "Use the whole path and distinguish the two criteria.",
+    "concept": "Use full path for recorded plants",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q5(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use a two-stage chart, read data, identify a missing heading.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL04"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Recorded plant features",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "For these four known plants, the key records whether they grow in water and whether they produce flowers or float."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABBAAAAFyCAIAAADDA75RAAA4ZUlEQVR4nO3deVxU1f/H8QMIgoobkOCaO+KuoGBW4oaFG665VJq55FqZZVZmv3L5lrmUWy5lbqW44IKiKLigILilSYqigguogLgAyjLz++PaOIKXhmW43OH1fPjwMZy5c+czd+45Z95zZ+6YabVaAQAAAAAvYq50AQAAAACKLwIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgqpXQBAArKxdtT6RIAIDeR/sFKlwAg/8y0Wq3SNQDIJ6ICABUhNgAqRWAA1Eo/LYT4+ilXCADkpn3/3rrLZAZAjQgMgCrp0gJRAYAq6GIDmQFQHQIDoD5SWiAqAFAdKTaQGQB14SxJgMrwvQUAasc4BqgLgQFQJQ4vAFAjxi5AjQgMgJrwthwA08BoBqgIgQFQH96iA6BejGCA6hAYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAShx3r87O7m6paalKFwIAUIFSShcAAMVUSFjorsB9Z86dTUhMTE/PqFypYrPGTbw8O3br1NnCwkLp6lAInqSnBx057L9v76Ur0bfv3LG1tW1Qt97It99xd3VTujQAKEYIDACQ3d2EhI+/mhZx+rR+Y/ydO/F3gvYFBy38Zdns6V+3bt5CoepKnJaer6Wlpf11+GhpK6vCXfPm7X7f/viD7s/HT57cTUg4ejzsy8mfDO0/sHDvCwDUi8AAAM+5l5z81sj3bsbF2djYDOrTt0sHz7ov1y5jY5N8//7fF/7ZFxy0c2/A1/+bvWvDRqUrzb+wvfuVLqFYKF26dLdOnXt4dWvRtKltuXLRV6/NWTj/+MkT85cuGdi7j6WlpdIFAkCxQGAAgOfM+H7Ozbg4u0qVf1+yrF7t2rp2ezu7Dq+07/BK+7Hvvb9q3VoFK0Rh6dezV7+evXR/NmrQYNaX0zv59ExJTU1KTq7i4KBgbQBQfBAYAOCZKzHX9gUHCSG+mfq5flrQV71q1a8//Uy/xdndzcLc/O+jYb47tvtu33bl2rWU1FTdR2hu3Lq1fM3qo8fD7iQk2FhbO9dvMKBX7+5e3aTbZmk0Hl6dU1JTwwODypYpIzUGHTk8dspkIcTy+Qtf82gnNT5KSWnbtZNtuXKhAYFmZmZCiNibN5b99uvxkyfuJCSUsbGp5ujU3sNjkE9fJ0fH3B+mu1fn5Pv3TwUfKmNTRv8hnD923G+3//rNmy5duWJhbt68cZOJo8a0aNo0l1UVpP6427f99+0NDjkSe/PGveTkihUqtGjS9N23Brm1bCXd5M+tW2Z8P0e63Py1V3R3GuIfYG9nJ11OSU1dt2nj3uCgmOuxWVlZNapX9+7SddigIdalSxv4BOm7dCVaCGFvZ6dbPwCAwAAAzxwMCdFqtU5VqnR67fW83vbrObM2bffT/anVaIQQJ86cHjP5o0cpKVJjRkZG+KmT4adOHgkLnTN9hpmZmYW5eZtWrfcfOhh+6qRn+1elxUIjIp5eCA/XveCOOH0qKyvL3dVNerV9NSZmwIhhDx89kq69n5Fx/8GDyKiLp8+eXbv0l/w9/O9+nLvO99lHrY5FhJ84c2b9LyuaurjI3STf9Qshxn825fyFf3SrSkhM3H/o4IHDh76ZOm1Ar96GFHwzLu69ieNirl/XtVyKjl4QvfTA4UO/L16qi0OSFz5B+iJOn/p0xnRzc/Ovp0y1MOcsggDwFAMiADxz/uIFIUTLps10L2oNlKXRbN65Y9igwbs3+p4/GnYhLMLa2jotLe3DLz5/lJLSzKXxnyt+PXvk6JFdeyaOGm1ubr59z+5Nftuk23q4ugkhQiPCdWsLPRFuV7myXaXKx/QbI8J1Cwsh1mz88+GjR62bt9i48teTQYdOBh3yW7th8rjx1Zyc8vfYszSaP7ZuHvn2u3t9t545eMT3198bNWiQnpG++NeVud8wf/ULIapXrTpp9Jitv68N27v/zKGQPRs3fzB8hJmZ2ewF8x48fCCEeKtP3wthETY2NkKIvw4fvRAWIf2T3v7XaDQTPpsSc/16owYNls2dd3TP3oj9wasW/ly/bt1zkZFzF/2c7dHlfIL0Fwg6cnjExAmpaWk/zPi/Lh065G8bAoBJ4ggDADxzLzlZCJHz4yi/rl/3/c8L9VvWLFnWplVr/ZZBfftNnfSRfsvOfXsTEhMrVqiwcuHP5W1thRAO9vZj33s/NS1t5do1q9avG+jTRwjh7uYmhNC9tk5MSrp85Yp3Vy+h1e7eH5h4L8muUmUhROiJCCGEh9vTF9wJSYlCiEmjxzRv8vQjQ8716zvXr1+Qhz9m2PAJI0dLl5u6uMyZPqPX0MHhJ09qtdpcElT+6hdCLJw1R389tWvVmjR6zO27d7bu2hkaEeHVsVPu1R44fCgy6mLNatXXLPnFtlw5qfGVtu4rF/zcfdCAzTt2fDJ+gv5BhpxPkE7kxQsTP/+slIXFsrkL27m1yf1+AaCk4QgDAOjRaoUQeT28IBnct1+2lohTJ4UQA3r5SGlBZ8SQt4UQsTeu3757VwhR9+XaL9k7XL5yJSExUfz7Tnw7tzYebm20Wm1YRIQQIjEp6VJ0tFOVKjWr15BW0tjZWQixabufFHIKRb8evfT/bFivvrW1dWpaampaWi63yl/9QoisrKxNftveGTvGo1uXxu3aOru7Obu7bd21UwhxMy7uP6s9dOyoEKK3t7cuLUiqODi0bt4iPSP9/IUL+u05nyCdDVs2Z2Zmjh42nLQAADlxhAEAnqlUqZIQQnrhq++9IUPfGzJUuvzKm16JSUnZFjAzM6tRrVq2xqd5IMeXpytVrFi5YqWk5Hu3796RTsXj4ea2fc/u0BMRPby6Se/Et3NroxVaIcSxiHDvrl5hT9+ef/Zydthbg0PCwnbtDdgTuK9hvfpNGjVybdnKs/2r2V49G87c3NyxSpVsjWXLlHn8+HF6erruC80vlI/6szSakR9O1P/Mkr4n6U/+s+Abt24JIRatXLF45QohhFYIrVYr/v1fCJGg9zS98AnSibt9WwhRr3ad/7xTACiBOMIAAM80bugshDh17qzuRaeBzM3MrCyzn3JHa/DxCv2vAYRGRNSsXsPJ0bGqo1PNatWll9ShOV5wW1tbr1u2/PfFS995a7CNjc3OfXs/nTH99R7efv678lS5jll+D63kr/5dewOORYTblis384uvArf4nTkU8k9o+IWwiFHvDDPwTjUajfR/lkaTpdFoNBqtVqv/xGVkZOguv/AJ0ltVlijAwwcA08YRBgB4pkP79j8s+ikuPj445EjHV18r4NocX3pJCBF97Wq29uT795OS7wkhqji8JLV4tGkrhAg9ERF788at+Li3+vT9t73Nxm1bY65fl16Lu7d2zbaqtq1d27Z2FUJkZWUdOnb00xnTv5w9s3WLlrm8m24M+ag//NRJIcSEkaP79uipv6qcm8tMvPh1vFOVKkKIrz75dEi//gWs/7eflxRwDQBgwjjCAADP1Kn1cpcOnkKI6XNmXYm5VsC1ubVqLYTw9fNLSU3Vb/91/TohRM3qNXQ/DVbFwaF2rVpx8fF/bNki9E4lJF3Y6Lf1Zlxcvdq1Hezt5e7LwsKi46uvtW7eIjMz89w/kQWsPK/yUX96eroQItupii5FR0vfTNBnZWUphEhJTcnWLp2w1Xf7trRcv2IBACggAgMAPOebzz6v5uSUkJjYb9i7cxf//Nff5x4+epSl0TxKSTlz7tx3P869/+CBMOzjKz26etnb2SUl3xv54cS/zv+dkZGRkJi4bPWvq9atEUKM+PdLERLptfWGzZvMzc3d/33BLf1qwXrfTUIId9fnvo/7wScf/7Dop4jTp+Pv3MnMzExMStq03e/4yRNCCAc72VxhPHmtv1GDhkKIRSuWh4SFpqal3km4u33P7uETx2VmZmZbc9UqjkKIzTu2p6Y9l7u6de7SsF79C5cuDRkzas+B/XHx8ekZ6XcS7p45d27RyuVDRo80vPi+w95xdnfblt9PcwGAaeMjSQDwnEoVK/654tePvpx24szplWvXrFy7JtsCpa2sxo0e06pZ8/9clY2NzYKZs0d//OGps38NHDFc/6peb7w5oLePfouHW9sNWzY/SU93aehcoXx5qbFihQqN6jeIjLoonj8hqRAi7nZ8cMiRVevWZrvTTq+97tqihUEPtVDltf5+PXuu9d0YFx///ocTdY0VK1To7tVt194A/SW9OnaKjLo4b8nieUsWSy3SLz1bmJsvmztv5MeTIi9e+OiLz7PVY1e5cqE/RgAomQgMAJCdg739umXLj4SF+u/be+rs2YTExPSM9ArlyzeoW9fDrU3fHj2lHxYwhGuLln5rN6xYszrk+PE7CXdtrK2d6zcY0Nune1evbMco2rZubW5urtFo2rV57p14jzZtIqMumpubu7Vspd++7McFew4EBh85EnM99l7yfbvKlV6uWbNfj17dOndR5Mu7ea2/vG35P5avmrdk0ZGw0IePHjnY2b3S1n3ciJFbdm7PtuYRQ99Oz0j3D9x3Ky4+PSNd/yonR8fNv63ZvMMv4MCBqOjo1LRU+8qVqzo6verh4d2lq5EeKQCUNGZ5PRMIAAW5eHsKIUJ8/ZQuBADyr33/3kKISP9gpQsBYBC+wwAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAA6tO+f2+lSwCAfGIEA1SHwACoSaR/sNIlAEAhYDQDVITAAKgSb9EBUCPGLkCNCAyAyvC2HAC1YxwD1MVMq9UqXQOAPHPx9pQuhPj6KVoIABhEd2yBtACoDoEBUCtdZhDEBgDFmP7HkEgLgBoRGAAV088MAFDMkRYAlSIwAKpHbABQzBEVAFUjMAAAntHlT17hAQAknCUJAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGSZabVapWsAigUXb0+lSwAAFC+R/sFKlwAojyMMgBCkBQDAizA7AILAAAAAACAXpZQuACheOPoMABAcWwD0cIQBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAABhn3f1+4eHseCA3JedUHMz538fYMPn6s6KsCACgo9tZNF29PF2/PKd9/l+2qFb4bXLw9dx8OUqQwoHARGACDzBj/cflytjMWzbv/8KF+u9+BvYciwnp4dvFs206p2gAAytp9OOji1StKVwEYC4EBMIhDZbtpo8cnJt+buWyhrvFuUuKc5YsdKtt9MWaCgrUBABRUvYqTVqtduGal0oUAxkJgAAzVs2NXz7btdh08EBR2VGqZsWjeg0cPpYMPytYGAFBKg9p1urR79WB46JkL55WuBTAKfukZyIMZ4z8+ef7cjEXzWjdudvhEWPDxY1KKEEJotdptgQGb9/pHxVzJysp6uVr1/t16DPLuZWZmJt02S6P5099vW2DA9fg4IbQ1nap5d+j81ps9rUuXVvQxAQAKatI7Iw6EhixYvXL1nPlyyzxOf7Jq8597DgXduB1nZWnZuH7DEf0GtW/lVpR1AvlDYADyQPr00WdzZ02bP+dU5Dnpc0pCCK1W+9mPs3YF79ctefHqle+WLrx4NfqbCZOllvmrV/y65U/dAucvR52/HGVZqtSQHj5F/CgAAIWrTo1aPTp22X5g37HTJ9q1dM25QEZm5vtffHIq8m/pz/SMjON/nQ4/e2b62A8HvtmzaIsF8ozAAORND88uAUcOSudEWjx9pvRhpJ3BgbuC9zd4uc7k4aOaNXSxsrQ8fzlq5rKffAN2+XTp1sK5sRDiQGiIjbX1nMnT3Ju3sixVKubWjR1BgWVsbBR+PACAwjB+yPDdh4IWrFn1wsCwfue2U5F/Ozm89NXYD12bNH+U8mhL4J6lG36fs2JxJ4/29pUqF33BgOH4DgOQZ5PeGSGEaNrAWXdmpG2BARbm5iu+/f5V17YVbG1trK1dmzSb++lXQoig0KdfeHC0d3ipsn3Htu1sy5a1Ll26Ye26U0aM8encTalHAQAoRNWqOPbv1v3vqAuBx47kvHZvyEEhxLypX3do41GuTBlHh5fGDX63n5f3k/T0IM7KjWKPIwwooVy8PQ1pj/QPzrmMtVVpIYT+dw8uxV7N0mg6vjtACKHVarVCSBeEEHF370jLTB01buLM6V7vD2nfyq1hnXotnF0a1a1fGA8FAFAICjIvSMa89fbWwD0/rV3VyaN9tqtib92saFu+ubOLfuPrbTw2BeyKvXUzvyUDRYQjDCihchnx87SMRKvRCiGyNJosjUajfUq6KiMzQ7rQsHbd3b+smTN5WjVHp5N/nx05/dMeHwyLusZ5uwGgWCj4vGBfqfLQHn2iY2N2BgXmvFZ3DgxAdTjCABSC2jVqpl2OOrR2i23ZsrksZmFh4dqkmWuTZkKIx0+evDHq7S8X/rBp/tKiKhMAYFzv9x+0cc+OxetX+3R57hOnNatW++tC5LmoC00bOOsaD584Ll1V1FUCecQRBpRcub9RZPjhBSFE365vPn7yZMQXkw+GhybdT87IzLx15/ahiLBJM6eHnTklLTN48viNu3dEx8Y8Tn/yMCXlyMnw+w8e3Ii7VaDHAAAoPAWfF8qXsx3eZ+CN23F++wP0273adxBCfDznm8MRxx+lpt5OuLv0jzW+e3ZaWVp2/PfrcECxxREGoBD07uR14txf2/YHjP1mWrar+nfrLl2IjI7K+Zs+/bp5F0V9AICi8k6vfut2br0eH6ffOKSHT+DRQ6f/OT9mxlT99s9HjecUSSj+OMKAEk3u7aI8HV4QQpiZmc386LN5U7/2aNG6fDlby1Klajg6dfJo//OX33q0aC0ts3H+0sHde9etWcvaqnSl8hVauTT5dtKUqaPGF/QxAAAKT8HnhTI2NqMHDM3WaFmq1KpZP44b/G7t6jUsS5Uqa1OmbbOWy//vf/wIA1TBTPfVTKBkeuFpMfIaGAAAJoN5AciGIwwo6XLOAcwKAFCSMS8A2RAYAAAAAMgiMADPvXXE20gAAOYFQB+BAQAAAIAsAgMAAAAAWSXlLEkvPOMBAOQVH04wGcwLAApFSZgXTD8wMCUAKHQlYXowYcwLAAqdac8LJh4Y9GeFEF8/5QoBYAra9++tu2zac4MJY14AUIhKyLxgyoFBNyswJQAoRLrpwYTnBlPFvADAGEx+XjDZwCDNCkwJAIxEmh5MdW4wScwLAIzKhOcF0zxLEp9PBVA0GG3UgmcKQNEwydHGNAODhLeRABgPI4wa8awBMB4THmFMMDCYZLADUGwx5hR/PEcAipLpjTkmGBgkJhzyABQTjDPqwvMFwNhMdZwx2cAAAAAAoOAIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBVSukCUGjcvTon379/KvhQGZsySteiGs7ubhbm5uePHVe6kEJz8fKl+UuXnDr714OHD4UQO9f/Wb9uXaWLAoDssrKyGr/ibmVpdfbIUaVryb9/oqIWLFty+txZacjVaezcaMvqNUpVBRQ6AoMKvDGw39WYmBdeNfurr328uxdxPSi2ku/ff3fcB8n37ytdiHiSnh505LD/vr2XrkTfvnPH1ta2Qd16I99+x93VTenSADyVbXKxsrR6ycHetWWr9wYPaVC3noKFqUVS8r13x33w4OEDpQsxOoZ0EBiQBy09X0tLS/vr8NHSVlZK15IHKi07HwIO7E++f7+ZS+MFs2Y7VXE0MzNTqpLN2/2+/fEH3Z+Pnzy5m5Bw9HjYl5M/Gdp/oFJVAchFekb6jVu3bty65b9v77xvZ3Xp0EHpioq7Pfv3P3j4INuQ+09UlM87Q5QurZAxpIPAoBoLZ83x6thJ6SpQrEVfuyaE8O7qVdXRSdlKSpcu3a1T5x5e3Vo0bWpbrlz01WtzFs4/fvLE/KVLBvbuY2lpqWx5AHR0k8uDhw/P/H1u1vwfr8XGfjHzWw83t3JlyypdXbEmHZ8pDkOusTGkgy89A6bj8ePHQogyZWyULkT069lrwczZnV573a5SZStLq0YNGsz6croQIiU1NSk5WenqALxAeVvb1zzaLf1hnoW5+YOHD0LCQpWuqLh78uSJKB5DrrExpIMjDCbuxq1by9esPno87E5Cgo21tXP9BgN69e7u1U1/mbjbt/337Q0OORJ788a95OSKFSq0aNL03bcGubVspVvmz61bZnw/R7rc/LVXdO0h/gH2dnaxN28s++3X4ydP3ElIKGNjU83Rqb2HxyCfvk6OjoVSoe6ryX67/ddv3nTpyhULc/PmjZtMHDWmRdOmuaw897L1lzRkzSmpqes2bdwbHBRzPTYrK6tG9ereXboOGzTEunTp3B/jf26fm3FxnXx61q5Va8/Gzfo3fJKe3vy1V2xsbE4HH862Nf4+Gua7Y7vv9m1Xrl1LSU0dM+y9Zat/lRb4atbMr2bNFEL08Or2wzffGvL86j/GDVt8A4ODr8bGZGRm1qhWrX1bj3cGDNR/KvO3HS5diRZC2NvZZdvyAIqV2rVq1ahe/VpsbMz161LLC8cc6UOehgzgksioiz8v/+XkX2fSMzLq1Kw10KdP3x49sy2Tp5FQFN54lY8pbNHK5YtWrpAuZxty5W6S+7bK0mg8vDqnpKaGBwaVLfP0zCVBRw6PnTJZCLF8/sLXPNpJjY9SUtp27WRbrlxoQKDuc6cGDsu5PJV53QgM6SUNgcGUnThzeszkjx6lpEh/ZmRkhJ86GX7q5JGw0DnTZ+gGmvGfTTl/4R/drRISE/cfOnjg8KFvpk4b0Kv3f97L1ZiYASOGPXz0SPrzfkbG/QcPIqMunj57du3SXwqlQsl3P85d57tR9+exiPATZ86s/2VFUxeX/ywyd4as+WZc3HsTx+lmUCHEpejoBdFLDxw+9Pvipbmcmaog2ycXX8+ZtWm7n+5PrdDKLWn48xt788b7kybG3njuMV6Kjr5w6eJvPy+RWvK3HSJOn/p0xnRzc/Ovp0y1MOfAJqAC2Ubg7GOORmP4AH4s/PiYyR+nZ6RLf0ZGXfz6f7Mjoy4WpLzCGq+MNERn85/bysLcvE2r1vsPHQw/ddKz/avSYqEREU8vhIfrAkPE6VNZWVnurm66LZzXYTnnU5nXjcCQXgIRGExWWlrah198/iglpZlL42kfTXZxbnj//gPfHX6LVq7Yvmd3q2bNB/r0kZasXrVq59dff73dK1UdnaytrePi43cE7Pnl999mL5jXrWPH8rblhRBv9en7Vp++L/z28OJVKx8+etS6eYtPJ0ysV6euEOL6zZtHwo5FX71aWBUKIbI0mj+2bh759rv9evaq4uBw6cqV6XNm/hMVtfjXlcvmzpO7i1zKztOaNRrNhM+mxFy/3qhBg0mjxjRt3NjK0urs+b/n/LTgXGTk3EU/T5/ymVwNazb+mb/tk4ssjWbzzh3DBg0e0NunVvUaFhYWQoiPxoz9ctZ3m3ds/3baF/179tYtbMjzK4TIysoaO2Vy7I3r1ZycPh47vp1bGxsbm+s3boQcD738b6n52w5BRw5/OO1zjVbzw4z/42uUQDF3NSbm+o0bQoia1avrGnOOOYYP4CmpqVNmTE/PSG/Xpu2nEybVffnlu4kJq9avW++7Kd9FFuJ4lb8hevz7o8a/P+qFQ25OBm4rD1e3/YcOhkaEPwsMJ8LtKlcWWnEsIly3ttCIcGnhPD3MZ5vuRdNHnjYCQ3rJRGBQjUnTpmZr6fTa64u/nyu3/M59exMSEytWqLBy4c/lbW2FEA729mPfez81LW3l2jWr1q/TjeYLZ83Rv2HtWrUmjR5z++6drbt2hkZE/Oc3rROSEoUQk0aPad7k6Wd4nOvXd65f/z8fkeEVSsYMGz5h5GjpclMXlznTZ/QaOjj85EmtVlvA0wH955oPHD4UGXWxZrXqa5b8YluunLTkK23dVy74ufugAZt37Phk/AS5N9fzvX1yN6hvv6mTPjJkSQOf34AD+y9fuVKxQoUNy1dVcXCQGuvXrav/Mw752A6RFy9M/PyzUhYWy+YubOfWJt+PF4CxPXz06PS5s7MXzMvSaMrb2r7S1l3/2mxjjuEDuH/gvsSkJCdHx2U/zrOytBJCVHV0+mrylPjbtw8cPpS/UgtxvDLSEK3PwG3l7uYmxLNskJiUdPnKFe+uXkKr3b0/MPFekl2lykKI0BMRQggPN7c8PUz9enJOH4ZvBIb0EosDSSYr4tRJIcSAXj7S8KQzYsjbQojYG9dv370rtWRlZW3y2/bO2DEe3bo0btfW2d3N2d1t666dQoibcXH/eUeNnZ2FEJu2+93L4zefDK9Q0q9HL/0/G9arb21tnZqWmpqWlqf7zek/13zo2FEhRG9vb91wLKni4NC6eYv0jPTzFy7IrTzf2yd3g/v2M3BJA5/fI8fDhBADevnoZt+c8rEdNmzZnJmZOXrYcKYWoHiaNG2qNCy4dfYc9dGkqzExpUqV+vbzL7J182xjjuEDuLTkoD59pbSgM3xw/s89WojjlZGGaH0Gbqu6L9d+yd7h8pUrCYmJ4t8jCe3c2ni4tdFqtWEREUKIxKSkS9HRTlWq1KxeI08PU1/O6cPwjcCQXmJxhEE18npa1acDUO3a2dorVaxYuWKlpOR7t+/eqeLgkKXRjPxwov7hTn1P0p/85x0Ne2twSFjYrr0BewL3NaxXv0mjRq4tW3m2fzXb4JXvCqVGc3NzxypVsi1ZtkyZx48fp6en674ilg+GrPnGrVtCiEUrVyxeuUIIoRVCq9WKf/8XQiQkJcmtP9/bJxdmZmY1qlUzZEnDn99bcXFCCJeGDXNZWz62Q9zt20KIerXrGFItAAVZWlo62Nm7tWw5fPDQbO8u5xxzDB/A4+/cEULUrvlytiXrvJy9xXCFOF4ZY4jOxvBt5eHmtn3P7tATET28uklHEtq5tZG+onYsIty7q1fY08MLz16s53VYfuH0YfhGYEgvsQgMJksaLP7zszq79gYciwi3LVdu6qSP2rRq7WBvX9rKyszMbN6SxcvXrDbkjqytrdctW3785ImDR4+ePf/3zn17N233K2NTZvonU3rn+ivUBlYoMTN4ybwyZM0ajUb3/wtlZGTIXZXv7SP0RvxszM3Msr1XJ6fgz6++fGwHjSZLGO25A1BwhrwblXPMydMALoTIuaDc+JaT4UvqM3C8KsgQbSDDt5WHq9v2PbtDI8J7eHULjYioWb2GdJKimtWqS+/7hOYIDHkdll84fRi+ERjSSywCg8lyfOklIUT0tezfWEq+fz8p+Z4QoorDS0KI8FMnhRATRo7Odoa7nDcUQpgJ2TGibWvXtq1dhRBZWVmHjh39dMb0L2fPbN2iZS5vhBtYYcHlUraBnKpUEUJ89cmnQ/r1z98act8+lpalhBApKanZbnXj5s0C1Z2X57eqk5MQIjLqYrdOneXWlo/toDtdCQBTYvgALi15JeZatiWlXz3TZ/hIWOjjVT6mMMMZvq082rQVQoSeiIi9eeNWfNxbffr+295m47atMdevS59Tcm/tqltJwacnHUM2AkN6icV3GEyWW6vWQghfP7+U1OcG31/XrxNC1KxeQzoAmp6eLoSwtrbWX+ZSdLT0schsrKwshRApqSm53K+FhUXHV19r3bxFZmbmuX8iC15hwRlSdu6k89n5bt+WVuDvS7xw+1SqULFUqVJ3ExOko706W3buKODdGf78vuruIYTw3e53NyFBbm2FuB0AqJrhA7i05B9bt+hOqyr5bcP6bOs0fCQ03nhl+BRmOMO3VRUHh9q1asXFx/+xZYvQOxWSdGGj39abcXH1atd2sLfXrcQYw7IxNgLUjsBgsnp09bK3s0tKvjfyw4l/nf87IyMjITFx2epfV61bI4QYMWSotFijBg2FEItWLA8JC01NS72TcHf7nt3DJ47LzMzMuc6qVRyFEJt3bE9NezbqffDJxz8s+ini9On4O3cyMzMTk5I2bfc7fvKEEMLBzj7nSvJaYcG9sOw86da5S8N69S9cujRkzKg9B/bHxcenZ6TfSbh75ty5RSuXDxk9MpfbGrJ9LC0tWzZtptVqP53x1cXLlx4/eXItNnbOwvm/b/wjfwXrGP78duvYqV6dOveSkwePfn/Pgf3J9+8/SU+/fOXKbxvWfTHz23xvh77D3nF2d9vmv6uADwRAsWL4AO7dpatdpcpx8fFjJn984dKlzMzMW/Fx3/74Q85TJBk+EhbieJXvKcwY20r8mw02bN5kbm7u/m9gkH51QToRrbvrc982Lsj0pGP4RmBIL7H4SJLJsrGxWTBz9uiPPzx19q+BI4brX9XrjTcH9PaRLvfr2XOt78a4+Pj3P5yoW6BihQrdvbrt2huQbZ1eHTtFRl2ct2TxvCWLpZYQ/4C42/HBIUdWrVubbeFOr73u2qJFwSssuBeWnacfp7QwN182d97IjydFXrzw0RefZ7vWrnLlXG5r4PaZOGr0sPFjI06f7jV0sK5x2KDBq//YYHidORn+/FpYWCz5fu6ISROu37yZ7THqzt9XkO0AwJQYPoCXLVPm+xnffPDJ5GPhx3u//Wx8G+jTZ+O2rdlWa+BIWIjjVb6nMMPlabLzcGu7YcvmJ+npLg2dK5R/+js5FStUaFS/gfRTd7oHKCmUYbkINgLUjsBgylxbtPRbu2HFmtUhx4/fSbj79Lfoe/t07+ql+8ZSedvyfyxfNW/JoiNhoQ8fPXKws3ulrfu4ESO37Nyec4Ujhr6dnpHuH7jvVly87uDysh8X7DkQGHzkSMz12HvJ9+0qV3q5Zs1+PXp169zlP78XZUiFBffCsvPKydFx829rNu/wCzhwICo6OjUt1b5y5aqOTq96eHh36ZrLDQ3cPm4tW/328+JFK1ec+ydSq9U2qFP37YFvdfXsWMDAkKfnt2b1GtvWrF+76c/A4OCr12PNhFn1qlVf9fAY2m9AwbcDABNj+AD+Slv3P1eu+mnF8pNnTmdkZNSqUXNAb5+BvX1yBgbDR8LCGq8KMoUZY1u1bd3a3Nxco9G0a/PckQSPNm0ioy6am5u7tWyVbeUFH5aLZiNA1czyd/KB4szF21MIEeLrp3QhAExf+/69hRCR/sFKF4LcMC8AKDImOS/wHQYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAlskGhvb9eytdAgATxzijLjxfAIzNVMcZEwwMkf7BSpcAoARhzCn+eI4AFCXTG3NMMDDomGrIA1AcMMKoEc8aAOMx4RHGNAOD6QU7AMUTo41a8EwBKBomOdqYabVapWswFhdvT+lCiK+fooUAMCm695BMclYwbcwLAIzB5OcFUw4MQm9uEEwPAApM/3Czqc4KJo95AUAhKiHzgokHBvH83AAAhcKEZ4WSgHkBQKEz7XnB9AODhOkBQKEw7SmhRGFeAFAoSsK8UFICA5A73UuHktDtAQD/iXkB0DHNsyQBAAAAKBQEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgy02q1StcA4eLtqXQJQHER6R+sdAmA8pgXAB3mBcVxhEF5zAqAPnoEQC8A9NEjFEdgAAAAACCrlNIF4BmOuKGE4z0kIBvmBZRwzAvFBEcYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAKDCoz7vy9cvD0PhIbkvOqDGZ+7eHsGHz9W9FUBioi9ddPF29PF23PK999lu2qF7wYXb8/dh4MUKQwoSswLgA7zQhEgMKjAjPEfly9nO2PRvPsPH+q3+x3YeygirIdnF8+27ZSqDVDK7sNBF69eUboKQBnMC0BOzAvGQ2BQAYfKdtNGj09Mvjdz2UJd492kxDnLFztUtvtizAQFawMUUb2Kk1arXbhmpdKFAMpgXgCyYV4wKgKDOvTs2NWzbbtdBw8EhR2VWmYsmvfg0UPpTSZlawOKXoPadbq0e/VgeOiZC+eVrgVQBvMCoI95waj4pWfVmDH+45Pnz81YNK9142aHT4QFHz8mzRZCCK1Wuy0wYPNe/6iYK1lZWS9Xq96/W49B3r3MzMyk22ZpNH/6+20LDLgeHyeEtqZTNe8Ond96s6d16dKKPiYg/ya9M+JAaMiC1StXz5kvt8zj9CerNv+551DQjdtxVpaWjes3HNFvUPtWbkVZJ2A8zAuAPuYF4yEwqIZ0lPmzubOmzZ9zKvKcdDxaCKHVaj/7cdau4P26JS9evfLd0oUXr0Z/M2Gy1DJ/9Ypft/ypW+D85ajzl6MsS5Ua0sOniB8FUFjq1KjVo2OX7Qf2HTt9ol1L15wLZGRmvv/FJ6ci/5b+TM/IOP7X6fCzZ6aP/XDgmz2LtljAKJgXAH3MC8ZDYFCTHp5dAo4clM59sXj6TOmg887gwF3B+xu8XGfy8FHNGrpYWVqevxw1c9lPvgG7fLp0a+HcWAhxIDTExtp6zuRp7s1bWZYqFXPrxo6gwDI2Ngo/HqBgxg8ZvvtQ0II1q144Mazfue1U5N9ODi99NfZD1ybNH6U82hK4Z+mG3+esWNzJo719pcpFXzBQ6JgXAH3MC0bCdxhUZtI7I4QQTRs4686AsS0wwMLcfMW337/q2raCra2NtbVrk2ZzP/1KCBEU+vSDrY72Di9Vtu/Ytp1t2bLWpUs3rF13yogxPp27KfUogEJRrYpj/27d/466EHjsSM5r94YcFELMm/p1hzYe5cqUcXR4adzgd/t5eT9JTw/ijJMwIcwLgA7zgpFwhEFlrK1KCyH0P2N6KfZqlkbT8d0BQgitVqsVQroghIi7e0daZuqocRNnTvd6f0j7Vm4N69Rr4ezSqG79Iq8dKHxj3np7a+Cen9au6uTRPttVsbduVrQt39zZRb/x9TYemwJ2xd66WYQ1AsbFvADoY14wBo4wqJ5WoxVCZGk0WRqNRvuUdFVGZoZ0oWHturt/WTNn8rRqjk4n/z47cvqnPT4YFnWNcxVD9ewrVR7ao090bMzOoMCc1+q+3wmUKMwLKMmYF4yBIwyqV7tGzbTLUYfWbrEtWzaXxSwsLFybNHNt0kwI8fjJkzdGvf3lwh82zV9aVGUCxvJ+/0Eb9+xYvH61T5fnPk1Rs2q1vy5Enou60LSBs67x8Inj0lVFXSVQhJgXUMIxLxQ6jjCoXt+ubz5+8mTEF5MPhocm3U/OyMy8def2oYiwSTOnh505JS0zePL4jbt3RMfGPE5/8jAl5cjJ8PsPHtyIu6Vs5UChKF/OdnifgTdux/ntD9Bv92rfQQjx8ZxvDkccf5Saejvh7tI/1vju2WlladmRH8GFSWNeQAnHvFDoOMKger07eZ0499e2/QFjv5mW7ar+3bpLFyKjo3L+jkm/bt5FUR9gfO/06rdu59br8XH6jUN6+AQePXT6n/NjZkzVb/981HhOhQHTxrwAMC8ULgKD6pmZmc386LNXXdv6Buw6fzkq7XGao71Dg9p1e3fy8mjRWlpm4/ylvgG7jp89fTM+3sbaunb1Gj5d3vDp8oaylQOFpYyNzegBQ2cvX6TfaFmq1KpZP67y/WP34aAb8XFWllZN6jcc0e+t9q3bKFUnUDSYFwDmhcJlpvsiFJTi4u0pXYj0D1a2EkBZ9AVAQl8AJPSFYoLvMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQZabVapWuocRx8fY0ZLFI/2BjVwIoi74ASOgLgIS+UDxxhEEBhuzl9ASUBPQFQEJfACT0heKJwAAAAABAFoFBGbmHY6IzSg76AiChLwAS+kIxRGAAAAAAIIvAoBi5iEx0RklDXwAk9AVAQl8obggMAAAAAGQRGJSUMygTnVEy0RcACX0BkNAXihUCAwAAAABZBAaF6cdlojNKMvoCIKEvABL6QvFBYAAAAAAgi8AAAAAAQJaZVqstmnty8fYsmjuC6TGxA5H0BeQbfQGQ0BcASdH0haIIDHQDFAoTmB7oCygU9AVAQl8AJMbuC0YPDPo9IcTXz6j3BZPUvn9v3WVVzw30BRQQfQGQ0BcASZH1BeMGBl1PoBuggHRdQqVzA30BhYW+AEjoC4CkCPqCEQOD1BPoBihEUpdQ3dxAX0Choy8AEvoCIDFqXzDWWZL4TB6MR117l7qqhbqoa+9SV7VQF3XtXeqqFupipL3LuKdVJTqjcKl3j1Jv5Sie1LtHqbdyFE/q3aPUWzmKJ6PuUUYJDERnGJta9jG11An1Uss+ppY6oV5q2cfUUifUyxj7mBGPMBCdYQxq3K/UWDOKPzXuV2qsGcWfGvcrNdaM4s94+xW/9AwAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGJT3xsB+zu5ue4MOKF0IoAC5/T/25o2OvXs6u7u9N2FcWlqaIrUBRYzpACWc1AWc3d2+/fGHFy4wfc4saYHugwcWcW0lHIEBQLFzKTp68Kj3b8XHdenQYdm8+TY2NkpXBAAoOv779mZkZGRrfJKeHnBgvyL1gMAAoHg5G3l+6AejEhITe7/pvWDW/6wsrZSuCABQdFwaOiffvx8cciRb+/6DwQ8ePmzs3EiRqko4AgOAYiT81Mnh48fef/BgaP+Bs7/62sKcMQoASpY+3bsLIbb578rWvtV/lxDCx9tbgZpKPCZjAMXFwZAjIz+cmJKa+sHwEV9O/sTMzEzpigAARa3Oy7WbuTQ+HHos8V6SrvH23buhEeGtmjWvVaOmgrWVWAQGAMWCf+C+8VM/fZKe/tmkDyeNHqN0OQAAxfh0756VlbUjYI+uZftuf41G49O9u4JVlWQEBgDK89vtP+XrrzQazXfTvhw+aIjS5QAAlOTdxcvK0srP31/Xsm33LuvSpd/o1EXBqkoyAgMA5QWHHNFoND7e3fv17KV0LQAAhZW3te302msXL1+KjLoohDhz7tzVmJguHTzLlS2rdGklFIEBgPLcWrYUQmzdtfPPrVuUrgUAoDyf7j2EENt27RJCbPXfqWuBIggMAJQ3tP/Ajz8Yp9Vqv/nhfxu3bVW6HACAwl5p6/6SvcOufQGPUlICDux3qlLFvbWr0kWVXAQGAMXCqHeHSZlhxvdzyAwAUMJZmJv3fOONe8nJ02fPfPDwYa83vM050bZy2PQAigv9zLDJb5vS5QAAlNSnew8hxO79geLfH2eAUggMAIoRXWb4+n+zyQwAUJLVqfVy88ZNhBCtmjWvWb2G0uWUaKWULgAAnjPq3WFCiHlLF3/9v9nCzGxAr94KFwQAUMjGVb8pXQKEIDAUBxqNRghhbm6hdCFAcfEsM8yZJYQgM6BEmTRt6gvb923eypusABRBYFDeo0cpQoiyZcsoXQhQjJAZAAAoJggMCou7fTvxXpIQoma16krXAihgz8bNcleNeneYFBuAEiKX7gCUBIZ0gVfdPS6ERRRBMdBHYFBMVlbW1ZiY/5v7vRCiVo0a1atWVboiAAAAIDsCgzJib1zv2q+PdNnMzOyTcROUrQcAAAB4IQKDkmzLlWvs3Oj9oW+3d/dQuhYAAADgBQgMyqhZvQafwAMAAEDxxw+3AQAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgy4iBoX3/3sZbOUosNe5XaqwZxZ8a9ys11oziT437lRprRvFnvP3KKIEh0j/YGKsFdNSyj6mlTqiXWvYxtdQJ9VLLPqaWOqFextjHjPuRJAI0Cpd69yj1Vo7iSb17lHorR/Gk3j1KvZWjeDLqHmWswECAhvGoa+9SV7VQF3XtXeqqFuqirr1LXdVCXYy0d5lptVpjrFfi4u0pXQjx9TPevaAk0OVmlY6z9AUUFvoCIKEvAJIi6AvGDQxCrz8IugTyRf8Qm0pnBQl9AQVEXwAk9AVAUmR9weiBQTzfH4B8U/WsIKEvoFDQFwAJfQGQGLsvFEVgkNAlkG8mMCXooy8g3+gLgIS+AEiKpi8UXWAAAAAAoDr80jMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAICs/welfdx70F8Y2QAAAABJRU5ErkJggg==",
+        "alt": "Grows in water? Yes: Floats on the surface? Yes → J; No → K. No: Produces flowers? Yes → L; No → M."
+      },
+      {
+        "type": "text",
+        "text": "The plants not growing in water grow on land."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State two recorded features of J.",
+        "marks": 2,
+        "answer": "J grows in water [1]; it floats on the surface [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "State a similarity between L and M.",
+        "marks": 1,
+        "answer": "Both grow on land."
+      },
+      {
+        "label": "c",
+        "prompt": "Can the key tell whether J produces flowers? Explain.",
+        "marks": 1,
+        "answer": "No; its path does not record whether it produces flowers."
+      }
+    ],
+    "misconception": "Do not infer features that were not recorded.",
+    "concept": "Compare shared/contrasting branches",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Interpret information"
+      ],
+      "pattern": "Follow two-level branching chart and compare matching features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL05"
+    },
+    "skills": [
+      "Interpret information",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Place the plant cards",
+    "marks": 6,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The diagram sorts the plants below. All plants not growing on land grow in water."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Grows on land? Yes: Produces flowers? Yes → W; No → X. No: Produces flowers? Yes → Y; No → Z."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Card",
+            "Recorded observations"
+          ],
+          [
+            "1",
+            "Water plant; flowers"
+          ],
+          [
+            "2",
+            "Land plant; fruit"
+          ],
+          [
+            "3",
+            "Fern on land; never flowers"
+          ],
+          [
+            "4",
+            "Water fern; never flowers"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Match each card to a letter in the key.",
+        "marks": 4,
+        "answer": "1: Y [1]; 2: W [1]; 3: X [1]; 4: Z [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain the placement of card 2 using both criteria.",
+        "marks": 2,
+        "answer": "It grows on land [1]; it bears fruit, which develops from flowers [1]."
+      }
+    ],
+    "misconception": "Fruit can be used as flowering evidence; do not assume plants in water are all non-flowering.",
+    "concept": "Apply branch criteria with full supplied evidence",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q5(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use a two-stage chart, read data, identify a missing heading.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL04"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Design a sorting rule",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Known flowering status",
+            "Leaf edge"
+          ],
+          [
+            "P",
+            "Flowering",
+            "Smooth"
+          ],
+          [
+            "Q",
+            "Flowering",
+            "Toothed"
+          ],
+          [
+            "R",
+            "Non-flowering",
+            "Smooth"
+          ],
+          [
+            "S",
+            "Non-flowering",
+            "Toothed"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Sort P to S by flowering status, giving the two groups.",
+        "marks": 2,
+        "answer": "Flowering: P and Q [1]; non-flowering: R and S [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Give one other yes/no question that could sort these four plants into two groups.",
+        "marks": 1,
+        "answer": "Does it have a smooth leaf edge? / Does it have a toothed leaf edge?"
+      },
+      {
+        "label": "c",
+        "prompt": "Which two plants have smooth leaf edges?",
+        "marks": 1,
+        "answer": "P and R."
+      }
+    ],
+    "misconception": "Use a consistent observable rule; other sorting criteria need not define the broad scientific group.",
+    "concept": "Create two clear complementary headings",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q3(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Name groups from drawings, then assess four statements on recorded features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL02"
+    },
+    "skills": [
+      "Classify",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Evaluating classification",
+    "title": "A visit too early",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "On Monday, a plant had leaves and no flowers or fruits. A pupil labelled it non-flowering."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Is the evidence enough to confirm the label? Explain.",
+        "marks": 1,
+        "answer": "No. A flowering plant may not have flowers or fruits at the time of the visit."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one observation over time that would show it is a flowering plant.",
+        "marks": 1,
+        "answer": "Observe it later to see if it produces flowers or fruits."
+      },
+      {
+        "label": "c",
+        "prompt": "If the plant later bears fruits, what should its label be? Explain.",
+        "marks": 1,
+        "answer": "Flowering plant, because fruits develop from flowers."
+      }
+    ],
+    "misconception": "Do not mistake not seeing flowers for never producing flowers.",
+    "concept": "Insufficient evidence from snapshot",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Name two groups and assess a conclusion based on absence of visible flowers.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL03"
+    },
+    "skills": [
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Evaluating classification",
+    "title": "A mistaken rule about food",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fern and a sunflower are both green and grow well in sunlight. A pupil says only the sunflower can make its own food because it produces flowers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Do you agree? Explain.",
+        "marks": 1,
+        "answer": "No. Both the fern and sunflower can make their own food."
+      },
+      {
+        "label": "b",
+        "prompt": "Which feature would distinguish their broad plant groups?",
+        "marks": 1,
+        "answer": "The sunflower produces flowers while the fern does not."
+      }
+    ],
+    "misconception": "Flower production is not required for the fern to make its own food.",
+    "concept": "Food-making common in familiar plant groups",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q3(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Name groups from drawings, then assess four statements on recorded features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL02"
+    },
+    "skills": [
+      "Evaluate",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Evaluating classification",
+    "title": "Check the display board",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Recorded characteristics"
+          ],
+          [
+            "A",
+            "Fruit containing seeds; no flowers today"
+          ],
+          [
+            "B",
+            "Fern; produces spores; no flowers ever"
+          ],
+          [
+            "C",
+            "Water plant; flowers"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A display board places A and B in the non-flowering group and C in the flowering group."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant is incorrectly placed?",
+        "marks": 1,
+        "answer": "A."
+      },
+      {
+        "label": "b",
+        "prompt": "Give the correct group and explain using the evidence.",
+        "marks": 2,
+        "answer": "Flowering plants [1]; A bears fruit, which develops from flowers [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Why should the label for C remain unchanged even though it grows in water?",
+        "marks": 1,
+        "answer": "It produces flowers, so it is a flowering plant; habitat is a different criterion."
+      }
+    ],
+    "misconception": "Classify using evidence, not only the absence of visible flowers or habitat.",
+    "concept": "Use evidence to correct incorrect group rule",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Follow a key and interpret food-making / fruit-bearing criteria.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL01"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  }
+];

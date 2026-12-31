@@ -6874,5 +6874,1866 @@
     "moduleId": "zps-science-assessment",
     "schemaVersion": "1.0.0",
     "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "A garden fruit label",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "During a garden visit, Rina observed plant P bearing small fruits. There were no flowers on the plant that day."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which broad group of plants does P belong to?",
+        "marks": 1,
+        "answer": "Flowering plants."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using the observation.",
+        "marks": 1,
+        "answer": "P bears fruits, and fruits develop from flowers."
+      }
+    ],
+    "misconception": "Even when flowers are not visible, fruits show that the plant has produced flowers.",
+    "concept": "Fruit develops from a flower",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q10(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Justify",
+        "Compare"
+      ],
+      "pattern": "Classify a fruit-bearing plant and explain; compare reproduction with a fern.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL06"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "A plant across two visits",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Visit",
+            "Observation of plant R"
+          ],
+          [
+            "March",
+            "Leaves and pink flowers"
+          ],
+          [
+            "May",
+            "Leaves and fruits; no flowers seen"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which group does R belong to?",
+        "marks": 1,
+        "answer": "Flowering plants."
+      },
+      {
+        "label": "b",
+        "prompt": "Give one observation that supports your answer.",
+        "marks": 1,
+        "answer": "It had flowers in March / it had fruits in May, which develop from flowers."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why it still belongs to the same group in May.",
+        "marks": 1,
+        "answer": "It produced flowers earlier; a flowering plant does not have flowers all the time."
+      }
+    ],
+    "misconception": "Flowering status does not change just because flowers have fallen.",
+    "concept": "Flower production identifies flowering plants",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Compare"
+      ],
+      "pattern": "Infer flowering status despite absence of blooms; compare habitat.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL10"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "Plant cards for an exhibition",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Recorded observations"
+          ],
+          [
+            "A",
+            "White flowers"
+          ],
+          [
+            "B",
+            "Fern with spore-bearing structures"
+          ],
+          [
+            "C",
+            "Fruits containing seeds"
+          ],
+          [
+            "D",
+            "Moss with spore capsules"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two plants belong to the flowering group?",
+        "marks": 1,
+        "answer": "A and C."
+      },
+      {
+        "label": "b",
+        "prompt": "Give a reason for each choice.",
+        "marks": 2,
+        "answer": "A has flowers [1]. C has fruits; fruits develop from flowers [1]."
+      }
+    ],
+    "misconception": "Do not classify by leaf shape or plant size; use flowers or fruit.",
+    "concept": "Identify flowering plants using two forms of evidence",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q3(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Name groups from drawings, then assess four statements on recorded features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL02"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Flowering plants",
+    "title": "An inconspicuous flower",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plant X has small green flowers. Plant Y has large orange flowers. A pupil says only plant Y is a flowering plant because its flowers are colourful."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Do you agree with the pupil? Explain.",
+        "marks": 1,
+        "answer": "No. X also produces flowers, even though they are small and green."
+      },
+      {
+        "label": "b",
+        "prompt": "State a similarity between the two plants based on the information.",
+        "marks": 1,
+        "answer": "Both have flowers."
+      }
+    ],
+    "misconception": "Flowers need not be large or colourful to be flowers.",
+    "concept": "Flowering status not based on flower size or colour",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Follow a key and interpret food-making / fruit-bearing criteria.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL01"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "Inside the fern garden",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "On the underside of the mature leaves of a fern, a pupil sees brown structures. His teacher explains that these structures produce spores. The fern does not produce flowers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which broad plant group does the fern belong to?",
+        "marks": 1,
+        "answer": "Non-flowering plants."
+      },
+      {
+        "label": "b",
+        "prompt": "State how this fern reproduces.",
+        "marks": 1,
+        "answer": "By spores."
+      },
+      {
+        "label": "c",
+        "prompt": "Which observation supports this answer?",
+        "marks": 1,
+        "answer": "It has spore-producing structures on the underside of its leaves."
+      }
+    ],
+    "misconception": "Distinguish spores from the structures that produce them; do not call every brown dot a spore.",
+    "concept": "Fern spore structures as evidence",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "1",
+      "skills": [
+        "Justify",
+        "Infer"
+      ],
+      "pattern": "Use recorded spore evidence to support non-flowering classification.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL11"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "A moss and a flowering plant",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plant M is a moss that produces spores in capsules. Plant N produces flowers followed by fruits containing seeds."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the broad group of M and N.",
+        "marks": 2,
+        "answer": "M: non-flowering plants [1]. N: flowering plants [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare how these two plants reproduce.",
+        "marks": 1,
+        "answer": "M reproduces by spores while N can reproduce by seeds."
+      }
+    ],
+    "misconception": "Use specified examples rather than saying every non-flowering plant reproduces by spores.",
+    "concept": "Compare reproduction in specified plants",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q10(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Justify",
+        "Compare"
+      ],
+      "pattern": "Classify a fruit-bearing plant and explain; compare reproduction with a fern.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL06"
+    },
+    "skills": [
+      "Compare",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "A plant without visible flowers",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two plants K and L have no flowers today. During later observations, K produces flowers while L, a fern, produces spores and never produces flowers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant belongs to the non-flowering group?",
+        "marks": 1,
+        "answer": "L."
+      },
+      {
+        "label": "b",
+        "prompt": "Give two pieces of information that support your choice.",
+        "marks": 2,
+        "answer": "L produces spores [1]; it does not produce flowers [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is the first visit insufficient to identify the non-flowering plant?",
+        "marks": 1,
+        "answer": "Neither had visible flowers that day; K produces flowers later."
+      }
+    ],
+    "misconception": "Absence of flowers at one time is not proof.",
+    "concept": "Evidence from spore production, not a snapshot",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Name two groups and assess a conclusion based on absence of visible flowers.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL03"
+    },
+    "skills": [
+      "Infer",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Non-flowering plants",
+    "title": "Seeds or spores?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Mature plant observation"
+          ],
+          [
+            "P",
+            "Spore-bearing fern leaves"
+          ],
+          [
+            "Q",
+            "Fruit containing seeds"
+          ],
+          [
+            "R",
+            "Flowers"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify the non-flowering plant.",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why Q and R are in the same broad group.",
+        "marks": 1,
+        "answer": "Q bears fruit which develops from flowers, and R has flowers, so both are flowering plants."
+      },
+      {
+        "label": "c",
+        "prompt": "Name what P uses to reproduce.",
+        "marks": 1,
+        "answer": "Spores."
+      }
+    ],
+    "misconception": "Do not use seeds alone to identify all flowering plants; fruit/flowers provide direct evidence.",
+    "concept": "Interpret recorded reproductive feature",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "1",
+      "skills": [
+        "Justify",
+        "Infer"
+      ],
+      "pattern": "Use recorded spore evidence to support non-flowering classification.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL11"
+    },
+    "skills": [
+      "Interpret information",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Non-flowering plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "Two plants on the school grounds",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A hibiscus and a fern both make their own food. The hibiscus produces flowers and seeds. The fern does not produce flowers and reproduces by spores."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one shared characteristic shown by both plants.",
+        "marks": 1,
+        "answer": "Both make their own food."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare whether each produces flowers.",
+        "marks": 1,
+        "answer": "The hibiscus produces flowers while the fern does not."
+      },
+      {
+        "label": "c",
+        "prompt": "Compare how they reproduce.",
+        "marks": 1,
+        "answer": "The hibiscus can reproduce by seeds whereas the fern reproduces by spores."
+      }
+    ],
+    "misconception": "A difference must refer to both plants and the same feature.",
+    "concept": "Shared food-making; compare distinguishing features",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q8(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Compare",
+        "Justify"
+      ],
+      "pattern": "Justify both are plants, compare reproduction and describe observable difference.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL07"
+    },
+    "skills": [
+      "Compare",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "Field notebook",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Recorded feature",
+            "Plant A",
+            "Plant B"
+          ],
+          [
+            "Habitat",
+            "Soil on land",
+            "Soil on land"
+          ],
+          [
+            "Flowers seen today",
+            "Yes",
+            "No"
+          ],
+          [
+            "Leaf shape",
+            "Oval",
+            "Long and narrow"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity using habitat.",
+        "marks": 1,
+        "answer": "Both grow on land / in soil."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare the observation of flowers.",
+        "marks": 1,
+        "answer": "Flowers were seen on A, but none were seen on B that day."
+      },
+      {
+        "label": "c",
+        "prompt": "Can you conclude B is non-flowering from this table? Explain.",
+        "marks": 1,
+        "answer": "No; B may be a flowering plant that has not produced flowers at the time of observation."
+      }
+    ],
+    "misconception": "Keep the observation separate from the conclusion.",
+    "concept": "Observable features versus inference",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q3(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "2",
+      "skills": [
+        "Observe",
+        "Compare"
+      ],
+      "pattern": "Compare two illustrated plants using features other than size, colour and shape.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL08"
+    },
+    "skills": [
+      "Observe",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "Two water plants",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Feature",
+            "Plant J",
+            "Plant K"
+          ],
+          [
+            "Habitat",
+            "Pond",
+            "Pond"
+          ],
+          [
+            "Position",
+            "Floating on surface",
+            "Fully submerged"
+          ],
+          [
+            "Flowering status",
+            "Flowering",
+            "Flowering"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity in habitat.",
+        "marks": 1,
+        "answer": "Both grow in water / in a pond."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare where J and K are found in the pond.",
+        "marks": 1,
+        "answer": "J floats on the surface while K is fully submerged."
+      },
+      {
+        "label": "c",
+        "prompt": "Which broad group do both plants belong to?",
+        "marks": 1,
+        "answer": "Flowering plants."
+      }
+    ],
+    "misconception": "Not all water plants float; habitat is different from the flowering group.",
+    "concept": "Common habitat; compare recorded growth position",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Interpret information"
+      ],
+      "pattern": "Follow two-level branching chart and compare matching features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL05"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Comparing plants",
+    "title": "What is shared?",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Characteristic",
+            "Fern F",
+            "Flowering plant G"
+          ],
+          [
+            "Makes own food",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Needs water",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Produces flowers",
+            "No",
+            "Yes"
+          ],
+          [
+            "Reproduces by spores",
+            "Yes",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Give two similarities based on the table.",
+        "marks": 2,
+        "answer": "Both make their own food [1]; both need water [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "State a difference in whether they produce flowers.",
+        "marks": 1,
+        "answer": "F does not produce flowers while G does."
+      },
+      {
+        "label": "c",
+        "prompt": "Why can both still belong to the broad group of plants?",
+        "marks": 1,
+        "answer": "Both share plant characteristics, such as making their own food."
+      }
+    ],
+    "misconception": "Both flowering and familiar non-flowering plants such as ferns make their own food.",
+    "concept": "Identify evidence of shared plant characteristics",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q8(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Compare",
+        "Justify"
+      ],
+      "pattern": "Justify both are plants, compare reproduction and describe observable difference.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL07"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Comparing plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Land and water plants",
+    "title": "Two planting areas",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plants A and B are growing in the pond. Plants C and D have their roots in soil in the garden bed on land."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest a heading for the group containing A and B.",
+        "marks": 1,
+        "answer": "Water plants."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a heading for the group containing C and D.",
+        "marks": 1,
+        "answer": "Land plants."
+      }
+    ],
+    "misconception": "These headings describe where the plants were growing; they are not the two broad flowering groups.",
+    "concept": "Habitat classification headings",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q3(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "1",
+      "skills": [
+        "Classify"
+      ],
+      "pattern": "Supply subheadings for plants drawn growing on land or in water.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL09"
+    },
+    "skills": [
+      "Classify",
+      "Apply criteria"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Land and water plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Land and water plants",
+    "title": "A mixed collection",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Habitat",
+            "Group"
+          ],
+          [
+            "P",
+            "Land",
+            "Flowering"
+          ],
+          [
+            "Q",
+            "Water",
+            "Flowering"
+          ],
+          [
+            "R",
+            "Land",
+            "Non-flowering"
+          ],
+          [
+            "S",
+            "Water",
+            "Non-flowering"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "List the plants in each group when sorted by habitat.",
+        "marks": 2,
+        "answer": "Land: P and R [1]; water: Q and S [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "List the two flowering plants.",
+        "marks": 1,
+        "answer": "P and Q."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the same plant may be in different groups when sorted by different features.",
+        "marks": 1,
+        "answer": "Habitat and flowering status are different criteria; e.g. P is both a land plant and a flowering plant."
+      }
+    ],
+    "misconception": "A plant can fit different classifications when the criteria are different.",
+    "concept": "Independent sorting criteria",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q5(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use a two-stage chart, read data, identify a missing heading.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL04"
+    },
+    "skills": [
+      "Classify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Land and water plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Land and water plants",
+    "title": "Choosing a better heading",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Group A",
+            "Group B"
+          ],
+          [
+            "Plant P: grows on land, flowers",
+            "Plant R: grows in water, flowers"
+          ],
+          [
+            "Plant Q: grows on land, no flowers ever",
+            "Plant S: grows in water, no flowers ever"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Give the best headings for A and B, based on habitat.",
+        "marks": 2,
+        "answer": "A: land plants [1]; B: water plants [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "A pupil calls group B non-flowering plants. Give one reason why this is incorrect.",
+        "marks": 1,
+        "answer": "R in group B has flowers."
+      }
+    ],
+    "misconception": "Water plants can be flowering plants.",
+    "concept": "Interpret a habitat grouping",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q3(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_Raffles_Exam_Papers.pdf#page=11",
+      "marks": "1",
+      "skills": [
+        "Classify"
+      ],
+      "pattern": "Supply subheadings for plants drawn growing on land or in water.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL09"
+    },
+    "skills": [
+      "Classify",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Land and water plants"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Follow both branches",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A key sorts four known plants using their recorded characteristics."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Produces flowers? Yes: Grows in water? Yes → A; No → B. No: Grows in water? Yes → C; No → D."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which letter represents a flowering plant growing on land?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "b",
+        "prompt": "Which letter represents a non-flowering plant growing in water?",
+        "marks": 1,
+        "answer": "C."
+      },
+      {
+        "label": "c",
+        "prompt": "State one similarity between A and C.",
+        "marks": 1,
+        "answer": "Both grow in water."
+      },
+      {
+        "label": "d",
+        "prompt": "Compare whether B and D produce flowers.",
+        "marks": 1,
+        "answer": "B produces flowers while D does not."
+      }
+    ],
+    "misconception": "Use the whole path and distinguish the two criteria.",
+    "concept": "Use full path for recorded plants",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q5(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use a two-stage chart, read data, identify a missing heading.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL04"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Recorded plant features",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "For these four known plants, the key records whether they grow in water and whether they produce flowers or float."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Grows in water? Yes: Floats on the surface? Yes → J; No → K. No: Produces flowers? Yes → L; No → M."
+      },
+      {
+        "type": "text",
+        "text": "The plants not growing in water grow on land."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State two recorded features of J.",
+        "marks": 2,
+        "answer": "J grows in water [1]; it floats on the surface [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "State a similarity between L and M.",
+        "marks": 1,
+        "answer": "Both grow on land."
+      },
+      {
+        "label": "c",
+        "prompt": "Can the key tell whether J produces flowers? Explain.",
+        "marks": 1,
+        "answer": "No; its path does not record whether it produces flowers."
+      }
+    ],
+    "misconception": "Do not infer features that were not recorded.",
+    "concept": "Compare shared/contrasting branches",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Nanyang_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Interpret information"
+      ],
+      "pattern": "Follow two-level branching chart and compare matching features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL05"
+    },
+    "skills": [
+      "Interpret information",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Place the plant cards",
+    "marks": 6,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The diagram sorts the plants below. All plants not growing on land grow in water."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABBAAAAFyCAIAAADDA75RAAA23klEQVR4nO3deVwU9R/H8S8gCigeHAoeeCuheSCnWYn3L/Igr9QO/VlqZWreaSpWHpV5lKV5lD+v8sb7QEEFBUHwJkTRPEEFRAVMjt3fH6PbBg6Csjvs7uv56NFjmRl2PzPsdz6+d441U6vVAgAAAACexlzpAgAAAACUXgQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBAQAAAIAsAgMAAAAAWQQGAAAAALIIDAAAAABkERgAAAAAyCIwAAAAAJBVRukCALwoN38/pUsAgMLE7QxVugQAz89MrVYrXQOA50RUAGBAiA2AgSIwAIZKOy2EbwhSrhAAKEyb3j00j8kMgCEiMAAGSZMWiAoADIImNpAZAINDYAAMj5QWiAoADI4UG8gMgGHhLkmAgeG6BQCGjv0YYFgIDIBB4vACAEPEvgswRAQGwJDwsRwA48DeDDAgBAbA8PARHQDDxR4MMDgEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAOiWT+cOrj6eWQ+z9Py6eXl5rj6ezV59Rc+vCwBGpozSBQBAaRceGbEjeN/JM6dTUlOzs3PsqlRu1qRpZ792Xdp3sLCwULo6FMOj7OyQsMM79+29cCnx1u3btra2jeo3+PDd93w8PJUuDQBKLwIDAMi6k5Iyesqk6BMntCcm376dfDtkX2jIgl8Wz5o6rVXzFgpVh2LbuDXoq++/0/z496NHd1JSjhyL/GLM2Hd691WwMAAozQgMAPB0d9PT3/7wvzeSkqytrfu91bNjW7/6deraWFun37t3Nv7PfaEh2/fumfbNrB1r1yldKYqqXLlyXdp36Nq5S4uXX7atUCHx8l+zF8w7FnN83qKf+/Z4y9LSUukCAaA0IjAAwNMFfjv7RlKSfRW7//28uEHduprpDvb2bV9p0/aVNh//94Plq1cpWCGKq1e37r26ddf8+FKjRjO/mNo+oFtmVlZaeno1R0cFawOAUovAAABPcenKX/tCQ4QQ0yd+rp0WtNWsXn3a+AnaU1x9PC3Mzc8eidywbeuGrVsu/fVXZlbWqcNHypUtK4S4fvPmkpUrjhyLvJ2SYm1l5dqwUZ/uPd7s3EX63TyVyrdzh8ysrKjgkPI2NtLEkLDDH48bI4RYMm/Ba76tpYkZmZnendrbVqgQsSfYzMxMCHH1xvXFv/16LOb47ZQUG2vrGk7ObXx9+wX0dHZyeuaaFl6V9nqdO3osaNfONRvXX7h0ycLcvHmTpiOGDGvx8svF2a6PJd26tXPf3tDwsKs3rt9NT69cqVKLpi+//3Y/z5bu+ZYs+kvHJZz/cckvMadOZufk1HOp3TfgrZ5duz2zkguXEoUQDvb2Dvb2z7EiAGAKCAwA8BQHw8PVarVztWrtX3u9uL87bfbM9VuDND+qVSohxPGTJ4aN+SwjM1OamJOTExUbExUbExYZMXtqoJmZmYW5uZd7q/2HDkbFxvi1eVVaLCI6+vGDqChNYIg+EZuXl+fj4SmlhctXrvQZPPBBRoY0915Ozr379+MSzp84fXrVol8KL/WZVWkv/PX3c1Zv+Of8q6PRUcdPnlzzy9KX3dyKu4mGTxh3Lv5PzY8pqan7Dx08cPjQ9ImT+nTvUXD5Z7700ahjw8aMzs7Jln6MSzg/7ZtZcQnnCy8j+kTs+MCp5ubm08ZNtDDntoEA8HTsHwHgKc6djxdCtHy5Wb5/ND9Tnkq1cfu2gf3671q34dyRyPjIaCsrq4cPH46a/HlGZmYztyZ/LP31dNiRsB27RwwZam5uvnX3rvVBW6Tf9fXwFEJEREdpni3ieJS9nZ19Fbuj2hOjozQLCyFWrvvjQUZGq+Yt1i37NSbkUEzIoaBVa8d8MryGs3PhpRaxKs16/b5544fvvr93w+aTB8M2/Pq/lxo1ys7J/unXZcXaPpKa1auPHDps8/9WRe7df/JQ+O51Gz8aNNjMzGzW/Ln3H9wvuEkLf+nMrKxxgVOzc7Jbe3kHrVp7JuxoSNC2Ab37rNuyuZAaQsIODx7xadbDh98FftmxbdvnWAsAMBEcYQCAp7ibni6EKHiayq9rVn/74wLtKSt/Xuzl3kp7Sr+evSaO/Ex7yvZ9e1NSUytXqrRswY8VbW2FEI4ODh//94Oshw+XrVq5fM3qvgFvCSF8PD2FEJpskJqWdvHSJf9OnYVavWt/cOrdNPsqdkKIiOPRQghfz8eBISUtVQgxcuiw5k0fn6Lj2rCha8OGz1zHIlalMWzgoE8/HCo9ftnNbfbUwO7v9I+KiVGr1cWNVQtmztb+sW7t2iOHDrt15/bmHdsjoqM7t2ufb/nCX3pn8L7UtDRnJ6fF388ta1lWCFHdyXnKmHHJt24dOHzoqQXEnY8f8fmEMhYWi+csaO3pVaziAcDUcIQBAJ5GrRZCFPffwZL+PXvlmxIdGyOE6NM9QPp3ucbgAe8KIa5ev3brzh0hRP06das6OF68dCklNVU8OZLQ2tPL19NLrVZHRkcLIVLT0i4kJjpXq+ZSs5b0JE1cXYUQ67cGSSGn6IpYlUavrt21f2zcoKGVlVXWw6yshw+L9bpCiLy8vPVBW977eJhvl45NWnu7+ni6+nhu3rFdCHEjKang8oW/tLQi/d7qKaUFjUH9B8gVsHbTxtzc3KEDB5EWAOCZCAwA8BRVqlQRQkj/cNf23wHvxEdGS//Z29kV/EUzM7NaNWrkm/g4DxS4eLpK5cp2lasIIW7duS1NkY4bSMcQpP+39vRq7eUlnhx5iHx8eOGff+YOfLu/R4uWO/buafNG57fee2fqrBnb9uzWXNJQiKJXJYQwNzd3qlYt35LSxdnZ2dnPfC1teSrVh6NGTJ09Myo25m56ep5KpT33UfajfMs/86WTb98WQtR1qZNvmXp18k/RSLp1SwjRoG69YlUOAKaJwAAAT9GksasQIvbMabVaXaxfNDczy/c5txBCXeTjFdqXMURER7vUrOXs5FTdydmlRk0pMEQUCAxWVlarFy/530+L3nu7v7W19fZ9e8cHTn29q3/Qzh2Fv1bRqxJCmD3v8ZaCduzdczQ6yrZChRmTpwRvCjp5KPzPiKj4yOgh7w18kZcuuEghfzuVKk+U3BoBgHEjMADAU7Rt08bMzCwpOTk0POzFn82palUhROJfl/NNT793Ly39rhCimmNVaYqvl7cQIuJ49NUb128mJ0nHFoQQvl5eScnJV65dk7KETyuPfE/l3cpjwoiRa35Zenx/6M/ffW9ubvbFrBnXbtwokapKVlRsjBDi0w+H9uzarVaNGlblykn/cC9YSRFJK3Lpyl/5pl++ckXuV3778ef4yOgOr7d9vlcEAJNCYACAp6hXu07Htn5CiKmzZxb8l2hxebq3EkJsCArKzMrSnv7rmtVCCJeatTRfGVbN0bFu7dpJycm/b9oktG6FJD1YF7T5RlJSg7p1HR0c5F7LwsKi3auvtWreIjc398yfcSVSVcmSziOysrLSnnghMfHQ0SPP94TSivy+eZPmtqqS39aued4aAQD/IDAAwNNNn/B5DWfnlNTUXgPfn/PTj6fOnnmQkZGnUmVkZp48c+br7+fcu39fFO20lq6dOjvY26el3/1w1IhT587m5OSkpKYuXvHr8tUrhRCDB7yjvbCUDdZuXG9ubu7zJDBI37qwZsN6IYSPx7+u0/1o7OjvFv4QfeJE8u3bubm5qWlp67cGHYs5LoRwtJfNFcWtqgS91KixEGLh0iXhkRFZD7Nup9zZunvXoBGf5ObmPt8T+nfsZF/FLik5ediY0fEXLuTm5t5MTvrq++/kbpEkhOg58D1XH88tzzprCwAguK0qAMipUrnyH0t//eyLScdPnli2auWyVSvzLVCubNlPhg5zb9b8mU9lbW09f8asoaNHxZ4+1XfwIO1Z3f/zRp8eAdpTfD29127a+Cg7262xa6WKFaWJlStVeqlhI+mbyDQ3VJUk3UoODQ9bvnpVvhdt/9rrHi1alFRVJahXt26rNqxLSk7+YNQIzcTKlSq92bnLjr17nuMJy9vYfBs4/aOxY45GHevxbn/N9L4BbxX+VQwAgKIgMACALEcHh9WLl4RFRuzctzf29OmU1NTsnOxKFSs2ql/f19OrZ9du0hcjFIVHi5ZBq9YuXbki/Nix2yl3rK2sXBs26tMj4M1OnfMdo/Bu1crc3FylUmkuYJD4ennFJZw3Nzf3bOmuPX3x9/N3HwgODQu7cu3q3fR79nZV6ri49OravUuHjs88+lH0qkpQRduKvy9ZPvfnhWGREQ8yMhzt7V/x9vlk8Iebtm997ud8xdvnj2XLf1i6JObkiZycnNq1XPr0COjbI4DAAAAvzqy4NwABoCA3fz8hRPiGIKULAYDn16Z3DyFE3M5QpQsBUCRcwwAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAhqdN7x5KlwAAz4k9GGBwCAyAIYnbGap0CQBQAtibAQaEwAAYJD6iA2CI2HcBhojAABgYPpYDYOjYjwGGxUytVitdA4Bic/P3kx6EbwhStBAAKBLNsQXSAmBwCAyAodJkBkFsAFCKaZ+GRFoADBGBATBg2pkBAEo50gJgoAgMgMEjNgAo5YgKgEEjMAAA/qHJn/wLDwAg4S5JAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACDLTK1WK10DUCq4+fspXQIAoHSJ2xmqdAmA8jjCAAhBWgAAPA3dARAEBgAAAACFKKN0AUDpwtFnAIDg2AKghSMMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBKJJPvpzs5u93ICK84KyPAj938/cLPXZU/1UBABR09eYNN38/N3+/cd9+nW/W0g1r3fz9dh0OUaQwoGQRGIAiCRw+umIF28CFc+89eKA9PejA3kPRkV39Ovp5t1aqNgCAsnYdDjl/+ZLSVQC6QmAAisTRzn7S0OGp6XdnLF6gmXgnLXX2kp8c7ewnD/tUwdoAAAqqWc1ZrVYvWLlM6UIAXSEwAEXVrV0nP+/WOw4eCIk8Ik0JXDj3fsYD6eCDsrUBAJTSqG69jq1fPRgVcTL+nNK1ADrBNz0DxRA4fHTMuTOBC+e2atLs8PHI0GNHpRQhhFCr1VuC92zcuzPhyqW8vLw6NWr27tK1n393MzMz6XfzVKo/dgZtCd5zLTlJCLWLcw3/th3efqObVblyiq4TAOBFjXxv8IGI8Pkrlq2YPU9umb+zHy3f+MfuQyHXbyWVtbRs0rDx4F792rh76rNO4PkQGIBikM4+mjBn5qR5s2PjzkjnKQkh1Gr1hO9n7gjdr1ny/OVLXy9acP5y4vRPx0hT5q1Y+uumPzQLnLuYcO5igmWZMgO6Buh5LQAAJaterdpd23XcemDf0RPHW7f0KLhATm7uB5PHxsadlX7Mzsk5dupE1OmTUz8e1feNbvotFig2AgNQPF39Ou4JOyjdE+mnqTOkk5G2hwbvCN3fqE69MYOGNGvsVtbS8tzFhBmLf9iwZ0dAxy4tXJsIIQ5EhFtbWc0eM8mnubtlmTJXbl7fFhJsY22t8PoAAErC8AGDdh0Kmb9y+VMDw5rtW2Ljzjo7Vp3y8SiPps0zMjM2Be9etPZ/s5f+1N63jUMVO/0XDBQd1zAAxTbyvcFCiJcbuWrujLQleI+FufnSr7591cO7kq2ttZWVR9Nmc8ZPEUKERDy+4MHJwbGqnUM779a25ctblSvXuG79cYOHBXTootRaAABKUI1qTr27vHk2IT74aFjBuXvDDwoh5k6c1tbLt4KNjZNj1U/6v9+rs/+j7OwQ7sqNUo8jDDBRbv5+RZketzO04DJWZcsJIbSvPbhw9XKeStXu/T5CCLVarRZCeiCESLpzW1pm4pBPRsyY2vmDAW3cPRvXa9DC1e2l+g1LYlUAACXgRfqCZNjb724O3v3DquXtfdvkm3X15o3KthWbu7ppT3zdy3f9nh1Xb9543pIBPeEIA0xUIXv8Yi0jUavUQog8lSpPpVKpH5Nm5eTmSA8a162/65eVs8dMquHkHHP29IdTx3f9aGDCX9y3GwBKhRfvCw5V7N7p+lbi1SvbQ4ILztXcAwMwOBxhAEpA3VouDy8mHFq1ybZ8+UIWs7Cw8GjazKNpMyHE348e/WfIu18s+G79vEX6KhMAoFsf9O63bve2n9asCOj4rzNOXarXOBUfdyYh/uVGrpqJh48fk2bpu0qgmDjCANNV+AdFRT+8IITo2emNvx89Gjx5zMGoiLR76Tm5uTdv3zoUHTlyxtTIk7HSMv3HDF+3a1vi1St/Zz96kJkZFhN17/7960k3X2gdAAAl58X7QsUKtoPe6nv9VlLQ/j3a0zu3aSuEGD17+uHoYxlZWbdS7iz6feWG3dvLWlq2e3I5HFBqcYQBKAE92nc+fubUlv17Pp4+Kd+s3l3elB7EJSYU/E6fXl389VEfAEBf3uvea/X2zdeSk7QnDugaEHzk0Ik/zw0LnKg9/fMhw7lFEko/jjDApMl9XFSswwtCCDMzsxmfTZg7cZpvi1YVK9halilTy8m5vW+bH7/4yrdFK2mZdfMW9X+zR32X2lZly1WpWMndrelXI8dNHDL8RdcBAFByXrwv2FhbD+3zTr6JlmXKLJ/5/Sf9369bs5ZlmTLlrW28m7Vc8uU3fAkDDIKZ5tJMwDQ99bYYxQ0MAACjQV8A8uEIA0xdwR5AVwAAU0ZfAPIhMAAAAACQRWAA/vXRER8jAQDoC4A2AgMAAAAAWQQGAAAAALJM5S5JT73jAQAUFycnGA36AoASYQp9wfgDAy0BQIkzhfZgxOgLAEqccfcFIw8M2l0hfEOQcoUAMAZtevfQPDbu3mDE6AsASpCJ9AVjDgyarkBLAFCCNO3BiHuDsaIvANAFo+8LRhsYpK5ASwCgI1J7MNbeYJToCwB0yoj7gnHeJYnzUwHoB3sbQ8FfCoB+GOXexjgDg4SPkQDoDnsYQ8RfDYDuGPEexggDg1EGOwClFvuc0o+/EQB9Mr59jhEGBokRhzwApQT7GcPC3wuArhnrfsZoAwMAAACAF0dgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgKwyShcAk5CXl9fkFZ+ylmVPhx1Rupbn92dCwvzFP584c/r+gwfa05u4vrRpxUqlqgIAQ0RfAAwIgcFU/Kdvr8tXrmh+LGtZtqqjg0dL9//2H9CofgMFCzMUael33//ko/sP7itdiM49ys4OCTu8c9/eC5cSb92+bWtr26h+gw/ffc/Hw1Pp0gCUJPrCC6Iv0BdMB4HBRGXnZF+/efP6zZs79+2d+9XMjm3bKl1Rabd7//77D+43c2syf+Ys52pOZmZmQog/ExIC3hugdGklbOPWoK++/07z49+PHt1JSTlyLPKLMWPf6d1XwcIA6BR9objoC/QF08E1DKZlwczZ8ZHR8ZHRUcEhS+YtqOPikpOTM3nGVxmZmUqXVtpJn8P5d+pc3clZ6grGqly5cl3ad/jp2zlHdu89HXZky8o13q08hBDzFv2ck5OjdHUAShh94bnRF+gLpoPAYKIq2tq+5tt60XdzLczN7z+4Hx4ZoXRFpd2jR4+EEDY21koXonO9unWfP2NW+9det69iV9ay7EuNGs38YqoQIjMrKy09XenqAOgKfaG46Av0BdPBKUkmrW7t2rVq1vzr6tUr165JU1x9PC3Mzc8eidywbeuGrVsu/fVXZlbWqcNHypUte/3mzSUrVxw5Fnk7JcXaysq1YaM+3Xu82blLwaeNSzj/45JfYk6dzM7JqedSu2/AWz27dsu3zI2kpPYB3erWrr173Ubt6Y+ys5u/9oq1tfWJ0MPa0zOzstZu2hAcGnr56pWc3NxaNWq08fZ9r09fZycn7WVWr1+3NzTkyrWreXl5tWrW9O/YaWC/AVblymmWuXrj+uLffj0Wc/x2SoqNtXUNJ+c2vr79AnpqP08+C5ctWbhsqfR4yswZU2bOEEJ07dzlu+lfyf1K4dsqT6Xy7dwhMysrKjikvI2NNDEk7PDH48YIIZbMW/Cab2tpYkZmpnen9rYVKkTsCdZ8fFWU1RSF/imLuxEuXEoUQjjY2zvY28utMgDjQF+gL9AXUBCBAUIIke9Y6rTZM9dvDdL8qFapjp88MWzMZ5oj1Dk5OVGxMVGxMWGREbOnBmr/+tGoY8PGjM7OyZZ+jEs4P+2bWXEJ51+kvKs3rn8wcsTV69c0Uy4kJl5ITIy/cP63H3+WptxISvrviE80HU5aZn7iogOHD/3vp0U21jZCiMtXrvQZPPBBRoa0wL2cnHv378clnD9x+vSqRb+8SIXanrmtLMzNvdxb7T90MCo2xq/Nq9JiEdHRjx9ERWkaQ/SJ2Ly8PB8PT80WLspqaiv4pyzuRog+ETs+cKq5ufm0cRMtzDkmCZgK+gJ9gb4ADQKDSbt85cq169eFEC41a2om5qlUG7dvG9ivf58eAbVr1rKwsHj48OGoyZ9nZGY2c2sy6bMxbq6N7927v2Fb0MJlS7fu3uXerHnfgLek383MyhoXODU7J7u1l/f4T0fWr1PnTmrK8jWr12xY/9xF5uXlfTxuzNXr12o4O4/+eHhrTy9ra+tr16+HH4u4ePmytIxKpfp0wrgr16691KjRyCHDXm7SpKxl2dPnzs7+Yf6ZuLg5C3+cOm6CEGLluj8eZGS0at5i/KcjGtSrL4S4duNGWOTRxCfP81TDPxgy/IMhX8z8euO2rV9Nmty7W49CFi7itvL18Nx/6GBEdNQ/jeF4lL2dnVCLo9FRmmeLiI6SFi7Wav6z6Qr8KYu7EULCDo+a9LlKrfou8EuugARMAX2BvlD4RqAvmCYCg4l6kJFx4szpWfPn5qlUFW1tX/H20Z7br2eviSM/0/y4fd/elNTUypUqLVvwY0VbWyGEo4PDx//9IOvhw2WrVi5fs1rTGHYG70tNS3N2clr8/dyylmWFENWdnKeMGZd869aBw4eer9Q9B/ZfvHSpcqVKa5csr+boKE1sWL9+w/r1NcscOHwoLuG8S42aK3/+xbZCBWniK94+y+b/+Ga/Phu3bRs7/FMba5uUtFQhxMihw5o3fVlaxrVhQ9eGDZ+vsKcq4rby8fQU4p8ekJqWdvHSJf9OnYVavWt/cOrdNPsqdkKIiOPRQghfT89iraZ2Pfn+lEKIom+EuPPxIz6fUMbCYvGcBa09vUpqEwEonegL0jL0hUI2An3BZHEgybSMnDTR1cfT1cfTs4PfkM9GXr5ypUyZMl99Plmzl5H079lL+8fo2BghRJ/uAdKeTmPwgHeFEFevX7t15472kv3e6il1BY1B/Z//HnNhxyKlV9d0hYIOHT0ihOjh759vRao5OrZq3iI7J/tcfLwQoomrqxBi/daguzq7SKuI26p+nbpVHRwvXrqUkpoqnnxi1NrTy9fTS61WR0ZHCyFS09IuJCY6V6vmUrNWsVZTW74/pSjORli7aWNubu7QgYPoCoARoy8I+gJ9Ac/CEQYTZWlp6Wjv4Nmy5aD+7+T7FMHMzKxWjRraUx7vy+rWzfckVSpXtqtcJS397q07t6W9dvLt20KIui518i1Zr07+KUV3MylJCOHWuHEhy1y/eVMIsXDZ0p+WLRVCqIVQq9Xiyf+FEClpaUKIgW/3D4+M3LF3z+7gfY0bNGz60kseLd392ryabz/7Ioq+rXw9Pbfu3hVxPLpr5y7SJ0atPb3UQi2EOBod5d+pc+Tjj5H+2SkXcTU1Cv4pi7URkm7dEkI0qFvvhbYIAANBX6Av0Bcgh8BgWhbMnN25XfvClzE3M8v3OZC03yn6TaYLLqjZcz1T0ZfUplKpNP9/KulG0VZWVqsXLzkWc/zgkSOnz53dvm/v+q1BNtY2U8eO6+H/5nO8bkFF31a+Hp5bd++KiI7q2rlLRHS0S81a0s0oXGrUlA5JRxRoDEVcTY2Cf0pRnI2gUuUVcV0AGC76An2BvoBnIjDg2ZyqVhVCJP6V/+Kn9Hv30tLvCiGqOVbVXvLSlb/yLSl9u402S8syQojMzKx806/fuJFvSnVnZyFEXML5Lu07yFXoXK2aEGLK2PEDevV+1toI71Ye0jfO5OXlHTp6ZHzg1C9mzWjVomXBD12eQ9G3la+XtxAi4nj01RvXbyYnvf1WzyfTvdZt2Xzl2jXpeLRPKw/NkxRrNQtXlI2gudMIAORDXyg6+gKMANcw4Nk83VsJITYEBWVm/Ws//uua1UIIl5q1NGeRSkv+vnmT5vZ5kt/Wrsn3nFUqVS5Tpsyd1BTp+KbGpu3b8i35qo+vEGLD1qA7KSlyFUr3m9uwdcvDhw+Lvl4WFhbtXn2tVfMWubm5Z/6MK/ovFqLo26qao2Pd2rWTkpN/37RJaN3yQnqwLmjzjaSkBnXrOjo4aJ7k+VazcLrYCACMHn2h6OgLMAIEBjxb106dHezt09LvfjhqxKlzZ3NyclJSUxev+HX56pVCiMED3tEs6d+xk30Vu6Tk5GFjRsdfuJCbm3szOemr778reCsMS0vLli83U6vV4wOnnL944e9Hj/66enX2gnn/W/d7viW7tGvfoF69u+np/Yd+sPvA/vR79x5lZ1+8dOm3tasnz3j8FTldOnRs3KBh/IULA4YN2X1gf1JycnZO9u2UOyfPnFm4bMmAoR9Ki300dvR3C3+IPnEi+fbt3Nzc1LS09VuDjsUcF0I42juIklD0bSWe9IC1G9ebm5v7PGkM0t21pRsO+nj866qyIq5m4Yq+EXoOfM/Vx3PLzh3PvzkAGCn6gi62laAvoLTilCQ8m7W19fwZs4aOHhV7+lTfwYO0Z3X/zxt9egRofixvY/Nt4PSPxo45GnWsx7v9NdP7Bry1bsvmfE87YsjQgcM/jj5xovs7/yw5sF//Fb+v1V7MwsLi52/nDB756bUbNz6b/Ln2LM195SzMzRfPmfvh6JFx5+PzLSOEsLezkx4k3UoODQ9bvnpVvgXav/a6R4sWz9gKRVP0bSWE8PX0Xrtp46PsbLfGrpUqVpQmVq5U6aWGjaSvNNKsoKSIq1k4PWwEAEaPvlB09AUYAQIDisSjRcugVWuXrlwRfuzY7ZQ7j7/WvkfAm50657v46RVvnz+WLf9h6ZKYkydycnJq13Lp0yOgb4+Ago3Bs6X7bz/+tHDZ0jN/xqnV6kb16r/b9+1Ofu3yNQYhhEvNWltWrlm1/o/g0NDL166aCbOa1au/6uv7Tq8+mmWcnZw2/rZy47agPQcOJCQmZj3McrCzq+7k/Kqvr3/HTtIyi7+fv/tAcGhY2JVrV++m37O3q1LHxaVX1+5dOnQswUu4ir6tvFu1Mjc3V6lUrb3+9YmRr5dXXMJ5c3Nzz5bu+Z68KKtZOP1sBABGj76gi21FX0DpZPZ8Nx8ozdz8/YQQ4RuClC4EgPFr07uHECJuZ6jShaAw9AUAemOUfYFrGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZRhsY2vTuoXQJAIwc+xnDwt8LgK4Z637GCAND3M5QpUsAYELY55R+/I0A6JPx7XOMMDBoGGvIA1AasIcxRPzVAOiOEe9hjDMwGF+wA1A6sbcxFPylAOiHUe5tzNRqtdI16Iqbv5/0IHxDkKKFADAqms+QjLIrGDf6AgBdMPq+YMyBQWj1BkF7APDCtA83G2tXMHr0BQAlyET6gpEHBvHv3gAAJcKIu4IpoC8AKHHG3ReMPzBIaA8ASoRxtwSTQl8AUCJMoS+YSmAACqf5p4MpDHsAwDPRFwAN47xLEgAAAIASQWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALAIDAAAAAFkEBgAAAACyCAwAAAAAZBEYAAAAAMgiMAAAAACQRWAAAAAAIIvAAAAAAEAWgQEAAACALDO1Wq10DRBu/n5KlwCUFnE7Q5UuAVAefQHQoC8ojiMMyqMrANoYEQCjANDGiFAcgQEAAACArDJKF4B/cMQNJo7PkIB86AswcfSFUoIjDAAAAABkERgAAAAAyCIwAAAAAJBFYAAAAAAgi8AAAAAAQBaBwQB88uVkN3+/AxHhBWd9FPi5m79f6LGj+q8KUMTVmzfc/P3c/P3Gfft1vllLN6x18/fbdThEkcIAfaIvABr0BT0gMBiAwOGjK1awDVw4996DB9rTgw7sPRQd2dWvo593a6VqA5Sy63DI+cuXlK4CUAZ9ASiIvqA7BAYD4GhnP2no8NT0uzMWL9BMvJOWOnvJT4529pOHfapgbYAialZzVqvVC1YuU7oQQBn0BSAf+oJOERgMQ7d2nfy8W+84eCAk8og0JXDh3PsZD6QPmZStDdC/RnXrdWz96sGoiJPx55SuBVAGfQHQRl/QKb7p2WAEDh8dc+5M4MK5rZo0O3w8MvTYUalbCCHUavWW4D0b9+5MuHIpLy+vTo2avbt07eff3czMTPrdPJXqj51BW4L3XEtOEkLt4lzDv22Ht9/oZlWunKLrBDy/ke8NPhARPn/FshWz58kt83f2o+Ub/9h9KOT6raSylpZNGjYe3KtfG3dPfdYJ6A59AdBGX9AdAoPBkI4yT5gzc9K82bFxZ6Tj0UIItVo94fuZO0L3a5Y8f/nS14sWnL+cOP3TMdKUeSuW/rrpD80C5y4mnLuYYFmmzICuAXpeC6Ck1KtVu2u7jlsP7Dt64njrlh4FF8jJzf1g8tjYuLPSj9k5OcdOnYg6fXLqx6P6vtFNv8UCOkFfALTRF3SHwGBIuvp13BN2ULr3xU9TZ0gHnbeHBu8I3d+oTr0xg4Y0a+xW1tLy3MWEGYt/2LBnR0DHLi1cmwghDkSEW1tZzR4zyae5u2WZMlduXt8WEmxjba3w+gAvZviAQbsOhcxfufypjWHN9i2xcWedHatO+XiUR9PmGZkZm4J3L1r7v9lLf2rv28ahip3+CwZKHH0B0EZf0BGuYTAwI98bLIR4uZGr5g4YW4L3WJibL/3q21c9vCvZ2lpbWXk0bTZn/BQhREjE4xNbnRwcq9o5tPNubVu+vFW5co3r1h83eFhAhy5KrQVQImpUc+rd5c2zCfHBR8MKzt0bflAIMXfitLZevhVsbJwcq37S//1enf0fZWeHcMdJGBH6AqBBX9ARjjAYGKuy5YQQ2ueYXrh6OU+lavd+HyGEWq1WCyE9EEIk3bktLTNxyCcjZkzt/MGANu6ejes1aOHq9lL9hnqvHSh5w95+d3Pw7h9WLW/v2ybfrKs3b1S2rdjc1U174utevuv37Lh684YeawR0i74AaKMv6AJHGAyeWqUWQuSpVHkqlUr9mDQrJzdHetC4bv1dv6ycPWZSDSfnmLOnP5w6vutHAxP+4l7FMHgOVeze6fpW4tUr20OCC87VXN8JmBT6AkwZfUEXOMJg8OrWcnl4MeHQqk225csXspiFhYVH02YeTZsJIf5+9Og/Q979YsF36+ct0leZgK580Lvfut3bflqzIqDjv86mcKle41R83JmE+JcbuWomHj5+TJql7yoBPaIvwMTRF0ocRxgMXs9Ob/z96NHgyWMORkWk3UvPyc29efvWoejIkTOmRp6MlZbpP2b4ul3bEq9e+Tv70YPMzLCYqHv3719Puqls5UCJqFjBdtBbfa/fSgrav0d7euc2bYUQo2dPPxx9LCMr61bKnUW/r9ywe3tZS8t2fAkujBp9ASaOvlDiOMJg8Hq073z8zKkt+/d8PH1Svlm9u7wpPYhLTCj4PSa9uvjroz5A997r3mv19s3XkpO0Jw7oGhB85NCJP88NC5yoPf3zIcO5FQaMG30BoC+ULAKDwTMzM5vx2YRXPbw37Nlx7mLCw78fOjk4Nqpbv0f7zr4tWknLrJu3aMOeHcdOn7iRnGxtZVW3Zq2Ajv8J6PgfZSsHSoqNtfXQPu/MWrJQe6JlmTLLZ36/fMPvuw6HXE9OKmtZtmnDxoN7vd2mlZdSdQL6QV8A6Asly0xzIRSU4ubvJz2I2xmqbCWAshgLgISxAEgYC6UE1zAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkGWmVquVrsHkuPn7FWWxuJ2huq4EUBZjAZAwFgAJY6F04giDAoryLmckwBQwFgAJYwGQMBZKJwIDAAAAAFkEBmUUHo6JzjAdjAVAwlgAJIyFUojAAAAAAEAWgUExchGZ6AxTw1gAJIwFQMJYKG0IDAAAAABkERiUVDAoE51hmhgLgISxAEgYC6UKgQEAAACALAKDwrTjMtEZpoyxAEgYC4CEsVB6EBgAAAAAyCIwAAAAAJBlplar9fNKbv5++nkhGB8jOxDJWMBzYywAEsYCINHPWNBHYGAYoEQYQXtgLKBEMBYACWMBkOh6LOg8MGiPhPANQTp9LRilNr17aB4bdG9gLOAFMRYACWMBkOhtLOg2MGhGAsMAL0gzJAy0NzAWUFIYC4CEsQBI9DAWdBgYpJHAMEAJkoaEwfUGxgJKHGMBkDAWAIlOx4Ku7pLEOXnQHcN6dxlWtTAshvXuMqxqYVgM691lWNXCsOjo3aXb26oSnVGyDPcdZbiVo3Qy3HeU4VaO0slw31GGWzlKJ52+o3QSGIjO0DVDeY8ZSp0wXIbyHjOUOmG4DOU9Zih1wnDp4j2mwyMMRGfogiG+rwyxZpR+hvi+MsSaUfoZ4vvKEGtG6ae79xXf9AwAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGPTh6vVrrj6eTVp7Z2Rm5pu1ZOUKVx9PVx/PU+fO5pt1MDzM1cezjX8XfZUJ6FV4ZISrj6dnB7/k27cLzp34ZaCrj+ewsaP1XxigZ0NHj3L18Zz09ZdPnRt3Pr7JKz7NXn3lQmKingsD9Kz/kA+kfxQV8t9/+vZSukxTRGDQB5eatZyqVs1TqY6fPJFvVlRs7JMHMflmHYuNFUJ4t/LQQ4WA/rXx8e3VrfuDjIyps2bkmxV8MDRo184qlSvPmPSFIrUB+vT1pC8q2lbcvGP7wSPh+Wbl5ORM+DIwLy/v0yFDGtavr0h5QKliW76C0iWYIgKDnni2dBcFUkFeXl7sqVMN6tUrU6ZMVEz+wBB9IkYI4e3eSm9FAno2ceRnztWqHY44unnHds3E1LS0qbNnCiG+nDjJ3s5OueoAPXF0cJgydpwQYsqsGffu39ee9ePSJRcSE5s3ffm/A95VqDpAf9YuWRYfGf3U/xZ/P8/c3NzG2mbG5ClKl2mKCAx64tWqlSgQGM7G/5n1MOtVn9Yvv+QWe/pUXl6eZlZGZuaf588LjjDAqFUoX/7rSV8IIWbNn3vrzh1p4uSZX99NT+/xhn/Htn6KVgfoT9fOXTq29buTkvLlnG81E0/HnVu+eqVVuXLfTA20MKdfw3Ql/nV57NQv1Gr1t4HTOdSmCHZAeiL9u//P8+e1L2OIjo0VQni5u3u2dM/Myjob/6dmVsypk3kqVVUHx9q1aum/WkBvXvH26d2tx4OMjCkzvxZCrA/acjA8zNnJafLosUqXBujV9Imf21WusnPf3n2hIUKI7Jzsz7+cnqdSjf54eB0XF6WrAxRz/8H9j8aOycjMHDFkaIfX2ypdjokiMOiJS42aztWq5buMISo2xtzcvFXz5p7u+U9Ykh57t+J8JBi/CSNHSScm/bDkl9kL5puZmc2eMs22AmepwrTYVa4SOGGiECLwm9lp6XfnL16U+Ndlz5bu7/bpq3RpgGLyVKpRkyddvX6tS/sOHw0arHQ5povAoD/SZQzRJx5f5ZynUsWePtW4QYOKthXdmzW3MDePfnIBtNAcfCAwwARoTkz6+ddlWQ+z3uv7NmfiwTR18mv3Zucuael3PxozesXva22sbWZNmWZmZqZ0XYBivlkw72jUMbdGjWdPmaZ0LSaNwKA/Xu7/uowhLj4+IzPTo4W7EKK8jc1LjRtLpyEJIbIeZp07Hy+4gAEm4xVvn9dbvyKEsK1Q4bOPPlG6HEAxU8eOc3RwOHXurEqlmjBiZM3q1ZWuCFDM5h3bV677w76K3U/fzrGyslK6HJNGYNAf6V//Uk4QT5KDl7u7NNezhXtmVta5+D+FEMdPnszLy3OqWtWlRk3l6gX0JyHxYkR0tBDiQUbGjr17lC4HUExF24rD3h8khHCpWatvwFtKlwMo5sSZ09O+mWVpafnjN986OzkpXY6pIzDoT60aNZydnPJUqphTJ4UQ0SdizczMPFq0lOY+vowhJkY8OR+JwwswETk5OeMDp2bnZPu1eVUIMXvBvKd+lRtgImxsbIQQNtZ8ngrTlXTr1vAJ43JycqaOG+/erLnS5YDAoF9eT76NQYoN9evWrVK5sjTLo0ULMzMz6bDDk4MPXMAAk7BgyeL4CxeaN2m68Ns5vbp1z8jMlO6YBAAwQX8/evTJ+LGpaWnv9O7bu1sPpcuBEAQGPdNcxhCfcP5BRoZnC3fNrIq2FRvVbxBz6uSDjAzp/qocYYApiDl18tc1q62srL6ZNt3C3Fz6KrewyIiN27YqXRoAQAGTvpoedz7e19Pz81GfKV0LHiMw6JXmMobQ8DDx5DQkDY+WLTOzslat/yMvL8/ZyYlr3WD0MrOyJkyfplKpxn86UrrTvOaOSZyYBAAmaPGKX3ftD3apUXP+jNkWFhZKl4PHCAx6VbN69epOznkq1cp164QQnk8uYJBIJyyt+P13weEFmIaZ876/fvNmGx/f/j17aSZKX+XGiUkAYGpCwg4v+GVxeRubn+fMrVSxotLl4B9llC7A5Hi5uwft2nn/wf06Li6ODg7aszxathRC3H9wXwjhzQUMMHYhYYc3bd9W0bbizC+m5Js1YeSo8GMR0olJvbp1V6Q8AIA+qVSqcdOmqNXqzKysN/v1KWTJiD3BmktAoR8cYdA3zaED7QsYJPZV7OrVriM95opnGLe09LtTZs4QQkwbP6Gqg2O+udonJiXduqVAfQAA/ZKigtJV4Ok4wqBvAf5vBvi/KTd317oN+iwGUIpd5SpHdu8tZIFXvH3iI6P1Vg9QehTeJgBjZWFhwW6/1OIIAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACBLh4GhTe8euntymCxDfF8ZYs0o/QzxfWWINaP0M8T3lSHWjNJPd+8rnQSGuJ2hunhaQMNQ3mOGUicMl6G8xwylThguQ3mPGUqdMFy6eI/p9pQkAjRKluG+owy3cpROhvuOMtzKUToZ7jvKcCtH6aTTd5SuAgMBGrpjWO8uw6oWhsWw3l2GVS0Mi2G9uwyrWhgWHb27zNRqtS6eV+Lm7yc9CN8QpLtXgSnQ5GYD3c8yFlBSGAuAhLEASPQwFnQbGITWeBAMCTwX7UNsBtoVJIwFvCDGAiBhLAASvY0FnQcG8e/xADw3g+4KEsYCSgRjAZAwFgCJrseCPgKDhCGB52YELUEbYwHPjbEASBgLgEQ/Y0F/gQEAAACAweGbngEAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGQRGAAAAADIIjAAAAAAkEVgAAAAACCLwAAAAABAFoEBAAAAgCwCAwAAAABZBAYAAAAAsggMAAAAAGT9H4ecigs0woehAAAAAElFTkSuQmCC",
+        "alt": "Grows on land? Yes: Produces flowers? Yes → W; No → X. No: Produces flowers? Yes → Y; No → Z."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Card",
+            "Recorded observations"
+          ],
+          [
+            "1",
+            "Water plant; flowers"
+          ],
+          [
+            "2",
+            "Land plant; fruit"
+          ],
+          [
+            "3",
+            "Fern on land; never flowers"
+          ],
+          [
+            "4",
+            "Water fern; never flowers"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Match each card to a letter in the key.",
+        "marks": 4,
+        "answer": "1: Y [1]; 2: W [1]; 3: X [1]; 4: Z [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain the placement of card 2 using both criteria.",
+        "marks": 2,
+        "answer": "It grows on land [1]; it bears fruit, which develops from flowers [1]."
+      }
+    ],
+    "misconception": "Fruit can be used as flowering evidence; do not assume plants in water are all non-flowering.",
+    "concept": "Apply branch criteria with full supplied evidence",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q5(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use a two-stage chart, read data, identify a missing heading.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL04"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Classification keys",
+    "title": "Design a sorting rule",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Known flowering status",
+            "Leaf edge"
+          ],
+          [
+            "P",
+            "Flowering",
+            "Smooth"
+          ],
+          [
+            "Q",
+            "Flowering",
+            "Toothed"
+          ],
+          [
+            "R",
+            "Non-flowering",
+            "Smooth"
+          ],
+          [
+            "S",
+            "Non-flowering",
+            "Toothed"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Sort P to S by flowering status, giving the two groups.",
+        "marks": 2,
+        "answer": "Flowering: P and Q [1]; non-flowering: R and S [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Give one other yes/no question that could sort these four plants into two groups.",
+        "marks": 1,
+        "answer": "Does it have a smooth leaf edge? / Does it have a toothed leaf edge?"
+      },
+      {
+        "label": "c",
+        "prompt": "Which two plants have smooth leaf edges?",
+        "marks": 1,
+        "answer": "P and R."
+      }
+    ],
+    "misconception": "Use a consistent observable rule; other sorting criteria need not define the broad scientific group.",
+    "concept": "Create two clear complementary headings",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q3(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Name groups from drawings, then assess four statements on recorded features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL02"
+    },
+    "skills": [
+      "Classify",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Classification keys"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Evaluating classification",
+    "title": "A visit too early",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "On Monday, a plant had leaves and no flowers or fruits. A pupil labelled it non-flowering."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Is the evidence enough to confirm the label? Explain.",
+        "marks": 1,
+        "answer": "No. A flowering plant may not have flowers or fruits at the time of the visit."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one observation over time that would show it is a flowering plant.",
+        "marks": 1,
+        "answer": "Observe it later to see if it produces flowers or fruits."
+      },
+      {
+        "label": "c",
+        "prompt": "If the plant later bears fruits, what should its label be? Explain.",
+        "marks": 1,
+        "answer": "Flowering plant, because fruits develop from flowers."
+      }
+    ],
+    "misconception": "Do not mistake not seeing flowers for never producing flowers.",
+    "concept": "Insufficient evidence from snapshot",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Name two groups and assess a conclusion based on absence of visible flowers.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL03"
+    },
+    "skills": [
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Evaluating classification",
+    "title": "A mistaken rule about food",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fern and a sunflower are both green and grow well in sunlight. A pupil says only the sunflower can make its own food because it produces flowers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Do you agree? Explain.",
+        "marks": 1,
+        "answer": "No. Both the fern and sunflower can make their own food."
+      },
+      {
+        "label": "b",
+        "prompt": "Which feature would distinguish their broad plant groups?",
+        "marks": 1,
+        "answer": "The sunflower produces flowers while the fern does not."
+      }
+    ],
+    "misconception": "Flower production is not required for the fern to make its own food.",
+    "concept": "Food-making common in familiar plant groups",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q3(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_Raffles_Exam_Papers.pdf#page=9",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Classify",
+        "Evaluate"
+      ],
+      "pattern": "Name groups from drawings, then assess four statements on recorded features.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL02"
+    },
+    "skills": [
+      "Evaluate",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-PLT-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Diversity of Plants",
+    "subtopic": "Evaluating classification",
+    "title": "Check the display board",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Recorded characteristics"
+          ],
+          [
+            "A",
+            "Fruit containing seeds; no flowers today"
+          ],
+          [
+            "B",
+            "Fern; produces spores; no flowers ever"
+          ],
+          [
+            "C",
+            "Water plant; flowers"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A display board places A and B in the non-flowering group and C in the flowering group."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant is incorrectly placed?",
+        "marks": 1,
+        "answer": "A."
+      },
+      {
+        "label": "b",
+        "prompt": "Give the correct group and explain using the evidence.",
+        "marks": 2,
+        "answer": "Flowering plants [1]; A bears fruit, which develops from flowers [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Why should the label for C remain unchanged even though it grows in water?",
+        "marks": 1,
+        "answer": "It produces flowers, so it is a flowering plant; habitat is a different criterion."
+      }
+    ],
+    "misconception": "Classify using evidence, not only the absence of visible flowers or habitat.",
+    "concept": "Use evidence to correct incorrect group rule",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Explain",
+        "Evaluate"
+      ],
+      "pattern": "Follow a key and interpret food-making / fruit-bearing criteria.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PL01"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Plants) (P3)",
+      "properties": [
+        "Evaluating classification"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise flowering and non-flowering plants; classify using similarities and differences of observable characteristics. Habitat is an alternative observable grouping criterion, not a separate broad plant group."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
   }
 ]

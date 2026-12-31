@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -30,23 +30,22 @@
     "example": "index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength",
     "defaultView": "level-topic-catalog",
     "globalSearch": "index.html?mode=global",
-    "pageSize": 12
+    "pageSize": 12,
+    "topicOrder": {
+      "P3": [
+        "Diversity of Living and Non-living Things",
+        "Diversity of Plants",
+        "Diversity of Animals",
+        "Fungi and Bacteria",
+        "Diversity of Materials"
+      ]
+    },
+    "topicOrderBasis": {
+      "url": "https://www.fengshanpri.moe.edu.sg/department/science/information-and-resources/",
+      "note": "Published MPAH 3rd Edition lower-block chapter order, matched to current module groupings. ZPS exact edition not independently verified; classification chapters combined with associated modules."
+    }
   },
   "curriculum": [
-    {
-      "level": "P3",
-      "theme": "Diversity",
-      "topic": "Diversity of Materials",
-      "questionGroups": 33,
-      "subquestions": 79,
-      "marks": 104,
-      "sourceYears": [
-        2024,
-        2025
-      ],
-      "sourcePaperCount": 16,
-      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40"
-    },
     {
       "level": "P3",
       "theme": "Diversity",
@@ -69,6 +68,25 @@
     {
       "level": "P3",
       "theme": "Diversity",
+      "topic": "Diversity of Plants",
+      "questionGroups": 22,
+      "subquestions": 59,
+      "marks": 72,
+      "sourceYears": [
+        2024,
+        2025
+      ],
+      "sourcePaperCount": 10,
+      "sourceReferenceCount": 11,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "sourceReferences": "plants-source-references.csv",
+      "sourceAudit": "plants-source-audit.csv",
+      "teacherReference": "plants-teacher-reference.md",
+      "topicData": "plants-questions.json"
+    },
+    {
+      "level": "P3",
+      "theme": "Diversity",
       "topic": "Diversity of Animals",
       "questionGroups": 26,
       "subquestions": 66,
@@ -84,10 +102,34 @@
       "sourceAudit": "animals-source-audit.csv",
       "teacherReference": "animals-teacher-reference.md",
       "topicData": "animals-questions.json"
+    },
+    {
+      "level": "P3",
+      "theme": "Diversity",
+      "topic": "Diversity of Materials",
+      "questionGroups": 33,
+      "subquestions": 79,
+      "marks": 104,
+      "sourceYears": [
+        2024,
+        2025
+      ],
+      "sourcePaperCount": 16,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40"
     }
   ],
   "requiresBackend": false,
   "requiresNetwork": false,
   "externalLinksRequireNetwork": true,
-  "studentDataCollected": false
+  "studentDataCollected": false,
+  "release": {
+    "versionFile": "release.json",
+    "versionedEntrypoint": "index.v1.5.0.html",
+    "assets": [
+      "styles.v1.5.0.css",
+      "bank.v1.5.0.js",
+      "app.v1.5.0.js"
+    ],
+    "updatePolicy": "Unique filenames per release; network-optional update notification. No service worker or storage clearing."
+  }
 }

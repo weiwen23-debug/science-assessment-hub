@@ -1,13 +1,13 @@
-# ZPS Science Assessment Hub — Integration release 1.4.0
+# ZPS Science Assessment Hub — Integration release 1.5.0
 
 ## Start here
 
 This release combines the approved P3 Diversity of Materials pilot (unchanged) with the P3 Diversity of Living and Non-living Things general-characteristics bank. The standalone teacher workspace retains its original design, filters, previews, selection, worksheet builder and separate print modes. No student accounts, analytics, API or backend are required.
 
 - Existing standalone destination: https://weiwen23-debug.github.io/science-assessment-hub/
-- For a standalone update, extract this ZIP and upload its files to the existing repository root, replacing the four runtime files (index.html, styles.css, app.js, bank.js). Preserve unrelated repository files. Upload the JSON, inventory, manifest and docs alongside them. Do not upload the ZIP itself.
+- For a standalone update, extract this ZIP and upload its files to the existing repository root, replacing matching files and uploading the new release-specific HTML/CSS/JS files and release.json. Preserve unrelated repository files. Upload the JSON, inventory, manifest and docs alongside them. Do not upload the ZIP itself.
 - For the future Master Portal, keep these files together in a dedicated folder (e.g. science-assessment/) and link from the parent navigation to science-assessment/index.html. Relative paths make the module work at a root or in a subfolder. No global parent CSS or JavaScript is required.
-- Double-click index.html for a local preview. All four runtime files must remain together. Source links need internet access.
+- Double-click index.html for a local preview. All release-specific runtime files must remain together. Source links need internet access.
 
 ## Integration contract
 
@@ -41,7 +41,7 @@ Edit questions.json as the canonical source, then regenerate bank.js with Node:
 
     node -e "const fs=require('fs'); const a=JSON.parse(fs.readFileSync('questions.json','utf8')); fs.writeFileSync('bank.js','/* Generated from questions.json. Do not edit separately. */\nwindow.SCIENCE_BANK = '+JSON.stringify(a,null,2)+';\n')"
 
-Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory spans three P3 topics, not a complete P3–P6 bank.
+Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory spans four P3 topics, not a complete P3–P6 bank.
 
 ## Teacher workflow and data safety
 
@@ -88,3 +88,19 @@ Adds 26 original question groups (66 parts, 91 suggested marks) with all six ani
 - Route: index.html?level=P3&topic=Diversity%20of%20Animals
 - Direct question: index.html?question=P3-ANI-01
 The topic is automatically live on the catalog. Deploy as before: unzip and upload the contents to the existing repository root, replacing matching files. No live update has been made.
+
+## Release 1.5 — Plants, textbook sequence and refresh
+Adds 22 groups (59 parts, 72 suggested marks), with 11 source references from 10 local papers. Combined: 103 groups, 256 parts, 332 marks. All previous 81 question records remain identical.
+- plants-questions.json (already included in canonical bank); plants-source-references.csv/.json; plants-source-audit.csv; plants-teacher-reference.md.
+- Topic link: index.html?level=P3&topic=Diversity%20of%20Plants; question link: index.html?question=P3-PLT-01.
+- Topic sequence (catalog, including planned cards, dropdown and global result ordering): Diversity of Living and Non-living Things → Diversity of Plants → Diversity of Animals → Fungi and Bacteria → Diversity of Materials. Based on [published MPAH 3rd Edition lower-block chapter order](https://www.fengshanpri.moe.edu.sg/department/science/information-and-resources/); exact ZPS edition not confirmed. Existing general classification sits in Living and Non-living Things, and animal classification in Animals. The planned Fungi and Bacteria card appears in order before Materials.
+- Existing IDs, selected-question order and localStorage key are unchanged; alphabetical or build-date order is not imposed on worksheets.
+
+### Deploy and resolve stale browser files
+1. Extract the ZIP. Upload its contents to the repository root, including new filenames **index.v1.5.0.html, styles.v1.5.0.css, bank.v1.5.0.js, app.v1.5.0.js, release.json**, and index.html. Preserve unrelated files.
+2. Commit changes and wait for GitHub Pages deployment to complete. Open the newly named entrypoint: https://weiwen23-debug.github.io/science-assessment-hub/index.v1.5.0.html — this URL cannot have cached an earlier release under that name. The normal home URL also points to the latest version once its HTML refreshes.
+3. Verify the footer reads Version 1.5.0 and homepage shows 103 question groups. Existing normal-browser worksheet selections should remain available; do not clear all site data.
+4. If the old homepage still shows a prior version, use https://weiwen23-debug.github.io/science-assessment-hub/?v=1.5.0 or reload the page with cache bypass (Ctrl+Shift+R / Cmd+Shift+R on desktop). Incognito showing newer content strongly suggests a cached document or assets; CDN/deployment delay is another possibility. No live network-cache diagnosis is claimed.
+5. From V1.5 onward, the app checks release.json with a unique query and cache:no-store on hosted pages, initially and on focus (throttled). Newer versions display an open-latest link to the new uniquely named HTML entrypoint. If unavailable or offline, the current bank continues working. A user already running an older cached pre-V1.5 app must load this release once before the new check can help. Do not auto-reload or delete localStorage.
+
+The base app.js, bank.js, and styles.css are canonical maintainable files and are also shipped for regression tests. For every new release increment the version, regenerate bank.js from JSON, update the runtime version constant, duplicate all three assets with new version filenames, update both HTML entrypoints to those filenames, and update release.json and manifest. Retain older versioned assets on the deployed repository so old links still work. GitHub Pages does not let this package control HTTP cache headers. The offline HTML is standalone, does not check online for updates, and cannot replace the GitHub site.
