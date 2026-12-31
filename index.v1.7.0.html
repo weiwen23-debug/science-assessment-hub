@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZPS Science Assessment Hub</title>
+<link rel="stylesheet" href="styles.v1.7.0.css">
+<script defer src="bank.v1.7.0.js"></script><script defer src="app.v1.7.0.js"></script>
+</head>
+<body>
+<header class="header"><div class="shell header-inner"><div class="brand"><span class="logo" aria-hidden="true">✳</span><div><div class="school">ZHONGHUA PRIMARY · SCIENCE</div><h1>Assessment Hub</h1></div></div><span class="pill dark">Teacher workspace</span></div></header>
+<main class="shell" id="main">
+<div id="releaseBanner" class="notice" role="status" hidden><div class="notice-body"><strong>A new version is available.</strong> <a id="releaseLink">Open latest version</a>. Your saved worksheet selections will be retained on the same browser.</div></div>
+<section class="intro"><div><h2>Science question bank</h2><p class="muted">Browse by level and topic, or search the whole bank to build your own worksheet.</p></div><div class="stats"><div><strong id="bankCount">154</strong><span>Question groups</span></div><div><strong id="partCount">396</strong><span>Subquestions</span></div><div><strong id="markCount">488</strong><span>Marks</span></div></div></section>
+<details class="notice"><summary><strong>About the question bank and syllabus</strong></summary><div class="notice-body"><strong>Source-informed, not copied.</strong> Original questions informed by 2024–2025 school exam references, with clearly identified syllabus supplements. Marking guides and difficulty tags are suggested, not official. No 2026 P3 paper was verified. <a href="https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40" target="_blank" rel="noopener noreferrer">MOE syllabus: Diversity of Materials</a> · <a href="https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39" target="_blank" rel="noopener noreferrer">Living and non-living things / Plants / Animals / Fungi and Bacteria</a> · <a href="https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43" target="_blank" rel="noopener noreferrer">Life Cycles</a>.</div></details>
+<nav class="tabs" aria-label="Workspace"><button class="tab active" id="browseTab" aria-pressed="true">Question bank</button><button class="tab" id="worksheetTab" aria-pressed="false">Worksheet builder <span id="tabCount" class="count">0</span></button></nav>
+<section id="browse">
+<div class="navigation-head">
+  <nav class="level-tabs" id="levelTabs" aria-label="Primary level"></nav>
+  <button class="secondary global-button" id="globalSearch"><span aria-hidden="true">⌕</span> Search all questions</button>
+</div>
+<section id="topicPanel" aria-labelledby="topicHeading">
+  <div class="section-heading"><h3 id="topicHeading"></h3><span id="levelSummary" class="muted small"></span></div>
+  <div class="topic-grid" id="topicCards"></div>
+</section>
+<section id="questionPanel" hidden>
+  <div class="topic-heading">
+    <div>
+      <button class="link back-link" id="backTopics">← Back to topics</button>
+      <h3 id="activeTopic" tabindex="-1"></h3>
+      <p class="muted small" id="scopeSummary"></p>
+    </div>
+    <button class="secondary" id="toggleFilters" aria-expanded="false" aria-controls="filterPanel">Filters</button>
+  </div>
+  <nav class="subtopic-tabs" id="subtopicTabs" aria-label="Subtopics"></nav>
+  <div class="workspace"><aside class="filters" id="filterPanel">
+<div class="filter-head"><h3>Filter questions</h3><button class="link" id="reset">Reset</button></div>
+<label for="search" id="searchLabel">Search questions</label><input id="search" type="search" placeholder="Concept, keyword, school…">
+<div class="scope-filters" id="scopeFilters"><label for="level">Level</label><select id="level"></select>
+<label for="topic">Topic</label><select id="topic"></select>
+<label for="subtopic">Subtopic</label><select id="subtopic"></select></div>
+<label for="skill">Process skill</label><select id="skill"></select>
+<label for="difficulty">Suggested difficulty</label><select id="difficulty"><option value="">All difficulties</option><option>Foundation</option><option>Standard</option><option>Challenging</option></select>
+<label for="marks">Marks per group</label><select id="marks"><option value="">Any marks</option><option value="1-2">1–2 marks</option><option value="3-4">3–4 marks</option><option value="5-99">5+ marks</option></select>
+<label for="verb">Question instruction</label><select id="verb"><option value="">All instruction types</option><option value="identify">Identify / name / state</option><option value="explain">Explain / give reason</option><option value="suggest">Suggest</option><option value="compare">Compare / similarity / difference</option><option value="rank">Rank / arrange</option><option value="classify">Classify / match</option><option value="evaluate">Evaluate / agree</option><option value="conclude">Conclude / relationship</option></select>
+<p class="hint">Difficulty is a proposed teacher judgement of reasoning demand, not an empirical difficulty rating.</p>
+</aside>
+
+    <div class="results">
+      <div class="result-toolbar"><div><h3 id="resultCount" aria-live="polite"></h3><p id="resultMarks" class="muted small"></p></div><button class="secondary" id="addVisible">Add all results</button></div>
+      <div id="resultsList"></div>
+      <div class="pagination" id="pagination" hidden><button id="prevPage" class="secondary">← Previous</button><span id="pageInfo" class="small muted" aria-live="polite"></span><button id="nextPage" class="secondary">Next →</button></div>
+    </div>
+  </div>
+</section>
+</section>
+<section id="builder" hidden>
+<div class="builder-top"><div><h3>Worksheet builder</h3><p class="muted">Reorder or remove questions. Print the student version without answers or the teacher guide separately.</p></div><button class="secondary" id="backToBank">Add questions</button></div>
+<div class="builder-grid"><div><div class="settings"><label for="worksheetTitle">Worksheet title</label><input id="worksheetTitle" value="P3 Science — Practice"><div class="setting-row"><label class="check"><input id="showMarks" type="checkbox" checked> Show marks on student copy</label><label class="check"><input id="answerLines" type="checkbox" checked> Include writing lines</label></div></div><div id="selectedList"></div></div>
+<aside class="summary"><h3>Worksheet summary</h3><div class="summary-numbers"><div><strong id="selectedCount">0</strong><span>Groups</span></div><div><strong id="selectedParts">0</strong><span>Parts</span></div><div><strong id="selectedMarks">0</strong><span>Marks</span></div></div><div id="breakdown"></div><button class="primary full" id="printStudent">Print student worksheet</button><button class="secondary full" id="printTeacher">Print teacher marking guide</button><p class="hint">Choose Save as PDF in the browser print dialog if you need a PDF. Answers and sources appear only in the teacher guide.</p><button class="link danger" id="clearSelection">Clear selection</button></aside></div>
+</section>
+<div class="bottom-bar" id="bottomBar"><div><strong id="selectionText">0 selected</strong><span id="selectionMarks"></span></div><button class="primary" id="openBuilder">Build worksheet <span aria-hidden="true">→</span></button></div>
+<footer>Version 1.7.0 · For teacher planning · No student personal data collected · Selection is stored locally on this browser where supported.</footer>
+</main>
+<section id="printArea" aria-hidden="true"></section>
+</body>
+</html>

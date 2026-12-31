@@ -10574,5 +10574,2359 @@ window.SCIENCE_BANK = [
     "moduleId": "zps-science-assessment",
     "schemaVersion": "1.0.0",
     "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Three-stage animal life cycles",
+    "title": "The hatchery journal",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A farm journal has three records of the same chicken: K – an adult hen; L – a chick; M – an egg from which the chick hatched."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Arrange the letters to show the order from egg to adult.",
+        "marks": 1,
+        "answer": "M → L → K."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the stage after the egg.",
+        "marks": 1,
+        "answer": "Young (chick)."
+      },
+      {
+        "label": "c",
+        "prompt": "What must adult chickens produce for the cycle to continue?",
+        "marks": 1,
+        "answer": "Eggs from which chicks can hatch."
+      }
+    ],
+    "misconception": "The adult produces the next generation; it does not turn back into an egg.",
+    "concept": "Chicken: egg, chick, adult",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q27(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=20",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Contrast number of stages and appearance of young; link larval feeding to plant damage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC05"
+    },
+    "skills": [
+      "Identify",
+      "Sequence"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Three-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Three-stage animal life cycles",
+    "title": "A grasshopper’s missing stage",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A grasshopper has the life cycle shown below."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA3AAAAG4CAIAAACLrJJwAAAar0lEQVR4nO3daZxU1YHw4UPboA2YKIs7LsSJiKPjhtpEUUFwg8kyo3FiNEoSMTHyJq/EJBKQaBAdTdRx4afGuLzJTGbIO5qA+24MGDHRicYlJiqQuCABwtbQjfR8KFI2vdH0qap7697n+fGhqKU9dlef+nPurVM9mpubAwAAdFdN0gMAAKC6CUoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKLUJj0AIHlDxo5IeghUt1fmPJn0EIAk9Whubk56DEBipCQlJCshtwQl5JSUpExkJeSQoIQ8alWTc2fNTmokZMPwU8a1/KumhLwRlJA7LWtSSlJCLbNSU0KueJc35IuapHxaPqOcUwG5Iighp9Qk5eB5BfkkKCFHiotGXvUpn+KzyyIl5IegBAAgiqCEvLA8ScVYpIS8EZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEqU16AADlcu9DD06aOnmzd3tyzv0D+vevwHgAssoKJQAAUaxQAtl33RVXjhpxTNKjAMgsK5QAAEQRlAAARHHIG6C1NxYu+MGdt8+d/8yyZcv79+tXP+ywL5551h6DBo0//8tPPzt/5Iijr7/iqviHAGSGoATYxMNPPD5pyuTGpsbCX99+953/nvPzhx5/dOb3rinhQwCyRFACfOC11/94wZSLmpqadhw4cNL5/+eoI+p79ez14isvf/+G6yZNnTyw/4CSPAQgYwQlkH3nf+PrHd3U6mD0lddd29TU1Kd37ztn3jxo190KVx564EE/vH7mZyd84YWXftf2K3TjIQAZ4005ABstXvLeL3/1dAjh9FM+XUzDgm223vqC884vyUMAsscKJZB9XdyH8vnf/ra5uTmEMGrE0W1vPfyQQ/v26bNq9erIhwBkjxVKgI3+/PbbhQt77bFn21tramr2GLR7/EMAskdQAmy0pmFN4UJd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SY2EbBh+yriWf83t5J/roDStUFqmFUi5ltO+OZ8Sajn/53Pyz29QmlYoE9MKpJNpn7LK+eSf00/KMa1QPi2fUc6pgBQy7VMOOX9e5TQoi3L+46dMPK8gbYr/uvPrSfkUn105XE3IY1CaVqiAPE8rAORNHoMSgFyxjkDF5HY1IXdBaVqhYnI7rQCQN7kLSgAASktQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQ0qHx5395aP2wr3xjUuTXue3HPxpaP+zAER8ryagAgLQRlNl08523D60fNrR+2JEnjlm/fn3SwwEg1VasXDFi7AlD64edeOqn1q5b19F9jhl30sb7rF1b4RGScoIym352z5zChaXLlz0595fJDqZdN/zg5qH1ww4ffWzSAwEgfGjbD039+jdDCAsWLbr+lpvavc93r7py8ZL3ampqLpsybZtttqnsAEk7QZlBz7/4whsLF4QQamtrQwh3/S0uAaAjxx19zAmjjgsh3PEfP37x5Zda3frQ44/NefD+EMLZn/nsQfsfkMD4SDdBmUF33zM7hLBt375n/cvpIYQn5j61bPnyhMdEF+wzblTSQwBy7dsXfH377bZ7f8OGyd+9pKmpqXj90mVLv3PFjBDC3oMHn3/OhOQGSHoJyqxZ19h438MPhxBGHzPyU2P/MYSwfv36OQ/cn/S46Mw+40apSSBx/bbv962vXRBCeO31P950+w+L10+7YsbS5ctqa2svn/qdXj17JTdA0ktQZs3DTzy2ctXKEMK440/Yc/fd/37ffUMId90zu5OHLPzTosnTLzn24ycfOOJjoz4xbspl3134p0Ud3flLk742tH7YOV+d2O6tn53whaH1wy6YclEn/7mnnp43tH7YDbfeEkJYuWpV4c1DhT85PKVSSgKpMnbMCcceeVQI4eY7b3/1D6+FEH5+370PP/F4CGHCWeOH7jMk2eGRWoIya+6+Z04IYYcBA4cdfEgI4eQxJ4QQXnnt96++9lq793/sqV98/PTT7poz+93FixubGt9+953/P/tnp5z9uede+G0lh51DUhJIp4u/8a1t+/Zdv379lMsufeudt6d//6oQwn5D9j33rPFJD430EpSZ8u57782b/0wI4aTRY2pqakIIJx238UK7i5Svv/nG1y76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/E8JmfPzHpQFphVKyLQCVcT8TyRzfoGg/IBphUimFQDySVACABAl79sGAQAQSVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEEVQAgAQRVACABBFUAIAEOV/AbfzWS85VWA6AAAAAElFTkSuQmCC",
+        "alt": "Cycle clockwise: Egg → X → Adult → Egg."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name stage X.",
+        "marks": 1,
+        "answer": "Nymph (young grasshopper)."
+      },
+      {
+        "label": "b",
+        "prompt": "How many stages are in this life cycle?",
+        "marks": 1,
+        "answer": "Three."
+      },
+      {
+        "label": "c",
+        "prompt": "What is one difference between the young and adult grasshopper?",
+        "marks": 1,
+        "answer": "The young is smaller than the adult / its wings are not fully developed, whereas the adult has developed wings (for the familiar winged grasshopper)."
+      }
+    ],
+    "misconception": "Nymph is the usual term for the young stage of a grasshopper; there is no pupa stage.",
+    "concept": "Grasshopper: egg, nymph, adult",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=30",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Name nymph, explain why moulting allows growth and how many eggs increase chances of offspring survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC12"
+    },
+    "skills": [
+      "Identify",
+      "Sequence"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Three-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Three-stage animal life cycles",
+    "title": "Cockroach growth records",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A wildlife educator shows records of a cockroach. In the first record a small wingless cockroach has hatched. Later it has shed its hard outer covering several times as it grows."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the stage of the small cockroach.",
+        "marks": 1,
+        "answer": "Nymph."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why it sheds its outer covering as it grows.",
+        "marks": 1,
+        "answer": "The old hard outer covering cannot grow with the cockroach; shedding it allows the cockroach to grow larger."
+      },
+      {
+        "label": "c",
+        "prompt": "Name the stage it eventually develops into.",
+        "marks": 1,
+        "answer": "Adult."
+      }
+    ],
+    "misconception": "Moulting is part of growth; each moult does not count as a new broad life-cycle stage.",
+    "concept": "Moulting permits nymph growth",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=30",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Name nymph, explain why moulting allows growth and how many eggs increase chances of offspring survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC12"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Three-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Three-stage animal life cycles",
+    "title": "A pond observation log",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Record",
+            "Observation"
+          ],
+          [
+            "A",
+            "Tadpole swimming with a tail"
+          ],
+          [
+            "B",
+            "Adult frog with four legs and no tail"
+          ],
+          [
+            "C",
+            "Frog eggs in water"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Put the records in the correct sequence, starting from the eggs.",
+        "marks": 1,
+        "answer": "C → A → B."
+      },
+      {
+        "label": "b",
+        "prompt": "State one observable difference between the tadpole in A and adult frog in B.",
+        "marks": 1,
+        "answer": "The tadpole has a tail but the adult frog has no tail."
+      },
+      {
+        "label": "c",
+        "prompt": "How many broad stages are there in this P3 model?",
+        "marks": 1,
+        "answer": "Three."
+      }
+    ],
+    "misconception": "Froglets are transitional forms in the young stage in the three-stage P3 model; the frog has no pupa.",
+    "concept": "Frog: egg, tadpole, adult frog",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q9",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_AiTong_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_AiTong_Exam_Papers.pdf#page=11",
+      "marks": "2",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use two characteristics to group familiar animals.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC14"
+    },
+    "skills": [
+      "Identify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Three-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Three-stage animal life cycles",
+    "title": "A young insect changes",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A young grasshopper grows larger after shedding its outer covering. It gradually develops into an adult. The observation record shows no pupa stage."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "A pupil says every insect has a pupa stage. Do you agree? Explain using this record.",
+        "marks": 1,
+        "answer": "No. The grasshopper develops from nymph to adult without a pupa stage."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the three stages of the grasshopper’s life cycle.",
+        "marks": 1,
+        "answer": "Egg, nymph, adult."
+      },
+      {
+        "label": "c",
+        "prompt": "State another insect with a three-stage life cycle.",
+        "marks": 1,
+        "answer": "Cockroach."
+      }
+    ],
+    "misconception": "Do not treat all insects as four-stage animals.",
+    "concept": "Nymph growth differs from pupation",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=30",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Name nymph, explain why moulting allows growth and how many eggs increase chances of offspring survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC12"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Three-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Four-stage animal life cycles",
+    "title": "Butterfly observation cards",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four information cards describe a butterfly: P – a caterpillar, Q – a butterfly, R – an egg, S – a chrysalis."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Arrange P, Q, R and S from egg to adult.",
+        "marks": 1,
+        "answer": "R → P → S → Q."
+      },
+      {
+        "label": "b",
+        "prompt": "Give the scientific stage name for P.",
+        "marks": 1,
+        "answer": "Larva."
+      },
+      {
+        "label": "c",
+        "prompt": "Give the scientific stage name for S.",
+        "marks": 1,
+        "answer": "Pupa."
+      }
+    ],
+    "misconception": "A caterpillar is a larva; a chrysalis is a pupa.",
+    "concept": "Butterfly: egg, larva, pupa, adult",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q27(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=20",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Contrast number of stages and appearance of young; link larval feeding to plant damage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC05"
+    },
+    "skills": [
+      "Sequence",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Four-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Four-stage animal life cycles",
+    "title": "Beetle transformation",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Observation",
+            "Description"
+          ],
+          [
+            "Monday",
+            "A worm-like young beetle eats food."
+          ],
+          [
+            "Later",
+            "The same animal changes into a non-feeding form."
+          ],
+          [
+            "Later still",
+            "An adult beetle emerges."
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the stage on Monday.",
+        "marks": 1,
+        "answer": "Larva."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the non-feeding stage.",
+        "marks": 1,
+        "answer": "Pupa."
+      },
+      {
+        "label": "c",
+        "prompt": "How does the pupa differ from the larva in feeding?",
+        "marks": 1,
+        "answer": "The pupa does not feed, but the larva feeds."
+      }
+    ],
+    "misconception": "Pupae are living and use stored nutrients; no external feeding does not mean non-living.",
+    "concept": "Beetle pupa and larva",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q27(a–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=19",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "5 (1+1+1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Identify",
+        "Compare"
+      ],
+      "pattern": "Interpret sequential observation records, identify an intermediate stage, distinguish feeding and non-feeding stages and infer reproduction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC01"
+    },
+    "skills": [
+      "Interpret information",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Four-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Four-stage animal life cycles",
+    "title": "The mosquito cycle",
+    "marks": 4,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Complete the simplified mosquito life cycle."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Cycle clockwise: Egg → A → Pupa → B → Egg."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name A and B.",
+        "marks": 2,
+        "answer": "A: larva [1]; B: adult [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "How many stages are shown?",
+        "marks": 1,
+        "answer": "Four."
+      },
+      {
+        "label": "c",
+        "prompt": "Which stage produces eggs?",
+        "marks": 1,
+        "answer": "Adult (female mosquito)."
+      }
+    ],
+    "misconception": "Mosquito larvae and pupae develop in water; do not collect or rear mosquitoes.",
+    "concept": "Mosquito stage ordering",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q22(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=22",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Sequence",
+        "Explain",
+        "Apply concept"
+      ],
+      "pattern": "Complete a four-stage cycle; infer consequences when eggs fail to hatch and suggest household prevention.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC04"
+    },
+    "skills": [
+      "Sequence",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Four-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Four-stage animal life cycles",
+    "title": "Larva or pupa?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Stage",
+            "Observation of a butterfly"
+          ],
+          [
+            "H",
+            "Feeds on leaves and grows"
+          ],
+          [
+            "J",
+            "Changes form, does not feed"
+          ],
+          [
+            "K",
+            "Winged adult visits flowers"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify stage H.",
+        "marks": 1,
+        "answer": "Larva."
+      },
+      {
+        "label": "b",
+        "prompt": "Identify stage J.",
+        "marks": 1,
+        "answer": "Pupa."
+      },
+      {
+        "label": "c",
+        "prompt": "Which feature of H supports your answer?",
+        "marks": 1,
+        "answer": "It feeds on leaves and grows (caterpillar)."
+      }
+    ],
+    "misconception": "The stimulus identifies a butterfly; different insect adults can have different diets.",
+    "concept": "Stage inference using supplied observations",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q29(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=22",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Sequence",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Infer unknown stage order using feeding records and distinguish adult diet from larval diet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC10"
+    },
+    "skills": [
+      "Interpret information",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Four-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Four-stage animal life cycles",
+    "title": "The caterpillar and the leaves",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A gardener’s observation note says that the caterpillars of a particular butterfly feed on the leaves of a vegetable plant. The pupae do not feed."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which stage is most likely to cause leaf damage in this record?",
+        "marks": 1,
+        "answer": "Larva (caterpillar)."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using the information.",
+        "marks": 1,
+        "answer": "The caterpillars eat the leaves, causing holes or loss of leaf area."
+      },
+      {
+        "label": "c",
+        "prompt": "What stage follows the larva?",
+        "marks": 1,
+        "answer": "Pupa."
+      }
+    ],
+    "misconception": "Do not assume all larvae eat leaves; use the provided information.",
+    "concept": "Link feeding at larval stage to leaf damage",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q27(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=20",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Contrast number of stages and appearance of young; link larval feeding to plant damage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC05"
+    },
+    "skills": [
+      "Explain",
+      "Apply concept"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Four-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Four-stage animal life cycles",
+    "title": "New eggs in an observation record",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher shows an archive of a beetle life cycle. It records old eggs hatching, larvae developing into pupae and adult beetles emerging. Later, new eggs appear and the record confirms that they were laid by the adult beetles."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which living characteristic is shown by the new eggs?",
+        "marks": 1,
+        "answer": "Reproduction."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how the new eggs allow the life cycle to continue.",
+        "marks": 1,
+        "answer": "They can hatch into larvae, which can develop into pupae and adults."
+      },
+      {
+        "label": "c",
+        "prompt": "Name another animal with four stages.",
+        "marks": 1,
+        "answer": "Butterfly or mosquito."
+      }
+    ],
+    "misconception": "New eggs are offspring; the adult does not change into an egg.",
+    "concept": "Evidence of reproduction",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q27(a–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=19",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "5 (1+1+1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Identify",
+        "Compare"
+      ],
+      "pattern": "Interpret sequential observation records, identify an intermediate stage, distinguish feeding and non-feeding stages and infer reproduction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC01"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Four-stage animal life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Comparing life cycles",
+    "title": "Cockroach and mosquito",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Stages"
+          ],
+          [
+            "Cockroach",
+            "Egg, nymph, adult"
+          ],
+          [
+            "Mosquito",
+            "Egg, larva, pupa, adult"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity in their life cycles.",
+        "marks": 1,
+        "answer": "Both have an egg stage / both have an adult stage."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare the number of stages in their life cycles.",
+        "marks": 1,
+        "answer": "A cockroach has a three-stage life cycle but a mosquito has a four-stage life cycle."
+      },
+      {
+        "label": "c",
+        "prompt": "Name a stage found in the mosquito’s life cycle but not the cockroach’s.",
+        "marks": 1,
+        "answer": "Larva or pupa."
+      }
+    ],
+    "misconception": "When comparing, name both animals and use the same characteristic.",
+    "concept": "Compare number of stages directly",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q27(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=20",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Contrast number of stages and appearance of young; link larval feeding to plant damage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC05"
+    },
+    "skills": [
+      "Compare",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Comparing life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Comparing life cycles",
+    "title": "Frog and chicken",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Animal",
+            "Young stage"
+          ],
+          [
+            "Frog",
+            "Tadpole: tail, no legs at early stage"
+          ],
+          [
+            "Chicken",
+            "Chick: two legs, beak and feathers"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity in the number of broad stages in their P3 life cycles.",
+        "marks": 1,
+        "answer": "Both have three stages."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare how each animal’s young resembles its adult.",
+        "marks": 1,
+        "answer": "The chick resembles an adult chicken but the tadpole does not closely resemble an adult frog."
+      },
+      {
+        "label": "c",
+        "prompt": "Name the first stage in both cycles.",
+        "marks": 1,
+        "answer": "Egg."
+      }
+    ],
+    "misconception": "Having three stages does not mean the young must resemble the adult: the frog is a familiar exception.",
+    "concept": "Young resemblance and same number of stages",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q27(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=20",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Contrast number of stages and appearance of young; link larval feeding to plant damage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC05"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Comparing life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Comparing life cycles",
+    "title": "Sort the stage cards",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The cards show chicken, cockroach, frog, grasshopper, beetle, butterfly and mosquito."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "List the four animals with three broad stages in the P3 model.",
+        "marks": 2,
+        "answer": "Chicken and frog [1]; cockroach and grasshopper [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "List the three animals with four stages.",
+        "marks": 1,
+        "answer": "Beetle, butterfly and mosquito."
+      },
+      {
+        "label": "c",
+        "prompt": "State the stage common to all seven that produces the next generation.",
+        "marks": 1,
+        "answer": "Adult."
+      }
+    ],
+    "misconception": "Only use these prescribed examples; not every animal or insect has one of these exact models.",
+    "concept": "Group animals by number of stages",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q27(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=20",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Contrast number of stages and appearance of young; link larval feeding to plant damage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC05"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Comparing life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Comparing life cycles",
+    "title": "Two unknown animals",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Feature",
+            "Animal P",
+            "Animal Q"
+          ],
+          [
+            "Number of stages",
+            "3",
+            "4"
+          ],
+          [
+            "Young resembles adult",
+            "Yes",
+            "No"
+          ],
+          [
+            "Pupa stage",
+            "No",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which animal could be a grasshopper? Give evidence from the table.",
+        "marks": 2,
+        "answer": "P [1]; it has three stages and/or no pupa or a young that resembles the adult [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Which animal could be a butterfly?",
+        "marks": 1,
+        "answer": "Q."
+      },
+      {
+        "label": "c",
+        "prompt": "State one difference between the two life cycles based on number of stages.",
+        "marks": 1,
+        "answer": "P has three stages but Q has four."
+      }
+    ],
+    "misconception": "The evidence gives a possible match, not a unique species identification.",
+    "concept": "Use given features to identify matching cycle",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q9",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_AiTong_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_AiTong_Exam_Papers.pdf#page=11",
+      "marks": "2",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Use two characteristics to group familiar animals.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC14"
+    },
+    "skills": [
+      "Compare",
+      "Infer"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Comparing life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Flowering plant life cycles",
+    "title": "The garden cycle",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The simplified life cycle of a flowering plant is shown."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA3AAAAG4CAIAAACLrJJwAAAaT0lEQVR4nO3de5yVVaHw8SUiclcuioriJU8QplmJCCVadsr8QFqmp9K8fTLMexrekIugmXl5fV81UyvSSis0M1BKNPMCJPRqioBm4YVjisKgqIAzMnP+2JxpGphhZtbe+7l9vx//2DOzNy6GZ6/9m/U8s/YWDQ0NAQAAOqpT0gMAACDbBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFEEJQAAUQQlAABRBCUAAFE6Jz0AIHlDRo9Keghk27MzH0l6CECStmhoaEh6DEBipCRlJCuhsAQlFJSUpEJkJRSQoIQialaTc6fPSGok5MPIo8Y0/VBTQtEISiicpjUpJSmjplmpKaFQ/JY3FIuapHKaHlGuqYBCEZRQUGqSSnBcQTEJSiiQxkUjr/pUTuPRZZESikNQAgAQRVBCUViepGosUkLRCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKAACiCEoAAKIISgAAoghKgAScdMapQ0cMO/387yQ9EIAy6Jz0AADKY/kbb9x5z93zFsxf+tKL77z7bo/u3fv17Tdgu+0+9pF9D/j4fvvs9eGtttoq6TEC5JOgBPLgnln3TrnyirVr1zZ+5q3Vq99avXrpiy/MWzD/hh/dPO70s0485tgERwiQY4ISyLxH5s65aOolDQ0Nffv0Pe6/vvLpAw/aYcCALbbY4qVlLz8yd86vfvub5a+/nvQYAfJMUAKZd/UN1zU0NPTu1fvOabftMGBA4+eHDh4ydPCQk4874Y67pnft2jXBEQLkm6AEsm35G288v/QfIYQxnzu0aU022nLLLY89+itVHxdAgQhKINtW1qws3ejbp097H1tfXz/rwdn3zb5/0ZIlq956s+vWXXcbNOgzBx38tS8f3aN797I85OX/XnbTrdPmzn981ao3+/XtO3L/4Scfd/ygnXdp71AB0kxQAtnWq2ev0o1Fzz3brge+sWLF6ed/Z+HiRY2fqaurW7h40cLFi375m7t+eM21/7HHByIf8tBjj54z/oL3amtLH766/LW7Ztxz/0N//OE117ZrqAApZx9KINt2GThwxwE7hBD++MjDv5j+q/Xr17flUe+uWXPCaacsXLyoV8+e404/6w933v30o/Pm/v6B70+eun3/7V5d/trYc856a/XqmIcsffGFb190wXu1tf379bti0pR5f3jwiYcenXb9jbvusvN3Jox/d82a8n4fABIkKIHM+/app5VuXHbNVQd/4bALp0y+4647n3pmYW1dbUsPue7mH77w8ks9e/S4/eafnHjMsbsM3Llz587bbrPN6M8d+oubf9yrZ6/Xli+f9oufxTzkyuv/X21dbbdu3W79wU1jDv38Nr17d+3adfjH97v1hpt69+rVdJkTIOsEJZB5oz976HcnTNqmd+8Qwsqamntm3Tv1qiu+evJJ+x/yqZPPPmPWA7MbGhqa3n/N2jW/vufuEMJJx3z9A7vv3uxPG7jjjl/90pEhhHtn/6HDD3ljxYpH580NIRzz5aN3H7Rr0zt369bt3NPOKMNfGyA1BCWQB0ccNnr2b343+fyLDv7EgaWyDCHU1tXOefzP50646Nix31hZU9N45yeefmrdunUhhE8dOGqTf9q+++wTQnjl1VcbT2G39yFPLny6vr4+hPCZgw7e+M4j9x/e0i/9AGSRX8oBcqJnjx5HH/HFo4/4Ygjhn6+9+szixX+a89h9s++vrat9cuHTp447545bftKpU6cQwgsvvlR6yJeP3/DeOaUFzNJCZtPlzFVvvlnK0/Y+5JV//rP04R67NV/ODCF06tRpt0G7Lnp2SVn+4gCJs0IJ5NBOO+z42U8f8t0Jk2bc8avt+vcPISxcvOjhOY+Vvrr6nbdLN9bX15f+K2loaGh2crzu/bqOPWTN2g2/c9OtW7dNjrB7C58HyCIrlECe7TJw57NPOW38pZeEEBY8+UTphHXj6eY5s2b32Xbbtvw57X1I924b7r927dqePXpsfIc1Td52HCDrrFACOTd08ODSjbfe3nBB5KCBO5duLG7z1pXtfcjAnXYq3Vj64gsbf7W+vv7Fl19q4/8aIP0EJZBzK1ZueCud/n37lW4M+9jHu2zVJYRw970z2viHtPchH917n9L1mg88/KeNvzpvwXz7UAJ5IiiBbFv2yivjJl687JVXNvnV2rram2+dVro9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EZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAEQRlAAARBGUAABEEZQAAET5H8LNKiiV4xxQAAAAAElFTkSuQmCC",
+        "alt": "Cycle clockwise: Seed → X → Y → Seed."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name stages X and Y.",
+        "marks": 2,
+        "answer": "X: young plant (seedling) [1]; Y: adult plant [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the stage that produces seeds for the next generation.",
+        "marks": 1,
+        "answer": "Adult plant."
+      }
+    ],
+    "misconception": "For P3 use three broad stages; flowers and fruits are evidence of adult stage, not separate required stages.",
+    "concept": "Seed, young plant, adult plant",
+    "source": {
+      "school": "Nanyang",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q28(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=22",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_Nanyang_Exam_Papers.pdf#page=27",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Sequence",
+        "Identify"
+      ],
+      "pattern": "Use unfamiliar letters to order a flowering-plant cycle and name young and adult stages.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC06"
+    },
+    "skills": [
+      "Sequence",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Flowering plant life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Flowering plant life cycles",
+    "title": "An observation diary",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Day",
+            "Observation of a bean plant"
+          ],
+          [
+            "4",
+            "Small root appears"
+          ],
+          [
+            "12",
+            "Young plant has leaves"
+          ],
+          [
+            "35",
+            "Flowers are first observed"
+          ],
+          [
+            "49",
+            "Pods are first observed"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "On which recorded day is there first evidence that the plant is an adult?",
+        "marks": 1,
+        "answer": "Day 35."
+      },
+      {
+        "label": "b",
+        "prompt": "What observation supports your answer?",
+        "marks": 1,
+        "answer": "Flowers are present."
+      },
+      {
+        "label": "c",
+        "prompt": "On which day were fruits (pods) first recorded?",
+        "marks": 1,
+        "answer": "Day 49."
+      }
+    ],
+    "misconception": "First observed flowers are evidence of maturity by that date, not proof of the exact day maturity began.",
+    "concept": "Identify evidence of reproductive maturity",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q19(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=17",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=30",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Sequence",
+        "Explain"
+      ],
+      "pattern": "Complete plant cycle, identify earliest recorded mature-stage evidence and infer effect of losing reproductive structures.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC07"
+    },
+    "skills": [
+      "Interpret information",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Flowering plant life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Flowering plant life cycles",
+    "title": "Two potted plants",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plant K is a small flowering plant with fruits containing seeds. Plant L is taller but no flowers, fruits or seeds have yet been recorded."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant has clear evidence that it is an adult?",
+        "marks": 1,
+        "answer": "K."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain your answer using the observation.",
+        "marks": 1,
+        "answer": "It bears fruits containing seeds, evidence that it can reproduce."
+      },
+      {
+        "label": "c",
+        "prompt": "Can height alone show that L is an adult? Explain.",
+        "marks": 1,
+        "answer": "No. Height alone does not show reproductive maturity; it may mature at a different size."
+      }
+    ],
+    "misconception": "Do not conclude that L is definitely young just because it has no flowers at one observation.",
+    "concept": "Adult evidence is reproduction, not just size",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q28(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=21",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Justify"
+      ],
+      "pattern": "Complete the plant cycle and use fruit as evidence of adult stage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC02"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Flowering plant life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Flowering plant life cycles",
+    "title": "A community garden seed bank",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A community garden saves some viable seeds from its mature sunflower plants. The rest of the harvest is used for a display."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the stage represented by the saved seeds.",
+        "marks": 1,
+        "answer": "Seed."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how the saved seeds can lead to more sunflower plants.",
+        "marks": 2,
+        "answer": "The seeds can grow into young plants [1], which grow into adult plants and can produce seeds for another generation [1]."
+      }
+    ],
+    "misconception": "Plant life cycles continue through new individuals; the adult plant does not shrink into a seed.",
+    "concept": "Seeds link one generation to the next",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q21(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=21",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Identify early stage, interpret evidence of adult stage, link seed to future generations.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC03"
+    },
+    "skills": [
+      "Explain",
+      "Apply concept"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Flowering plant life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Flowering plant life cycles",
+    "title": "Two seedlings over time",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Day",
+            "Height of plant A (cm)",
+            "Height of plant B (cm)"
+          ],
+          [
+            "7",
+            "3",
+            "2"
+          ],
+          [
+            "14",
+            "8",
+            "5"
+          ],
+          [
+            "21",
+            "12",
+            "10"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State a similarity in the growth of both plants.",
+        "marks": 1,
+        "answer": "Both became taller over time."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare the heights on day 21.",
+        "marks": 1,
+        "answer": "A was 12 cm tall but B was 10 cm tall."
+      },
+      {
+        "label": "c",
+        "prompt": "How much taller did B become from day 7 to day 21?",
+        "marks": 1,
+        "answer": "8 cm."
+      }
+    ],
+    "misconception": "Compare the same time points; height records do not establish adult stage by themselves.",
+    "concept": "Observe and compare growth of plants from seeds",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 42",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "marks": "Not applicable",
+      "skills": [
+        "Interpret information",
+        "Compare"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Interpret information",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Flowering plant life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Flowering plant life cycles",
+    "title": "A missing return arrow",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil writes this sequence: Seed → Young plant → Adult plant. The pupil stops there."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Between which two stages should an additional arrow be drawn to show a complete cycle?",
+        "marks": 1,
+        "answer": "From adult plant to seed."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain what the additional arrow represents.",
+        "marks": 1,
+        "answer": "An adult flowering plant can produce seeds that can grow into new plants."
+      },
+      {
+        "label": "c",
+        "prompt": "Does the arrow mean an adult plant becomes a seed again? Explain.",
+        "marks": 1,
+        "answer": "No. The adult produces new seeds; the seeds belong to the next generation."
+      }
+    ],
+    "misconception": "A cycle repeats across generations, not within the same individual.",
+    "concept": "Reproduction links adult to seed in a cycle",
+    "source": {
+      "school": "CHIJ St Nicholas Girls’ (Primary)",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q15(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_StNicholas_Exam_Papers.pdf#page=13",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_StNicholas_Exam_Papers.pdf#page=17",
+      "marks": "1",
+      "skills": [
+        "Sequence"
+      ],
+      "pattern": "Add directional arrows to link seed, young plant and adult.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC15"
+    },
+    "skills": [
+      "Sequence",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Flowering plant life cycles"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Data and timeline interpretation",
+    "title": "Time before adulthood",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The graph shows fictional stage durations for a particular mosquito. Time begins when its egg is laid."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA5gAAAH0CAIAAADXAxXiAAA8D0lEQVR4nO3dZ1gUV8D28UMRUIqAgA27slZARU3sGntFsfcSjTUaSyzRWGOJvcQWe+9ijR0VKyIKVgTsotKsKJ33wz7vPvssalAHJjP8f1c+sIfD2XvXubhuTmZmjVJTUwUAAACgNMZyBwAAAAC+BkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAipThRXbA2BFObhonN039jq0/OqHzoJ+c3DQjp0zI6CT/qk67lk5umj2HD8od5Gu8i42dOGdm5Wb1nT3KOrlpytSt9hWLRERFaf+xXr99I3lCAAAAaZlm2jMF3rp56OSxJnXrZ9ozZik9hg06c/G83CkAAAAyT6aeWjBzycLU1NTMfMYs4k5oyJmL542NjVfPWfjw0rWIwOCbJ8/JHQoAACBjZVKRrepR2cLc4nbIXe8jhzLnGbOUWyHBQojihYs0q9cwu0V2ueMAAABkhkwqsk65HHp16CyEmLV0UXJKcuY8adbxIS5OCGFlaSV3EAAAgMyTeacW/Nyrj5WlZeiD+zv27/3XyYW/c3dy01y7ecNg/HH4U+3VSPHx8bpB3UVaYQ8fDBg70rVeDWePsuUb1h47Y+rL16+FEKmpqZv27GzSrUPxah6Fqrg36dbhuO/pzzz73XthA8aO0K7jVr/msEnjwl88/+jMiwH+P40aVr5hbWePssWqVmzSrcOqLRsTEhMNpukS3nv0cMiEsRUa1XH2KFu52b+cLpyckrzZe1er3l01NSvnr1jGtV6NH0cOuXztqv6cJetWOblpfpn4mxAi4Hqg9s1xctPsP3bk84t/iPswa9niap6NnSuV09Sq0q5f70+9J29j3+08uL/X8J+reTYu/J174e/ca7RuNnHunxFRUfrTIqKi8lcs4+SmCbx1M+0ise/fF/m+vJObxuf8We1IXHzcX2tXNurctljVis4eZSs0quPZu+vfm9e/fPXq88kBAAC0Mu9iL3tbu76du89dsWT28r+8mrbIZirxU1+6emXI72Pj4uO0D58+f7ZyywbfSxeObN45ePwo/WLnH3i1y8/9Vs1e0PSHBmnXuXDl8s+/j9EV5WcRLzbu3nHw5LHdK9aV0ZTUTUtNTR0/a9qKTet1IwmJif6BV/0Dr+48tH/7slXWafZHLwb46ydMSUn5zMuJff++25D+vn4XdSPPIyP2HT287+jhMYOG/tKnf3rek0959eaNV5/u1+/c+p/kCQmnLpw9deFsv6490k6ePHfWup1b9UeCw0KCw0K27/fes3KdplgJ7aCTg0PTHxp4Hzm0fufWOb9PMVhk56F9se/fFy5QsPb31bTP2LJnl6s3r+smPHkW/uRZ+Hl/v6DbtxZNmfEtrw4AAGQRmXqxV/9uPXNa2zx6+mSz907JF1+9dVPB/Pk3L14RfPrSzZPnJo8YY2JsEnwvtEEnr0Mnjg/o1uvsnkMPL107unmXW+kyKSkpv8+e8dEquXb7FvuctqtmL7x3PuD+hatr5y3Onyfvy1eveo34WX8beP7KZSs2rc+RPfvwvgO0Kwcd9/3rjz/zOuW+EnRt1B8T0668ZtvmvLlzr5+/JPScf0RgsP+hE595OaOmTfL1u2hqYjJm0NBrR08/uXzdZ/veBjXrCCGmL55/8MRR7bQB3XtHBAbPnTBVCFGhnFtEYLD2v+b1G35m8V+nTrh+55aFucX00eNv+Zx/7Bd0YN2Wiq7uyzasTTs5p41NV692O5atvnzw+GO/oKDjvmvmLtIUKxEVEz3wt1H6M3u27ySE2HVo/9vYdwaLbNi5XQjRvU17IyMjIcSWfbuv3rye3SL7rPGTAo+deeJ/I+i474F1W/p17ZHL1u4zyQEAAP5XagbrP2a4o6tLn5FDtQ/nLP/L0dXFrX7N+Ph47UingX0dXV1GTP5d/6cKVXFzdHW5euO6wWqPnj5xdHVxdHWJi4vTDdZu28LR1aVkre9iXr3Sn9xv9HDt5DnL/9Ifv3svTDt+O+Su/rh2ndzuJW8G39EfvxMWkse9lKOry8bdO7QjkdFRBSq5Orq6nDzna5Dwdshd7f9hfxz+1GBl50rl9Ac/I+zhAyc3jaOry5L1q/XHk5OTvfr2cHR1qe7ZRH98w67tjq4uDTu3Tc/ioQ/uaxffune3/njs+/eu9Wpo35lXb15/fpGIqEiXGpUcXV2u3byhP16jdVNHV5c12zbrDwbcCHJ0dcnvUTb6ZYx2ZNS0SY6uLmOmT0lPYAAAgI/K7E/2+qlLD3tbu/AXz9fu2Prvs79Ep1Zedjlz6o9Udq8ghDA2Nu7fraf+eIkiRXPZ2QshHj59nHadJnXrl3bR6I9oihZv2bCxEOLI6ZPakX98TsTFx7mWKlOnanWDHy9ZvIRr6bKpqakXrlw2+Fb75p7OefOl57UcPe2TmprqmMuhd/vO+uPGxsa/9h8shAi+F/rg8aP0LPWRxc/4pKamFszv3LZZS/3xHNmzD+r5YzoXcczlUKV8RSFEwPVA/fFe7TsLIQxORVi/Y6sQokX9Rvb/f7c1X+48QojgsJCkZK78AwAAXymzi6xljhw/9+ojhFiwavmHuA8SrlyicFGDEQf7XEKIfLnzpL0jlfZb2ov9DbiXKZt20K1MWSHE3bBQ7UPt2aXX79zKW7503vKl85Qvlad8qdzuJXO7l3Ry0/gHXhVCvIiMNFhEU6x4Ol9LyP0wIURpF42ZmZnBtyqUc9OeXhx8LzSdqxkufi9MCOFaqoyxseG/vnvpch/9Ed9LF/qPGVGleYNCVdx115MdPnVSCBEVE60/s22zltaWVjeD71wJuqYdeRv7TvthaT3bddKfltPaxtfvYuWm9cbPmrb/2JFPXU4HAADwKZldZIUQvTp0dnJwiIyOWrVlk4TLmpubf3Tc4hPjQojUj306g1Muh7SDeRydhBDv3sdqH75+80b748kpyckpySkpKSkpKdotbt2PJCQmGCyibc/p8fbdO92TGjA1MbGyshJCvH0Xm87VDLyLjRVCODl87GU6feQZJ86Z6dW3x65D++8/epj2b4+4hHj9h5Y5crRt3lIIsW7nNu3IzgP73n/4UNpFU8m9vG5aXqfce1dvrFej1rMXL5ZvXNd7xM/uDWpV82y8dMOaxKSkr3tdAAAgq5GhyFqYWwz9sZ8QYtHav7WlKi3tJUFpJWV8y4mIjko7+DwyQghhlcNS+9DK0lII0bpxM93FVWn/G9Z3wFdnsLay0j2pgaTk5Hfv3gkhrK0sv25xbXiDm2dpPY8wfMbL164uWb9aCNG9bcfDm3YEn7709MpN7Qts07T5R9fXXvLlffjQ67dvhBDrd20TQvRs19FgWmkXzebFK+6cubh1ycpfB/xcvVKVsIcPJsye0W/0sK97XQAAIKuRocgKIbq16eCcN9/LV6+WbVz70QkW5hZCiMgYw7J1/2tPDE2/tDevFUIE3rwhhHD5/+cGlC6hEUKcu3wpg07xLF6kqBDi1t3ghATDbd2A64HaPUuXIsW+bvESRYsJIa7fuZX2pg3Xbl03GDl18ZwQonqlKrPGTaxQ1tXO1lZ337SwBw8+ur6maPFqHpXj4uO27/e+EnTtZvAdK0tLryYtPjo5p7VN3Wo1Rvw0cPfK9YfWbzUyMtp/7MhXnzUBAACyFHmKrFm2bNo7oS5bv+bV29dpJxTK7yyEOHvpov5gSkqKdncwQx06eexOaIj+SMj9e3uP/COE0N79SgjR5If6ZmZmL6Ii5/29NCMyNKhZx8jIKDI6atW2/3P2RUpKyuxlfwkhXIoWK1Kw0NctXr9GbSHEwyePdx3arz8eFx/319pVBpO1dxxLe5LxibNn9O8Ca6BXhy5CiPU7tmlPMGjTtIV2G/jz3MuUs8yRQwjx+OnTdLwOAACQ1clTZIUQHT29Chco+ObdW4OPqtJqWLuuEGLVtk2rtmyMiIp68+7txQB/rz7dz1w8n9HBUlJSOg7sc/DE0dj372Pfvz/sc6J9/97JKcmFCxTU/c/0vE65tUV81tJF/ceMuHT1yrvY2ISEhMfhTy9cuTx98fyaXs2+JUOxQoW9mjQXQkyZN2vBquXPIyMSEhNv3Q3uMWzQqQtnhRCjBgz56sWLFy7SokEjIcSIKRNWb90U/TImISHh8rWrXn17pL3iSnvp2/Gzp+euWPIs4kV8fPzde2HTF8/vMWzQZ56icd16eRydgu+Faj/FrUdbw/MKfv59zNAJYw/7nAi5fy/2/fsPcR9uBt8ZNG7Uu9hYE2MTg7tGAAAAfFTmfbKX4RObmIz4aeCgcaM++t0+nbrtPLgv5P69MTOmjJnxPx8TZWRkNKT3TwtWLc/QYN3bdtyyd1fPYYP1B21tbFbOmq894UFrWJ/+se9j/1q7ateh/QZbm0IIE2OTb4zx528Tnz5/duHK5T8Wzv1j4Vz9b43sP/jzn3fwr2b9Nins4YObwXdGT588evpk3fhPXbov37hOf2aTuvWrelQ+7+83468FM/5aoBvXFC1eyLnA0TM+H13f1MSka5v2s5YuSk5JruxeIW0xjY6JOeZ7arP3rrQ/O/6XEdqbcwEAAHyebDuyQog2TVu4FP34iZ5WlpYH1m7p3bGLc9582UxN7W3tGtaqu3/t5m5t2md0qqoelU5s3d2qUVMnB4dspqZ5HJ06t2rjs2Ofa6ky+tOMjIx+Hzry+NbdXb3aFStUOLtFdgtzi0LOBapXqjJuyHDfPQe/MYaVpeWuv9fN+X3K9xUr2drYZDM1ze3g2Lx+w31rNo3s97nd0PSws7U9uG7riJ8GFitU2CxbNlsbmxpVvt+wcOngnn0NZhobG29bsnJkv0HFChXOZmpqZWlZRlNy1MAhR7fstLO1/cxTdPVqp/2ih95dt3QWTZ2xcPL0pj80KFGkaI7s2c2yZSuQL79Xk+YH1m0Z0K3XN746AACQRRh99BZUwDc6c/F8m5962tvaBR07k/ZuuAAAAN9Ozh1ZqJj2fhQdPb1osQAAIIPIdo4s1OpD3IeNu3cc9z1tamLSq/1HzisAAACQBEUWkomIiir7QzXdw76duxfIl1/GPAAAQN0ospCYsbFxvtx5OrRoNeyngXJnAQAAasbFXgAAAFAkLvYCAACAIlFkAQAAoEgUWQAAACgSRRYAAACKRJEFAACAIlFkAQAAoEgUWQAAACgSRRYAAACKRJEFAACAIlFkAQAAoEgUWQAAACgSRRYAAACKRJEFAACAIlFkAQAAoEgUWQAAACiS8opsZHTUtn17+v76i0uNSk5umr6//vKpmc8iXgyZMLbsD9WcK5Wr2rLRvL+XJiYlZWZUAAAAZBxTuQN8sU6D+gbeuvmv0548C2/UpW1EVJT2YeiD+9MXz/e7FrBx0TITY5MMzggAAIAMp7wdWadcju2aey6fOXfx1JmfmTZ62uSIqKgq5Sv67jn42C9o65KVDva5Tpw9s2n3zkyLCgAAgIxjlJqaKneGr3T0jE+Xwf08GzZZ8ec8g289eRZeoVEdyxw5Av7xsbO11Q4e9jnRbeiA0i6aUzv2ZXZWAAAASE15O7Lp4XP+rBCicZ16uhYrhGhYu669rd2tu8G68w0AAACgXOossnfvhQoh3MuU0x80MjJyK11GCBF8L1SeWAAAAJCOOotsVEyMECKPo5PBeB6n3EKI6JcxMmQCAACApNRZZOPi44UQZmZmBuNm2cyEEHFxcTJkAgAAgKSUd/ut9LAwNxdCJCQkGIwnJCYIISwsLNKziJObRvvFoe07JE0HAACgPB4aV7kjGFLnjqyDvb0Q4nlkhMH484gXQohcdvYyZAIAAICk1Lkj61K0uBDi2s3r+oOpqalBt28JITRFi3/Rav/Bvz8AAACgzh3ZOlWrCyEOnzrx8tUr3eCRUyejX8aUdtE4OTjIlgwAAAASUWeRdc6br0HNOu9iY7v/MvDuvbCEhASf82eHTR4vhOjVvrPc6QAAACAB5X2y1/TF8+f9vTTtuHPefAGHfXQPnzwLb9i5bWT0//nsg7rVamxavNzE2CQ9T6S72CsiMPgb8gIAACBDqHNHVgjhnDff8a27O7Rs7ZjLwSxbtqIFC40eOGT9gqXpbLEAAAD4j1PejmymYUcWAADgv0y1O7IAAABQN4osAAAAFIkiCwAAAEWiyAIAAECRKLIAAABQJIosAAAAFIkiCwAAAEWiyAIAAECRKLIAAABQJIosAAAAFIkiCwAAAEWiyAIAAECRKLIAAABQJIosAAAAFIkiCwAAAEWiyAIAAECRTOUOkFG27t29bue2O6F3U1JSSxQp2q1N+65e7YyMjOTOBQAAAGkYpaamyp1Bej//Pmbr3t0Gg11at507YWr6F3Fy02i/iAgMliwZAAAAJKLCUwuOnvHZune3ubn5rHETb548F3b+yubFK5zz5tu4e8cx31NypwMAAIA0VFhkD544JoQY0vun7m07OuZysLa0qlej1uKpM4UQf2/aIHc6AAAASEOFRTYiKlII4Va6jP6gW+myQohzly8mJCTIEwsAAACSUmGRtbe1E0IE3rqpPxh464YQIjEpKezhA1lSAQAAQFoqLLINatURQixYtXzdji1RMdHvYmOP+54ePH609pYFUS9j5A4IAAAACajwrgUpKSndhw48cvqk/mCxQoXzODqd8/fbuGhZg5p10rOO7q4Fh7bvkD4lgP+STr17yB1BYptXrZU7AgC18dC4yh3BkAp3ZI2NjdfMWzx5xJiymlLm5uY5rW3aNG2+f+3m12/fCiGscljKHRAAAAASUOGO7EfFx8cXq1YxITHxyj8nC+TLn54f4T6yQNbhUr2CEMKxtofcQSQQecpfCHH3bIDcQQAgw6lwR/ajjp45lZCYmNvBMZ0tFgAAAP9xWaLIxsXHzVq2SAjRvkUrubMAAABAGuossgN/+3XHgb1Pnz+Lj4/3uxbg1bfHndAQJweHQT37yB0NAAAA0jCVO0CGuHsvdMeBvfojtjY2Gxcut7WxkSsSAAAApKXOHdllM+Z2ad22QL78ZmZmhZwL9OnU7eyef9zLlJU7FwAAACSjzh3ZYoUKz50wVe4UAAAAyEDq3JEFAACA6lFkAQAAoEgUWQAAACgSRRYAAACKRJEFAACAIlFkAQAAoEgUWQAAACgSRRYAAACKRJEFAACAIlFkAQAAoEgUWQAAACgSRRYAAACKRJEFAACAIlFkAQAAoEgUWQAAACiSqdwBMsrJc75LN6wJuRcW8+pV/jx5PNzKD/2xX7FCheXOBQAAAGmos8j+sXDuglXLdQ/DHj4Ie/hgz+GDW5esrF6piozBAAAAIBUVnlrwPDJi0Zq/hRDD+g4IPHbmsV/QqR376larkZCQMGH2DLnTAQAAQBoqLLJ3w0JTUlIqu1cYPXBIXqfc5ubmpV00y2fONTY2vh0SLHc6AAAASEOFRTa3k9OnvpXHKXdmJgEAAEDGUWGR1RQtXvv76n7XAmb8teBZxIuEhITbIXd/GjUsJSWlb+fucqcDAACANNR5sde6+YunL56/YtO6uSuWaEcK5Ms/e/zkbm3ayxsMAAAAUlHhjqwQ4kVk5O3QkNj373UjUTEx1+/cjouPkzEVAAAAJKTCHdnXb9807d4xKib61wE/t2/u6WBvf+/hwz+XLlq3Y8uLyBfrFyz90gX9g4MyIicAZBx+cQGQnIfGVe4IhlS4I7tp947I6KhuXu2H9x3gnDefhblFaRfNytkLihcucvjUyeCwELkDAgAAQAIq3JENfXBfCOFWpqz+oKmJSVlNqdAH90Pu39MUK/FFC/4H//4AgM/jFxeArECFO7LWllZCiMBbN/UHk5KTr9+5JYSwsbKWJxYAAAAkpcIiW6dadSHEhl3b5q9cFv7ieXx8/O2Quz+OGBL28IG1pVVFV3e5AwIAAEACKjy1oPb31Vs1arrn8MFpi+ZNWzRPN25kZPTHqN8sc+SQMRsAAACkosIiK4RYNmNOjSrfb927+3bI3Q9xH+xs7Tzc3Pt37fldBQ+5owEAAEAa6iyyRkZGXVq37dK6rdxBAAAAkFFUeI4sAAAAsgKKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkUzlDiC9nQf3DRg78lPffXb1lomxSWbmAQAAQEbIWjuyHm7labEAAADqoMId2TZNW7Rp2sJg8PfZ05dtWNuhRStZIgEAAEByWWJHNjEpaceBfebm5p6NmsidBQAAANLIEkX26OmT0S9jmtatb2NlLXcWAAAASCNLFNnNe3YJITq05LwCAAAA9VB/kX0RFXnynG9ep9w1q1SVOwsAAAAko8KLvQxs27cnOSW5bbOWxsZf2dr9g4OkjQQAGY1fXAAk56FxlTuCIfXvyG7x1p5X0FruIAAAAJCSyndkLwb4hz18UNHVvXjhIl+9yH/w7w8A+Dx+cQHIClS+I7vZm8u8AAAA1EnNRTb2/ft9R/8xNzf3bMjtYwEAANRGzUXW+8ih9x8+NKlTL6e1jdxZAAAAIDE1F9nN3jsFl3kBAAColGqLbOiD+5evXc3j6FTrO24fCwAAoEKqvWtB8cJFIgKD5U4BAACAjKLaHVkAAACoG0UWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCKZyh0gAwVcD1yyfvXFAP83b98VKVjQs2GT3h272FhZy50LAAAAElBtkV25ZcO4P6elpKRoH94OuXs75G5cfPyYQUNlzQUAAABpqLPInrl4fuyMqUKI7m06/NS1R8H8zs9ePN+2b4+VlZXc0QAAACANdRbZ8bOnCyG6t+04a9xE7Ugh5wK/DvhZzkwAAACQlAov9gq8dfN2yF2zbNnGchYBAACAeqmwyF4ODBBCVPWoYmdrK3cWAAAAZBQVFtkn4eFCCLfSZQJuBLXq3bVQFfcS1Su17dfr1IWzckcDAACAZFRYZGPfvxdCRERHtezV5Zy/34e4D6/fvjl94Vy7fr3XbNssdzoAAABIQ4UXe5mbmwkhtu7dXfv7auOHjiheuMiLyMjFa1et27Hl9zkzmtVr4JjL4YsW9A8OypikAJBR+MUFQHIeGle5IxhS4Y6sg30uIYRdTtu18xaX1ZSyMLco5Fxg1riJVcpXjI+PP33xvNwBAQAAIAEV7siWLFZCCFGiSNHsFtn1x91Kl7l09UpkTPSXLvgf/PsDAD6PX1wAsgIV7shWq1zFLFu2kPv3PsR90B8PvHVTCJHbwVGmXAAAAJCSCoustaVVx5ZeMa9e9hw2+Gbwnbj4uIdPHo+cOvHS1SuWOXLU/r6a3AEBAAAgARWeWiCE+G3I8AsBl0+e8z15zlc3aGxsPHPsBHtbOxmDAQAAQCoq3JEVQtja2BzasG1At14F8uXPZmpqZ2vbsFbdfWs2tWvuKXc0AAAASEOdO7JCCBsr64nDR00cPkruIAAAAMgQ6tyRBQAAgOpRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAikSRBQAAgCJRZAEAAKBIFFkAAAAoEkUWAAAAimQqd4AMUbVlo9AH9w0GHXM53Dx5TpY8AAAAkBw7sgAAAFAkde7ICiHMzMyeXL4udwoAAABkFHZkAQAAoEgUWQAAACiSak8tSEpKqteh9Z2wkOzmFmU1Jbt4tfNq0lzuUAAAAJCMaotsSkpK0O2bQoiEhIRz/n7n/P18zp9dNGWGkZGR3NEAAAAgAXWeWuBWuuzS6bMvHzz+yC/w7J5DA7r3NjUx2b7fe7P3LrmjAQAAQBrq3JFdOn227muXosUmDvs1l63dlAWzN+7e0blVmy9dzT84SNJ0AJDh+MUFQHIeGle5IxhS545sWu1aeAoh7oaFyh0EAAAA0lDnjuynfN0Jsv/Bvz8A4PP4xQUgK8gqO7I7D+wVQhQvUlTuIAAAAJCGCndk1+3YEnT7VusmzYsWLGSXM+eTZ8+27t29ZN0qIURHz9ZypwMAAIA0VFhkY9+/37Br+4Zd2w3GvZo079q6nSyRAAAAIDkVFtme7Ts55nLYdWh/cFhoRFSkjbWNa6nSnVq1admgsdzRAAAAIBkVFtnsFtnbNmvZtllLuYMAAAAgA2WVi70AAACgMhRZAAAAKBJFFgAAAIpEkQUAAIAiUWQBAACgSBRZAAAAKBJFFgAAAIpEkQUAAIAiUWQBAACgSBRZAAAAKBJFFgAAAIpEkQUAAIAiUWQBAACgSBRZAAAAKBJFFgAAAIpEkQUAAIAiqb/Inr5wzslN4+Smmb54vtxZAAAAIBmVF9mEhIRR0yYZG6v8ZQIAAGRBKm94i9aufBz+tHOrNnIHAQAAgMRM5Q6QgR49fbJg5fJ+3Xo65XKUOwsAAAAkpuYd2THTp+Sysxved6DcQQAAACA91e7I/nPy+DHfU2vnLc6RPbvcWQAAACA9de7Ifoj78Nuff9SrUatJ3fpyZwEAAECGUOeO7JzlSyJjoveMXi/Jav7BQZKsAwCZhl9cMNCpdw+5I0hs86q1ckfIcjw0rnJHMKTCHdmQ+/eWbVgz9Md+hZwLyJ0FAAAAGUWFO7Kjp01yzptvcI8fpVrwP/j3BwB8Hr+48FGOtT3kjiCByFP+goMcQgj1Fdmk5GRfv4tCCOdK5Qy+Ne/vpfP+Xtq5VZt5E/+QIxoAAACkpMJTCwAAAJAVqG1H1tTEJCIw2GBw+cZ142dN+6VP/zGDhsoRCgAAANJjRxYAAACKRJEFAACAIqnt1IKP+qlL95+6dJc7BQAAAKTEjiwAAAAUiSILAAAARaLIAgAAQJEosgAAAFAkiiwAAAAUiSILAAAARaLIAgAAQJEosgAAAFAkiiwAAAAUiSILAAAARaLIAgAAQJEosgAAAFAkiiwAAAAUiSILAAAARaLIAgAAQJFM5Q6QIW4E3955YJ+v38UHjx8lJiUVci7QpG69gT1621hZyx0NAAAA0lBhkY2Pj6/bzlN/JDgsJDgsxPvIoX82bLO3tZMpFwAAAKSkwlMLjIyMKrq6zxo38dSOfQ8uXrtz+uLaeYvz5c5z/9HDhatWyJ0OAAAA0lDhjqyZmdk/G7bpHubInr1J3fpCiB6/DAq8dUO+XAAAAJCSCndkP8rU1FQI4ZjLQe4gAAAAkIYKd2QNvH775kpQ4Lg/p5kYm/Tu2EXuOAAAAJCGmots4e/c33/4oP26QlnX2eMmVSlfUd5IAAAAkEpWObXg4dMnATeCUlNT5Q4CAAAAaah5R/bBxWupqanRL2P8rgVMmT972qJ5iYmJI/sP/tJ1/IODMiKegnTq3UPuCBLbvGqt3BGAjMUvLqgeB3nm89C4yh3BkMp3ZI2MjBzsczWpW3/H8jVGRkZLN6xhUxYAAEAd1Lwjq885bz6nXA4voiKjYqK/9N4F/8G/P2ThWNtD7ggSiDzlL/g3RRbAQQ7V4yCHUP2OrE7YwwcvoiKzmZrmtLaROwsAAAAkoMId2dVbN90ODfFq0qxwgYL2OW0jY6LP+l2cuWShEKJBrbpmZmZyBwQAAIAEVFhk372PXbdjy7odWwzGixUqPH3MeFkiAQAAQHIqLLJ9OnXN4+i05/DB4LDQF5ERObLnKFG0WNO69Xp16JzdIrvc6QAAACANFRbZ7BbZ2zX3bNfcU+4gAAAAyEBZ5WIvAAAAqAxFFgAAAIpEkQUAAIAiUWQBAACgSBRZAAAAKBJFFgAAAIpEkQUAAIAiUWQBAACgSBRZAAAAKBJFFgAAAIpEkQUAAIAiUWQBAACgSBRZAAAAKBJFFgAAAIpEkQUAAIAiUWQBAACgSKZyB5BefHz8yXO+e4/+c/3Orcfh4WbZspV20XRp3bZts5ZGRkZypwMAAIA0VFhk1+7YOn7WNN3DuPi4iwH+FwP8T104t2TaLBmDAQAAQEIqPLXAwsK8Sd36y2fOPef9z8NL1wIO+wz9sZ8QYufBfUfP+MidDgAAANJQ4Y5s9zYdurfpoHvonDf72MG/RERFbvbe5XP+bIOadWTMBgAAAKmocEf2oyq5VxBCJCYmyh0EAAAA0sgqRfbW3WAhRMVybnIHAQAAgDSyRJENvhe6fte2Qs4FvJo0lzsLAAAApKHCc2QNREZHdRncLzU1dfmMOWZmZl+xgn9wkOSpIC/+TaF6HORQPQ7yzOehcZU7giGVF9nolzFefXuEP3+2as6iCpxXAAAAoCJqLrKR0VGt+/QIe3Bv+cx5jWrX/ep1/oN/f+Ab8W8K1eMgh+pxkEOouMg+i3jh1af7/UePls2c07x+Q7njAAAAQGLqLLKPw5+27tP9SXj4kumzWjZoLHccAAAASE+Fdy148PhRy15dnoSHL/5jZqtGTeWOAwAAgAyhwh3ZDbu3P3kWLoToP2ZE/zEj9L9Vp2r1bUtXyZQLAAAAUlLhjiwAAACyAhXuyI4fMmL8kBH/Pg8AAABKxo4sAAAAFIkiCwAAAEWiyAIAAECRKLIAAABQJIosAAAAFIkiCwAAAEWiyAIAAECRKLIAAABQJIosAAAAFIkiCwAAAEWiyAIAAECRKLIAAABQJIosAAAAFIkiCwAAAEWiyAIAAECRTOUOkCEio6NOnvM9cfbMqQtnX71549mwyYo/58kdCgAAAFJSZ5HtNKhv4K2bcqcAAABABlJnkXXK5diuuecP1WsmJiYOGjdK7jgAAACQnjqL7KbFy7VfHD3jI28SAAAAZBAu9gIAAIAiUWQBAACgSBRZAAAAKBJFFgAAAIqkzou9pOUfHCR3BEiMf1OoHgc5VI+DPPN5aFzljmCIHVkAAAAoEjuy/+4/+PcHvhH/plA9DnKoHgc5BDuyAAAAUCiKLAAAABRJnacWTF88f97fS3UPvY8c8j5ySAjhnDdfwGE+6wsAAEAN2JEFAACAIqlzR3bMoKFjBg2VOwUAAAAyEDuyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkVRbZJ9FvBgyYWzZH6o5VypXtWWjeX8vTUxKkjsUAAAAJGMqd4AM8eRZeKMubSOiorQPQx/cn754vt+1gI2LlpkYm8ibDQAAAJJQ547s6GmTI6KiqpSv6Lvn4GO/oK1LVjrY5zpx9sym3TvljgYAAABpqLDIPnkWfvSMj2WOHOvnL9EULW5ubl63Wo25v08RQqzetknudAAAAJCGCousz/mzQojGderZ2drqBhvWrmtva3frbrDufAMAAAAomgqL7N17oUII9zLl9AeNjIzcSpcRQgTfC5UnFgAAACSlwiIbFRMjhMjj6GQwnscptxAi+mWMDJkAAAAgNRXetSAuPl4IYWZmZjBuls1MCBEXF/elCzq5aSQJply21pZCiMhT/nIHkQz/pjDAQQ7V4yDHt4sIDJY7giEV7shamJsLIRISEgzGExIThBAWFhYyZAIAAIDUVLgj62BvL4R4HhlhMP484oUQIpedfTrXiQgM5q89rVdvY+WOAGQsDnKoHgc5VEmFRdalaHEhxLWb1/UHU1NTg27fEkJoihZP/1L/wS10AAAAaKnw1II6VasLIQ6fOvHy1Svd4JFTJ6NfxpR20Tg5OMiWDAAAANJRYZF1zpuvQc0672Jju/8y8O69sISEBJ/zZ4dNHi+E6NW+s9zpAAAAIA2j1NRUuTNI78mz8Iad20ZG/5/PPqhbrcamxctNjE3kSgUAAAAJqbPICiGeRbyYvnj+ibNnXr957Zw3X7vmnoN69jHLlk3uXAAAAJCGaossAAAA1E2F58gCAAAgK6DIAgAAQJEosgAAAFAkiiwAAAAUiSILAAAARaLIAgAAQJEosgAAAFAkiiwAAAAUiSILAAAARaLIAgAAQJFM5Q4AdYqPjy9Q2fVT3z253busplRm5gG+jvZItrGyDj3nL3cWIGMZ/N42Nja2y2lbvmy5vp271f6+uozBgM9gRxYAABhKSUmJfhlz3Pd0u369V2/dJHcc4OPYkUUGYh8LAJRF93s7MSnp3sP7fyyad9jnxJQFs9s2b2ltaSV3OsAQO7IAAMBQNlNTTbESK/+c7+TgEPv+vX/gNbkTAR9BkYXMklOSl6xfXbVlI+dK5So0qjN1wZyEhARNrSoVGtX5imlA5gu6ffPXPybWaN2sUBX34tU8WvbqcuD4Ef0JN4JvO7lpBo8f/eRZeL/Rw0vV/j63e8krQdf8A686uWl6/DIo7ZrVPBs7e5R9+fp1etYHMo6ZmVmJwkWFENEvXx494+Pkppm1dJHBnOLVPCo3q697qDvgHz553HPYYE3NyoWquLfo2dnX76LBD3Js49txagFkNnzS+M3eu7RfP3kWvnD1itshd0Vq6tdNAzJfvQ6tdV9/EOLClcsXrlyeNGJ0/6499adFREU27Nw2MjpKN+LhVr544SLHzvi8fPXKztZWNx5wIyjk/r1m9Rra5cyZ/vWBjJCQkBD64L4QIpedXWJSYvp/MCIqsnHX9lEx0dqHFwP82/3Ua/WchY3r1tPN4djGt2NHFhnozbu3Tm4ag//091B9L13Y7L0rR/bsf/428caJc7d8zs/5fcr5K37ajagvnQbIokI5t6XTZ1/af/TJ5es3TpybP2malaXljMULXr99oz/N5/xZB3v73SvX379wNSIwuKKruxCifYtWiUlJu/85oD9z2749Qoj2LTy/aH1AWolJScH3Qn8aPfxFVGSO7Nk93Ny/6Md9zp/NaW29a8Xae+cDLuw70rZZy+SU5F8mjfsQ90E3h2Mb344dWchp235vIcTYwcN6tOuoHenq1S4pKWnUtElfMQ2QxeGN23VfOzk4dPL0io6JmbJg9qWrVxrU/N8/2yzMLTYvXpE/T179n23brOX0xfO37d/Tu2MX7UhCYqL34YMO9rl+qF7ri9YHJKHdgDAY/H3oyC+90iubqemmxSuKFiwkhLCytPzrjz8fPnnsdy3gyGkfz4ZNtHM4tvHtKLLIQP9614Lrd24JIVo3bqo/6NW0uUFDTec0QBYPHj9atOZvX7+LzyJexMfH68afvXiuP61iOVeDFiuEyJc7T40q35++cC74XqimaHEhxNHTJ1++ft2vaw9TE5MvWh+QlrGxsa1NzvJly/Xt3L1O1S++j2yFcm7aFqvTtnlLv2sB1+/c0hVZjm18O4os5PT23TtTExMH+1z6gzZW1tktsn/FNCDzBd8Lbdq1w5t3b9N+Ky4+Qf9hvjQtVqtDi1anL5zbtm/P70NHCiG27fMWQrRv3upL1wckIdVtE/M65TYYyePoJIR48/ad9iHHNiTBObKQk7WVVVJysu5qAK03797qn0SV/mlA5lu8ZuWbd2/bNmvps33vvfMBz6/ejggMnjVuYtqZxsYf/33b9If61pZWOw/sS05Jjn4Zc+Ls6TKakmU0Jb90fSCjmRibCCESEv/PJV/x8fGx79+nnfws4oXByPPICCGEjfX/nKLAsQ1JUGQhJ+0H1e45fFB/cPehA183Dch89x89FEJM/fW3MpqSVpaW2rZ69PSp9K9gYW7RsmHj55ERZy5e2Hlwf1Jysm47VpL1AanY2tgIIYLDQvQHj/meSk5JTjs54Hqg9ujV2XVwvxCiXMnS2occ25AERRZyat/cUwgxbdG89Tu3RcVER7+M2bRn5+T5s75uGpD5CuTLL4SYs3zx88iI+Pj42yF3B/726zHfU1+0SIeWrYUQ2/d7b9/vbWpi0qZpc2nXByRR2kVjYW5x9MypdTu3vn77Jiomeuve3cMnj//o5MSkpC4/9zt7+VLs+/f3Hj0cMmHsxQB/e1u7hrX+5youjm1IgnNkkYE+evWrEGLJtFltmrYQQtT8rmr7Fq227dszYsrvI6b8rv1u/Rq1/a4FZMuWTTc/ndOADPKpI/mxX1Cv9p33HD64YtP6FZvWawdNjE20h2v616/sXqFIwUL7jv6TmJTUsFZd/dPBJVkfkER2i+y9O3b5a+3KkVMmjJwyQTvo2bDJyXO+aSfX/r769Tu3Wv/YTTdiYmwyd8IU3bUNHNuQBDuykNn8SX9M+GVk0YKFzLJly58n7+BefRZOmf767Rs7m5xfMQ3IZJXcy29bsrKyewVrSysbK+ua31Xds2p9re+qfuk67Zt7JiYlCb3bx0q7PiCJcUOG/TrgZ+e8+bKZmhbIl//XAT8vmT77ozNzOzoeWr+1UZ0fbG1sLMwtqpSvuH3ZqiZ1//cDwDi2IQmjVD4bCf8xm713DZ0wtqtXuzm/T/n2aQCAzHQj+Hbddp7tW7RaNGWG3FmgfpxaAJnN+3upZQ7LOlWrF8iXLzI6+vCpEzMWLxBCeDZq+hXTAABA1kGRhcxeREWu3jrfYLB9i1Y1Kn/3FdMAAEDWQZGFzIb1GWCezcznwtnH4U+FEC5FinX09OrWpv3XTQMAAFkH58gCAABAkbhrAQAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFMpU7gHq4VK8g1VJ3zwZItRQAAIBaUWSl5Fjb49sXiTzl/+2LAAAAqB6nFgAAAECRKLIAAABQJIqsIsXHxzu5aZzcNHnLl34RFZl2Qk2vZtoJR8/4ZH689Ah/8dzJTdNt6AC5g/xXaGpVqdCojtwpAABQEoqsghkZGSWnJO88sNdgPOj2zTuhIUZGRrKk+mr3Hz10ctP0/fUXuYMAAABloMgqWP48eQvmd96239tgfNs+byMjo+8rVpIjVHrly50nIjB4/fwlcgcBAABKRZFVtnbNWt4JDbl+55ZuJCk5efc/B76vWKlAvvwyBgMAAMhoFFlla9fcUwixXW9T9rjv6eiXMdrxtPYcPti8R6eiVSsUqOxa06vZwtUrEhIS9CecOHumzU89y/1QvWBlt6otGw2dMDY4LER/QkpKyvKN66p5NnauVK5CozpTF8xJSEgwOL/z6BkfJzfNrKWLDJ69eDWPys3qa782OEd24eoVVZo3EEJ4HzmkPbvXyU2z8+C+9Cc3cCP4tpObZvD40U+ehfcbPbxU7e9zu5e8EnRN+13/wKs9hw0uU7da/oplXOvVGDx+9MMnjw1WuBJ07ceRQ8r9UN25UrkqzRsMnzz+weNHX/RmfirDR9/Dz7wWAADwUdxHVtkKFyhYpXzFXYcOTBg2ytTERAixfb+3hblF8/oNL1y5bDB50rxZf61dqXt4JzRk6oI5J8/57li+JpupqfZnB40bpZsQ+uB+6IP7569c9jtwTDf46x8T1+/cpv36ybPwhatX3A65K1JTM+41pif5p0RERTbs3DYyOkp/cMOu7SOnTkhJSdE+fB4ZsW3fnsM+J/av3VyyeAnt4LodW0ZNm6ybc//Rw/uPHoY9fOC9asOXRkqbQZb3EAAA9WFHVvHaNfeMiok+ee6MEOLVmzdHz/g0qVvP2tLKYNrFAP+/1q7MZmo6bsjwq0dOBZ/xWzZjjl3OnOf9/XSFbN3OrUKI0QOHBB478+Tydb8DxxZNmVGqhItukXP+fut3brMwt5g+evyNE+dunjw3c+yEs5cvvXz9+htfxc+9+l7af1QI4dmwSURgsPa/Nk1bpDP5p/icP+tgb7975fr7F65GBAZXdHW/ey9s9LRJDvb2i6fOvH7i7JPL1y8fPD6ge+/Xb9+MnDpB+1O37gaPnjYlNTW1S+u2p3fuf3Dx2uWDx+f8PqVIgYLpfzM/lSEuISGD3kMAALIadmQVr2XDxmNnTt2+37tBzTrehw8mJCS0b9Eq7bTN3ruEEIN79f25V1/tSOvGzawsLbsM7rdx946hP/bTDpqbm//Sp7/2jgeFCxQsXKCg/mpb9+4WQowe+HPvjl20Iz3bd0pMShr35x8Z9wLTmfyjLMwtNi9ekT9PXt3Imu2bE5OSVs1eWKV8Re1IIecCE4f9GnIv7JjvqcjoKMdcDmu2b0lOSe7RruOfv03UzenqXKCrV7uviGSQQZb3EAAAVWJHVvFsrKyb1Kl35LTP67dvtu7bk9vBseZ336edFnT7phCi/f89d7ZBzToO9rkePX3y+u0bIUTLBk3i4+O7/zLwyOmTL1+9SruI9qqyts1a6g+2b+GZdqaE0pP8UyqWc9VvsUII/8CrQgjPXl3zli+dp3ypPOVL5XYv6eSmOeZ7Sgjx+Fm4EEJ7Kq2uaH5jJIMMsryHAACoEkVWDdo194yPj5+3YmnA9UCvpi1MjE3Sznnz9q0QIm/u3Abj+XLnEUK8ffdOCNGnU9fFU2dGREV1HzpQU6tK5Wb1J86ZGREVpb+IqYmJYy4H/RVyWttkt8gu+Yv6ouSfku//tlghRMyrV0KI5JTk5JTklJSUlJSUVL2TUxMTE4UQ2iZa8NO3ffiiSAYZZHkPAQBQJU4tUIPaVavldnBcumGNSLNNqGNjbS2eiWcvXhQpWEh/PPzFcyGEtZWVEMLIyKhdc892zT3fxcbeCL7t63dx+Ya1+44d9tmxN6e1jXaRJ8/Ctf//XbfC67dvPsR9EMJON6Jt0gmJifpPFB8fH/v+vb2dnfhC6Un+KcbGhn+q2VhbCyECDvs45833qZ/KaW3zWDx9FP5UU7T4t0cyyJDO9xAAAPwrdmTVwMTYxKtpi9TU1LKaUvrXZukrV7K0EMLg0xOO+56OiokumN9Z21N1rCwtv6vgMbLfoEE9f3zyLPzE2TP6i+w8tF9/8vY0n8hga2MjhDC4b9cx31PJKcmfeRWmpqZCiPhEwxtRfVHyf+VRzl0IsW7H1s/MqejqLoRYtWXjpyZ8S6R0vocAAOBfUWRVYuKwXyMCg09u9/7UhE6eXkKIRatXLFy9IvzF81dv3ngfOaS92VbnVm20c1r07PzX2pU3gm+/jX33Ie7DlaBrew4fFEKkpPzP/3zXXvg1Y/GCNds2R0ZHRcVEr9u59Y+Fcw2eq7SLxsLc4uiZU+t2bn399k1UTPTWvbuHTx7/+ZfgYG9vZGQUEBR479FD3X2v0pk8/X7s1MXUxGTh6hWjp0++dTc49v37l69eBd66Oe/vpd2G9NfO6dW+k4mxybodW4dPHn875O6HuA+Pnj7ZuHvHLxN/+/ZI6XwPAQDAvzJK5e6VEnGpXsGxtse3rxN5yv/u2YDPz4mPjy9Q2dU5b76Awz6fmjN4/Oht+/ZsXLSsQc3/+aiCCbNnaE8/0PddBY+dK9aaZcsmhNDUqpL2Gq/CBQqe3OZtZWmpfTh88vgNu7brT6hXo9aVoGuWOSz1wxjcZlUI4dmwyclzvvZ2dtq70oa/eO7eoFajOj/of0ptq95dz/n76R4umTZLeweuf02e1o3g23XbebZv0WrRlBkG39q2b8+wSeMSk5IMxjXFSvjuPqD9eu32LaOnT9bv00KIqh6VdfeRTU+kT2VI53sIAAA+j3Nks5BJI0aXK1VmzfZNt+4GJyYlFSlQqHXjpgO69dIVr/1rNm/dt/v0hfMPHj8yMjLKlydP83oNf+zYVddihRCzxk0qUaTYuh1bHoc/dbDP5dmo6ZiBQ1wb1DR4rnFDhlnmyLF5z84XkRF5nHJ39PQa+mO/kjWrfD7hoqkzx/057cIVv1dv3uj/ifWvyb9I+xatympKLd2w5ry/X0RUpLWVdcF8+X+oXrNDy9a6OT3adSztovlr3Sq/qwFvY98558lbo/L3g3r+KEmkdL6HAADg89iRlUxm7sj+12hqVbHMnoPdRAAAkJk4RxYAAACKRJEFAACAIlFkAQAAoEhc7AUJBJ++JHcEAACQ5VBkpRR5yl/uCAAAAFkFdy0AAACAInGOLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUCSKLAAAABSJIgsAAABFosgCAABAkSiyAAAAUKT/BzJ1n4C+G268AAAAAElFTkSuQmCC",
+        "alt": "Number of days; stages Egg, Larva, Pupa. Mosquito record: 3, 9, 4."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How long was the larval stage?",
+        "marks": 1,
+        "answer": "9 days."
+      },
+      {
+        "label": "b",
+        "prompt": "How many days passed from hatching until the start of the adult stage?",
+        "marks": 1,
+        "answer": "13 days (9 + 4)."
+      },
+      {
+        "label": "c",
+        "prompt": "How many days passed from egg laying until the adult stage began?",
+        "marks": 1,
+        "answer": "16 days (3 + 9 + 4)."
+      }
+    ],
+    "misconception": "Exclude the egg duration when counting from hatching. Values are supplied observations, not universal durations.",
+    "concept": "Add immature stage durations from a graph",
+    "source": {
+      "school": "Raffles Girls’ Primary",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q31(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Raffles_Exam_Papers.pdf#page=27",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Raffles_Exam_Papers.pdf#page=36",
+      "marks": "1",
+      "skills": [
+        "Interpret information",
+        "Calculate"
+      ],
+      "pattern": "Read a bar chart and sum larval and pupal durations while excluding egg stage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC11"
+    },
+    "skills": [
+      "Interpret information",
+      "Calculate"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Data and timeline interpretation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-23",
+    "number": 23,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Data and timeline interpretation",
+    "title": "The stage at a given time",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The record gives the time spent in each stage from egg laying. Assume the animal changes to the next stage at the end of each stated duration."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Stage",
+            "Time spent (days)"
+          ],
+          [
+            "Egg",
+            "4"
+          ],
+          [
+            "Larva",
+            "9"
+          ],
+          [
+            "Pupa",
+            "7"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "At 10 days after egg laying, which stage is the animal in?",
+        "marks": 1,
+        "answer": "Larva."
+      },
+      {
+        "label": "b",
+        "prompt": "At 17 days after egg laying, which stage is it in?",
+        "marks": 1,
+        "answer": "Pupa."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain how you determined the answer in (b).",
+        "marks": 1,
+        "answer": "The egg and larval stages take 4 + 9 = 13 days; the pupal stage lasts until day 20, so day 17 is during the pupal stage."
+      }
+    ],
+    "misconception": "Add durations in order; do not treat each duration as a calendar day.",
+    "concept": "Use cumulative duration instead of individual duration",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q28(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=21",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=31",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Interpret information",
+        "Compare",
+        "Infer"
+      ],
+      "pattern": "Use paired bar data for two life cycles and determine stage at a specified day.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC09"
+    },
+    "skills": [
+      "Interpret information",
+      "Infer"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Data and timeline interpretation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-24",
+    "number": 24,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Data and timeline interpretation",
+    "title": "Two insect records",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The graph compares fictional records for insects R and S."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA5gAAAH0CAIAAADXAxXiAAA+iUlEQVR4nO3dd1wUVx/v8UMHKQICNuyGTSyAiprYNbaoKIq9l2is0RiNJXZjSeyR2GI39oYajR0U7IiCilLtqDQrSuf+sc/lcldjFAeGGT7vV/5gzh7O/s4+s/jd85yZ1cvMzBQAAACA0ujLXQAAAACQEwRZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKFKuB9mhE8c4uGgcXDTNunV4Z4cew79zcNGMnTk1tyv5T407t3Nw0ew9fFDuQnLiVWLitAW/1mrTzNGtioOLpnKTujkYJCYuTvs/1vOXLySvEAAAQFqGefZMQSE3Dp081qpJszx7xgKl7+jhp8+flbsKAACAvJOnWwt+XfZ7ZmZmXj5jAXErIvz0+bP6+vprF/x+98LVmKDQGyfPyF0UAABA7sqjIFvHrZapienN8DDvI4fy5hkLlJDwUCFExbLl2jRtYWZqJnc5AAAAeSGPgqxDEbv+XXsIIeYtX5qekZ43T1pwvElKEkJYmFvIXQgAAEDeybutBd/3H2hhbh5x5/bOA/v+s3PZL10dXDRXb1zXab8f/VB7NVJycnJWY9ZFWpF37wydONa5aX1HtyrVWjSaOPeXp8+fCyEyMzM3793VqnfXinXdytR2bdW763G/U+959rCoyKETx2jHcWnWYPT0SdFPHr+z5/nAgO/Gja7WopGjW5UKdWq06t11zda/UlJTdbplVRh17+7IqROrt2zs6FalVpv/2C6cnpG+xXt3+wG9NA1qlaxR2blp/W/Hjrx09Ur2Pss2rHFw0fww7WchROC1IO2L4+CiOXDsyPsHf5P0Zt4Kr7oe3zjWrKppWLvz4AH/9pq8THy16+CB/j9+X9fjm7Jfupb90rV+hzbTFv4WExeXvVtMXFzJGpUdXDRBITfeHiTx9etyX1VzcNH4nPXXtiQlJ/2xfnXLHp0q1Knh6FalesvGHgN6/bll49Nnz95fOQAAgFbeXexla20zqEefhauWzV/5h2frtkaGEj/1hSuXR06ZmJScpD18+PjR6q2b/C6cO7Jl14jJ47IHu4CgKz2/H7xm/pLWXzd/e5xzly99P2VCVlB+FPPkrz07D548tmfVhsqaz7O6ZWZmTp43e9XmjVktKampAUFXAoKu7Dp0YMeKNZZvrY+eDwzIXmFGRsZ7ppP4+nXvkUP8Lp7PankcG7P/6OH9Rw9PGD7qh4FDPuQ1+TfPXrzwHNjn2q2Q/1WekuJ7zt/3nP/gXn3f7jxj4bwNu7ZlbwmNDA+NDN9xwHvv6g2aCp9pGx3s7Fp/3dz7yKGNu7YtmDJTZ5Bdh/Ynvn5dtlTpRl/V1T5ju349r9y4ltXhwaPoB4+izwZcDL4ZsnTm3E+ZHQAAKCDy9GKvIb37Fba0uvfwwRbvXZIPvnbb5tIlS27xWhV66sKNk2dmjJlgoG8QGhXRvLvnoRPHh/bu77/30N0LV49u2e1SqXJGRsaU+XPfGSXX79hqW9h6zfzfo84G3j53Zf0ir5LFij999qz/mO+zLwMvXr1i1eaNhczMfhw0VDty8HG/P2b9Vtyh6OXgq+NmTXt75HXbtxQvWnTj4mURZwJigkIDDp14z3TGzZ7ud/G8oYHBhOGjrh499eDSNZ8d+5o3aCyEmOO1+OCJo9puQ/sMiAkKXTj1FyFE9aouMUGh2v/cm7V4z+A//TL12q0QUxPTOeMnh/icvX8x+O8NW2s4u67YtP7tzoWtrHp5dt65Yu2lg8fvXwwOPu63buFSTYXP4hLih/08LnvPfl26CyF2HzrwMvGVziCbdu0QQvTp2EVPT08IsXX/nis3rpmZms2bPD3o2OkHAdeDj/v9vWHr4F59i1jbvKdyAACA/yczlw2Z8KO9s9PAsaO0hwtW/mHv7OTSrEFycrK2pfuwQfbOTmNmTMn+W2Vqu9g7O125fk1ntHsPH9g7O9k7OyUlJWU1NurU1t7Z6fOGXyY8e5a98+DxP2o7L1j5R/b2sKhIbfvN8LDs7dpxirp+fiP0Vvb2W5HhxVy/sHd2+mvPTm1LbHxcqZrO9s5OJ8/46VR4MzxM+/+w349+qDOyY82q2RvfI/LuHQcXjb2z07KNa7O3p6enew7qa+/sVM+jVfb2Tbt32Ds7tejR6UMGj7hzWzv4tn17srcnvn7t3LS+9pV59uL5+weJiYt1ql/T3tnp6o3r2dvrd2ht7+y0bvuW7I2B14PtnZ1KulWJf5qgbRk3e7q9s9OEOTM/pGAAAIB3yutv9vquZ19ba5voJ4/X79z2370/Rvf2njaFC2dvqeVaXQihr68/pHe/7O2flStfxMZWCHH34f23x2nVpFklJ032Fk35iu1afCOEOHLqpLblH58TSclJzl9Ublynns6vf17xM+dKVTIzM89dvqTzUBd3D8fiJT5kLkdP+WRmZtoXsRvQpUf2dn19/Z+GjBBChEZF3Ll/70OGesfgp30yMzNLl3Ts1KZd9vZCZmbD+337gYPYF7GrXa2GECLwWlD29v5degghdLYibNy5TQjRtllL2/+72lqiaDEhRGhkeFo6V/4BAIAcyusga16o0Pf9BwohlqxZ+SbpjYQjf1a2vE6LnW0RIUSJosXeviOV9iHtxf46XCtXebvRpXIVIURYZIT2ULu79NqtkOLVKhWvVqlYtS+KVfuiqOvnRV0/d3DRBARdEUI8iY3VGURToeIHziX8dqQQopKTxtjYWOeh6lVdtNuLQ6MiPnA03cGjIoUQzl9U1tfX/V/ftVLVd/6K34VzQyaMqe3evExt16zryQ77nhRCxCXEZ+/ZqU07S3OLG6G3Lgdf1ba8THyl/bK0fp27Z+9W2NLK7+L5Wq2bTp43+8CxI/92OR0AAMC/yesgK4To37WHg51dbHzcmq2bJRzWxMTkne2m/9IuhMh817czOBSxe7uxmL2DEOLV60Tt4fMXL7S/np6Rnp6RnpGRkZGRoV3izvqVlNQUnUG06flDvHz1KutJdRgaGFhYWAghXr5K/MDRdLxKTBRCONi9a5oO73jGaQt+9RzUd/ehA7fv3X37s0dSSnL2Q/NChTq5txNCbNi1Xduy6+/9r9+8qeSkqelaLatbcYei+9b+1bR+w0dPnqz8a8OAMd+7Nm9Y1+Ob5ZvWpaal5WxeAACgoJEhyJqamI76drAQYun6P7Wh6m3aS4Lelpb7KScmPu7txsexMUIIi0Lm2kMLc3MhRIdv2mRdXPX2f6MHDc1xDZYWFllPqiMtPf3Vq1dCCEsL85wNri1e5+ZZWo9jdJ/x0tUryzauFUL06dTt8OadoacuPLx8QzvBjq3d3zm+9pIv78OHnr98IYTYuHu7EKJf52463So5abZ4rbp1+vy2Zat/Gvp9vZq1I+/emTp/7uDxo3M2LwAAUNDIEGSFEL07dnUsXuLps2cr/lr/zg6mJqZCiNgE3bB1O6cbQz/c2zevFUIE3bguhHD6v3sDKn2mEUKcuXQhl7Z4VixXXggREhaakqK7rBt4LUi7ZulUrkLOBv+sfAUhxLVbIW/ftOFqyDWdFt/zZ4QQ9WrWnjdpWvUqzjbW1ln3TYu8c+ed42vKV6zrVispOWnHAe/LwVdvhN6yMDf3bNX2nZ0LW1o1qVt/zHfD9qzeeGjjNj09vQPHjuR41wQAAChQ5AmyxkZG2juhrti47tnL5293KFPSUQjhf+F89saMjAzt6mCuOnTy2K2I8Owt4bej9h35RwihvfuVEKLV182MjY2fxMUu+nN5btTQvEFjPT292Pi4Ndv/v90XGRkZ81f8IYRwKl+hXOkyORu8Wf1GQoi7D+7vPnQge3tSctIf69fodNbeceztTcYn/E9nvwusjv5dewohNu7crt1g0LF1W+0y8Pu5Vq5qXqiQEOL+w4cfMA8AAFDQyRNkhRDdPDzLlir94tVLna+q0mrRqIkQYs32zWu2/hUTF/fi1cvzgQGeA/ucPn82twvLyMjoNmzgwRNHE1+/Tnz9+rDPiS5DBqRnpJctVTrr/0wv7lBUG8TnLV86ZMKYC1cuv0pMTElJuR/98NzlS3O8FjfwbPMpNVQoU9azlbsQYuaieUvWrHwcG5OSmhoSFtp39HDfc/5CiHFDR+Z48Iply7Vt3lIIMWbm1LXbNsc/TUhJSbl09YrnoL5vX3GlvfTtuP+phauWPYp5kpycHBYVOcdrcd/Rw9/zFN80aVrM3iE0KkL7LW59O+nuK/h+yoRRUyce9jkRfjsq8fXrN0lvboTeGj5p3KvERAN9A527RgAAALxT3n2zl+4TGxiM+W7Y8Enj3vnowO69dx3cH347asLcmRPm/u9rovT09EYO+G7JmpW5WlifTt227tvdb/SI7I3WVlar5y3WbnjQGj1wSOLrxD/Wr9l96IDO0qYQwkDf4BPL+O3naQ8fPzp3+dKs3xfO+n1h9ofGDhnx/u87+E/zfp4eeffOjdBb4+fMGD9nRlb7dz37rPxrQ/aerZo0q+NW62zAxbl/LJn7x5Ksdk35imUcSx097fPO8Q0NDHp17DJv+dL0jPRartXfDqbxCQnH/Hy3eO9++3cn/zBGe3MuAACA95NtRVYI0bF1W6fy797oaWFu/vf6rQO69XQsXsLI0NDW2qZFwyYH1m/p3bFLbldVx63miW172rds7WBnZ2RoWMzeoUf7jj479zt/UTl7Nz09vSmjxh7ftqeXZ+cKZcqamZqZmpiWcSxVr2btSSN/9Nt78BPLsDA33/3nhgVTZn5Vo6a1lZWRoWFRO3v3Zi32r9s8dvD7VkM/hI219cEN28Z8N6xCmbLGRkbWVlb1a3+16fflI/oN0umpr6+/fdnqsYOHVyhT1sjQ0MLcvLLm83HDRh7dusvG2vo9T9HLs7P2h77Z7rqVZekvc3+fMaf1180/K1e+kJmZsZFRqRIlPVu5/71h69De/T9xdgAAoIDQe+ctqIBPdPr82Y7f9bO1tgk+dvrtu+ECAAB8OjlXZKFi2vtRdPPwJMUCAIBcItseWajVm6Q3f+3ZedzvlKGBQf8u79hXAAAAIAmCLCQTExdX5eu6WYeDevQpVaKkjPUAAAB1I8hCYvr6+iWKFuvatv3o74bJXQsAAFAzLvYCAACAInGxFwAAABSJIAsAAABFIsgCAABAkQiyAAAAUCSCLAAAABSJIAsAAABFIsgCAABAkQiyAAAAUCSCLAAAABSJIAsAAABFIsgCAABAkQiyAAAAUCSCLAAAABSJIAsAAABFIsgCAABAkQzlLuCjxcbHnTzjd8L/tO85/2cvXni0aLXqt0U6fZKTk0+e8dt39J9rt0LuR0cbGxlVctL07NCpU5t2enp6spQNAAAAaSkvyHYfPigo5Mb7+6zfuW3yvNlZh0nJSecDA84HBvieO7Ns9rxcLhAAAAB5QXlB1qGIfWd3j6/rNUhNTR0+adw7+5iamrRq0qxdi2+qaL5wLF48/unTjbu2L169YtfB/R4tWzVv0DiPawYAAIDklBdkN3ut1P5w9LTPv/Xp07Frn45dsw4di5tNHPFDTFzsFu/dPmf9CbIAAAAqUIAu9qrpWl0IkZqaKnchAAAAkEABCrIhYaFCiBpVXeQuBAAAABIoKEE2NCpi4+7tZRxLebZyl7sWAAAASKBABNnY+LieIwZnZmaunLvA2NhY7nIAAAAgAeVd7PWx4p8meA7qG/340ZoFS6t/zL4CBxeN9odDO3bmTmkAAKhT9wF95S5BYlvWrJe7BPm5aZzlLkGXyldkY+PjPAb0jrgdtWLuwpaNmshdDgAAACSj5hXZRzFPPAf2uX3v3opfF7g3a5HjcfLh5w8AAPK/mS4GcpcggclB6YIwkF+pNsjej37YYWCfB9HRy+bMa9f8G7nLAQAAgMTUubXgzv177fr3fBAd7TXr1/YtW8tdDgAAAKSnvBXZOV6LF/25POvQ+8gh7yOHhBCOxUsEHv7fd31t2rPjwaNoIcSQCWOGTBiT/dcb16m3ffmaPKwXAAAAuUKdK7IAAABQPb3MzEy5a8insm6/FRMUKm8lAAAoi1O96kJdF3uF+QfKXQjegRVZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpkKHcBHy02Pu7kGb8T/qd9z/k/e/HCo0WrVb8tynE3AAAAKJTygmz34YOCQm5I1Q0AAAAKpbwg61DEvrO7x9f1GqSmpg6fNO4TuwEAAEChlBdkN3ut1P5w9LTPp3cDAACAQnGxFwAAABSJIAsAAABFIsgCAABAkQiyAAAAUCTlXeyV9wJCg+UuAQAAyIkwIIRw0zjLXYIuVmQBAACgSKzI/rd8+PkDAADkJcJA/sSKLAAAABSJIAsAAABF0svMzJS7ho8zx2vxoj+Xv93uWLxE4GGfj+32Hg4uGu0PMUGhOaoUAIACyqledSHETBcDuQuRwOSgdCFEmH+g3IXgHViRBQAAgCIpb0U2z7AiCwBAzrAii7zBiiwAAAAUiSALAAAARSLIAgAAQJEIsgAAAFAkgiwAAAAUiSALAAAARSLIAgAAQJEIsgAAAFAkgiwAAAAUiSALAAAARSLIAgAAQJGUF2Rj4+O279876KcfnOrXdHDRDPrph3/r+SjmycipE6t8XdexZtU67Vou+nN5alpaXpYKAACA3GModwEfrfvwQUEhN/6z24NH0S17doqJi9MeRty5Pcdr8cWrgX8tXWGgb5DLNQIAACDXKW9F1qGIfWd3j5W/LvT65df3dBs/e0ZMXFztajX89h68fzF427LVdrZFTvif3rxnV56VCgAAgNyjvCC72Wul1y+/tm/Z2rpw4X/r8+BR9NHTPuaFCm1cvExTvqKJiUmTuvUXTpkphFi7fXMeFgsAAIDcorwg+yF8zvoLIb5p3NTG2jqrsUWjJrbWNiFhoVn7DQAAAKBc6gyyYVERQgjXylWzN+rp6blUqiyECI2KkKcsAAAASEedQTYuIUEIUczeQae9mENRIUT80wQZagIAAICklHfXgg+RlJwshDA2NtZpNzYyFkIkJSV91GgBocFSFQbgA3Uf0FfuEiS2Zc16uUsAkHOEASGEm8ZZ7hJ0qXNF1tTERAiRkpKi056SmiKEMDU1laEmAAAASEqdK7J2trZCiMexMTrtj2OeCCGK2Nh+1Gj58PMHUEDYN3KTuwQJxPoGCP6SAArHWzh/UueKrFP5ikKIqzeuZW/MzMwMvhkihNCUryhPWQAAAJCOOoNs4zr1hBCHfU88ffYsq/GI78n4pwmVnDQOdnayVQYAAACJqDPIOhYv0bxB41eJiX1+GBYWFZmSkuJz1n/0jMlCiP5deshdHQAAACSgvD2yc7wWL/pzedah95FD3kcOCSEci5cIPOyT1T534pQrN66dDwyo175VVmOTuvV7dOiYl9UCAAAgl6hzRVYI4Vi8xPFte7q262BfxM7YyKh86TLjh43cuGS5gb6B3KUBAABAAspbkZ0wfNSE4aM+pGdxh6K/z5iTy+UAAABAHqpdkQUAAIC6EWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSMr7itoPtG3fng27tt+KCMvIyPysXPneHbv08uysp6cnd10AAACQhjqD7PdTJmzbtyfrMPjmjTEzp1y9cW3h1F9krAoAAAASUuHWgqOnfbbt22NiYjJv0rQbJ89Enr28xWuVY/ESf+3ZeczPV+7qAAAAIA0VBtmDJ44JIUYO+K5Pp272RewszS2a1m/o9cuvQog/N2+SuzoAAABIQ4VBNiYuVgjhUqly9kaXSlWEEGcunU9JSZGnLAAAAEhKhUHW1tpGCBEUciN7Y1DIdSFEalpa5N07slQFAAAAaakwyDZv2FgIsWTNyg07t8YlxL9KTDzud2rE5PHaWxbEPU2Qu0AAAABIQIVB1r1pixYNmyQnJ4/9ZVqlxnXK16neffggYyOjOjVqCiHeJL2Ru0AAAABIQIW339LX11+3yGv1lk07DniH34kyNTZp1qDhjDETOg8eIISwKGT+sQMGhAbnQpkAChb+kgCKxltYCOGmcZa7BF0qDLJCCEMDg8G9+g7u1TerJTk5OSwqQghRqkRJ2coCAACAdNQZZN929LRvSmpqUTv7HATZfPj5A4Di8JcEUDTewvmTCvfIvi0pOWneiqVCiC5t28tdCwAAAKShziA77Oefdv697+HjR8nJyRevBnoO6nsrItzBzm54v4FylwYAAABpqHNrQVhUxM6/92Vvsbay+uv3ldZWVnKVBAAAAGmpc0V2xdyFPTt0KlWipLGxcRnHUgO79/bf+49r5Spy1wUAAADJqHNFtkKZsgun/iJ3FQAAAMhF6lyRBQAAgOoRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBI6vyKWiHEyTN+yzetC4+KTHj2rGSxYm4u1UZ9O7hCmbJy1wUAAABpqDPIzvp94ZI1K7MOI+/eibx7Z+/hg9uWra5Xs7aMhQEAAEAqKtxa8Dg2Zum6P4UQowcNDTp2+v7FYN+d+5vUrZ+SkjJ1/ly5qwMAAIA0VBhkwyIjMjIyarlWHz9sZHGHoiYmJpWcNCt/Xaivr38zPFTu6gAAACANFQbZog4O//ZQMYeieVkJAAAAco8Kg6ymfMVGX9W7eDVw7h9LHsU8SUlJuRke9t240RkZGYN69JG7OgAAAEhDnRd7bVjsNcdr8arNGxauWqZtKVWi5PzJM3p37CJvYQAAAJCKCldkhRBPYmNvRoQnvn6d1RKXkHDt1s2k5CQZqwIAAICEVLgi+/zli9Z9usUlxP809Psu7h52trZRd+/+tnzphp1bn8Q+2bhk+ccOGBAanBt1AihQdP6SdB/QV6ZCcsuWNevlLgHIRYQBIYSbxlnuEnSpcEV2856dsfFxvT27/DhoqGPxEqYmppWcNKvnL6lYttxh35OhkeFyFwgAAAAJqHBFNuLObSGES+Uq2RsNDQyqaL6IuHM7/HaUpsJnHzVgPvz8AUBx3vmXZKaLQd5XIrnJQemCP5VQO87w/EmFK7KW5hZCiKCQG9kb09LTr90KEUJYWVjKUxYAAAAkpcIg27huPSHEpt3bF69eEf3kcXJy8s3wsG/HjIy8e8fS3KKGs6vcBQIAAEACKtxa0Oireu1btt57+ODspYtmL12U1a6npzdr3M/mhQrJWBsAAACkosIgK4RYMXdB/dpfbdu352Z42JukNzbWNm4urkN69fuyupvcpQEAAEAa6gyyenp6PTt06tmhk9yFAAAAILeocI8sAAAACgKCLAAAABSJIAsAAABFIsgCAABAkQiyAAAAUCSCLAAAABSJIAsAAABFIsgCAABAkQiyAAAAUCSCLAAAABSJIAsAAABFMpS7AOntOrh/6MSx//booyshBvoGeVkPAAAAckPBWpF1c6lGigUAAFAHFa7IdmzdtmPrtjqNU+bPWbFpfde27WUpCQAAAJIrECuyqWlpO//eb2Ji4tGyldy1AAAAQBoFIsgePXUy/mlC6ybNrCws5a4FAAAA0igQQXbL3t1CiK7t2FcAAACgHuoPsk/iYk+e8SvuULRB7Tpy1wIAAADJqPBiLx3b9+9Nz0jv1Kadvn4OU3tAaLC0JQEogFT/l0T1E0QBxxkuhHDTOMtdgi71r8hu9dbuK+ggdyEAAACQkspXZM8HBkTevVPD2bVi2XI5HiQffv4AoDiq/0ui+gmigOMMz59UviK7xZvLvAAAANRJzUE28fXr/Uf/MTEx8WjB7WMBAADURs1B1vvIoddv3rRq3LSwpZXctQAAAEBiag6yW7x3CS7zAgAAUCnVBtmIO7cvXb1SzN6h4ZfcPhYAAECFVHvXgoply8UEhcpdBQAAAHKLaldkAQAAoG4EWQAAACgSQRYAAACKRJAFAACAIhFkAQAAoEgEWQAAACgSQRYAAACKRJAFAACAIhFkAQAAoEgEWQAAACiSar+iVggReC1o2ca15wMDXrx8Va50aY8WrQZ062llYSl3XQAAAJCAaoPs6q2bJv02OyMjQ3t4MzzsZnhYUnLyhOGjZK0LAAAA0lBnkD19/uzEub8IIfp07Ppdr76lSzo+evJ4+/69FhYWcpcGAAAAaagzyE6eP0cI0adTt3mTpmlbyjiW+mno93LWBAAAAEmp8GKvoJAbN8PDjI2MJrKLAAAAQL1UGGQvBQUKIeq41baxtpa7FgAAAOQWFQbZB9HRQgiXSpUDrwe3H9CrTG3Xz+rV7DS4v+85f7lLAwAAgGRUGGQTX78WQsTEx7Xr3/NMwMU3SW+ev3xx6tyZzoMHrNu+Re7qAAAAIA0VXuxlYmIshNi2b0+jr+pOHjWmYtlyT2Jjvdav2bBz65QFc9s0bW5fxO6jBgwIDc6dSvGvug/oK3cJEtuyZr3cJUBmqv9LovoJSou/corDGS6EcNM4y12CLhWuyNrZFhFC2BS2Xr/Iq4rmC1MT0zKOpeZNmla7Wo3k5ORT58/KXSAAAAAkoMIV2c8rfCaE+KxceTNTs+ztLpUqX7hyOTYh/mMHzIefPwqImS4GcpcggclB6YKzCAXgHFD9BHODfSM3uUuQQKxvgCgAJ4DqJ6hQKlyRrVurtrGRUfjtqDdJb7K3B4XcEEIUtbOXqS4AAABISYVB1tLcols7z4RnT/uNHnEj9FZSctLdB/fH/jLtwpXL5oUKNfqqrtwFAgAAQAIq3FoghPh55I/nAi+dPON38oxfVqO+vv6vE6faWtvIWBgAAACkosIVWSGEtZXVoU3bh/buX6pESSNDQxtr6xYNm+xft7mzu4fcpQEAAEAa6lyRFUJYWVhO+3HctB/HyV0IAAAAcoU6V2QBAACgegRZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKJI6v6K2TruWEXdu6zTaF7G7cfKMLPUAAABAcqzIAgAAQJHUuSIrhDA2Nn5w6ZrcVQAAACC3sCILAAAARSLIAgAAQJFUu7UgLS2tadcOtyLDzUxMq2g+7+nZ2bOVu9xFAQAAQDKqDbIZGRnBN28IIVJSUs4EXDwTcNHnrP/SmXP19PTkLg0AAAASUOfWApdKVZbPmX/p4PF7F4P89x4a2meAoYHBjgPeW7x3y10aAAAApKHOFdnlc+Zn/exUvsK00T8VsbaZuWT+X3t29mjf8WNHCwgNlrQ6FEScRVD9OaD6CeL9VH8CqH6CH8JN4yx3CbrUuSL7ts5tPYQQYZERchcCAAAAaahzRfbf5GyDbD78/AHF4SyC6s8B1U8Q76f6E0D1E1SogrIiu+vvfUKIiuXKy10IAAAApKHCFdkNO7cG3wzp0Mq9fOkyNoULP3j0aNu+Pcs2rBFCdPPoIHd1AAAAkIYKg2zi69ebdu/YtHuHTrtnK/deHTrLUhIAAAAkp8Ig269Ld/sidrsPHQiNjIiJi7WytHL+olL39h3bNf9G7tIAAAAgGRUGWTNTs05t2nVq007uQgAAAJCLCsrFXgAAAFAZgiwAAAAUiSALAAAARSLIAgAAQJEIsgAAAFAkgiwAAAAUiSALAAAARSLIAgAAQJEIsgAAAFAkgiwAAAAUiSALAAAARVJ/kD117oyDi8bBRTPHa7HctQAAAEAyKg+yKSkp42ZP19dX+TQBAAAKIJUnvKXrV9+PftijfUe5CwEAAIDEDOUuIBfde/hgyeqVg3v3cyhiL3ctAAAAkJiaV2QnzJlZxMbmx0HD5C4EAAAA0lPtiuw/J48f8/Ndv8irkJmZ3LUAAABAeupckX2T9Obn32Y1rd+wVZNmctcCAACAXKHOFdkFK5fFJsTvHb9RktECQoMlGUdC3Qf0lbsEiW1Zs17uEnJXPjyLkMdUfw6ofoJ4P9WfAKqf4Idw0zjLXYIuFa7Iht+OWrFp3ahvB5dxLCV3LQAAAMgtKlyRHT97umPxEiP6fivVgPnw84eWfSM3uUuQQKxvgMjHL7JUVD9B/CfVnwOqnyDeT/UngOonqFBqC7Jp6el+F88LIRxrVtV5aNGfyxf9ubxH+46Lps2SozQAAABISYVbCwAAAFAQqG1F1tDAICYoVKdx5V8bJs+b/cPAIROGj5KjKAAAAEiPFVkAAAAoEkEWAAAAiqS2rQXv9F3PPt/17CN3FQAAAJASK7IAAABQJIIsAAAAFIkgCwAAAEUiyAIAAECRCLIAAABQJIIsAAAAFIkgCwAAAEUiyAIAAECRCLIAAABQJIIsAAAAFEmdX1F7PfTmrr/3+108f+f+vdS0tDKOpVo1aTqs7wArC0u5SwMAAIA0VBhkk5OTm3T2yN4SGhkeGhnufeTQP5u221rbyFQXAAAApKTCrQV6eno1nF3nTZrmu3P/nfNXb506v36RV4mixW7fu/v7mlVyVwcAAABpqHBF1tjY+J9N27MOC5mZtWrSTAjR94fhQSHX5asLAAAAUlLhiuw7GRoaCiHsi9jJXQgAAACkocIVWR3PX764HBw06bfZBvoGA7r1lLscAAAASEPNQbbsl66v37zR/ly9ivP8SdNrV6shb0kAAACQSkHZWnD34YPA68GZmZlyFwIAAABpqHlF9s75q5mZmfFPEy5eDZy5eP7spYtSU1PHDhnxseMEhAbnRnnITvUvsuoniP+k+nNA9RPE+6n+BFD9BD+Em8ZZ7hJ0qXxFVk9Pz862SKsmzXauXKenp7d80zoWZQEAANRBzSuy2TkWL+FQxO5JXGxcQvzH3rsgH37+UB/Vv8iqnyD+k+rPAdVPEO+n+hNA9RNUKJWvyGaJvHvnSVyskaFhYUsruWsBAACABFS4Irt22+abEeGerdqULVXatrB1bEK8/8Xzvy77XQjRvGETY2NjuQsEAACABFQYZF+9Ttywc+uGnVt12iuUKTtnwmRZSgIAAIDkVBhkB3bvVczeYe/hg6GREU9iYwqZFfqsfIXWTZr279rDzNRM7uoAAAAgDRUGWTNTs87uHp3dPeQuBAAAALmooFzsBQAAAJUhyAIAAECRCLIAAABQJIIsAAAAFIkgCwAAAEUiyAIAAECRCLIAAABQJIIsAAAAFIkgCwAAAEUiyAIAAECRVPgVtcnJySfP+O07+s+1WyH3o6ONjYwqOWl6dujUqU07PT09uasDAACANFQYZNfv3DZ53uysw6TkpPOBAecDA3zPnVk2e56MhQEAAEBCKtxaYGpq0qpJs5W/Ljzj/c/dC1cDD/uM+nawEGLXwf1HT/vIXR0AAACkocIV2T4du/bp2DXr0LG42cQRP8TExW7x3u1z1r95g8Yy1gYAAACpqHBF9p1qulYXQqSmpspdCAAAAKRRUIJsSFioEKJGVRe5CwEAAIA0CkSQDY2K2Lh7exnHUp6t3OWuBQAAANJQf5CNjY/rOWJwZmbmyrkLjI2N5S4HAAAA0lDhxV7ZxT9N8BzUN/rxozULllbP6b6CgNBgaavC21T/Iqt+gvhPqj8HVD9BvJ/qTwDVT/BDuGmc5S5Bl5pXZGPj4zwG9I64HbVi7sKWjZrIXQ4AAACkpNoV2UcxTzwH9rl9796KXxe4N2vxKUPlw88f6qP6F1n1E8R/Uv05oPoJ4v1UfwKofoIKpc4gez/6YYeBfR5ERy+bM69d82/kLgcAAADSU+HWgjv377Xr3/NBdLTXrF/bt2wtdzkAAADIFSpckd20Z8eDR9FCiCETxgyZMCb7Q43r1Nu+fI1MdQEAAEBKKlyRBQAAQEGgwhXZySPHTB455r/7AQAAQMlYkQUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKJKh3AXkitj4uJNn/E74n/Y95//sxQuPFq1W/bZI7qIAAAAgJXUG2e7DBwWF3JC7CgAAAOQidQZZhyL2nd09vq7XIDU1dfikcXKXAwAAAOmpM8hu9lqp/eHoaR95KwEAAEAu4WIvAAAAKBJBFgAAAIpEkAUAAIAiqXOPrLQCQoPlLkH9VP8iq36C+E+qPwdUP0G8n+pPANVP8EO4aZzlLkEXK7IAAABQJFZk/1s+/PyhPqp/kVU/Qfwn1Z8Dqp8g3k/1J4DqJ6hQrMgCAABAkQiyAAAAUCSCLAAAABRJnXtk53gtXvTn8qxD7yOHvI8cEkI4Fi8ReJjv+gIAAFADVmQBAACgSOpckZ0wfNSE4aPkrgIAAAC5iBVZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIpEkAUAAIAiEWQBAACgSARZAAAAKBJBFgAAAIqk2iD7KObJyKkTq3xd17Fm1TrtWi76c3lqWprcRQEAAEAyhnIXkCsePIpu2bNTTFyc9jDizu05XosvXg38a+kKA30DeWsDAACAJNS5Ijt+9oyYuLja1Wr47T14/2LwtmWr7WyLnPA/vXnPLrlLAwAAgDRUGGQfPIo+etrHvFChjYuXacpXNDExaVK3/sIpM4UQa7dvlrs6AAAASEOFQdbnrL8Q4pvGTW2srbMaWzRqYmttExIWmrXfAAAAAIqmwiAbFhUhhHCtXDV7o56enkulykKI0KgIecoCAACApFQYZOMSEoQQxewddNqLORQVQsQ/TZChJgAAAEhNhXctSEpOFkIYGxvrtBsbGQshkpKSPnZABxeNJIVJyNrSXAgR6xsgdyGS0XmRtROcHJQuUznSy4dnUT7HSa44nOQfhTNccTjDhRAxQaFyl6BLhSuypiYmQoiUlBSd9pTUFCGEqampDDUBAABAaipckbWztRVCPI6N0Wl/HPNECFHExvYDx4kJCs23H7+evUyUu4TcpfoJ4j+p/hxQ/QTxfqo/AVQ/QeQTKgyyTuUrCiGu3riWvTEzMzP4ZogQQlO+4ocPlQ+X0AEAAKClwq0FjevUE0Ic9j3x9NmzrMYjvifjnyZUctI42NnJVhkAAACko8Ig61i8RPMGjV8lJvb5YVhYVGRKSorPWf/RMyYLIfp36SF3dQAAAJCGXmZmptw1SO/Bo+gWPTrFxv9/333QpG79zV4rDfQN5KoKAAAAElJnkBVCPIp5Msdr8Qn/089fPHcsXqKzu8fwfgONjYzkrgsAAADSUG2QBQAAgLqpcI8sAAAACgKCLAAAABSJIAsAAABFIsgCAABAkQiyAAAAUCSCLAAAABSJIAsAAABFIsgCAABAkQiyAAAAUCSCLAAAABTJUO4CoE7Jycmlajn/26Mnd3hX0XyRl/UAOaM9k60sLCPOBMhdC5C7dP5u6+vr2xS2rlal6qAevRt9VU/GwoD3YEUWAADoysjIiH+acNzvVOfBA9Zu2yx3OcC7sSKLXMQ6FgAoS9bf7dS0tKi7t2ctXXTY58TMJfM7ubezNLeQuzpAFyuyAABAl5GhoabCZ6t/W+xgZ5f4+nVA0FW5KwLegSALmaVnpC/buLZOu5aONatWb9n4lyULUlJSNA1rV2/ZOAfdgLwXfPPGT7Om1e/Qpkxt14p13dr17/n38SPZO1wPvengohkxefyDR9GDx//4RaOvirp+fjn4akDQFQcXTd8fhr89Zl2Pbxzdqjx9/vxDxgdyj7Gx8Wdlywsh4p8+PXrax8FFM2/5Up0+Feu61WrTLOsw64S/++B+v9EjNA1qlant2rZfD7+L53V+kXMbn46tBZDZj9Mnb/Herf35waPo39euuhkeJjIzc9YNyHtNu3bI+vmNEOcuXzp3+dL0MeOH9OqXvVtMXGyLHp1i4+OyWtxcqlUsW+7YaZ+nz57ZWFtntQdeDw6/HdWmaQubwoU/fHwgN6SkpETcuS2EKGJjk5qW+uG/GBMX+02vLnEJ8drD84EBnb/rv3bB7980aZrVh3Mbn44VWeSiF69eOrhodP7Lvobqd+HcFu/dhczMfvt52vUTZ0J8zi6YMvPs5YvahaiP7QbIonpVl+Vz5l84cPTBpWvXT5xZPH22hbn5XK8lz1++yN7N56y/na3tntUbb5+7EhMUWsPZVQjRpW371LS0Pf/8nb3n9v17hRBd2np81PiAtFLT0kKjIr4b/+OTuNhCZmZuLq4f9es+Z/0LW1ruXrU+6mzguf1HOrVpl56R/sP0SW+S3mT14dzGp2NFFnLafsBbCDFxxOi+nbtpW3p5dk5LSxs3e3oOugGyOPzXjqyfHezsunt4xickzFwy/8KVy80b/L+PbaYmplu8VpUsVjz773Zq026O1+LtB/YO6NZT25KSmup9+KCdbZGv6zX8qPEBSWgXIHQap4wa+7FXehkZGm72WlW+dBkhhIW5+R+zfrv74P7Fq4FHTvl4tGil7cO5jU9HkEUu+s+7Fly7FSKE6PBN6+yNnq3ddRLqB3YDZHHn/r2l6/70u3j+UcyT5OTkrPZHTx5n71ajqrNOihVClCharH7tr06dOxMaFaEpX1EIcfTUyafPnw/u1dfQwOCjxgekpa+vb21VuFqVqoN69Glc56PvI1u9qos2xWbp5N7u4tXAa7dCsoIs5zY+HUEWcnr56pWhgYGdbZHsjVYWlmamZjnoBuS90KiI1r26vnj18u2HkpJTsh+WeCvFanVt2/7UuTPb9++dMmqsEGL7fm8hRBf39h87PiAJqW6bWNyhqE5LMXsHIcSLl6+0h5zbkAR7ZCEnSwuLtPT0rKsBtF68epl9E9WHdwPynte61S9evezUpp3Pjn1RZwMfX7kZExQ6b9K0t3vq67/7723rr5tZmlvs+nt/ekZ6/NOEE/6nKms+r6z5/GPHB3Kbgb6BECIl9f+75Cs5OTnx9eu3Oz+KeaLT8jg2RghhZfm/LQqc25AEQRZy0n5R7d7DB7M37jn0d866AXnv9r27Qohffvq5suZzC3NzbVo9esr3w0cwNTFt1+Kbx7Exp8+f23XwQFp6etZyrCTjA1KxtrISQoRGhmdvPObnm56R/nbnwGtB2rM3y+6DB4QQVT+vpD3k3IYkCLKQUxd3DyHE7KWLNu7aHpcQH/80YfPeXTMWz8tZNyDvlSpRUgixYKXX49iY5OTkm+Fhw37+6Zif70cN0rVdByHEjgPeOw54GxoYdGztLu34gCQqOWlMTUyPnvbdsGvb85cv4hLit+3b8+OMye/snJqW1vP7wf6XLiS+fh117+7IqRPPBwbYWtu0aPi/q7g4tyEJ9sgiF73z6lchxLLZ8zq2biuEaPBlnS5t22/fv3fMzCljZk7RPtqsfqOLVwONjIyy+n9gNyCX/NuZfP9icP8uPfYePrhq88ZVmzdqGw30DbSn64ePX8u1ernSZfYf/Sc1La1FwybZt4NLMj4gCTNTswHdev6xfvXYmVPHzpyqbfRo0erkGb+3Ozf6qt61WyEdvu2d1WKgb7Bw6sysaxs4tyEJVmQhs8XTZ039YWz50mWMjYxKFis+ov/A32fOef7yhY1V4Rx0A/JYTddq25etruVa3dLcwsrCssGXdfau2djwyzofO04Xd4/UtDSR7fax0o4PSGLSyNE/Df3esXgJI0PDUiVK/jT0+2Vz5r+zZ1F7+0Mbt7Vs/LW1lZWpiWntajV2rFjTqsn/+wIwzm1IQi+T70ZCPrPFe/eoqRN7eXZeMGXmp3cDAOSl66E3m3T26NK2/dKZc+WuBerH1gLIbNGfy80LmTeuU69UiRKx8fGHfU/M9VoihPBo2ToH3QAAQMFBkIXMnsTFrt22WKexS9v29Wt9mYNuAACg4CDIQmajBw41MTL2Oed/P/qhEMKpXIVuHp69O3bJWTcAAFBwsEcWAAAAisRdCwAAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAokqHcBaiHU73qUg0V5h8o1VBAfsM7BQAgFYKslOwbuX36ILG+AZ8+CJCfzXQx+PRBJgelf/ogAABFY2sBAAAAFIkgCwAAAEVia4EiJScnl6rlbGVhGXFG2fsQtBPJOtTX17eysPi8olOnNu16tO+or88HLXwS1bxThBCZmZnb9+/dtn/vjdBbb5LeFHMoWr502VZNmro3a1HExlbu6gBAHgQFSOz2vbsOLppBP/2Qg9/NyMh49uLF+cCAH2dMHj19kuS1AfnHR71TMjMzB4wZ+f2UCWcDLj5/+SIlNfXewwe+5/x/mjXt+8kTcrtUAMi3WJGF/LIWzNLS0x89ebxm2+ZlG9Zs8d49vN/AimXLyV0dIL/9xw7/ffyIkaHh+GGj2rX4ppi9Q9zThMi7dw6eOJqUlCR3dQAgG4Is8hFDA4NSJUpOG/3TqfNnboTeuhF2iyALCCFOnvETQoz6dvCI/gO1LSWKFitRtFj9Wl/KWhcAyIytBSpxPfSmg4tmxOTxT+Jih04cq2lYu1Qt5+bdPY/7ndLpecL/dMfv+lX9ul7pWi512rUcNXViaGR49g4BQVf6jR5RuUndkjUqOzetP2Ly+LsP7usMcjn46rdjR1b9up5jzaq13Zv/OGPynfv3hBC/r11V2725EML7yCEHF432v10H9+dsUuZmhXL2i8C/Ueg7JT09XQhRvkxZKV4DAFAPVmRVJS4hvmWPTg8fP9IeXr1xvef3g73XbPqy+v9ucLvjgPfwSeOy+kfcuR1x5/bZy5cu/n1M27Jp946xv0zNyMjQHj6Ojdm+f+9hnxMH1m/5vOJn2sYNO7eOmz0jq8/te3dv37sbefeO95pNn1h/Wnr645gnq7f+dSP0VmFLq1rVJLtzPpCd4t4plTWfiwNi0+4dzRo0srKwzNGkAUCFCLKqcsL/tPMXlf+Y9ZtLpSpPnz+bsWie95FDyzauzfrnecOubUKI8cNGdvPwLGJtE/3k8YUrlw/5HNc+GhYVOX72dDtb2ymjxjb8qq6NVeFHMU/W7di6bMOasb9MPbB+ixAiJCx0/OyZmZmZPTt0Gti9dxnHUrHxcacvnAu8FiSE+L7/IPemLWq7N/do0WrVb4s+sOwXr146uGiytxR3KPrH7Hn8g41corh3St9OXTfs2Ho24GLVr+t/VcOtWuWqLpWrflXDrbClVW69RgCgBARZVSlsabVt2Z92tkWEEOaFCi2aNuuw70ntP5xZTExMfhg4RE9PTwhRtlTpsqVKd2nbXvvQuh1bUtPS1sz/vXa1GtqWMo6lpo3+KTwq8pifb2x8nH0Ru3U7tqZnpPft3O23n6dl9enlWKqXZ2epZqGvr//jd8Pq1awt1YCADsW9U8xMzQ5t2r5g5bJdh/afPOOn3TJrbGTU/ps2M8ZMsClcOIcvBAAoHEFWVWq6VtP+26xlXqhQ6ZIltXvytNo1b3Xp6pU+Pwzr0b5jLZfqNtbW2X89IOiKEMKjfy8hRKbIFEJkZmZmZmZqH73/KNq+iN3l4KtCiAHdekpYdtZdC14mvvI9e2bMzMljf5lapqRjw6/qSvgsQBYlvlNsrW1mjft55tgJtyLCr90KOXf50oFjR7bv3xsUcv341j3GxsZSPREAKAgXe6nK2/dFNzIySk/PyDoc2L2X1y+/xsTF9Rk1TNOwdq02zaYt+DUmLk77aMKzZ0KI9Iz09Iz0jIyMjIyMrH+bhRCpqalCiOcvXwghSpcomRv1W5pbuDdrsWTG3MzMzJ9/m5W1uRCQlnLfKfr6+pWcNF3atl88ffaFv4+WLul4KyJ839F/pH0WAFAKVmQLFj09vc7uHp3dPV4lJl4Pvel38fzKTev3Hzvss3NfYUsrK0tLIUTgYR/H4iX+bYTCllb3xcN70Q815SvmUpEtGzVxc6kWEHTlH5/jrb9unkvPAryHIt4pdrZF2jRtsWzDmhuhtzq1aZdLzwIA+RkrsgWUhbn5l9Xdxg4ePrzftw8eRZ/wPy2EcKvqKoTYsHPbe36xhrOrEGLN1r/+rYOhoaEQIjk15VPKG9yzrxBi2ca1nzII8Ony+TslPCpSCGFmavopgwCAchFkC5a2/Xr8sX719dCbLxNfvUl6czn46t7DB4UQGRmZQohvu/c0NDD4fe2q8XNmhISFJr5+/fTZs6CQG4v+XN575BDtCP27dDfQN9iwc9uPMybfDA97k/Tm3sMHf+3Z+cO0n7Ud7Gxt9fT0AoODou7dzfHegNZNmzkWL3Hp6hWd62+AvJHf3imT580eOnHs38ePhEVFvkpMTHz9+nrozdHTJx3z8xVCNPiyTq69EgCQr7G1oGAJjYo4HxggFs3L3li2VOmWjZoIITQVPls0bdbo6ZPWbtu8dtvm7H00Ff53a8wvPnOaM2Hy+DkzNu3esWn3jqwOddxqaX8wMzWrU6PmmYCLX7r/b1fAstnzOrZu+1F1GugbDOjaY/qiecs3rvtz3uKPmyTwyfLbO+XZixe7Du5/5zcm9O3c7asaNXM4TwBQOIJswXJg3ZZt+/ecOnf2zv17enp6JYoVc2/a4ttuvSzMzbUdurRtX0XzxfJN684GXIyJi7W0sCxdouTX9Rp0bdcha5C+nbtVctL8sWHNxSuBLxNfORYrXr/WV8P7fZvVYekvv076bfa5yxefvXiR/SKYj9LTs/O8FV5/Hz/64FH0e3YiArkhv71TZo37udFXdY/4nrwZHvbwyaOUlJQiNrYulat09+iozdYAUDDp5ThnQIdTver2jdw+fZxY34Aw/8BPHwfIn5zqVZ/pYvDp40wOSuedAgAFHHtkAQAAoEgEWQAAACgSQRYAAACKRJAFAACAInHXAinF+gbIXQKgAJOD0uUuAQCgBty1AAAAAIrE1gIAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBIBFkAAAAoEkEWAAAAikSQBQAAgCIRZAEAAKBI/wcJrf5AYGjLEwAAAABJRU5ErkJggg==",
+        "alt": "Number of days; stages Egg, Larva, Pupa. Insect R: 4, 10, 6; Insect S: 6, 8, 12."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which insect spent longer in the pupal stage? Give both values.",
+        "marks": 2,
+        "answer": "S [1]; S spent 12 days but R spent 6 days [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Which insect reached adulthood sooner after egg laying?",
+        "marks": 1,
+        "answer": "R (20 days compared with 26 days)."
+      },
+      {
+        "label": "c",
+        "prompt": "State one similarity in the recorded stages.",
+        "marks": 1,
+        "answer": "Both have egg, larva and pupa stages."
+      }
+    ],
+    "misconception": "Compare total time before adulthood, not only the shortest individual stage.",
+    "concept": "Compare paired bars and total elapsed time",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q28(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=21",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=31",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Interpret information",
+        "Compare",
+        "Infer"
+      ],
+      "pattern": "Use paired bar data for two life cycles and determine stage at a specified day.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC09"
+    },
+    "skills": [
+      "Interpret information",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Data and timeline interpretation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-25",
+    "number": 25,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Data and timeline interpretation",
+    "title": "Growth and development evidence",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Observation",
+            "Record of a beetle"
+          ],
+          [
+            "1",
+            "Small larva"
+          ],
+          [
+            "2",
+            "Larger larva"
+          ],
+          [
+            "3",
+            "Pupa"
+          ],
+          [
+            "4",
+            "Adult beetle"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Between which two observations is there evidence of growth without a change of stage?",
+        "marks": 1,
+        "answer": "Observations 1 and 2."
+      },
+      {
+        "label": "b",
+        "prompt": "Which observation first shows the pupal stage?",
+        "marks": 1,
+        "answer": "Observation 3."
+      },
+      {
+        "label": "c",
+        "prompt": "Name the stage missing from the start of the record.",
+        "marks": 1,
+        "answer": "Egg."
+      }
+    ],
+    "misconception": "Growth within a stage does not necessarily mean a new life-cycle stage.",
+    "concept": "Distinguish increase in size from a change of stage",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q27(a–e)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=19",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "5 (1+1+1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Identify",
+        "Compare"
+      ],
+      "pattern": "Interpret sequential observation records, identify an intermediate stage, distinguish feeding and non-feeding stages and infer reproduction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC01"
+    },
+    "skills": [
+      "Interpret information",
+      "Infer"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Data and timeline interpretation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-26",
+    "number": 26,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Continuity and application",
+    "title": "A school garden check",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "After rain, water collects in an unused outdoor tray. Mosquitoes may lay eggs in or near standing water. A teacher asks students to report the tray for safe emptying and cleaning."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why can the tray become a mosquito breeding site?",
+        "marks": 1,
+        "answer": "It contains standing water where mosquitoes can lay eggs and their young can develop."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how removing the standing water reduces the number of adult mosquitoes that develop.",
+        "marks": 2,
+        "answer": "It removes a breeding site / prevents aquatic larvae from developing [1], so fewer mosquitoes develop into adults [1]."
+      }
+    ],
+    "misconception": "Use safe removal of standing water with adult supervision, not insecticides, oil or live culturing.",
+    "concept": "Remove standing water to reduce mosquito breeding",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2025,
+      "exam": "WA3",
+      "question": "Q10(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_AiTong_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA3_2025_AiTong_Exam_Papers.pdf#page=11",
+      "marks": "1",
+      "skills": [
+        "Explain",
+        "Apply concept"
+      ],
+      "pattern": "Link removal of standing water to reduced mosquito breeding.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC13"
+    },
+    "skills": [
+      "Apply concept",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Continuity and application"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-27",
+    "number": 27,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Continuity and application",
+    "title": "Eggs that do not hatch",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A model of a mosquito life cycle shows a group of eggs that cannot hatch."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which stage would normally emerge from the eggs?",
+        "marks": 1,
+        "answer": "Larva."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how those eggs failing to hatch affects the number of adults produced from that group.",
+        "marks": 2,
+        "answer": "The eggs do not develop into larvae [1], so they cannot progress to pupae and adults [1]."
+      }
+    ],
+    "misconception": "The conclusion concerns those eggs, not all mosquitoes in the area.",
+    "concept": "Interrupt the animal life cycle at the egg stage",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q22(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=22",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Sequence",
+        "Explain",
+        "Apply concept"
+      ],
+      "pattern": "Complete a four-stage cycle; infer consequences when eggs fail to hatch and suggest household prevention.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC04"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Continuity and application"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-28",
+    "number": 28,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Continuity and application",
+    "title": "Why many eggs?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "An adult female grasshopper lays many eggs. Some eggs may be eaten by other animals or may not hatch."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is producing many eggs helpful to the continuation of this kind of animal?",
+        "marks": 2,
+        "answer": "Some eggs may not survive [1]; having many eggs increases the chance that some hatch and grow into adults that can reproduce [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the stage that hatches from the grasshopper eggs.",
+        "marks": 1,
+        "answer": "Nymph."
+      }
+    ],
+    "misconception": "Reproduction ensures continuation of the kind, not the survival of an individual adult.",
+    "concept": "Reproduction increases chance of continuation",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q31(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_CatholicHigh_Exam_Papers.pdf#page=30",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Name nymph, explain why moulting allows growth and how many eggs increase chances of offspring survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC12"
+    },
+    "skills": [
+      "Explain",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Continuity and application"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-LC-29",
+    "number": 29,
+    "level": "P3",
+    "topic": "Life Cycles",
+    "subtopic": "Continuity and application",
+    "title": "Missing seeds",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A flowering plant produces flowers but, in this imaginary example, it produces no seeds during the growing season. No other seeds of this plant are available in the garden."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which stage of the simplified seed-based life cycle is missing?",
+        "marks": 1,
+        "answer": "Seed."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the production of new plants from seeds is affected.",
+        "marks": 2,
+        "answer": "No seeds are available to grow into young plants [1], so there are no new adult plants from those seeds to continue this seed-based life cycle [1]."
+      }
+    ],
+    "misconception": "Limit the conclusion to reproduction by seeds. Do not assess pollination, fertilisation or dispersal mechanisms.",
+    "concept": "Effect of absent seeds on next generation",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q19(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=17",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_EOY_2024_TaoNan_Exam_Papers.pdf#page=30",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Sequence",
+        "Explain"
+      ],
+      "pattern": "Complete plant cycle, identify earliest recorded mature-stage evidence and infer effect of losing reproductive structures.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LC07"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Plants and Animals (Life Cycles) (P3)",
+      "properties": [
+        "Continuity and application"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=43",
+      "printedPage": 42,
+      "scope": "Observe and compare the life cycles of flowering plants and the prescribed animals; focus on stage names, order, characteristics, growth and continuation. Germination conditions and reproduction processes are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
   }
 ];
