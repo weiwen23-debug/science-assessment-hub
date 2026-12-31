@@ -8736,5 +8736,1843 @@ window.SCIENCE_BANK = [
     "moduleId": "zps-science-assessment",
     "schemaVersion": "1.0.0",
     "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-01",
+    "number": 1,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Recognising fungi",
+    "title": "Nature trail record",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "During a nature trail, a teacher shows a photograph of a mushroom on a fallen log. It does not make its own food and obtains food from the log."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which group of living things does the mushroom belong to?",
+        "marks": 1,
+        "answer": "Fungi."
+      },
+      {
+        "label": "b",
+        "prompt": "State one characteristic from the record that distinguishes it from a familiar green plant.",
+        "marks": 1,
+        "answer": "It cannot make its own food, whereas a familiar green plant can."
+      }
+    ],
+    "misconception": "A mushroom is not a plant even if it grows in the ground or stays in one place.",
+    "concept": "Recognise mushrooms as fungi",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q13(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Explain"
+      ],
+      "pattern": "Identify group of organism on fruit, describe food source and reproduction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB03"
+    },
+    "skills": [
+      "Classify",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Recognising fungi"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-02",
+    "number": 2,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Recognising fungi",
+    "title": "A museum display",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A display photograph shows fuzzy mould covering part of a fallen fruit. A label explains that the mould obtains nutrients from the fruit."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the broad group to which the mould belongs.",
+        "marks": 1,
+        "answer": "Fungi."
+      },
+      {
+        "label": "b",
+        "prompt": "Why is the fruit a source of food for the mould?",
+        "marks": 1,
+        "answer": "The mould breaks down the material in the fruit and absorbs nutrients from it."
+      }
+    ],
+    "misconception": "Mould is a living thing; it does not make its own food.",
+    "concept": "Recognise mould and its food source",
+    "source": {
+      "school": "Catholic High (Primary)",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q13(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_CatholicHigh_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Explain"
+      ],
+      "pattern": "Identify group of organism on fruit, describe food source and reproduction.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB03"
+    },
+    "skills": [
+      "Classify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Recognising fungi"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-03",
+    "number": 3,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Recognising fungi",
+    "title": "Three specimens",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Specimen",
+            "Name"
+          ],
+          [
+            "A",
+            "Baker’s yeast"
+          ],
+          [
+            "B",
+            "Mushroom"
+          ],
+          [
+            "C",
+            "Mould"
+          ],
+          [
+            "D",
+            "Fern"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify the three specimens belonging to fungi.",
+        "marks": 1,
+        "answer": "A, B and C."
+      },
+      {
+        "label": "b",
+        "prompt": "Which specimen belongs to plants?",
+        "marks": 1,
+        "answer": "D."
+      },
+      {
+        "label": "c",
+        "prompt": "State a shared characteristic of A, B and C.",
+        "marks": 1,
+        "answer": "They cannot make their own food / they need food and water to survive."
+      }
+    ],
+    "misconception": "Yeast is a fungus even though individual yeast cells are too small to see without magnification.",
+    "concept": "Recognise mould, mushroom and yeast",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Recognising fungi"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-04",
+    "number": 4,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Recognising fungi",
+    "title": "Sorting familiar living things",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Living thing",
+            "Makes own food",
+            "Observed characteristic"
+          ],
+          [
+            "Hibiscus",
+            "Yes",
+            "Has flowers"
+          ],
+          [
+            "Mushroom",
+            "No",
+            "Obtains food from dead wood"
+          ],
+          [
+            "Cat",
+            "No",
+            "Walks on four legs"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two living things cannot make their own food?",
+        "marks": 1,
+        "answer": "Mushroom and cat."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the broad group of the mushroom.",
+        "marks": 1,
+        "answer": "Fungi."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the two characteristics in the table are more useful than colour for identifying the mushroom.",
+        "marks": 1,
+        "answer": "They describe how it obtains food and its features; colour alone does not identify its group."
+      }
+    ],
+    "misconception": "Reference FB08 is a transferable key-reading pattern, not a fungi-specific school item. Food-making alone does not identify fungi.",
+    "concept": "Follow all stated classification criteria",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "1",
+      "skills": [
+        "Classify",
+        "Interpret information"
+      ],
+      "pattern": "Infer two characteristics of an unnamed group from its path.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB08"
+    },
+    "skills": [
+      "Classify",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Recognising fungi"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-05",
+    "number": 5,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Fungal characteristics",
+    "title": "Spores in a photograph",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher uses photographs of a mould and a mushroom. The caption states that both release tiny spores that can develop into new fungi."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the structures released for reproduction.",
+        "marks": 1,
+        "answer": "Spores."
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity in how these two fungi reproduce.",
+        "marks": 1,
+        "answer": "Both can reproduce by spores."
+      }
+    ],
+    "misconception": "Do not say fungi reproduce by seeds or that every type of fungus reproduces in exactly the same way.",
+    "concept": "Mould and mushroom can reproduce by spores",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q26(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=18",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Explain",
+        "Identify"
+      ],
+      "pattern": "Identify how bread mould reproduces and obtains food.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB06"
+    },
+    "skills": [
+      "Identify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Fungal characteristics"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-06",
+    "number": 6,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Fungal characteristics",
+    "title": "A woodland record",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A photograph sequence shows a mushroom growing on decaying wood. Its caption explains that the fungus breaks down the wood and absorbs nutrients."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Does this fungus make its own food?",
+        "marks": 1,
+        "answer": "No."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how this fungus obtains food.",
+        "marks": 1,
+        "answer": "It breaks down the wood and absorbs nutrients from it."
+      },
+      {
+        "label": "c",
+        "prompt": "Which living characteristic is shown when the mushroom becomes larger?",
+        "marks": 1,
+        "answer": "Living things grow."
+      }
+    ],
+    "misconception": "A mushroom does not take food from wood in the same way an animal eats; simple absorption language is sufficient.",
+    "concept": "Fungi obtain nutrients from other material",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q26(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=18",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Explain",
+        "Identify"
+      ],
+      "pattern": "Identify how bread mould reproduces and obtains food.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB06"
+    },
+    "skills": [
+      "Explain",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Fungal characteristics"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-07",
+    "number": 7,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Fungal characteristics",
+    "title": "Living or not?",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A record shows mould increasing in size on a wooden tile. A plastic decoration beside it stays the same size and does not need food."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which of the two is a living thing?",
+        "marks": 1,
+        "answer": "Mould."
+      },
+      {
+        "label": "b",
+        "prompt": "State one difference in their need for food.",
+        "marks": 1,
+        "answer": "Mould needs food to survive, while the plastic decoration does not."
+      },
+      {
+        "label": "c",
+        "prompt": "Which characteristic does the increase in size of the mould show?",
+        "marks": 1,
+        "answer": "Growth."
+      }
+    ],
+    "misconception": "Mould is living despite not walking from place to place.",
+    "concept": "Living features of mould compared with non-living objects",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q23(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=16",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Give grouping labels and contrast a fungal example with a non-living object.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB07"
+    },
+    "skills": [
+      "Classify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Fungal characteristics"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-08",
+    "number": 8,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Fungal characteristics",
+    "title": "The growing patch",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Observation day",
+            "Area covered by the same visible mould patch (squares)"
+          ],
+          [
+            "1",
+            "2"
+          ],
+          [
+            "3",
+            "6"
+          ],
+          [
+            "5",
+            "11"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What change in the patch is shown?",
+        "marks": 1,
+        "answer": "The area covered by the patch increases."
+      },
+      {
+        "label": "b",
+        "prompt": "Which characteristic of living things does this provide evidence for?",
+        "marks": 1,
+        "answer": "Growth."
+      },
+      {
+        "label": "c",
+        "prompt": "Does the measured area alone show that new individual fungi have formed? Explain.",
+        "marks": 1,
+        "answer": "No. The patch increased in size, but the record does not show new individual fungi forming."
+      }
+    ],
+    "misconception": "A larger patch is direct evidence of growth, not direct evidence of reproduction.",
+    "concept": "Growth versus evidence of reproduction",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q23(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=16",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Give grouping labels and contrast a fungal example with a non-living object.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB07"
+    },
+    "skills": [
+      "Infer",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Fungal characteristics"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-09",
+    "number": 9,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Mould growth conditions",
+    "title": "A stored-photo comparison",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fictional archive contains two records of the same type of food under similar conditions, differing in moisture."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Record",
+            "Moisture",
+            "Visible area covered by mould (squares)"
+          ],
+          [
+            "P",
+            "Lower",
+            "2"
+          ],
+          [
+            "Q",
+            "Higher",
+            "8"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which record shows more mould growth?",
+        "marks": 1,
+        "answer": "Q."
+      },
+      {
+        "label": "b",
+        "prompt": "Use the results to explain why moisture matters.",
+        "marks": 2,
+        "answer": "Q has more area covered than P (8 compared with 2) [1]. Mould needs water to grow [1]."
+      }
+    ],
+    "misconception": "Lower moisture can reduce growth; it does not mean all mould is dead.",
+    "concept": "Moisture supports mould growth",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q12(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_3_science/P3_Science_WA1_2024_MahaBodhi_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Identify fungal growth, select likely observation based on moisture and explain.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB02"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Mould growth conditions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-10",
+    "number": 10,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Mould growth conditions",
+    "title": "Comparing temperatures",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "In these fictional records, the type of food, moisture and time are the same. Only the surrounding temperature differs."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Record",
+            "Temperature description",
+            "Area covered by mould (squares)"
+          ],
+          [
+            "A",
+            "Cooler",
+            "3"
+          ],
+          [
+            "B",
+            "Warmer",
+            "12"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which record has the greater visible mould coverage?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "b",
+        "prompt": "Support your choice with the recorded values.",
+        "marks": 1,
+        "answer": "B has 12 squares covered compared with A’s 3."
+      },
+      {
+        "label": "c",
+        "prompt": "What conclusion about temperature can be drawn from these two records?",
+        "marks": 1,
+        "answer": "Under the conditions compared, more mould growth occurred at the warmer temperature."
+      }
+    ],
+    "misconception": "Do not conclude that hotter conditions always cause more growth.",
+    "concept": "Interpret temperature effect within observed range",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q12(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Identify",
+        "Interpret information",
+        "Conclude"
+      ],
+      "pattern": "Identify mould, explain provision of water and infer temperature relationship from a comparison.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB01"
+    },
+    "skills": [
+      "Interpret information",
+      "Conclude"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Mould growth conditions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-11",
+    "number": 11,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Mould growth conditions",
+    "title": "A dry storage record",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A food storage report records less visible mould on a drier sample than on a similar moister sample over the same period. All other recorded conditions were alike."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why less visible mould was found on the drier sample.",
+        "marks": 2,
+        "answer": "Mould needs water to grow [1]. The drier sample contained less water available for growth [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Can we conclude that the drier sample will never develop mould? Explain.",
+        "marks": 1,
+        "answer": "No. Its conditions may change / some mould may grow later even if less was visible during the report."
+      }
+    ],
+    "misconception": "Avoid absolute claims that dried food cannot spoil.",
+    "concept": "Link less water to less visible growth",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q29(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_MahaBodhi_Exam_Papers.pdf#page=22",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_MahaBodhi_Exam_Papers.pdf#page=29",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Identify visible fungal patches and link a difference in moisture to a growth outcome.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB05"
+    },
+    "skills": [
+      "Explain",
+      "Apply concept"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Mould growth conditions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-12",
+    "number": 12,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Mould growth conditions",
+    "title": "Growth over time",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The graph shows fictional records of visible mould on two food samples; conditions are the same except for the recorded storage temperature."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Line graph: day 1, 2, 3, 4. Cooler: 0, 2, 4, 6 squares. Warmer: 0, 4, 8, 14 squares."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "On day 3, how many more squares were covered in the warmer record than the cooler record?",
+        "marks": 1,
+        "answer": "4 squares (8 − 4)."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare the visible coverage on day 4.",
+        "marks": 1,
+        "answer": "The warmer record had 14 squares covered; the cooler record had 6."
+      },
+      {
+        "label": "c",
+        "prompt": "What trend is shown in both records?",
+        "marks": 1,
+        "answer": "The area covered by visible mould increases over time."
+      }
+    ],
+    "misconception": "Read the axes and match the day. The graph measures visible area, not the number of individual fungi.",
+    "concept": "Interpret a graph of area over time",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q12(a–d)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=13",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Identify",
+        "Interpret information",
+        "Conclude"
+      ],
+      "pattern": "Identify mould, explain provision of water and infer temperature relationship from a comparison.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB01"
+    },
+    "skills": [
+      "Interpret information",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Mould growth conditions"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-13",
+    "number": 13,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Interpreting investigations",
+    "title": "Find a fair comparison",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fictional data archive has four records. Each was observed for the same duration."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Record",
+            "Food type",
+            "Moisture",
+            "Temperature"
+          ],
+          [
+            "A",
+            "Same type X",
+            "Low",
+            "Cool"
+          ],
+          [
+            "B",
+            "Same type X",
+            "High",
+            "Cool"
+          ],
+          [
+            "C",
+            "Type Y",
+            "High",
+            "Warm"
+          ],
+          [
+            "D",
+            "Same type X",
+            "High",
+            "Warm"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two records are best for investigating whether moisture affected visible mould coverage?",
+        "marks": 1,
+        "answer": "A and B."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why this is the fairest comparison.",
+        "marks": 2,
+        "answer": "Only moisture differs [1]; food type and temperature are the same [1]."
+      }
+    ],
+    "misconception": "Select a pair differing in only the factor of interest, not the pair with the greatest difference in results.",
+    "concept": "Identify a pair where only moisture differs",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Fair test"
+      ],
+      "pattern": "Read recorded results and identify two records differing only in the factor of interest.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB04"
+    },
+    "skills": [
+      "Fair test",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Interpreting investigations"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-14",
+    "number": 14,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Interpreting investigations",
+    "title": "An unfair inference",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Record",
+            "Moisture",
+            "Temperature",
+            "Visible coverage (squares)"
+          ],
+          [
+            "J",
+            "Lower",
+            "Cooler",
+            "1"
+          ],
+          [
+            "K",
+            "Higher",
+            "Warmer",
+            "10"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "A pupil says that temperature alone caused the difference. Is this supported? Explain.",
+        "marks": 2,
+        "answer": "No. Both temperature and moisture differ [1], so we cannot tell which caused the difference [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the other factor that would need to be the same in the two records for a fair temperature comparison.",
+        "marks": 1,
+        "answer": "Moisture."
+      }
+    ],
+    "misconception": "A difference between two results does not identify a cause when more than one factor differs.",
+    "concept": "Identify a confounding factor",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Fair test"
+      ],
+      "pattern": "Read recorded results and identify two records differing only in the factor of interest.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB04"
+    },
+    "skills": [
+      "Fair test",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Interpreting investigations"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-15",
+    "number": 15,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Interpreting investigations",
+    "title": "A clearer research claim",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Record",
+            "Description of visible coverage"
+          ],
+          [
+            "M",
+            "Some mould"
+          ],
+          [
+            "N",
+            "A lot of mould"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why these records make an exact comparison difficult.",
+        "marks": 1,
+        "answer": "The descriptions do not give a measured amount of visible coverage."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one more useful measurement that could be made from existing photographs.",
+        "marks": 1,
+        "answer": "Count the equal-sized grid squares covered by mould / estimate the percentage covered."
+      },
+      {
+        "label": "c",
+        "prompt": "What feature of the photographs should match for a meaningful size comparison?",
+        "marks": 1,
+        "answer": "Same scale / same size of grid squares / same area shown."
+      }
+    ],
+    "misconception": "Use measurable evidence. This task uses existing photographs, not a live culture.",
+    "concept": "Use measurement rather than vague observation",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Fair test"
+      ],
+      "pattern": "Read recorded results and identify two records differing only in the factor of interest.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB04"
+    },
+    "skills": [
+      "Interpret information",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Interpreting investigations"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-16",
+    "number": 16,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Interpreting investigations",
+    "title": "Reading repeated records",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Archived record",
+            "Cooler (squares)",
+            "Warmer (squares)"
+          ],
+          [
+            "1",
+            "3",
+            "9"
+          ],
+          [
+            "2",
+            "4",
+            "10"
+          ],
+          [
+            "3",
+            "2",
+            "8"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Is the warmer record greater in every comparison?",
+        "marks": 1,
+        "answer": "Yes."
+      },
+      {
+        "label": "b",
+        "prompt": "Give evidence from two comparisons.",
+        "marks": 2,
+        "answer": "Any two: 9 > 3 [1]; 10 > 4 [1]; 8 > 2 [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Why are several comparable records more useful than only one?",
+        "marks": 1,
+        "answer": "They show whether the pattern is consistent and reduce the influence of an unusual result."
+      }
+    ],
+    "misconception": "Repeated measurements support reliability; they do not automatically make a test fair.",
+    "concept": "Consistency across more than one observation",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Interpret information",
+        "Fair test"
+      ],
+      "pattern": "Read recorded results and identify two records differing only in the factor of interest.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB04"
+    },
+    "skills": [
+      "Interpret information",
+      "Conclude"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Interpreting investigations"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-17",
+    "number": 17,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Recognising bacteria",
+    "title": "A magnified image",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher displays a greatly magnified image of bacteria. The caption explains that individual bacteria are too small to see with the unaided eye."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What kind of instrument helps us see individual bacteria?",
+        "marks": 1,
+        "answer": "A microscope."
+      },
+      {
+        "label": "b",
+        "prompt": "Are bacteria living things?",
+        "marks": 1,
+        "answer": "Yes."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why not seeing individual bacteria with the unaided eye does not make them non-living.",
+        "marks": 1,
+        "answer": "Living things can be very small; size does not determine whether something is living."
+      }
+    ],
+    "misconception": "Individual bacteria are microscopic; a visible colony may contain many bacteria.",
+    "concept": "Bacteria are microscopic living things",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Recognising bacteria"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-18",
+    "number": 18,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Recognising bacteria",
+    "title": "Two food labels",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A label explains that certain bacteria are used to make yoghurt. Another information card explains that some bacteria can cause food to spoil."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one useful role of bacteria from the information.",
+        "marks": 1,
+        "answer": "Some bacteria help make yoghurt."
+      },
+      {
+        "label": "b",
+        "prompt": "State one harmful effect mentioned.",
+        "marks": 1,
+        "answer": "Some bacteria cause food to spoil."
+      },
+      {
+        "label": "c",
+        "prompt": "A pupil says all bacteria are harmful. Use the information to explain why this is incorrect.",
+        "marks": 1,
+        "answer": "Some bacteria are useful, such as those that help make yoghurt."
+      }
+    ],
+    "misconception": "Do not equate all bacteria with disease. Uses are supplied as context, not advanced microbiology recall.",
+    "concept": "Some bacteria have useful roles",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Recognising bacteria"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-19",
+    "number": 19,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Recognising bacteria",
+    "title": "A scientist’s record",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fictional observation record from a scientist shows bacteria in the same magnified area."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Time",
+            "Number of bacteria observed"
+          ],
+          [
+            "Earlier",
+            "8"
+          ],
+          [
+            "Later",
+            "16"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The scientist confirms that new bacteria formed and none entered the area."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How many more bacteria were observed later?",
+        "marks": 1,
+        "answer": "8."
+      },
+      {
+        "label": "b",
+        "prompt": "Which characteristic of living things is shown by new bacteria forming?",
+        "marks": 1,
+        "answer": "Reproduction."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is the extra information about new bacteria forming helpful?",
+        "marks": 1,
+        "answer": "It shows the increase is due to new bacteria forming rather than bacteria entering the area."
+      }
+    ],
+    "misconception": "Increase in number can support reproduction if the relevant evidence is provided.",
+    "concept": "Increase in number indicates reproduction",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Interpret information",
+        "Infer"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Interpret information",
+      "Infer"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Recognising bacteria"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-20",
+    "number": 20,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Comparing and evaluating",
+    "title": "A mushroom and a fern",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fern makes its own food and reproduces by spores. A mushroom obtains food from a fallen log and can also reproduce by spores."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the broad group for each living thing.",
+        "marks": 2,
+        "answer": "Fern: plants [1]. Mushroom: fungi [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity in how they reproduce.",
+        "marks": 1,
+        "answer": "Both can reproduce by spores."
+      },
+      {
+        "label": "c",
+        "prompt": "Compare how they obtain food.",
+        "marks": 1,
+        "answer": "The fern makes its own food while the mushroom obtains food from other material / the log."
+      }
+    ],
+    "misconception": "Spore reproduction alone does not make a living thing a fungus.",
+    "concept": "Distinguish familiar fungus and plant while comparing reproduction",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q26(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=18",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_3_science/P3_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=25",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Explain",
+        "Identify"
+      ],
+      "pattern": "Identify how bread mould reproduces and obtains food.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "FB06"
+    },
+    "skills": [
+      "Compare",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Comparing and evaluating"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-21",
+    "number": 21,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Comparing and evaluating",
+    "title": "Yeast and bacteria",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A baker uses yeast, a fungus. A dairy producer uses certain bacteria. Individual yeast cells and individual bacteria are too small to see with the unaided eye."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which of the two belongs to fungi?",
+        "marks": 1,
+        "answer": "Yeast."
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity based on the information.",
+        "marks": 1,
+        "answer": "Individual yeast cells and bacteria are both too small to see with the unaided eye."
+      },
+      {
+        "label": "c",
+        "prompt": "Do they belong to the same broad group of living things? Explain.",
+        "marks": 1,
+        "answer": "No. Yeast belongs to fungi while the other organisms belong to bacteria."
+      }
+    ],
+    "misconception": "Microscopic size does not make an organism a bacterium.",
+    "concept": "Distinguish fungi from bacteria with supplied examples",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Classify",
+        "Compare"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Classify",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Comparing and evaluating"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P3-FB-22",
+    "number": 22,
+    "level": "P3",
+    "topic": "Fungi and Bacteria",
+    "subtopic": "Comparing and evaluating",
+    "title": "Check the exhibition captions",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Living thing",
+            "Recorded characteristic"
+          ],
+          [
+            "Mould",
+            "Produces spores"
+          ],
+          [
+            "Mushroom",
+            "Obtains food from decaying wood"
+          ],
+          [
+            "Yeast",
+            "A fungus; individual cells are microscopic"
+          ],
+          [
+            "Certain bacteria",
+            "Help make yoghurt"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "A pupil says every fungus is large enough to see individually without a microscope. Which recorded example challenges that claim?",
+        "marks": 1,
+        "answer": "Yeast."
+      },
+      {
+        "label": "b",
+        "prompt": "A pupil says bacteria and fungi are non-living because some are too small to see. Explain the error.",
+        "marks": 1,
+        "answer": "They are living things; size or visibility does not determine whether an organism is living."
+      },
+      {
+        "label": "c",
+        "prompt": "Which example shows that bacteria can be useful?",
+        "marks": 1,
+        "answer": "Certain bacteria help make yoghurt."
+      }
+    ],
+    "misconception": "Do not assess bacterial species, cell structure, reproduction mechanisms, or advanced microbiology.",
+    "concept": "Correct overgeneralisation using examples",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 38",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "marks": "Not applicable",
+      "skills": [
+        "Evaluate",
+        "Justify"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Evaluate",
+      "Justify"
+    ],
+    "syllabus": {
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-Living Things (Fungi and Bacteria) (P3)",
+      "properties": [
+        "Comparing and evaluating"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "printedPage": 38,
+      "scope": "Recognise fungi (mould, mushroom, yeast) and bacteria; classify familiar living things and use supplied evidence to interpret growth and characteristics. No advanced microbiology or culturing required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
   }
 ];

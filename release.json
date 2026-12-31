@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "entrypoint": "index.v1.5.0.html",
+  "version": "1.6.0",
+  "entrypoint": "index.v1.6.0.html",
   "released": "2027-01-01",
-  "questionGroups": 103
+  "questionGroups": 125
 }

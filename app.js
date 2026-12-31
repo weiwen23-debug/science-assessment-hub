@@ -8,7 +8,7 @@ let selected=[],expanded=new Set(),teacherExpanded=new Set(),mode='browse', filt
 let navMode='catalog', catalogLevel='P3', page=1;
 const pageSize=12, levels=['P3','P4','P5','P6'];
 const topicOrder={P3:["Diversity of Living and Non-living Things", "Diversity of Plants", "Diversity of Animals", "Fungi and Bacteria", "Diversity of Materials"]};
-const planned={P3:['Fungi and Bacteria']};
+const planned={P3:[]};
 const orderedTopics=(topics,level)=>{const preferred=level?(topicOrder[level]||[]):Object.values(topicOrder).flat();return [...preferred.filter(t=>topics.includes(t)),...topics.filter(t=>!preferred.includes(t))]};
 const storage='zps-science-assessment-v1'; const legacyStorage='zps-assessment-hub-v1';
 try{let s=JSON.parse(localStorage.getItem(storage)||localStorage.getItem(legacyStorage)||'{}');selected=unique((s.selected||[]).filter(id=>byId.has(id)));if(typeof s.title==='string')$('worksheetTitle').value=s.title;if(typeof s.showMarks==='boolean')$('showMarks').checked=s.showMarks;if(typeof s.answerLines==='boolean')$('answerLines').checked=s.answerLines;}catch{}
@@ -106,7 +106,7 @@ $('printStudent').addEventListener('click',()=>printWorksheet(false));$('printTe
 update();
 
  // Release freshness: unique asset files prevent mixed-version scripts; check latest metadata only on hosted pages.
- const currentRelease='1.5.0';
+ const currentRelease='1.6.0';
  const isNewer=(latest,current)=>{if(!/^\d+\.\d+\.\d+$/.test(latest))return false;const a=latest.split('.').map(Number),b=current.split('.').map(Number);for(let i=0;i<3;i++){if(a[i]!==b[i])return a[i]>b[i];}return false;};
  if(window.fetch&&/^https?:$/.test(window.location.protocol)){
    let checkTime=0;

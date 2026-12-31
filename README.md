@@ -1,4 +1,4 @@
-# ZPS Science Assessment Hub — Integration release 1.5.0
+# ZPS Science Assessment Hub — Integration release 1.6.0
 
 ## Start here
 
@@ -41,7 +41,7 @@ Edit questions.json as the canonical source, then regenerate bank.js with Node:
 
     node -e "const fs=require('fs'); const a=JSON.parse(fs.readFileSync('questions.json','utf8')); fs.writeFileSync('bank.js','/* Generated from questions.json. Do not edit separately. */\nwindow.SCIENCE_BANK = '+JSON.stringify(a,null,2)+';\n')"
 
-Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory spans four P3 topics, not a complete P3–P6 bank.
+Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory spans five P3 topics, not a complete P3–P6 bank.
 
 ## Teacher workflow and data safety
 
@@ -104,3 +104,11 @@ Adds 22 groups (59 parts, 72 suggested marks), with 11 source references from 10
 5. From V1.5 onward, the app checks release.json with a unique query and cache:no-store on hosted pages, initially and on focus (throttled). Newer versions display an open-latest link to the new uniquely named HTML entrypoint. If unavailable or offline, the current bank continues working. A user already running an older cached pre-V1.5 app must load this release once before the new check can help. Do not auto-reload or delete localStorage.
 
 The base app.js, bank.js, and styles.css are canonical maintainable files and are also shipped for regression tests. For every new release increment the version, regenerate bank.js from JSON, update the runtime version constant, duplicate all three assets with new version filenames, update both HTML entrypoints to those filenames, and update release.json and manifest. Retain older versioned assets on the deployed repository so old links still work. GitHub Pages does not let this package control HTTP cache headers. The offline HTML is standalone, does not check online for updates, and cannot replace the GitHub site.
+
+## Release 1.6 — Fungi and Bacteria (current)
+Adds 22 original groups / 59 parts / 65 suggested marks. Combined bank: 125 groups, 315 parts, 397 marks. All previous 103 questions are unchanged. Five P3 Diversity modules in existing textbook order; the Fungi and Bacteria planned card is now active. Next theme: Cycles (Life Cycles), following the P3 sequence. Fungi and Bacteria has 8 references from 7 school-year-assessment papers (one transferable classification item); 6 syllabus supplements. Source audit distinguishes selected, screened and unverified items.
+- Files: fungi-bacteria-questions.json, fungi-bacteria-source-references.csv/.json, fungi-bacteria-source-audit.csv, fungi-bacteria-teacher-reference.md.
+- Topic link: index.html?level=P3&topic=Fungi%20and%20Bacteria; example: index.html?question=P3-FB-12.
+- Extract and upload all files in the ZIP to the existing repository root. Commit; wait for GitHub Pages deployment. Keep existing versioned assets.
+- New direct entry: https://weiwen23-debug.github.io/science-assessment-hub/index.v1.6.0.html ; fallback root link https://weiwen23-debug.github.io/science-assessment-hub/?v=1.6.0. Verify footer Version 1.6.0 and 125 groups. Existing 1.5.0 pages should show the update notification on opening/focus as release.json refreshes. Older cached pre-1.5 pages need one initial visit to the new entrypoint. No localStorage clearing is needed.
+- Previous release section is retained for history; use the new filenames above.
