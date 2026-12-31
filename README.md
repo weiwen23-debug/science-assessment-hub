@@ -1,4 +1,4 @@
-# ZPS Science Assessment Hub — Integration release 1.3.0
+# ZPS Science Assessment Hub — Integration release 1.4.0
 
 ## Start here
 
@@ -25,7 +25,7 @@ This release combines the approved P3 Diversity of Materials pilot (unchanged) w
 | QA-and-changes.md | Syllabus mapping, QA results and known limitations |
 | validate-module.js | Dependency-free validation and functional regression test |
 
-The Master Portal can read the manifest and JSON independently of the existing interface. Each question ID is stable and unique (P3-MAT-01 through P3-MAT-33; P3-LNT-01 through P3-LNT-22). Preserve IDs when updating wording; create new IDs for new question groups. Use new ID prefixes for future topics. Each question includes level, topic, subtopic, concept, process skills, suggested difficulty, marks, stimulus blocks, parts, answers, local assessment caution, source metadata and curriculum tags. A single stimulus is shared by its question parts; parts must not be separated from their necessary evidence.
+The Master Portal can read the manifest and JSON independently of the existing interface. Each question ID is stable and unique (P3-MAT-01 through P3-MAT-33; P3-LNT-01 through P3-LNT-22; P3-ANI-01 through P3-ANI-26). Preserve IDs when updating wording; create new IDs for new question groups. Use new ID prefixes for future topics. Each question includes level, topic, subtopic, concept, process skills, suggested difficulty, marks, stimulus blocks, parts, answers, local assessment caution, source metadata and curriculum tags. A single stimulus is shared by its question parts; parts must not be separated from their necessary evidence.
 
 Use the existing teacher workspace as a self-contained module to avoid style conflicts. Future master navigation may use query parameters:
 - index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength
@@ -41,7 +41,7 @@ Edit questions.json as the canonical source, then regenerate bank.js with Node:
 
     node -e "const fs=require('fs'); const a=JSON.parse(fs.readFileSync('questions.json','utf8')); fs.writeFileSync('bank.js','/* Generated from questions.json. Do not edit separately. */\nwindow.SCIENCE_BANK = '+JSON.stringify(a,null,2)+';\n')"
 
-Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory spans two P3 topics, not a complete P3–P6 bank.
+Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory spans three P3 topics, not a complete P3–P6 bank.
 
 ## Teacher workflow and data safety
 
@@ -78,3 +78,13 @@ The existing question records, source links, assessments, marking points, IDs, d
 - Adding future topics: extend questions.json and regenerate bank.js using the existing schema. Available levels/topics/subtopics and counts are calculated from the actual bank. If adding a planned topic, it automatically replaces its planned card with a live one. Update manifest and inventory as normal.
 
 Deployment: unzip the flat package, upload its contents to the existing repository root, replacing matching files. Do not upload the ZIP itself. Use the offline HTML separately for a single-file preview.
+
+## Release 1.4 — P3 Diversity of Animals
+Adds 26 original question groups (66 parts, 91 suggested marks) with all six animal groups, comparison, classification keys and evaluation. The bank now totals 81 groups, 197 parts and 260 marks. All prior records and IDs, resource files, the visual interface, storage key, and navigation are preserved.
+- animals-questions.json — standalone topic data, already included in questions.json and bank.js (do not import twice).
+- animals-source-references.csv/.json — 15 authentic item references from 12 local papers; marks, patterns and direct source/key pages.
+- animals-source-audit.csv — selected and excluded sources.
+- animals-teacher-reference.md — syllabus scope, recurring patterns, teacher cautions, and practice with answers.
+- Route: index.html?level=P3&topic=Diversity%20of%20Animals
+- Direct question: index.html?question=P3-ANI-01
+The topic is automatically live on the catalog. Deploy as before: unzip and upload the contents to the existing repository root, replacing matching files. No live update has been made.

@@ -55,3 +55,7 @@ Post-upload checklist:
 4. Add a Materials group, then a Living and Non-living group; verify both remain in the worksheet builder.
 5. Global search: filter by Fair test and confirm results across topics. Check the filters panel on mobile.
 6. Print the separate student worksheet and teacher marking guide with a graph question; check page breaks and that the student copy excludes answers.
+
+## V1.4 Animals release
+The first 55 records compare equal to the V1.3 canonical records. Added 26 original groups, 66 parts and 91 suggested marks. Combined: 81 groups, 197 parts, 260 marks. Four original key diagrams have accessible text alternatives. The source registry records 15 references from 12 WA1 papers (2024–2025) with source and accompanying key pages; no 2026 paper verified. See animals-source-audit.csv. Source question/answer text and diagrams are not copied. Group-level classification, observable evidence and supplied details align with MOE syllabus p.38. Provisional marking and difficulty require teacher moderation. No independent classroom pilot.
+Automated schema and functional regression tests include the Animals topic, subtopics, original key images, across-topic selections, and direct links. Live browser rendering and A4 pagination not verified. No live repo changes. Post-upload: check all three available topic cards, Animals (26 groups), filter Classification keys, preview P3-ANI-18 and print both versions. Confirm student print excludes answers and sources.

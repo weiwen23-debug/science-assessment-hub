@@ -22,8 +22,8 @@ assert.deepEqual(JSON.parse(JSON.stringify(bank)),JSON.parse(fs.readFileSync('qu
 assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
 for(const q of bank){assert.equal(q.parts.reduce((s,p)=>s+p.marks,0),q.marks);assert(q.source.url.startsWith('https://'));assert(q.syllabus.properties.length>0)}
 assert.equal(bank.filter(q=>q.id.startsWith('P3-MAT')).flatMap(q=>q.stimulus).filter(s=>s.type==='table').length,19);
-assert.equal(bank.flatMap(q=>q.stimulus).filter(s=>s.type==='image').length,3);
-assert.equal(bank.length,55);assert.equal(bank.reduce((s,q)=>s+q.parts.length,0),131);assert.equal(bank.reduce((s,q)=>s+q.marks,0),169);
+assert.equal(bank.flatMap(q=>q.stimulus).filter(s=>s.type==='image').length,7);
+assert.equal(bank.length,81);assert.equal(bank.reduce((s,q)=>s+q.parts.length,0),197);assert.equal(bank.reduce((s,q)=>s+q.marks,0),260);
 const cnt=()=>Number(get('resultCount').textContent.split(' ')[0]), nCards=()=> (get('resultsList').innerHTML.match(/<article class="question /g)||[]).length;
 const click=(id)=>get(id).trigger();
 const nav=(id,data)=>get(id).trigger('click',{target:{closest(){return {dataset:data}}}});
@@ -43,12 +43,14 @@ click('openBuilder');assert.equal(get('builder').hidden,false);action('selectedL
 click('printStudent');assert.equal((get('printArea').innerHTML.match(/class="print-question"/g)||[]).length,8);assert(!get('printArea').innerHTML.includes('class="answer"'));assert(!get('printArea').innerHTML.includes('Source reference:'));assert(get('printArea').innerHTML.includes('writing-line'));
 click('printTeacher');assert.equal((get('printArea').innerHTML.match(/class="source"/g)||[]).length,8);assert(get('printArea').innerHTML.includes('class="answer"'));assert(get('printArea').innerHTML.includes('MOE syllabus'));assert(!get('printArea').innerHTML.includes('writing-line'));
 click('backToBank');assert.equal(cnt(),2);assert.equal(get('tabCount').textContent,8);
-click('globalSearch');assert.equal(cnt(),55);assert.equal(nCards(),12);assert.equal(get('scopeFilters').hidden,false);assert.equal(get('subtopicTabs').hidden,true);field('verb','suggest');assert(cnt()>0&&cnt()<55);field('search','zzzzzzzzz');assert.equal(cnt(),0);assert(get('addVisible').disabled);click('reset');assert.equal(cnt(),55);field('skill','Fair test');assert(cnt()>0);assert(get('resultsList').innerHTML.includes('P3-MAT'));assert(get('resultsList').innerHTML.includes('P3-LNT'));click('reset');field('topic',lnt);assert.equal(cnt(),22);field('subtopic','Reproduction');assert.equal(cnt(),2);click('reset');assert.equal(cnt(),55);
-click('addVisible');assert.equal(get('tabCount').textContent,55);assert.equal(get('selectedMarks').textContent,169);assert.equal(get('addVisible').disabled,true);
-({get,window}=start());assert.equal(get('tabCount').textContent,55);assert.equal(nCards(),0);click('clearSelection');assert.equal(get('tabCount').textContent,0);
+click('backTopics');nav('topicCards',{topic:'Diversity of Animals'});assert.equal(cnt(),26);assert.equal(nCards(),12);nav('subtopicTabs',{subtopic:'Classification keys'});assert.equal(cnt(),5);action('resultsList','expand','P3-ANI-18');assert(get('resultsList').innerHTML.includes('data:image/png;base64'));assert(get('resultsList').innerHTML.includes('Source answer key'));action('resultsList','select','P3-ANI-18');assert.equal(get('tabCount').textContent,9);
+click('globalSearch');assert.equal(cnt(),81);assert.equal(nCards(),12);assert.equal(get('scopeFilters').hidden,false);assert.equal(get('subtopicTabs').hidden,true);field('verb','suggest');assert(cnt()>0&&cnt()<81);field('search','zzzzzzzzz');assert.equal(cnt(),0);assert(get('addVisible').disabled);click('reset');assert.equal(cnt(),81);field('skill','Fair test');assert(cnt()>0);assert(get('resultsList').innerHTML.includes('P3-MAT'));assert(get('resultsList').innerHTML.includes('P3-LNT'));click('reset');field('topic',lnt);assert.equal(cnt(),22);field('subtopic','Reproduction');assert.equal(cnt(),2);click('reset');assert.equal(cnt(),81);
+click('addVisible');assert.equal(get('tabCount').textContent,81);assert.equal(get('selectedMarks').textContent,260);assert.equal(get('addVisible').disabled,true);
+({get,window}=start());assert.equal(get('tabCount').textContent,81);assert.equal(nCards(),0);click('clearSelection');assert.equal(get('tabCount').textContent,0);
 ({get,window}=start('?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength'));assert.equal(cnt(),5);assert.equal(get('questionPanel').hidden,false);
 ({get,window}=start('?question=P3-MAT-10'));assert.equal(cnt(),1);assert(get('resultsList').innerHTML.includes('data:image/png;base64'));
 ({get,window}=start('?question=P3-LNT-01'));assert.equal(cnt(),1);assert(get('resultsList').innerHTML.includes('Source answer key'));
 ({get,window}=start('?level=P4'));assert.equal(get('topicPanel').hidden,false);assert(get('topicCards').innerHTML.includes('No question bank for P4 yet'));
 ({get,window}=start('?mode=global&skill=Fair%20test'));assert(cnt()>0);assert(get('resultsList').innerHTML.includes('P3-MAT'));assert(get('resultsList').innerHTML.includes('P3-LNT'));
+({get,window}=start('?question=P3-ANI-18'));assert.equal(cnt(),1);assert(get('resultsList').innerHTML.includes('data:image/png;base64'));
 console.log('PASS: source data and totals, default topic landing, level tabs, topic navigation, subtopic tabs, pagination, global and topic search, advanced filters, cross-topic selections, all matching results across pages, persistent selections, worksheet reordering, separate print outputs and deep links.');
