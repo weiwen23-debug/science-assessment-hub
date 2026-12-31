@@ -1,8 +1,8 @@
-# ZPS Science Assessment Hub — Final integration release 1.1.0
+# ZPS Science Assessment Hub — Integration release 1.2.0
 
 ## Start here
 
-This is the approved P3 Diversity of Materials pilot, finalised for the future ZPS Science Master Portal. The standalone teacher workspace retains its original design, filters, previews, selection, worksheet builder and separate print modes. No student accounts, analytics, API or backend are required.
+This release combines the approved P3 Diversity of Materials pilot (unchanged) with the P3 Diversity of Living and Non-living Things general-characteristics bank. The standalone teacher workspace retains its original design, filters, previews, selection, worksheet builder and separate print modes. No student accounts, analytics, API or backend are required.
 
 - Existing standalone destination: https://weiwen23-debug.github.io/science-assessment-hub/
 - For a standalone update, extract this ZIP and upload its files to the existing repository root, replacing the four runtime files (index.html, styles.css, app.js, bank.js). Preserve unrelated repository files. Upload the JSON, inventory, manifest and docs alongside them. Do not upload the ZIP itself.
@@ -25,7 +25,7 @@ This is the approved P3 Diversity of Materials pilot, finalised for the future Z
 | QA-and-changes.md | Syllabus mapping, QA results and known limitations |
 | validate-module.js | Dependency-free validation and functional regression test |
 
-The Master Portal can read the manifest and JSON independently of the existing interface. Each question ID is stable and unique (P3-MAT-01 through P3-MAT-33). Preserve IDs when updating wording; create new IDs for new question groups. Use new ID prefixes for future topics. Each question includes level, topic, subtopic, concept, process skills, suggested difficulty, marks, stimulus blocks, parts, answers, local assessment caution, source metadata and curriculum tags. A single stimulus is shared by its question parts; parts must not be separated from their necessary evidence.
+The Master Portal can read the manifest and JSON independently of the existing interface. Each question ID is stable and unique (P3-MAT-01 through P3-MAT-33; P3-LNT-01 through P3-LNT-22). Preserve IDs when updating wording; create new IDs for new question groups. Use new ID prefixes for future topics. Each question includes level, topic, subtopic, concept, process skills, suggested difficulty, marks, stimulus blocks, parts, answers, local assessment caution, source metadata and curriculum tags. A single stimulus is shared by its question parts; parts must not be separated from their necessary evidence.
 
 Use the existing teacher workspace as a self-contained module to avoid style conflicts. Future master navigation may use query parameters:
 - index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength
@@ -41,7 +41,7 @@ Edit questions.json as the canonical source, then regenerate bank.js with Node:
 
     node -e "const fs=require('fs'); const a=JSON.parse(fs.readFileSync('questions.json','utf8')); fs.writeFileSync('bank.js','/* Generated from questions.json. Do not edit separately. */\nwindow.SCIENCE_BANK = '+JSON.stringify(a,null,2)+';\n')"
 
-Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory is a complete pilot, not a complete P3–P6 bank.
+Run node validate-module.js from the extracted module directory. Update the inventory and manifest counts on expansion. The schema supports P3–P6 and topic-specific property tags; future topic syllabus links and scope must be verified separately. The current inventory spans two P3 topics, not a complete P3–P6 bank.
 
 ## Teacher workflow and data safety
 
@@ -50,3 +50,15 @@ Choose questions based on learning needs. Use the builder to set order/title, pr
 **Important:** GitHub Pages is public if its site is publicly accessible. The JSON and JavaScript contain the teacher answers; hiding answers in the interface and excluding them from student printouts is not access control. Do not use this repository for confidential assessment items. Distribute only student printouts to students for practice or use a school-approved restricted system if confidentiality is needed.
 
 The original exam references are preserved from the teacher source-reference bank; no copied school paper or official answer key is included. The original Word documents remain archived as the earlier approved version; the reviewed JSON in this package is authoritative for the final web module.
+
+
+## Release 1.2 topic resources
+
+- living-nonliving-questions.json — topic-only practice records (same entries as canonical combined questions.json).
+- living-nonliving-source-references.csv / .json — source-level metadata and direct PDF question and website answer-key links; distinct from original practice.
+- living-nonliving-source-audit.csv — verified, incomplete, unavailable and excluded sources.
+- living-nonliving-teacher-reference.md — teacher bank, pattern synthesis, suggested questions and marking points.
+- Direct topic route: index.html?level=P3&topic=Diversity%20of%20Living%20and%20Non-living%20Things
+- Direct question route: index.html?question=P3-LNT-01
+
+Do not add the topic-only JSON to the runtime bank again: the entries already exist in questions.json and bank.js. The new source answer-key links require internet. The previous Materials revision log remains intact. All existing local selections remain compatible. The default worksheet title is now topic-neutral; teachers can customise it for each worksheet.

@@ -1,5 +1,7 @@
 # Final content and integration review — 31 Dec 2026
 
+The next section preserves the V1.1 Materials review. V1.2 additions and current counts follow at the end.
+
 ## Curriculum and scientific scope
 
 Official reference: Singapore MOE, *Science Teaching & Learning Syllabus, Primary*, 2023 syllabus (May 2024 version), printed p. 39 (PDF page 40), https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40.
@@ -31,3 +33,11 @@ The JSON Schema was validated; the JavaScript and JSON data were checked for equ
 3. Add and reorder a few questions; print student and teacher versions separately; inspect A4 page breaks and visible writing lines.
 4. Open a direct question link and a filtered topic link from the future Master Portal.
 5. Check the site on a school-managed device and mobile display. Confirm school-approved access requirements before wider teacher use.
+
+## V1.2 additions — Living and non-living things
+
+All 33 previously approved Materials records compare equal to V1.1. The combined bank contains 55 groups, 131 parts and 169 marks. The new topic adds 22 groups, 52 parts and 65 suggested marks, including 20 source-informed groups and two MOE syllabus supplements. The new teacher reference contains 19 authentic question/subquestion references across 11 WA1 papers (2024–2025), including one transferable classification context. Review is limited to the specified question and accompanying website key; no 2026 paper verified. See source audit for exclusions. Materials paper links are unchanged.
+
+Original data and a new accessible line graph were created. The source marks are distinct from the original newly written practice marks. New questions avoid animal deprivation; simulation examples are not experiments or independent evidence. All new records were checked for age-appropriate terminology, mark totals and MOE scope; broader animal/plant/fungi classification is reserved for later banks. The JSON schema validates both topics. Automated JavaScript tests cover both topics, direct links, print content separation, and selection; actual browser rendering and A4 pagination remain to be checked after uploading. No independent teacher moderation or classroom pilot has been performed. No changes were made to the live GitHub repo.
+
+Post-upload: expect 55 groups / 131 parts / 169 marks. Filter the new topic (22 groups), reproduction (2 groups), or Materials (33 groups). Check graph P3-LNT-09, source/key links, and print both worksheet types. Confirm on mobile and school devices. The published JSON/JS contain answers and are not suitable for confidential assessment items.

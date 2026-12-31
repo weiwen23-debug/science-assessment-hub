@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -15,7 +15,17 @@
   "publicHostingWarning": "All answer keys are accessible to anyone who can retrieve the hosted files. Do not host confidential assessment items here.",
   "navigation": {
     "recommendedMount": "science-assessment/",
-    "queryParameters": ["level", "topic", "subtopic", "skill", "difficulty", "marks", "verb", "search", "question"],
+    "queryParameters": [
+      "level",
+      "topic",
+      "subtopic",
+      "skill",
+      "difficulty",
+      "marks",
+      "verb",
+      "search",
+      "question"
+    ],
     "example": "index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength"
   },
   "curriculum": [
@@ -26,9 +36,31 @@
       "questionGroups": 33,
       "subquestions": 79,
       "marks": 104,
-      "sourceYears": [2024, 2025],
+      "sourceYears": [
+        2024,
+        2025
+      ],
       "sourcePaperCount": 16,
       "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/primary-science-syllabus-2023_may24.pdf#page=40"
+    },
+    {
+      "level": "P3",
+      "theme": "Diversity",
+      "topic": "Diversity of Living and Non-living Things",
+      "questionGroups": 22,
+      "subquestions": 52,
+      "marks": 65,
+      "sourceYears": [
+        2024,
+        2025
+      ],
+      "sourcePaperCount": 11,
+      "sourceReferenceCount": 19,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=39",
+      "sourceReferences": "living-nonliving-source-references.csv",
+      "sourceAudit": "living-nonliving-source-audit.csv",
+      "teacherReference": "living-nonliving-teacher-reference.md",
+      "topicData": "living-nonliving-questions.json"
     }
   ],
   "requiresBackend": false,
