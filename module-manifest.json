@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -24,9 +24,13 @@
       "marks",
       "verb",
       "search",
-      "question"
+      "question",
+      "mode"
     ],
-    "example": "index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength"
+    "example": "index.html?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength",
+    "defaultView": "level-topic-catalog",
+    "globalSearch": "index.html?mode=global",
+    "pageSize": 12
   },
   "curriculum": [
     {

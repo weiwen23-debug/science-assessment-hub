@@ -1,53 +1,54 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 class Fake{
- constructor(id){this.id=id;this.value='';this.checked=true;this.innerHTML='';this.textContent='';this.listeners={};this.dataset={};this.classList={toggle(){}}}
- replaceChildren(...opts){this.options=opts;if(!opts.some(o=>o.value===this.value))this.value='';}
- addEventListener(e,f){this.listeners[e]=f;} setAttribute(){} querySelectorAll(){return []}
- trigger(e='click',event={}){return this.listeners[e]?.(event)}
+  constructor(id){this.id=id;this.value='';this.checked=true;this.innerHTML='';this.textContent='';this.listeners={};this.dataset={};const classes=new Set();this.classList={toggle(k,on){const v=on===undefined?!classes.has(k):on;v?classes.add(k):classes.delete(k);return v},add(k){classes.add(k)},remove(k){classes.delete(k)},contains(k){return classes.has(k)}};this.attrs={};}
+  replaceChildren(...opts){this.options=opts;if(!opts.some(o=>o.value===this.value))this.value='';}
+  addEventListener(e,f){this.listeners[e]=f;} setAttribute(k,v){this.attrs[k]=v} querySelectorAll(){return []} focus(){} scrollIntoView(){}
+  trigger(e='click',event={}){return this.listeners[e]?.(event)}
 }
-const elements={};const get=id=>elements[id]||=new Fake(id);
-get('worksheetTitle').value='P3 Science — Diversity of Materials Practice';
-const store=new Map(),window={addEventListener(){},scrollTo(){},print(){window.didPrint=true}};
-const document={getElementById:get,querySelectorAll(){return []}};
-const ctx={window,document,URLSearchParams,Option:class{constructor(text,value){this.text=text;this.value=value}},localStorage:{getItem(k){return store.get(k)},setItem(k,v){store.set(k,v)}},URL,confirm:()=>true,console};
-vm.createContext(ctx);vm.runInContext(fs.readFileSync('bank.js','utf8'),ctx);
-vm.runInContext(fs.readFileSync('app.js','utf8'),ctx);
+const store=new Map(),code=fs.readFileSync('app.js','utf8'),bankCode=fs.readFileSync('bank.js','utf8');
+function start(search=''){
+  const elements={};const get=id=>elements[id]||=new Fake(id);get('worksheetTitle').value='P3 Science — Practice';
+  // Real static options in the HTML. Dynamic options are populated by app.js.
+  for(const [id,values] of Object.entries({difficulty:['','Foundation','Standard','Challenging'],marks:['','1-2','3-4','5-99'],verb:['','identify','explain','suggest','compare','rank','classify','evaluate','conclude']}))get(id).options=values.map(value=>({value}));
+  const window={location:{search},addEventListener(){},scrollTo(){},print(){window.didPrint=true}};
+  const document={getElementById:get,querySelectorAll(){return []}};
+  const ctx={window,document,URLSearchParams,Option:class{constructor(text,value){this.text=text;this.value=value}},localStorage:{getItem(k){return store.get(k)},setItem(k,v){store.set(k,v)}},URL,confirm:()=>true,console};
+  vm.createContext(ctx);vm.runInContext(bankCode,ctx);vm.runInContext(code,ctx);
+  return {get,window};
+}
+let {get,window}=start();
 const bank=window.SCIENCE_BANK;
 assert.deepEqual(JSON.parse(JSON.stringify(bank)),JSON.parse(fs.readFileSync('questions.json','utf8')));
 assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
-for(const q of bank){assert.equal(q.parts.reduce((s,p)=>s+p.marks,0),q.marks);assert(q.source.url.startsWith('https://'));assert(q.syllabus.properties.length>0);}
-assert.equal(bank.filter(q=>q.id.startsWith('P3-MAT')).flatMap(q=>q.stimulus).filter(s=>s.type==='table').length,19);assert.equal(bank.flatMap(q=>q.stimulus).filter(s=>s.type==='image').length,3);
+for(const q of bank){assert.equal(q.parts.reduce((s,p)=>s+p.marks,0),q.marks);assert(q.source.url.startsWith('https://'));assert(q.syllabus.properties.length>0)}
+assert.equal(bank.filter(q=>q.id.startsWith('P3-MAT')).flatMap(q=>q.stimulus).filter(s=>s.type==='table').length,19);
+assert.equal(bank.flatMap(q=>q.stimulus).filter(s=>s.type==='image').length,3);
 assert.equal(bank.length,55);assert.equal(bank.reduce((s,q)=>s+q.parts.length,0),131);assert.equal(bank.reduce((s,q)=>s+q.marks,0),169);
-const cnt=()=>Number(get('resultCount').textContent.split(' ')[0]);
-assert.equal(cnt(),55);
-get('subtopic').value='Strength';get('subtopic').trigger('change');assert.equal(cnt(),5);get('addVisible').trigger();assert.equal(get('tabCount').textContent,5);assert.equal(get('selectedMarks').textContent,16);
-get('reset').trigger();assert.equal(cnt(),55);
-get('search').value='viewing a display of insects';get('search').trigger('input');assert.equal(cnt(),1);
-function action(el,action,id){get(el).trigger('click',{target:{closest(){return {dataset:{action,id}}}}})}
-action('resultsList','expand','P3-MAT-10');assert(get('resultsList').innerHTML.includes('data:image/png;base64'));assert(get('resultsList').innerHTML.includes('Maha Bodhi'));
-action('resultsList','select','P3-MAT-10');assert.equal(get('tabCount').textContent,6);assert.equal(get('selectedMarks').textContent,18);
-get('openBuilder').trigger();assert.equal(get('builder').hidden,false);
-action('selectedList','up','P3-MAT-10');assert(JSON.parse(store.get('zps-science-assessment-v1')).selected[4]==='P3-MAT-10');
-get('printStudent').trigger();assert.equal((get('printArea').innerHTML.match(/class="print-question"/g)||[]).length,6);assert(!get('printArea').innerHTML.includes('class="answer"'));assert(!get('printArea').innerHTML.includes('Source reference:'));assert(get('printArea').innerHTML.includes('writing-line'));
-get('printTeacher').trigger();assert.equal((get('printArea').innerHTML.match(/class="source"/g)||[]).length,6);assert(get('printArea').innerHTML.includes('class="answer"'));assert(!get('printArea').innerHTML.includes('writing-line'));
-get('reset').trigger();get('verb').value='suggest';get('verb').trigger('change');assert(cnt()>0&&cnt()<55);get('search').value='zzzzzzzzz';get('search').trigger('input');assert.equal(cnt(),0);assert(get('addVisible').disabled);
-get('reset').trigger();get('topic').value='Diversity of Materials';get('topic').trigger('change');get('skill').value='Fair test';get('skill').trigger('change');assert.equal(cnt(),2);
-get('reset').trigger();get('topic').value='Diversity of Materials';get('topic').trigger('change');get('difficulty').value='Foundation';get('difficulty').trigger('change');assert.equal(cnt(),12);
-get('reset').trigger();get('topic').value='Diversity of Materials';get('topic').trigger('change');get('marks').value='5-99';get('marks').trigger('change');assert.equal(cnt(),1);
-action('selectedList','remove','P3-MAT-10');assert.equal(get('tabCount').textContent,5);
-get('clearSelection').trigger();assert.equal(get('tabCount').textContent,0);assert(get('printTeacher').disabled);
-get('reset').trigger();window.location={search:'?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength'};
-vm.runInContext(fs.readFileSync('app.js','utf8'),ctx);assert.equal(cnt(),5);
-get('reset').trigger();window.location={search:'?question=P3-MAT-10'};
-vm.runInContext(fs.readFileSync('app.js','utf8'),ctx);assert.equal(cnt(),1);assert(get('resultsList').innerHTML.includes('data:image/png;base64'));
-console.log('PASS: data, filters, question expansion, select/add all, reordering, worksheet student/teacher isolation, local persistence writes and removal.');
-
-get('reset').trigger();get('topic').value='Diversity of Living and Non-living Things';get('topic').trigger('change');assert.equal(cnt(),22);
-get('subtopic').value='Reproduction';get('subtopic').trigger('change');assert.equal(cnt(),2);
-action('resultsList','expand','P3-LNT-22');assert(get('resultsList').innerHTML.includes('Syllabus verified'));
-get('addVisible').trigger();assert.equal(get('tabCount').textContent,2);
-get('printStudent').trigger();assert(!get('printArea').innerHTML.includes('class="answer"'));assert(!get('printArea').innerHTML.includes('Source reference:'));
-get('printTeacher').trigger();assert(get('printArea').innerHTML.includes('class="answer"'));assert(get('printArea').innerHTML.includes('MOE syllabus'));
-get('clearSelection').trigger();get('reset').trigger();
-window.location={search:'?question=P3-LNT-01'};vm.runInContext(fs.readFileSync('app.js','utf8'),ctx);assert.equal(cnt(),1);assert(get('resultsList').innerHTML.includes('Source answer key'));
-console.log('PASS: new-topic filtering, syllabus supplement provenance, new-topic worksheet printing and direct source-key link.');
+const cnt=()=>Number(get('resultCount').textContent.split(' ')[0]), nCards=()=> (get('resultsList').innerHTML.match(/<article class="question /g)||[]).length;
+const click=(id)=>get(id).trigger();
+const nav=(id,data)=>get(id).trigger('click',{target:{closest(){return {dataset:data}}}});
+const action=(id,action,id2)=>nav(id,{action,id:id2});
+const field=(id,value)=>{get(id).value=value;get(id).trigger(id==='search'?'input':'change')};
+const materials='Diversity of Materials',lnt='Diversity of Living and Non-living Things';
+assert.equal(get('topicPanel').hidden,false);assert.equal(get('questionPanel').hidden,true);assert.equal(nCards(),0);
+assert(get('topicCards').innerHTML.includes(materials));assert(get('topicCards').innerHTML.includes('33 question groups'));assert(get('topicCards').innerHTML.includes('22 question groups'));assert(get('topicCards').innerHTML.includes('Planned'));
+nav('levelTabs',{level:'P4'});assert(get('topicCards').innerHTML.includes('No question bank for P4 yet'));assert.equal(nCards(),0);
+nav('levelTabs',{level:'P3'});nav('topicCards',{topic:materials});assert.equal(get('questionPanel').hidden,false);assert.equal(cnt(),33);assert.equal(nCards(),12);assert.equal(get('scopeFilters').hidden,true);assert.equal(get('pagination').hidden,false);assert.equal(get('pageInfo').textContent,'Showing 1–12 of 33');
+click('nextPage');assert.equal(nCards(),12);assert.equal(get('pageInfo').textContent,'Showing 13–24 of 33');click('nextPage');assert.equal(nCards(),9);assert.equal(get('nextPage').disabled,true);click('prevPage');assert.equal(nCards(),12);
+nav('subtopicTabs',{subtopic:'Strength'});assert.equal(cnt(),5);assert.equal(nCards(),5);assert.equal(get('pagination').hidden,true);click('addVisible');assert.equal(get('tabCount').textContent,5);assert.equal(get('selectedMarks').textContent,16);
+click('reset');assert.equal(cnt(),33);field('skill','Fair test');assert.equal(cnt(),2);click('reset');field('difficulty','Foundation');assert.equal(cnt(),12);click('reset');field('marks','5-99');assert.equal(cnt(),1);click('reset');
+field('search','viewing a display of insects');assert.equal(cnt(),1);action('resultsList','expand','P3-MAT-10');assert(get('resultsList').innerHTML.includes('data:image/png;base64'));assert(get('resultsList').innerHTML.includes('Maha Bodhi'));action('resultsList','select','P3-MAT-10');assert.equal(get('tabCount').textContent,6);
+click('backTopics');assert.equal(nCards(),0);nav('topicCards',{topic:lnt});assert.equal(cnt(),22);assert.equal(get('tabCount').textContent,6);nav('subtopicTabs',{subtopic:'Reproduction'});assert.equal(cnt(),2);action('resultsList','expand','P3-LNT-22');assert(get('resultsList').innerHTML.includes('Syllabus verified'));click('addVisible');assert.equal(get('tabCount').textContent,8);
+click('openBuilder');assert.equal(get('builder').hidden,false);action('selectedList','up','P3-MAT-10');assert.equal(JSON.parse(store.get('zps-science-assessment-v1')).selected[4],'P3-MAT-10');
+click('printStudent');assert.equal((get('printArea').innerHTML.match(/class="print-question"/g)||[]).length,8);assert(!get('printArea').innerHTML.includes('class="answer"'));assert(!get('printArea').innerHTML.includes('Source reference:'));assert(get('printArea').innerHTML.includes('writing-line'));
+click('printTeacher');assert.equal((get('printArea').innerHTML.match(/class="source"/g)||[]).length,8);assert(get('printArea').innerHTML.includes('class="answer"'));assert(get('printArea').innerHTML.includes('MOE syllabus'));assert(!get('printArea').innerHTML.includes('writing-line'));
+click('backToBank');assert.equal(cnt(),2);assert.equal(get('tabCount').textContent,8);
+click('globalSearch');assert.equal(cnt(),55);assert.equal(nCards(),12);assert.equal(get('scopeFilters').hidden,false);assert.equal(get('subtopicTabs').hidden,true);field('verb','suggest');assert(cnt()>0&&cnt()<55);field('search','zzzzzzzzz');assert.equal(cnt(),0);assert(get('addVisible').disabled);click('reset');assert.equal(cnt(),55);field('skill','Fair test');assert(cnt()>0);assert(get('resultsList').innerHTML.includes('P3-MAT'));assert(get('resultsList').innerHTML.includes('P3-LNT'));click('reset');field('topic',lnt);assert.equal(cnt(),22);field('subtopic','Reproduction');assert.equal(cnt(),2);click('reset');assert.equal(cnt(),55);
+click('addVisible');assert.equal(get('tabCount').textContent,55);assert.equal(get('selectedMarks').textContent,169);assert.equal(get('addVisible').disabled,true);
+({get,window}=start());assert.equal(get('tabCount').textContent,55);assert.equal(nCards(),0);click('clearSelection');assert.equal(get('tabCount').textContent,0);
+({get,window}=start('?level=P3&topic=Diversity%20of%20Materials&subtopic=Strength'));assert.equal(cnt(),5);assert.equal(get('questionPanel').hidden,false);
+({get,window}=start('?question=P3-MAT-10'));assert.equal(cnt(),1);assert(get('resultsList').innerHTML.includes('data:image/png;base64'));
+({get,window}=start('?question=P3-LNT-01'));assert.equal(cnt(),1);assert(get('resultsList').innerHTML.includes('Source answer key'));
+({get,window}=start('?level=P4'));assert.equal(get('topicPanel').hidden,false);assert(get('topicCards').innerHTML.includes('No question bank for P4 yet'));
+({get,window}=start('?mode=global&skill=Fair%20test'));assert(cnt()>0);assert(get('resultsList').innerHTML.includes('P3-MAT'));assert(get('resultsList').innerHTML.includes('P3-LNT'));
+console.log('PASS: source data and totals, default topic landing, level tabs, topic navigation, subtopic tabs, pagination, global and topic search, advanced filters, cross-topic selections, all matching results across pages, persistent selections, worksheet reordering, separate print outputs and deep links.');

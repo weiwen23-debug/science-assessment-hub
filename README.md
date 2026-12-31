@@ -1,4 +1,4 @@
-# ZPS Science Assessment Hub — Integration release 1.2.0
+# ZPS Science Assessment Hub — Integration release 1.3.0
 
 ## Start here
 
@@ -62,3 +62,19 @@ The original exam references are preserved from the teacher source-reference ban
 - Direct question route: index.html?question=P3-LNT-01
 
 Do not add the topic-only JSON to the runtime bank again: the entries already exist in questions.json and bank.js. The new source answer-key links require internet. The previous Materials revision log remains intact. All existing local selections remain compatible. The default worksheet title is now topic-neutral; teachers can customise it for each worksheet.
+
+## Release 1.3 — scalable navigation
+
+The existing question records, source links, assessments, marking points, IDs, data format, source audit, and local-storage key remain unchanged. The new landing page opens at Primary 3 topics with no questions displayed until a topic or global search is chosen.
+
+- Level tabs: Primary 3–6. Levels with no records show an honest empty state.
+- Topic cards: derived directly from the master bank, with counts and marks; the three planned P3 Diversity modules are labelled Planned and are not clickable.
+- Subtopic tabs: derived from the current topic's records.
+- Global search: click Search all questions for keyword, level, topic, subtopic, process skill, difficulty, marks and instruction filters. Reset clears global filters; in topic view it retains the topic and resets its filters.
+- Results paginate in groups of 12. Add all results selects every matching question (including other pages), not only the current page.
+- Worksheet selection remains independent of browse filters, level, topic and page. Existing local selections carry forward on the same browser and origin. Worksheet breakdown now uses topics.
+- Direct integration: index.html?mode=global; index.html?level=P3; index.html?level=P3&topic=Diversity%20of%20Materials; existing query links and direct question IDs remain compatible.
+- Mobile: the filter panel can be opened with the Filters button. The global search opens it automatically.
+- Adding future topics: extend questions.json and regenerate bank.js using the existing schema. Available levels/topics/subtopics and counts are calculated from the actual bank. If adding a planned topic, it automatically replaces its planned card with a live one. Update manifest and inventory as normal.
+
+Deployment: unzip the flat package, upload its contents to the existing repository root, replacing matching files. Do not upload the ZIP itself. Use the offline HTML separately for a single-file preview.

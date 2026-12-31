@@ -41,3 +41,17 @@ All 33 previously approved Materials records compare equal to V1.1. The combined
 Original data and a new accessible line graph were created. The source marks are distinct from the original newly written practice marks. New questions avoid animal deprivation; simulation examples are not experiments or independent evidence. All new records were checked for age-appropriate terminology, mark totals and MOE scope; broader animal/plant/fungi classification is reserved for later banks. The JSON schema validates both topics. Automated JavaScript tests cover both topics, direct links, print content separation, and selection; actual browser rendering and A4 pagination remain to be checked after uploading. No independent teacher moderation or classroom pilot has been performed. No changes were made to the live GitHub repo.
 
 Post-upload: expect 55 groups / 131 parts / 169 marks. Filter the new topic (22 groups), reproduction (2 groups), or Materials (33 groups). Check graph P3-LNT-09, source/key links, and print both worksheet types. Confirm on mobile and school devices. The published JSON/JS contain answers and are not suitable for confidential assessment items.
+
+## V1.3 navigation release
+
+Only the runtime presentation, navigation logic, manifest, documentation and validation script have changed. Verified by byte-for-byte comparison: questions.json, bank.js, question-schema.json, both original source reference collections and every audit/inventory resource are identical to V1.2. Totals remain 55 question groups, 131 parts and 169 marks.
+
+Regression checks use a dependency-free Node DOM test harness. They cover initial topic landing (no question list), empty levels, available and planned cards, topic and subtopic selection, 12-item pagination, all-result selection across pages, advanced filters, global cross-topic search, persistent selection after navigation/reload, reordering, separation of student and teacher print markup, and deep links. The HTML and script syntax/static resources were checked. Live-browser rendering and physical A4 pagination remain unverified: the installed Chromium launcher has no executable browser binary in this environment. Test responsive layout and actual print outputs on the published site. No live deployment was performed.
+
+Post-upload checklist:
+1. Confirm the homepage displays P3 topic cards (33 Materials, 22 Living and Non-living Things).
+2. Choose P4/P5/P6 — these should show an empty-state message.
+3. Choose a P3 topic, then a subtopic; check the displayed counts and page navigation.
+4. Add a Materials group, then a Living and Non-living group; verify both remain in the worksheet builder.
+5. Global search: filter by Fair test and confirm results across topics. Check the filters panel on mobile.
+6. Print the separate student worksheet and teacher marking guide with a graph question; check page breaks and that the student copy excludes answers.
