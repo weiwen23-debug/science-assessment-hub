@@ -121,9 +121,17 @@ Adds 29 original groups / 81 subquestions / 91 suggested marks. Combined: 154 gr
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.7.0.html or root query https://weiwen23-debug.github.io/science-assessment-hub/?v=1.7.0; verify footer Version 1.7.0 and 154 groups. Existing releases from 1.5 onward should show an update notification when release metadata refreshes. Do not remove local storage.
 - Previous release sections are retained for history; use the new versioned filenames above.
 
-## Release 1.8 — Magnets (current)
+## Release 1.8 — Magnets (previous)
 Adds 31 original groups / 89 subquestions / 94 suggested marks. Combined: 185 groups, 485 parts, 582 marks. All previous 154 records remain identical. Magnets follows Life Cycles, completing the P3 sequence in seven subtopic tabs. 13 verified references across 9 school-year-assessment papers. No eligible 2026 P3 paper verified.
 - Files: magnets-questions.json, magnets-source-references.csv/.json, magnets-source-audit.csv, magnets-teacher-reference.md.
 - Topic link: index.html?level=P3&topic=Magnets; sample question index.html?question=P3-MAG-05.
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep older versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.8.0.html or root query https://weiwen23-debug.github.io/science-assessment-hub/?v=1.8.0; verify footer Version 1.8.0 and 185 groups. Existing releases from 1.5 onward should show an update notification when release metadata refreshes. Do not remove local storage.
+
+## Release 1.9 — P4 Plant System (current)
+Adds 28 original groups / 79 subquestions / 91 suggested marks. Combined bank: 213 groups, 564 parts, 673 marks. All previous 185 records unchanged. First P4 topic now available under its own level tab. Six subtopic tabs; 12 verified references across 8 papers. P5 transport-tube detail excluded. Public 2026 P4 paper not verified; Catholic High WA1 2025 inaccessible via research tool, documented.
+- Files: plant-system-questions.json, plant-system-source-references.csv/.json, plant-system-source-audit.csv, plant-system-teacher-reference.md.
+- P4 order is configured according to MPAH theme/chapter listings: States of Matter, Human System, Plant System, Light and Shadows, Heat Energy. Only completed topics are shown.
+- Topic link: index.html?level=P4&topic=Plant%20System; sample question index.html?question=P4-PS-01.
+- Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
+- Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.9.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.9.0; verify Version 1.9.0 and 213 groups. Do not clear local storage; previous releases show an update notification when metadata refreshes.

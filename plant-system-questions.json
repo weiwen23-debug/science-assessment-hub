@@ -1,0 +1,2179 @@
+[
+  {
+    "id": "P4-PS-01",
+    "number": 1,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Recognising plant parts",
+    "title": "The school garden plant",
+    "marks": 5,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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H75w+3fvCCFcdu3V71v7g6VLDixtifVjYgcAZGDWzJm77rL4lccc9/cr/+bgA5c2Pvmt228rd1V1I+wAgCzNnj37ta96dePjdRvWl7qW2hF2AEBedt/1OWUvoV6EHQCQpYmJicv/9erGxy9aenC5i6kbF08AABl49tlnNzy18c577vrcP1xw9333hhCOPvzIw1780rLXVS/CDgAYxeNPPnnQcUd0/KsZM2accOzPf+YP/6TgJSHsAIAszZgx411vedt73v6unXfaqey11I5z7ACALE1OTn7hoguPf/PrLr5kddlrqR0TOwDoqttWY6Xdd+PtmRyn7QbFIYSt27b+6OEfX3ndtZ//8pe2btv6+5/+5DMTz7z11Ddl8nQMQtgBUBdJVlpU5u8wf+mSA5cuOfCow494xwd/c3Jy8i9W/dWpJ75u/g47lL20uhB2AFTSaJWW1bCK3l5x6BEvfuEhd95z14anNt52x+0/f/SxZa+oLoQdAOVTaenZc/c97rznrhDCQz95uOy11IiwAyBjKo0QwiM//c/GB7Nni43i+FkD0ItKYwS3/Nvtd917T+Pjn9vnBeUuplaEHUCNqDRytXXbtoce/vGV11/7txdeMDk5GULY/Tm7vfxlh5W9rhoRdgBVpdIoV493nmiYMWPGJ37n92bNmlXYkhB2AFFQaSRm0c4L//jDK048/oSyF1Ivwg4geyqNetph3rxdFu1y0H5Llh19zGknvm6XRYvKXlHtCDuAPlQatFq4087+eUdL2AF9fP+OdY0PXnjo4nJXkgmVBiRM2AFdNZOu9Y9R5Z1KA2gl7IBYqDSAMQk7oLO2cV3r5wcZ2qk0gOIJO2Bojebrm24qDaBgwg4YWmNit/q8q8teCABTzCx7AUCkuu23RnXxBACthB0AQCJsxQJdNYZzid3HDiBhwg7oQ88BVIWtWACARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDuglyOemjjiqYnmx+UuBoDeZkxOTpa9hqG99xeWl70ESNaje85oftyx5G7feVbjgz0frd7/9wAYyuf+75qylzAcEzugs27zudYZHgBREXZAB33TTdsBRKiSW7HrHrm37CVAst559vuHirazzjk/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",
+        "alt": "A points to a leaf above soil, B to the central stem, C to a root below soil."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name parts A, B and C.",
+        "marks": 3,
+        "answer": "A: leaf [1]; B: stem [1]; C: root [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Which part makes food for the plant?",
+        "marks": 1,
+        "answer": "A (leaf)."
+      },
+      {
+        "label": "c",
+        "prompt": "Which part holds the plant firmly in the soil?",
+        "marks": 1,
+        "answer": "C (root)."
+      }
+    ],
+    "misconception": "The roots anchor a land plant; the stem supports its above-ground parts.",
+    "concept": "Identify leaves, stem and roots",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q6(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Identify parts in water-plant diagram and state leaf function.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS08"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Recognising plant parts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-02",
+    "number": 2,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Recognising plant parts",
+    "title": "Two habitats",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Observation"
+          ],
+          [
+            "P",
+            "Grows in soil; roots extend into soil"
+          ],
+          [
+            "Q",
+            "Floats on water; roots hang into the water"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the part common to both descriptions.",
+        "marks": 1,
+        "answer": "Roots."
+      },
+      {
+        "label": "b",
+        "prompt": "State one function shared by the roots of both plants.",
+        "marks": 1,
+        "answer": "They absorb water (or dissolved mineral salts)."
+      },
+      {
+        "label": "c",
+        "prompt": "Which plant has roots that anchor it in soil?",
+        "marks": 1,
+        "answer": "P."
+      }
+    ],
+    "misconception": "Not all plants grow in soil; floating roots absorb water without anchoring to soil.",
+    "concept": "Roots absorb water and mineral salts",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Compare"
+      ],
+      "pattern": "Identify roots in contrasting habitats and state shared absorption function.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS05"
+    },
+    "skills": [
+      "Compare",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Recognising plant parts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-03",
+    "number": 3,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Recognising plant parts",
+    "title": "Matching the functions",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Card",
+            "Function"
+          ],
+          [
+            "J",
+            "Absorbs water and mineral salts"
+          ],
+          [
+            "K",
+            "Makes food"
+          ],
+          [
+            "L",
+            "Supports leaves and transports water and food"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the part described by J.",
+        "marks": 1,
+        "answer": "Root."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the part described by K.",
+        "marks": 1,
+        "answer": "Leaf."
+      },
+      {
+        "label": "c",
+        "prompt": "Name the part described by L.",
+        "marks": 1,
+        "answer": "Stem."
+      }
+    ],
+    "misconception": "Mineral salts are nutrients, not the food made by the plant.",
+    "concept": "Identify parts from function",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q6(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Identify parts in water-plant diagram and state leaf function.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS08"
+    },
+    "skills": [
+      "Identify",
+      "Classify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Recognising plant parts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-04",
+    "number": 4,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Recognising plant parts",
+    "title": "Two plant sketches",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A tree has a thick woody trunk and a young bean plant has a slender upright green stem. Both have roots and leaves."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant part is the trunk of the tree?",
+        "marks": 1,
+        "answer": "Stem."
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity in their stems’ functions.",
+        "marks": 1,
+        "answer": "Both support the plant or transport water and food."
+      },
+      {
+        "label": "c",
+        "prompt": "State one observable difference between the stems.",
+        "marks": 1,
+        "answer": "The tree has a thick woody stem while the bean plant has a slender green stem."
+      }
+    ],
+    "misconception": "Appearance differs, but the same part may perform similar functions.",
+    "concept": "Recognise different forms of the same part",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Compare"
+      ],
+      "pattern": "Identify roots in contrasting habitats and state shared absorption function.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS05"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Recognising plant parts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-05",
+    "number": 5,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Roots",
+    "title": "A covered water container",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A healthy plant with roots sits in a covered container of water. Evaporation from the container is negligible. The starting volume is 240 mL; after one day it is 190 mL."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How much water was lost from the container?",
+        "marks": 1,
+        "answer": "50 mL."
+      },
+      {
+        "label": "b",
+        "prompt": "Which plant part took in water?",
+        "marks": 1,
+        "answer": "Roots."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the water level fell.",
+        "marks": 1,
+        "answer": "The roots absorbed water from the container, leaving less water in it."
+      }
+    ],
+    "misconception": "The covered container reduces evaporation; do not attribute every uncovered water loss to uptake.",
+    "concept": "Roots absorb water",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q11",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_HenryPark_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_HenryPark_Exam_Papers.pdf#page=11",
+      "marks": "2",
+      "skills": [
+        "Observe",
+        "Explain"
+      ],
+      "pattern": "Interpret before-and-after water level and link the decrease to uptake by roots.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS01"
+    },
+    "skills": [
+      "Observe",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Roots"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-06",
+    "number": 6,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Roots",
+    "title": "The garden after rain",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Similar plants grow in the same soil. Plant W has a well-developed root system, whereas plant X has damaged, shallow roots. A strong wind blows through the garden."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant is more likely to be uprooted?",
+        "marks": 1,
+        "answer": "X."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 2,
+        "answer": "X has a less developed root system [1], so it is anchored less firmly in the soil [1]."
+      }
+    ],
+    "misconception": "More extensive roots can improve anchorage under similar conditions; not a universal guarantee.",
+    "concept": "Roots anchor land plants",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q33(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=31",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=47",
+      "marks": "1",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Predict relative uprooting risk from root development and explain anchorage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS10"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Roots"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-07",
+    "number": 7,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Roots",
+    "title": "Roots and dissolved minerals",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A gardener adds a suitable amount of dissolved mineral salts to water and waters the soil of a healthy potted plant."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant part absorbs the water and mineral salts?",
+        "marks": 1,
+        "answer": "Roots."
+      },
+      {
+        "label": "b",
+        "prompt": "A pupil says the roots absorb food from the soil. Correct the statement.",
+        "marks": 1,
+        "answer": "Roots absorb water and mineral salts; the plant makes food mainly in its leaves."
+      },
+      {
+        "label": "c",
+        "prompt": "State another function of roots in this plant.",
+        "marks": 1,
+        "answer": "Anchor the plant firmly in the soil."
+      }
+    ],
+    "misconception": "Do not equate mineral salts with food.",
+    "concept": "Absorption of water and mineral salts",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Compare"
+      ],
+      "pattern": "Identify roots in contrasting habitats and state shared absorption function.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS05"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Roots"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-08",
+    "number": 8,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Roots",
+    "title": "The transplant record",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A gardener accidentally damages much of the root system of a young plant while moving it. The plant is re-planted in moist soil."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why it may wilt despite moist soil.",
+        "marks": 2,
+        "answer": "Damaged roots absorb less water [1]; the plant may not receive enough water to stay firm [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Why should the gardener support it gently until roots recover?",
+        "marks": 1,
+        "answer": "Its damaged roots may not anchor it firmly in the soil."
+      }
+    ],
+    "misconception": "Do not suggest cutting roots as a pupil activity.",
+    "concept": "Damaged roots reduce water uptake and anchorage",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=8",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Fair test",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Use remaining water to infer uptake, state experimental aim and explain loss of anchorage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS04"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Roots"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-09",
+    "number": 9,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Roots",
+    "title": "Which roots took in more water?",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three similar plants were placed in covered containers starting with 300 mL of water. Other conditions were kept similar; evaporation was negligible."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Root development",
+            "Water left (mL)"
+          ],
+          [
+            "A",
+            "Most extensive",
+            "175"
+          ],
+          [
+            "B",
+            "Moderate",
+            "220"
+          ],
+          [
+            "C",
+            "Least extensive",
+            "260"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant absorbed the most water?",
+        "marks": 1,
+        "answer": "A."
+      },
+      {
+        "label": "b",
+        "prompt": "How much water did A absorb?",
+        "marks": 1,
+        "answer": "125 mL."
+      },
+      {
+        "label": "c",
+        "prompt": "Use the data and root function to explain A’s result.",
+        "marks": 2,
+        "answer": "A had the least water left (175 mL) [1]; its more extensive roots absorbed the most water in this test [1]."
+      }
+    ],
+    "misconception": "Same starting volumes; do not claim all plants with more roots always take up more water.",
+    "concept": "Use amount remaining as evidence",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=8",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Fair test",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Use remaining water to infer uptake, state experimental aim and explain loss of anchorage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS04"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Roots"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-10",
+    "number": 10,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Stems",
+    "title": "The climbing bean",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A young climbing bean has a flexible stem that cannot hold itself upright. A teacher places a trellis beside it."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is the trellis useful?",
+        "marks": 1,
+        "answer": "It supports the climbing plant as it grows upwards."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how growing upwards may help its leaves make food.",
+        "marks": 2,
+        "answer": "Leaves can receive more light if they reach an unshaded area [1], helping them make more food [1]."
+      }
+    ],
+    "misconception": "Do not assume that every climbing plant necessarily receives more light; context specifies access.",
+    "concept": "External support helps weak stems reach light",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Compare stems and link external support to plant survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS09"
+    },
+    "skills": [
+      "Explain",
+      "Apply concept"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Stems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-11",
+    "number": 11,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Stems",
+    "title": "Two different stems",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plant R stands upright without support. Plant S trails along the ground and has a soft stem that bends under its own weight."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Compare the ability of both stems to support their plants upright.",
+        "marks": 1,
+        "answer": "R has a self-supporting stem but S has a stem that cannot support itself upright."
+      },
+      {
+        "label": "b",
+        "prompt": "State one function of a stem apart from supporting a plant.",
+        "marks": 1,
+        "answer": "Transport water and food to different parts of the plant."
+      },
+      {
+        "label": "c",
+        "prompt": "Suggest one way to support S above ground.",
+        "marks": 1,
+        "answer": "Provide a trellis or stake suitable for this plant."
+      }
+    ],
+    "misconception": "A soft stem can still transport substances.",
+    "concept": "Compare support characteristics",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Compare",
+        "Identify"
+      ],
+      "pattern": "Compare a climber and a self-supporting plant; state stem support function.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS02"
+    },
+    "skills": [
+      "Compare",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Stems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-12",
+    "number": 12,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Stems",
+    "title": "A broken stem",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A healthy potted plant has its main stem severely damaged above the roots. The leaves remain attached, but the damaged stem cannot transport enough water upwards."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which part normally absorbs water from the soil?",
+        "marks": 1,
+        "answer": "Roots."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why leaves above the damage may wilt.",
+        "marks": 2,
+        "answer": "The damaged stem transports less water to the leaves [1], so the leaves do not receive enough water to remain firm [1]."
+      }
+    ],
+    "misconception": "No food-carrying or water-carrying tube names required at P4.",
+    "concept": "Stem transports water and food",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 56",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "marks": "Not applicable",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Stems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-13",
+    "number": 13,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Stems",
+    "title": "A cut flower demonstration",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher places a freshly cut white flower with its stem in coloured water. Later, coloured patches appear on the petals."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which part carried coloured water towards the flower?",
+        "marks": 1,
+        "answer": "Stem."
+      },
+      {
+        "label": "b",
+        "prompt": "What does the observation show about the function of the stem?",
+        "marks": 1,
+        "answer": "It transports water to other parts of the plant."
+      },
+      {
+        "label": "c",
+        "prompt": "Can this demonstration show that a stem also carries food? Explain.",
+        "marks": 1,
+        "answer": "No; only the movement of coloured water was observed."
+      }
+    ],
+    "misconception": "Use observed evidence, not a claim about named tubes or food transport from this specific test.",
+    "concept": "Stem carries water upward",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 56",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "marks": "Not applicable",
+      "skills": [
+        "Observe",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Observe",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Stems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-14",
+    "number": 14,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Stems",
+    "title": "Supporting a plant display",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A plant in a school display is leaning over. Its roots are firmly anchored, and its healthy stem is long and flexible."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which part of the plant is unable to keep it upright?",
+        "marks": 1,
+        "answer": "Stem."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest how to help it stay upright without harming it.",
+        "marks": 1,
+        "answer": "Provide a suitable stake or trellis and support the stem gently."
+      },
+      {
+        "label": "c",
+        "prompt": "Name the part that remains responsible for anchoring the plant in soil.",
+        "marks": 1,
+        "answer": "Roots."
+      }
+    ],
+    "misconception": "Separate anchorage by roots from above-ground support by stem.",
+    "concept": "Support role of stems",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q33(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=32",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=47",
+      "marks": "1",
+      "skills": [
+        "Infer"
+      ],
+      "pattern": "Infer likely stem support characteristics from a climbing plant on a pole.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS11"
+    },
+    "skills": [
+      "Infer",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Stems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-15",
+    "number": 15,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Leaves",
+    "title": "The leaf-making-food card",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil observes the green leaves of an ordinary bean plant in a bright garden."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the main food-making function of the leaves.",
+        "marks": 1,
+        "answer": "Leaves make food for the plant."
+      },
+      {
+        "label": "b",
+        "prompt": "What source of energy helps leaves make food?",
+        "marks": 1,
+        "answer": "Light from the Sun."
+      },
+      {
+        "label": "c",
+        "prompt": "Does the plant obtain its food directly from the soil? Explain.",
+        "marks": 1,
+        "answer": "No; it makes its own food mainly in its leaves."
+      }
+    ],
+    "misconception": "No photosynthesis equation or raw materials list required here.",
+    "concept": "Leaves make food using light",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Activity 1 Q6",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_AiTong_Exam_Papers.pdf#page=3",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_AiTong_Exam_Papers.pdf#page=8",
+      "marks": "1",
+      "skills": [
+        "Identify"
+      ],
+      "pattern": "State the leaf function in a practical assessment.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS12"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Leaves"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-16",
+    "number": 16,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Leaves",
+    "title": "Damage from leaf-eating insects",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two similar plants receive the same amount of water and light. Insects eat much of the leaf area of plant M, but plant N retains its healthy leaves."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant is likely to make less food?",
+        "marks": 1,
+        "answer": "M."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "M has less healthy leaf area to make food."
+      },
+      {
+        "label": "c",
+        "prompt": "How might this affect its growth?",
+        "marks": 1,
+        "answer": "It may grow more slowly because less food is made for growth."
+      }
+    ],
+    "misconception": "Do not predict a fixed death time; plants may recover.",
+    "concept": "Leaf loss can reduce food production",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "marks": "2",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Compare removal of different plant parts and link leaf loss to less food for survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS03"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Leaves"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-17",
+    "number": 17,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Leaves",
+    "title": "The two growing plants",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plants J and K were initially similar. K had fewer healthy leaves throughout the test; the other conditions were similar."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Line graph days 0, 7, 14, 21: J heights 8, 12, 16, 20 cm; K heights 8, 10, 11, 12 cm."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Compare the heights of J and K on day 21.",
+        "marks": 1,
+        "answer": "J was 20 cm while K was 12 cm."
+      },
+      {
+        "label": "b",
+        "prompt": "Calculate how much taller J became during the test.",
+        "marks": 1,
+        "answer": "12 cm."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why K may have grown more slowly.",
+        "marks": 2,
+        "answer": "K had fewer healthy leaves to make food [1], so less food was available for growth [1]."
+      }
+    ],
+    "misconception": "Use data and concept; light energy is not itself food.",
+    "concept": "Leaf number and growth evidence",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Fair test",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "State aim of comparing leaf number and growth, then link reduced food production to slower observed growth.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS06"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Leaves"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-18",
+    "number": 18,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Leaves",
+    "title": "A plant with fewer leaves",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher observes similar healthy plants with different numbers of leaves under otherwise similar growing conditions, and records height each week."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the aim of the investigation.",
+        "marks": 1,
+        "answer": "To find out how the number of leaves affects plant growth (measured by height)."
+      },
+      {
+        "label": "b",
+        "prompt": "State one variable to keep the same.",
+        "marks": 1,
+        "answer": "Plant type, starting height, amount of light, amount of water or time interval (any one)."
+      },
+      {
+        "label": "c",
+        "prompt": "Predict which group may show more growth if leaf size is similar.",
+        "marks": 1,
+        "answer": "The group with more healthy leaves, because it may make more food."
+      }
+    ],
+    "misconception": "Number of leaves is not the same as total leaf area; note size condition.",
+    "concept": "Aim of leaf number investigation",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Fair test",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "State aim of comparing leaf number and growth, then link reduced food production to slower observed growth.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS06"
+    },
+    "skills": [
+      "Fair test",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Leaves"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-19",
+    "number": 19,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Leaves",
+    "title": "Flowers and leaves",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "In a supplied observation record, a flowering plant has lost its flowers but retained its leaves. Another similar plant has lost most of its leaves but retained its flowers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant is likely to make less food?",
+        "marks": 1,
+        "answer": "The plant that lost most of its leaves."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "It has fewer healthy leaves to make food for the plant."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is losing flowers not the same as losing leaves?",
+        "marks": 1,
+        "answer": "Flowers are not the main food-making parts; leaves make food for the plant."
+      }
+    ],
+    "misconception": "Flower reproduction detail belongs to P5; green stems can also make some food.",
+    "concept": "Different functions of plant parts",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "marks": "2",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Compare removal of different plant parts and link leaf loss to less food for survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS03"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Leaves"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-20",
+    "number": 20,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Parts working together",
+    "title": "From soil to leaves",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A healthy plant receives water in the soil. Its leaves need water to remain healthy."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the part that first absorbs water from the soil.",
+        "marks": 1,
+        "answer": "Roots."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the part that transports the water upwards to the leaves.",
+        "marks": 1,
+        "answer": "Stem."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain how these two parts work together.",
+        "marks": 1,
+        "answer": "Roots absorb water, and the stem transports it to the leaves and other parts."
+      }
+    ],
+    "misconception": "Focus on part functions; no tube terminology.",
+    "concept": "Roots and stem work together",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 56",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "marks": "Not applicable",
+      "skills": [
+        "Sequence",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Sequence",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Parts working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-21",
+    "number": 21,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Parts working together",
+    "title": "A plant system",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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H75w+3fvCCFcdu3V71v7g6VLDixtifVjYgcAZGDWzJm77rL4lccc9/cr/+bgA5c2Pvmt228rd1V1I+wAgCzNnj37ta96dePjdRvWl7qW2hF2AEBedt/1OWUvoV6EHQCQpYmJicv/9erGxy9aenC5i6kbF08AABl49tlnNzy18c577vrcP1xw9333hhCOPvzIw1780rLXVS/CDgAYxeNPPnnQcUd0/KsZM2accOzPf+YP/6TgJSHsAIAszZgx411vedt73v6unXfaqey11I5z7ACALE1OTn7hoguPf/PrLr5kddlrqR0TOwDoqttWY6Xdd+PtmRyn7QbFIYSt27b+6OEfX3ndtZ//8pe2btv6+5/+5DMTz7z11Ddl8nQMQtgBUBdJVlpU5u8wf+mSA5cuOfCow494xwd/c3Jy8i9W/dWpJ75u/g47lL20uhB2AFTSaJWW1bCK3l5x6BEvfuEhd95z14anNt52x+0/f/SxZa+oLoQdAOVTaenZc/c97rznrhDCQz95uOy11IiwAyBjKo0QwiM//c/GB7Nni43i+FkD0ItKYwS3/Nvtd917T+Pjn9vnBeUuplaEHUCNqDRytXXbtoce/vGV11/7txdeMDk5GULY/Tm7vfxlh5W9rhoRdgBVpdIoV493nmiYMWPGJ37n92bNmlXYkhB2AFFQaSRm0c4L//jDK048/oSyF1Ivwg4geyqNetph3rxdFu1y0H5Llh19zGknvm6XRYvKXlHtCDuAPlQatFq4087+eUdL2AF9fP+OdY0PXnjo4nJXkgmVBiRM2AFdNZOu9Y9R5Z1KA2gl7IBYqDSAMQk7oLO2cV3r5wcZ2qk0gOIJO2Bojebrm24qDaBgwg4YWmNit/q8q8teCABTzCx7AUCkuu23RnXxBACthB0AQCJsxQJdNYZzid3HDiBhwg7oQ88BVIWtWACARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDsAgEQIOwCARAg7AIBECDuglyOemjjiqYnmx+UuBoDeZkxOTpa9hqG99xeWl70ESNaje85oftyx5G7feVbjgz0frd7/9wAYyuf+75qylzAcEzugs27zudYZHgBREXZAB33TTdsBRKiSW7HrHrm37CVAst559vuHirazzjk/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",
+        "alt": "A points to a leaf above soil, B to the central stem, C to a root below soil."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the part that makes food.",
+        "marks": 1,
+        "answer": "A (leaf)."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the part that transports food to other parts.",
+        "marks": 1,
+        "answer": "B (stem)."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain how parts A, B and C help the plant grow.",
+        "marks": 2,
+        "answer": "C absorbs water and minerals while B transports water to the leaves [1]; A makes food and B transports food to other parts [1]."
+      }
+    ],
+    "misconception": "Roots use food transported from leaves; roots do not absorb ready-made food from soil.",
+    "concept": "Different parts perform complementary functions",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 56",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Apply concept"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Apply concept"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Parts working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-22",
+    "number": 22,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Parts working together",
+    "title": "The collapsed seedling",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A seedling has a healthy stem, but most of its roots were damaged in a storm. The soil is moist. The plant is loose in the soil and its leaves are wilting."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why the plant is loose in the soil.",
+        "marks": 1,
+        "answer": "Damaged roots cannot anchor it firmly."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the leaves may wilt.",
+        "marks": 2,
+        "answer": "The damaged roots absorb less water [1], so less water is transported by the stem to the leaves [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Which function of the leaves may be affected if they become badly damaged?",
+        "marks": 1,
+        "answer": "Making food for the plant."
+      }
+    ],
+    "misconception": "Do not confuse root function with stem support.",
+    "concept": "Distinguish anchorage, support and uptake",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=8",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Fair test",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Use remaining water to infer uptake, state experimental aim and explain loss of anchorage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS04"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Parts working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-23",
+    "number": 23,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Parts working together",
+    "title": "The model plant with no leaves",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A model describes an ordinary leafy plant that has lost nearly all its healthy leaves while its roots and stem remain intact."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Can the roots still absorb water?",
+        "marks": 1,
+        "answer": "Yes, if the roots remain healthy and water is available."
+      },
+      {
+        "label": "b",
+        "prompt": "Which function has been most directly affected?",
+        "marks": 1,
+        "answer": "Making food in the leaves."
+      },
+      {
+        "label": "c",
+        "prompt": "Why may other plant parts grow less well?",
+        "marks": 1,
+        "answer": "Less food may be available to be transported to the other parts for growth."
+      }
+    ],
+    "misconception": "Some plants store food or regrow leaves; avoid saying the plant must die immediately.",
+    "concept": "Food production and transport",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "marks": "2",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Compare removal of different plant parts and link leaf loss to less food for survival.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS03"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Parts working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-24",
+    "number": 24,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Investigations and data",
+    "title": "The water-uptake comparison",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher compares similar plants with different amounts of roots. Each is placed in a covered container with the same starting amount of water. Water remaining is measured after one day."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the changed variable.",
+        "marks": 1,
+        "answer": "Amount of roots."
+      },
+      {
+        "label": "b",
+        "prompt": "State the measured variable.",
+        "marks": 1,
+        "answer": "Amount of water remaining after one day."
+      },
+      {
+        "label": "c",
+        "prompt": "State one other variable kept the same.",
+        "marks": 1,
+        "answer": "Plant type, leaf area, light conditions or duration (any one)."
+      }
+    ],
+    "misconception": "Do not confuse measured amount remaining with amount absorbed; the latter can be calculated.",
+    "concept": "Measured and changed variables",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q6(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Identify water remaining as measurement, predict which plant has lower water level and explain.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS07"
+    },
+    "skills": [
+      "Fair test",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-25",
+    "number": 25,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Investigations and data",
+    "title": "The missing control",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil leaves a plant in an uncovered container of water for a day. The water level falls. The pupil concludes that every drop of missing water was taken in by the roots."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is this conclusion not certain?",
+        "marks": 1,
+        "answer": "Some water may have evaporated from the uncovered container."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a control set-up.",
+        "marks": 2,
+        "answer": "Use an identical container with the same starting amount of water but no plant [1], under the same conditions for the same time [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "Suggest a way to reduce direct evaporation from the containers.",
+        "marks": 1,
+        "answer": "Cover the water surface or use a suitable fitted lid with a small opening for the plant."
+      }
+    ],
+    "misconception": "Do not cover the leaves or seal plant air supply; adult-approved apparatus.",
+    "concept": "Account for evaporation",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q11",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_HenryPark_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_HenryPark_Exam_Papers.pdf#page=11",
+      "marks": "2",
+      "skills": [
+        "Observe",
+        "Explain"
+      ],
+      "pattern": "Interpret before-and-after water level and link the decrease to uptake by roots.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS01"
+    },
+    "skills": [
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-26",
+    "number": 26,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Investigations and data",
+    "title": "Reading the water graph",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three covered containers started with 200 mL of water. P and Q contain similar plants with different root development. R contains no plant. Evaporation is negligible."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Bar graph of water remaining: P 80 mL, Q 120 mL, R 200 mL."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant took in more water?",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "b",
+        "prompt": "How much more water did P take in than Q?",
+        "marks": 1,
+        "answer": "40 mL (P 120 mL, Q 80 mL)."
+      },
+      {
+        "label": "c",
+        "prompt": "How does R help interpret the results?",
+        "marks": 1,
+        "answer": "The water remained at 200 mL without a plant, supporting that water loss in P and Q was mainly due to plant uptake."
+      }
+    ],
+    "misconception": "Do not confuse amount remaining with amount absorbed.",
+    "concept": "Compare remaining water and calculate uptake",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q6(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=8",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Fair test",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Use remaining water to infer uptake, state experimental aim and explain loss of anchorage.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS04"
+    },
+    "skills": [
+      "Interpret information",
+      "Calculate"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-27",
+    "number": 27,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Investigations and data",
+    "title": "An unfair growth test",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plant",
+            "Healthy leaves",
+            "Light exposure"
+          ],
+          [
+            "P",
+            "8",
+            "Bright location"
+          ],
+          [
+            "Q",
+            "4",
+            "Shaded location"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Can the pupil conclude that number of leaves alone caused any difference in growth? Explain.",
+        "marks": 2,
+        "answer": "No [1]; the plants also received different amounts of light [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one improvement.",
+        "marks": 1,
+        "answer": "Place both plants in the same light conditions while varying leaf number."
+      }
+    ],
+    "misconception": "Only one changed variable in a fair test; other relevant variables should be controlled.",
+    "concept": "Identify confounding variable",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Fair test",
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "State aim of comparing leaf number and growth, then link reduced food production to slower observed growth.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS06"
+    },
+    "skills": [
+      "Evaluate",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-PS-28",
+    "number": 28,
+    "level": "P4",
+    "topic": "Plant System",
+    "subtopic": "Investigations and data",
+    "title": "From results to conclusion",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A set of similar plants was observed under the same conditions in covered containers. Starting water volumes were equal; evaporation was negligible."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Root development",
+            "Water absorbed (mL)"
+          ],
+          [
+            "Small",
+            "22"
+          ],
+          [
+            "Medium",
+            "41"
+          ],
+          [
+            "Large",
+            "68"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe the relationship shown by the results.",
+        "marks": 1,
+        "answer": "As root development increases, the amount of water absorbed increases in this test."
+      },
+      {
+        "label": "b",
+        "prompt": "Which function of roots accounts for these results?",
+        "marks": 1,
+        "answer": "Roots absorb water."
+      },
+      {
+        "label": "c",
+        "prompt": "Why should the pupil repeat the investigation using more plants?",
+        "marks": 1,
+        "answer": "To check whether the pattern is consistent and make the results more reliable."
+      }
+    ],
+    "misconception": "Limit the conclusion to the plants and conditions tested.",
+    "concept": "Relationship based on observations",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q6(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Identify water remaining as measurement, predict which plant has lower water level and explain.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "PS07"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Plant System (Plant parts and functions) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "printedPage": 56,
+      "scope": "Identify leaves, stems and roots and state their functions; observe plant parts. General transport and support functions only; detailed food- and water-carrying tubes, photosynthesis mechanisms and respiration are deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  }
+]

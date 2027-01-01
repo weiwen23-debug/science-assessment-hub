@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -40,11 +40,18 @@
         "Diversity of Materials",
         "Life Cycles",
         "Magnets"
+      ],
+      "P4": [
+        "States of Matter",
+        "Human System",
+        "Plant System",
+        "Light and Shadows",
+        "Heat Energy"
       ]
     },
     "topicOrderBasis": {
       "url": "https://www.fengshanpri.moe.edu.sg/department/science/information-and-resources/",
-      "note": "Published MPAH 3rd Edition lower-block chapter order, matched to current module groupings. ZPS exact edition not independently verified; classification chapters combined with associated modules. Life Cycles follows the Diversity theme; animal and plant life cycles are combined into one module with subtopic tabs. Magnets follows Life Cycles in the P3 sequence."
+      "note": "Published MPAH 3rd Edition lower-block chapter order, matched to current module groupings. ZPS exact edition not independently verified; classification chapters combined with associated modules. Life Cycles follows the Diversity theme; animal and plant life cycles are combined into one module with subtopic tabs. Magnets follows Life Cycles in the P3 sequence. P4 order uses MPAH theme/chapter listings (not necessarily teaching order): matter, human systems, plant parts, light, heat. Exact ZPS textbook edition/sequence not independently confirmed."
     }
   },
   "curriculum": [
@@ -175,6 +182,25 @@
       "sourceAudit": "magnets-source-audit.csv",
       "teacherReference": "magnets-teacher-reference.md",
       "topicData": "magnets-questions.json"
+    },
+    {
+      "level": "P4",
+      "theme": "Systems",
+      "topic": "Plant System",
+      "questionGroups": 28,
+      "subquestions": 79,
+      "marks": 91,
+      "sourceYears": [
+        2024,
+        2025
+      ],
+      "sourcePaperCount": 8,
+      "sourceReferenceCount": 12,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=57",
+      "sourceReferences": "plant-system-source-references.csv",
+      "sourceAudit": "plant-system-source-audit.csv",
+      "teacherReference": "plant-system-teacher-reference.md",
+      "topicData": "plant-system-questions.json"
     }
   ],
   "requiresBackend": false,
@@ -183,11 +209,11 @@
   "studentDataCollected": false,
   "release": {
     "versionFile": "release.json",
-    "versionedEntrypoint": "index.v1.8.0.html",
+    "versionedEntrypoint": "index.v1.9.0.html",
     "assets": [
-      "styles.v1.8.0.css",
-      "bank.v1.8.0.js",
-      "app.v1.8.0.js"
+      "styles.v1.9.0.css",
+      "bank.v1.9.0.js",
+      "app.v1.9.0.js"
     ],
     "updatePolicy": "Unique filenames per release; network-optional update notification. No service worker or storage clearing."
   }
