@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -186,6 +186,25 @@
     {
       "level": "P4",
       "theme": "Systems",
+      "topic": "Human System",
+      "questionGroups": 32,
+      "subquestions": 74,
+      "marks": 89,
+      "sourceYears": [
+        2024,
+        2025
+      ],
+      "sourcePaperCount": 9,
+      "sourceReferenceCount": 13,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "sourceReferences": "human-system-source-references.csv",
+      "sourceAudit": "human-system-source-audit.csv",
+      "teacherReference": "human-system-teacher-reference.md",
+      "topicData": "human-system-questions.json"
+    },
+    {
+      "level": "P4",
+      "theme": "Systems",
       "topic": "Plant System",
       "questionGroups": 28,
       "subquestions": 79,
@@ -209,11 +228,11 @@
   "studentDataCollected": false,
   "release": {
     "versionFile": "release.json",
-    "versionedEntrypoint": "index.v1.9.0.html",
+    "versionedEntrypoint": "index.v1.10.0.html",
     "assets": [
-      "styles.v1.9.0.css",
-      "bank.v1.9.0.js",
-      "app.v1.9.0.js"
+      "styles.v1.10.0.css",
+      "bank.v1.10.0.js",
+      "app.v1.10.0.js"
     ],
     "updatePolicy": "Unique filenames per release; network-optional update notification. No service worker or storage clearing."
   }

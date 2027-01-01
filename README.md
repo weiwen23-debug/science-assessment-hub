@@ -128,10 +128,17 @@ Adds 31 original groups / 89 subquestions / 94 suggested marks. Combined: 185 gr
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep older versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.8.0.html or root query https://weiwen23-debug.github.io/science-assessment-hub/?v=1.8.0; verify footer Version 1.8.0 and 185 groups. Existing releases from 1.5 onward should show an update notification when release metadata refreshes. Do not remove local storage.
 
-## Release 1.9 — P4 Plant System (current)
+## Release 1.9 — P4 Plant System (previous)
 Adds 28 original groups / 79 subquestions / 91 suggested marks. Combined bank: 213 groups, 564 parts, 673 marks. All previous 185 records unchanged. First P4 topic now available under its own level tab. Six subtopic tabs; 12 verified references across 8 papers. P5 transport-tube detail excluded. Public 2026 P4 paper not verified; Catholic High WA1 2025 inaccessible via research tool, documented.
 - Files: plant-system-questions.json, plant-system-source-references.csv/.json, plant-system-source-audit.csv, plant-system-teacher-reference.md.
 - P4 order is configured according to MPAH theme/chapter listings: States of Matter, Human System, Plant System, Light and Shadows, Heat Energy. Only completed topics are shown.
 - Topic link: index.html?level=P4&topic=Plant%20System; sample question index.html?question=P4-PS-01.
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.9.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.9.0; verify Version 1.9.0 and 213 groups. Do not clear local storage; previous releases show an update notification when metadata refreshes.
+
+## Release 1.10 — P4 Human System (current)
+Adds 32 original groups / 74 subquestions / 89 suggested marks. Combined bank: 245 groups, 638 parts, 762 marks. All prior 213 records unchanged. Six subtopic tabs and 13 selected references across 9 papers; 5 syllabus supplements. Human System precedes Plant System in P4 navigation. Detailed P5 respiratory/circulatory processes excluded. Source audit records 2026 access limitations and Catholic High WA1 2025 inaccessible.
+- Files: human-system-questions.json, human-system-source-references.csv/.json, human-system-source-audit.csv, human-system-teacher-reference.md.
+- Topic link: index.html?level=P4&topic=Human%20System; sample question index.html?question=P4-HS-01.
+- Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
+- Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.10.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.10.0; verify Version 1.10.0 and 245 groups. Do not clear local storage.

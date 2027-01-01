@@ -17630,5 +17630,2471 @@ window.SCIENCE_BANK = [
     "moduleId": "zps-science-assessment",
     "schemaVersion": "1.0.0",
     "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-01",
+    "number": 1,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestive pathway and organs",
+    "title": "Follow the path of food",
+    "marks": 4,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Schematic: A points to opening in head; B to tube down to pouch; C to pouch; D to narrow inner coils; E to wider outer tube."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the parts labelled A and B.",
+        "marks": 2,
+        "answer": "A: Mouth (1); B: gullet (1)."
+      },
+      {
+        "label": "b",
+        "prompt": "Arrange C, D and E in the order food passes through them.",
+        "marks": 1,
+        "answer": "C, D, E."
+      },
+      {
+        "label": "c",
+        "prompt": "State the function of B.",
+        "marks": 1,
+        "answer": "It transports food from the mouth to the stomach."
+      }
+    ],
+    "misconception": "Food does not pass from the stomach directly to the large intestine.",
+    "concept": "Food pathway",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=44",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Identify",
+        "Interpret information"
+      ],
+      "pattern": "Identify digestive organs and small intestine roles; interpret unchanged amount through gullet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS10"
+    },
+    "skills": [
+      "Identify",
+      "Sequence"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestive pathway and organs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-02",
+    "number": 2,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestive pathway and organs",
+    "title": "A missing organ",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Mia writes: mouth → gullet → ? → small intestine → large intestine."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the missing part.",
+        "marks": 1,
+        "answer": "Stomach."
+      },
+      {
+        "label": "b",
+        "prompt": "State one function of the missing part.",
+        "marks": 1,
+        "answer": "It produces digestive juices that break food down into simpler substances. Accept churning and mixing food with digestive juices."
+      }
+    ],
+    "misconception": "Stomach does not absorb most digested food.",
+    "concept": "Stomach; pathway",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=44",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Identify",
+        "Interpret information"
+      ],
+      "pattern": "Identify digestive organs and small intestine roles; interpret unchanged amount through gullet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS10"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestive pathway and organs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-03",
+    "number": 3,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestive pathway and organs",
+    "title": "Sorting function cards",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Part",
+            "Letter"
+          ],
+          [
+            "Gullet",
+            "K"
+          ],
+          [
+            "Small intestine",
+            "L"
+          ],
+          [
+            "Mouth",
+            "M"
+          ],
+          [
+            "Stomach",
+            "N"
+          ],
+          [
+            "Large intestine",
+            "O"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "List the letters of the three main parts where food is digested.",
+        "marks": 1,
+        "answer": "L, M and N."
+      },
+      {
+        "label": "b",
+        "prompt": "In which of these parts does digestion of digestible food finish?",
+        "marks": 1,
+        "answer": "L (small intestine)."
+      }
+    ],
+    "misconception": "Do not confuse passage of food with digestion.",
+    "concept": "Digestion sites",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Identify digestion locations and two roles of small intestine.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS07"
+    },
+    "skills": [
+      "Classify",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestive pathway and organs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-04",
+    "number": 4,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestive pathway and organs",
+    "title": "Two different tubes",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The gullet and the large intestine are both tube-like parts of the digestive system."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one function of the gullet.",
+        "marks": 1,
+        "answer": "Carries food from mouth to stomach."
+      },
+      {
+        "label": "b",
+        "prompt": "State one function of the large intestine.",
+        "marks": 1,
+        "answer": "Absorbs remaining water from undigested food."
+      }
+    ],
+    "misconception": "Tube shape does not mean same function.",
+    "concept": "Gullet and large intestine",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=44",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Identify",
+        "Interpret information"
+      ],
+      "pattern": "Identify digestive organs and small intestine roles; interpret unchanged amount through gullet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS10"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestive pathway and organs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-05",
+    "number": 5,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestive pathway and organs",
+    "title": "Digestive journey correction",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil says food is first digested in the stomach, then goes to the large intestine before the small intestine."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Correct the first mistake.",
+        "marks": 1,
+        "answer": "Digestion begins in the mouth."
+      },
+      {
+        "label": "b",
+        "prompt": "Correct the second mistake.",
+        "marks": 1,
+        "answer": "Food passes into the small intestine before the large intestine."
+      }
+    ],
+    "misconception": "Digestion begins before swallowing.",
+    "concept": "Sequence; digestion",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=8",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Interpret information"
+      ],
+      "pattern": "Define digestion and interpret relative undigested food along the pathway.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS02"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestive pathway and organs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-06",
+    "number": 6,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestive pathway and organs",
+    "title": "Mixing food in the stomach",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "After swallowing, food enters a pouch-like organ where it is mixed with digestive juices."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the organ.",
+        "marks": 1,
+        "answer": "Stomach."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how mixing food with digestive juices helps.",
+        "marks": 1,
+        "answer": "The digestive juices break food down into simpler substances."
+      }
+    ],
+    "misconception": "Mixing is not the same as absorption.",
+    "concept": "Stomach",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q13(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=13",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Match",
+        "Explain"
+      ],
+      "pattern": "Match digestive roles to organs and connect cutting food to faster digestion.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS12"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestive pathway and organs"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-07",
+    "number": 7,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestion and chewing",
+    "title": "What digestion means",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil says that cutting a pear into slices is the whole process of digestion."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is digestion?",
+        "marks": 1,
+        "answer": "The breakdown of food into simpler substances."
+      },
+      {
+        "label": "b",
+        "prompt": "Why is cutting alone not enough?",
+        "marks": 1,
+        "answer": "Cutting makes smaller pieces but does not itself break the food down into simpler substances that can be absorbed."
+      }
+    ],
+    "misconception": "Distinguish physical pieces from simpler substances.",
+    "concept": "Breakdown into simpler substances",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Define digestion and predict longest duration for whole food portion.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS11"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestion and chewing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-08",
+    "number": 8,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestion and chewing",
+    "title": "Comparing food pieces",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "X is one rectangular piece; Y is the same mass cut into six separate pieces."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sample has the greater total exposed surface area?",
+        "marks": 1,
+        "answer": "Y."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why Y is expected to be digested faster under the same conditions.",
+        "marks": 2,
+        "answer": "Y has a larger total surface area in contact with digestive juices (1), so the food is broken down into simpler substances faster (1)."
+      }
+    ],
+    "misconception": "Each individual piece is smaller, but their total exposed area is larger.",
+    "concept": "Exposed surface area",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_TaoNan_Exam_Papers.pdf#page=9",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Relate food preparation and chewing to exposed area and digestion rate.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS04"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestion and chewing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-09",
+    "number": 9,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestion and chewing",
+    "title": "Before swallowing",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Ravi chews a mouthful of cooked rice thoroughly before swallowing."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one role of the teeth.",
+        "marks": 1,
+        "answer": "Break food into smaller pieces."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why chewing thoroughly helps digestion.",
+        "marks": 2,
+        "answer": "Smaller pieces have a greater total surface area exposed to digestive juices (1), so digestion occurs faster (1)."
+      }
+    ],
+    "misconception": "Do not credit merely “easier to swallow” for digestion rate.",
+    "concept": "Teeth and saliva",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Locate digestive juice sites and explain why chewing helps digestion.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS06"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestion and chewing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-10",
+    "number": 10,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestion and chewing",
+    "title": "Same mass, different preparation",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two equal portions of cooked carrot are prepared. One is kept as a large piece, the other is finely chopped. Both are exposed to the same suitable digestive juice under the same conditions."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Predict which takes longer to digest.",
+        "marks": 1,
+        "answer": "The large piece."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain your prediction.",
+        "marks": 2,
+        "answer": "The large piece has a smaller total exposed surface area (1), so less food is in contact with digestive juice at a time and digestion is slower (1)."
+      }
+    ],
+    "misconception": "Equal mass, not equal number of pieces.",
+    "concept": "Surface area and duration",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Define digestion and predict longest duration for whole food portion.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS11"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestion and chewing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-11",
+    "number": 11,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestion and chewing",
+    "title": "Digestive juices",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Food meets digestive juices at several points along the digestive pathway."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name one of the five main parts where digestive juices are produced.",
+        "marks": 1,
+        "answer": "Mouth, stomach or small intestine (accept any one)."
+      },
+      {
+        "label": "b",
+        "prompt": "State what digestive juices do to food.",
+        "marks": 1,
+        "answer": "Break it down into simpler substances."
+      }
+    ],
+    "misconception": "Do not require named enzymes.",
+    "concept": "Role of digestive juices",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Fair test",
+        "Explain"
+      ],
+      "pattern": "Identify juice-producing organ; measure digestion time; explain chewing through contact area.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS03"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestion and chewing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-12",
+    "number": 12,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Digestion and chewing",
+    "title": "Crushed versus digested",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A food sample is crushed into crumbs in a model. No digestive juice is added."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Has crushing alone shown that the food has been broken down into simpler substances?",
+        "marks": 1,
+        "answer": "No."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how the crumbs could help digestion later.",
+        "marks": 2,
+        "answer": "Their greater total exposed surface area allows more contact with digestive juices (1), allowing faster digestion (1)."
+      }
+    ],
+    "misconception": "Breaking into crumbs alone is not evidence of chemical digestion.",
+    "concept": "Mechanical preparation",
+    "source": {
+      "school": "Henry Park",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q4(a,c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_HenryPark_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_HenryPark_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Fair test",
+        "Explain"
+      ],
+      "pattern": "Identify changed variable and explain faster digestion of cut pieces.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS09"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Digestion and chewing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-13",
+    "number": 13,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Absorption and undigested food",
+    "title": "Two roles of one organ",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Food enters organ X after it leaves the stomach."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name X.",
+        "marks": 1,
+        "answer": "Small intestine."
+      },
+      {
+        "label": "b",
+        "prompt": "State two functions of X.",
+        "marks": 2,
+        "answer": "Digestion of food is completed here (1); digested food is absorbed into the bloodstream (1)."
+      }
+    ],
+    "misconception": "Both digestion and absorption are assessed.",
+    "concept": "Small intestine",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q8(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Identify digestion locations and two roles of small intestine.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS07"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Absorption and undigested food"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-14",
+    "number": 14,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Absorption and undigested food",
+    "title": "Where does it go?",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A meal has been broken down into simpler substances. These substances are needed by different parts of the body."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the main organ where digested food enters the blood.",
+        "marks": 1,
+        "answer": "Small intestine."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how digested food reaches other body parts.",
+        "marks": 1,
+        "answer": "Blood transports the digested food to different parts of the body."
+      }
+    ],
+    "misconception": "Digested food is not transported through the gullet to muscles.",
+    "concept": "Absorption into blood",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q13(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=13",
+      "marks": "4 (2+2)",
+      "skills": [
+        "Match",
+        "Explain"
+      ],
+      "pattern": "Match digestive roles to organs and connect cutting food to faster digestion.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS12"
+    },
+    "skills": [
+      "Sequence",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Absorption and undigested food"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-15",
+    "number": 15,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Absorption and undigested food",
+    "title": "Water from the waste",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Some undigested material travels from the small intestine into the next part of the digestive pathway."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the next part.",
+        "marks": 1,
+        "answer": "Large intestine."
+      },
+      {
+        "label": "b",
+        "prompt": "What substance is absorbed from the undigested food here?",
+        "marks": 1,
+        "answer": "Water."
+      },
+      {
+        "label": "c",
+        "prompt": "What happens to the remaining undigested material?",
+        "marks": 1,
+        "answer": "It is removed from the body as faeces."
+      }
+    ],
+    "misconception": "The large intestine absorbs remaining water; water is also absorbed earlier.",
+    "concept": "Large intestine",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Identify"
+      ],
+      "pattern": "Interpret system chart and match absorption, breathing and transport functions.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS05"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Absorption and undigested food"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-16",
+    "number": 16,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Absorption and undigested food",
+    "title": "Modelled water absorption",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A simplified model tracks water in undigested material before and after passage through one organ."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Position",
+            "Water in material (units)"
+          ],
+          [
+            "Before organ",
+            "60"
+          ],
+          [
+            "After organ",
+            "25"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How much water was removed in this model?",
+        "marks": 1,
+        "answer": "35 units."
+      },
+      {
+        "label": "b",
+        "prompt": "Which digestive organ is represented?",
+        "marks": 1,
+        "answer": "Large intestine."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why water decreases in the material.",
+        "marks": 1,
+        "answer": "Water is absorbed from the undigested material."
+      }
+    ],
+    "misconception": "Model data are not measured human values; do not equate water loss with digestion.",
+    "concept": "Water absorption",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 53",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "marks": "Not applicable",
+      "skills": [
+        "Interpret information",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Absorption and undigested food"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-17",
+    "number": 17,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Absorption and undigested food",
+    "title": "Absorption not digestion",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A model shows that a simpler food substance moves from inside the small intestine into the bloodstream."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the process shown.",
+        "marks": 1,
+        "answer": "Absorption."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how this differs from digestion.",
+        "marks": 1,
+        "answer": "Digestion breaks food down into simpler substances; absorption moves digested food into the blood."
+      }
+    ],
+    "misconception": "Absorption does not mean breakdown.",
+    "concept": "Digestion versus absorption",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=44",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Identify",
+        "Interpret information"
+      ],
+      "pattern": "Identify digestive organs and small intestine roles; interpret unchanged amount through gullet.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS10"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Absorption and undigested food"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-18",
+    "number": 18,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Investigations and data",
+    "title": "Choose a fair comparison",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Setup",
+            "Mass of same food (g)",
+            "Number of equal pieces",
+            "Juice volume (mL)"
+          ],
+          [
+            "A",
+            "18",
+            "1",
+            "40"
+          ],
+          [
+            "B",
+            "18",
+            "6",
+            "40"
+          ],
+          [
+            "C",
+            "30",
+            "6",
+            "40"
+          ],
+          [
+            "D",
+            "18",
+            "6",
+            "65"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The same suitable juice, temperature and method are used."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two setups best test the effect of cutting food into smaller pieces?",
+        "marks": 1,
+        "answer": "A and B."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why this comparison is fair.",
+        "marks": 1,
+        "answer": "They have the same food mass and juice volume; only the size/number of pieces differs."
+      },
+      {
+        "label": "c",
+        "prompt": "Which of the selected setups is likely to digest faster?",
+        "marks": 1,
+        "answer": "B."
+      }
+    ],
+    "misconception": "One changed factor; equal total mass.",
+    "concept": "Controlled variables",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Select equal-mass comparisons and predict shorter digestion time.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS08"
+    },
+    "skills": [
+      "Fair test",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-19",
+    "number": 19,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Investigations and data",
+    "title": "Reading a digestion graph",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Equal masses of the same food were cut into one piece (P), three pieces (Q) and nine pieces (R). The graph shows fictional results under equal conditions."
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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a7Nm39K0qdbDAtI6sOXfunUXkXUborSeBfUCV/ICwHV46tHHGju7RKxakZCcNGfB6xX2+nh5zZv50m3hXTSZDajsqREj9x46eObc2b2HDv6Nzw9XHmf7AOD6DBty37effDb+6TGhQUFurq563R+/SB0bOn707iqaD/VKt7DOwe3ai8iHn32q9SzQnu56P4AUAFDBb2fjx06ZlJefH96x03tvLbFvYK/1RABQBc72AcDNatuq9aK58+zs7A4fOzo/YonW4wBA1cg+AKgFf+vWfdY/p4jIf378nlfTANRPvMgLAACgBM72AQAAKIHsAwAAUALZBwAAoASyDwAAQAlkHwAAgBLIPgAAACWQfQAAAEog+wAAAJRA9gEAACiB7AMAAFAC2QcAAKAEsg8AAEAJZB8AAIASyD4AAAAlkH0AAABKIPsAAACUQPYBAAAogewDAABQAtkHAACgBLIPAABACWQfAACAEsg+AAAAJZB9AAAASiD7AAAAlED2AQAAKIHsAwAAUALZBwAAoASyDwAAQAlkHwAAgBLIPgAAACWQfQAAAEog+wAAAJRA9gEAACiB7AMAAFAC2QcAAKAEsg8AAEAJZB8AAIASyD4AAAAlkH0AAABKIPsAAACUQPYBAAAogewDAABQwv8BA3ISUC1fxdAAAAAASUVORK5CYII=",
+        "alt": "Bar graph: digestion time P 30 min, Q 20 min, R 10 min."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How much shorter is the digestion time for R than P?",
+        "marks": 1,
+        "answer": "20 minutes."
+      },
+      {
+        "label": "b",
+        "prompt": "Describe the relationship shown.",
+        "marks": 1,
+        "answer": "As the number of pieces increases, the time taken to digest decreases."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why R takes the shortest time.",
+        "marks": 2,
+        "answer": "R has the greatest total surface area exposed to digestive juice (1), so digestion occurs faster (1)."
+      }
+    ],
+    "misconception": "Shorter duration means faster digestion for equal masses.",
+    "concept": "Time taken and rate",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Fair test",
+        "Explain"
+      ],
+      "pattern": "Identify juice-producing organ; measure digestion time; explain chewing through contact area.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS03"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-20",
+    "number": 20,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Investigations and data",
+    "title": "Identify the variables",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A model compares equal masses of cooked yam cut into different-sized pieces. Researchers record the time taken for digestion to be complete."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the changed variable.",
+        "marks": 1,
+        "answer": "Size of the food pieces (accept number of pieces given equal total mass)."
+      },
+      {
+        "label": "b",
+        "prompt": "State the measured variable.",
+        "marks": 1,
+        "answer": "Time taken for the food to be completely digested."
+      },
+      {
+        "label": "c",
+        "prompt": "State one variable to keep the same.",
+        "marks": 1,
+        "answer": "Mass/type of food, volume/type/concentration of digestive juice or temperature (any one)."
+      }
+    ],
+    "misconception": "Do not give time as the changed variable.",
+    "concept": "Changed and measured variables",
+    "source": {
+      "school": "Henry Park",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q4(a,c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_HenryPark_Exam_Papers.pdf#page=4",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_HenryPark_Exam_Papers.pdf#page=7",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Fair test",
+        "Explain"
+      ],
+      "pattern": "Identify changed variable and explain faster digestion of cut pieces.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS09"
+    },
+    "skills": [
+      "Fair test",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-21",
+    "number": 21,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Investigations and data",
+    "title": "Write an aim and a conclusion",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Fictional results from a model using equal portions of the same food and equal conditions."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Number of pieces",
+            "Time taken to digest (min)"
+          ],
+          [
+            "2",
+            "36"
+          ],
+          [
+            "4",
+            "27"
+          ],
+          [
+            "8",
+            "18"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the aim of the investigation.",
+        "marks": 1,
+        "answer": "To find out how the number/size of food pieces affects the time taken for digestion."
+      },
+      {
+        "label": "b",
+        "prompt": "State the relationship shown in the results.",
+        "marks": 1,
+        "answer": "As the number of pieces increases, the time taken for digestion decreases."
+      },
+      {
+        "label": "c",
+        "prompt": "Give a reason for the relationship.",
+        "marks": 2,
+        "answer": "More, smaller pieces expose a greater total surface area to digestive juice (1), so digestion is faster (1)."
+      }
+    ],
+    "misconception": "Aim must link changed and measured variables.",
+    "concept": "Aim and relationship",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q14(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=13",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Fair test",
+        "Interpret information"
+      ],
+      "pattern": "State controlled variable, relationship between crushing and duration, and aim.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS13"
+    },
+    "skills": [
+      "Fair test",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-22",
+    "number": 22,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Investigations and data",
+    "title": "Spot the unfair comparison",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Setup",
+            "Mass (g)",
+            "Size of pieces",
+            "Juice (mL)"
+          ],
+          [
+            "X",
+            "12",
+            "Large",
+            "30"
+          ],
+          [
+            "Y",
+            "24",
+            "Small",
+            "30"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The learner concludes that piece size alone affected the time taken."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is the conclusion not supported?",
+        "marks": 1,
+        "answer": "Both the mass and size of the food pieces differ."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one change to make this comparison fair.",
+        "marks": 1,
+        "answer": "Use the same total mass of food in both setups."
+      },
+      {
+        "label": "c",
+        "prompt": "Name one other condition to keep the same.",
+        "marks": 1,
+        "answer": "Same food type, juice type/concentration or temperature."
+      }
+    ],
+    "misconception": "Do not attribute the result to one variable when two changed.",
+    "concept": "Confounding variables",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q9(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_TaoNan_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Fair test",
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Select equal-mass comparisons and predict shorter digestion time.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS08"
+    },
+    "skills": [
+      "Fair test",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-23",
+    "number": 23,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Investigations and data",
+    "title": "Same time interval",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "In a fictional model, equal 20 g portions of food are exposed to the same digestive juice for 10 minutes."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Portion",
+            "Amount digested (g)"
+          ],
+          [
+            "Whole",
+            "5"
+          ],
+          [
+            "Chopped",
+            "12"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which portion was digested faster during the first 10 minutes?",
+        "marks": 1,
+        "answer": "Chopped."
+      },
+      {
+        "label": "b",
+        "prompt": "Use the data to support your answer.",
+        "marks": 1,
+        "answer": "12 g of chopped food was digested compared with 5 g of whole food in the same time."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the chopped portion was digested faster.",
+        "marks": 2,
+        "answer": "Chopped food has more total surface area in contact with digestive juice (1), so digestion is faster (1)."
+      }
+    ],
+    "misconception": "Amount digested is not the same measurement as time to completion.",
+    "concept": "Amount digested at fixed time",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q10(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Fair test",
+        "Explain"
+      ],
+      "pattern": "Identify juice-producing organ; measure digestion time; explain chewing through contact area.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS03"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-24",
+    "number": 24,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Human body systems",
+    "title": "Functions of body systems",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "System",
+            "Function"
+          ],
+          [
+            "Respiratory",
+            "A"
+          ],
+          [
+            "Circulatory",
+            "B"
+          ],
+          [
+            "Digestive",
+            "C"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State function A.",
+        "marks": 1,
+        "answer": "Takes in oxygen and removes carbon dioxide."
+      },
+      {
+        "label": "b",
+        "prompt": "State function B.",
+        "marks": 1,
+        "answer": "Transports substances such as oxygen and digested food around the body."
+      },
+      {
+        "label": "c",
+        "prompt": "State function C.",
+        "marks": 1,
+        "answer": "Breaks food into simpler substances and absorbs digested food into the blood."
+      }
+    ],
+    "misconception": "Only overview, not detailed respiratory or circulatory mechanisms.",
+    "concept": "Overview of body systems",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=5",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=8",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Recognise system functions and transport of substances.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS01"
+    },
+    "skills": [
+      "Classify",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Human body systems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-25",
+    "number": 25,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Human body systems",
+    "title": "Support and movement",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil stands upright, then bends her arm to pick up a book."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which body system provides support and gives the body its shape?",
+        "marks": 1,
+        "answer": "Skeletal system."
+      },
+      {
+        "label": "b",
+        "prompt": "Which system helps move body parts?",
+        "marks": 1,
+        "answer": "Muscular system."
+      }
+    ],
+    "misconception": "No names of bones or muscle mechanisms required.",
+    "concept": "Skeletal and muscular systems",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 53",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "marks": "Not applicable",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Human body systems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-26",
+    "number": 26,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Human body systems",
+    "title": "Match the clues",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Clue",
+            "Function"
+          ],
+          [
+            "J",
+            "Carries oxygen and digested food"
+          ],
+          [
+            "K",
+            "Takes in oxygen and removes carbon dioxide"
+          ],
+          [
+            "L",
+            "Breaks food down and absorbs digested food"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the systems described by J, K and L.",
+        "marks": 3,
+        "answer": "J circulatory (1); K respiratory (1); L digestive (1)."
+      }
+    ],
+    "misconception": "Functions distinguish systems, not merely locations.",
+    "concept": "System functions",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Identify"
+      ],
+      "pattern": "Interpret system chart and match absorption, breathing and transport functions.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS05"
+    },
+    "skills": [
+      "Classify",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Human body systems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-27",
+    "number": 27,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Human body systems",
+    "title": "Systems have different jobs",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A friend says every body system has the same function because all are part of one body."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State a function of the skeletal system.",
+        "marks": 1,
+        "answer": "Supports the body (accept gives shape or protects internal organs)."
+      },
+      {
+        "label": "b",
+        "prompt": "State a function of the digestive system.",
+        "marks": 1,
+        "answer": "Breaks food into simpler substances (accept absorbs digested food)."
+      }
+    ],
+    "misconception": "Each body system has a different main function.",
+    "concept": "Skeletal and digestive systems",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 53",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Human body systems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-28",
+    "number": 28,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Human body systems",
+    "title": "Protecting internal organs",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A body system provides a framework that also protects some organs inside the body."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the system.",
+        "marks": 1,
+        "answer": "Skeletal system."
+      },
+      {
+        "label": "b",
+        "prompt": "Besides protection, state one function.",
+        "marks": 1,
+        "answer": "Supports the body or gives the body its shape."
+      }
+    ],
+    "misconception": "Specific bone names or detailed structures not required.",
+    "concept": "Skeletal system",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 53",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "marks": "Not applicable",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Human body systems"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-29",
+    "number": 29,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Systems working together",
+    "title": "From lunch to the leg muscles",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "After lunch, digested food is needed by the muscles in a pupil’s legs."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which system breaks food down into simpler substances?",
+        "marks": 1,
+        "answer": "Digestive system."
+      },
+      {
+        "label": "b",
+        "prompt": "Which system carries these substances to the leg muscles?",
+        "marks": 1,
+        "answer": "Circulatory system."
+      },
+      {
+        "label": "c",
+        "prompt": "Name the main organ where digested food enters the bloodstream.",
+        "marks": 1,
+        "answer": "Small intestine."
+      }
+    ],
+    "misconception": "Digestive system supplies digested food; circulatory system transports it.",
+    "concept": "Digestive and circulatory systems",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Identify"
+      ],
+      "pattern": "Interpret system chart and match absorption, breathing and transport functions.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS05"
+    },
+    "skills": [
+      "Sequence",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Systems working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-30",
+    "number": 30,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Systems working together",
+    "title": "Oxygen reaches body parts",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The body needs oxygen at different parts of the body."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which system brings oxygen into the body?",
+        "marks": 1,
+        "answer": "Respiratory system."
+      },
+      {
+        "label": "b",
+        "prompt": "Which system transports oxygen around the body?",
+        "marks": 1,
+        "answer": "Circulatory system."
+      }
+    ],
+    "misconception": "No lung details or blood vessel types required.",
+    "concept": "Respiratory and circulatory systems",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA1",
+      "question": "Q7(b–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=5",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA1_2025_NanHua_Exam_Papers.pdf#page=8",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Recognise system functions and transport of substances.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS01"
+    },
+    "skills": [
+      "Explain",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Systems working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-31",
+    "number": 31,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Systems working together",
+    "title": "Walking to class",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil walks from the classroom to the science laboratory."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the two body systems mainly involved in support and movement.",
+        "marks": 2,
+        "answer": "Skeletal system (1); muscular system (1)."
+      },
+      {
+        "label": "b",
+        "prompt": "How do their general functions differ?",
+        "marks": 2,
+        "answer": "Skeletal system supports the body (1); muscular system enables movement (1)."
+      }
+    ],
+    "misconception": "Avoid detailed antagonistic muscle mechanisms.",
+    "concept": "Skeletal and muscular systems",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 53",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Systems working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HS-32",
+    "number": 32,
+    "level": "P4",
+    "topic": "Human System",
+    "subtopic": "Systems working together",
+    "title": "A system flow chart",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "System",
+            "Substance supplied or transported"
+          ],
+          [
+            "P",
+            "Supplies digested food"
+          ],
+          [
+            "Q",
+            "Supplies oxygen"
+          ],
+          [
+            "R",
+            "Carries both to body parts"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify P, Q and R.",
+        "marks": 3,
+        "answer": "P digestive (1); Q respiratory (1); R circulatory (1)."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why P and R work together.",
+        "marks": 1,
+        "answer": "P makes digested food available for absorption; R transports it to different parts of the body."
+      }
+    ],
+    "misconception": "Do not imply oxygen is made by the respiratory system.",
+    "concept": "Transport of digested food and oxygen",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q7(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_NanHua_Exam_Papers.pdf#page=11",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Classify",
+        "Identify"
+      ],
+      "pattern": "Interpret system chart and match absorption, breathing and transport functions.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HS05"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Systems",
+      "topic": "Human System (Digestive system) (P4)",
+      "properties": [
+        "Systems working together"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=54",
+      "printedPage": 53,
+      "scope": "Overview of five human body systems; identify mouth, gullet, stomach, small intestine and large intestine and state their functions. Detailed respiratory and circulatory processes deferred to P5; detailed skeletal and muscular structures not required."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
   }
 ];
