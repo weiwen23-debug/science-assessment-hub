@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -258,6 +258,25 @@
       "sourceAudit": "light-source-audit.csv",
       "teacherReference": "light-teacher-reference.md",
       "topicData": "light-questions.json"
+    },
+    {
+      "level": "P4",
+      "theme": "Energy",
+      "topic": "Heat Energy",
+      "questionGroups": 37,
+      "subquestions": 92,
+      "marks": 113,
+      "sourceYears": [
+        2024,
+        2025
+      ],
+      "sourcePaperCount": 7,
+      "sourceReferenceCount": 12,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "sourceReferences": "heat-source-references.csv",
+      "sourceAudit": "heat-source-audit.csv",
+      "teacherReference": "heat-teacher-reference.md",
+      "topicData": "heat-questions.json"
     }
   ],
   "requiresBackend": false,
@@ -266,11 +285,11 @@
   "studentDataCollected": false,
   "release": {
     "versionFile": "release.json",
-    "versionedEntrypoint": "index.v1.12.0.html",
+    "versionedEntrypoint": "index.v1.13.0.html",
     "assets": [
-      "styles.v1.12.0.css",
-      "bank.v1.12.0.js",
-      "app.v1.12.0.js"
+      "styles.v1.13.0.css",
+      "bank.v1.13.0.js",
+      "app.v1.13.0.js"
     ],
     "updatePolicy": "Unique filenames per release; network-optional update notification. No service worker or storage clearing."
   }

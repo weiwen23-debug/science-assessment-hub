@@ -25366,5 +25366,2899 @@ window.SCIENCE_BANK = [
     "moduleId": "zps-science-assessment",
     "schemaVersion": "1.0.0",
     "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-01",
+    "number": 1,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat and temperature",
+    "title": "Sources of heat around us",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "At a school camp, a lit stove warms a pot, sunlight warms a bench, and an unplugged fan sits on a table."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name two sources of heat in the description.",
+        "marks": 2,
+        "answer": "Lit stove [1]; Sun [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "What form of energy warms the bench?",
+        "marks": 1,
+        "answer": "Heat energy."
+      }
+    ],
+    "misconception": "Heat is energy; temperature is a measurement, not a form of energy.",
+    "concept": "Common sources of heat",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=36",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Identify heat source and select material using wax-melt evidence.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE07"
+    },
+    "skills": [
+      "Identify",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat and temperature"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-02",
+    "number": 2,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat and temperature",
+    "title": "Reading two thermometers",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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BeADHfaJAzt37hxCeOrP85pZtr2u7oUXF4YQRn7i47k5ORnaHB2eKgPAByjI73HcuLEhhD/NeWH5G6veb9mvfvdo7ZatIYTTJx2fuc3R4akyAHywc794VreuXXbseOeS63/01q6Ok3x27vxfzH4ghDDy4IOOGjsq4xuk41JlAPhgA/ctueo753fu3HnNug1nn/fv9/z2oTfX/L2urn7L1rdfXrrse7fMuvj6G3fseGfgviXXXTzNVzOQSVmOAGR3/Med99730KPe9gsd3Iuli793y6zGb5Pa2dFHjr78gqmFPrtEZvkEEwC7a9SIg//rzpmPPfXs8y8ueL3szeqa2rr69w4o+PTxE6+cdl7rbo+OyVQGgD33bkPDFT+4+ann52VlZV1z0YUnHj2utXdEh+O9MgDsuU5ZWd+76MKRBx/U0NBwzS2zFixe0to7osNRZQDYK7k5OTf9v0uHDdm/fseOi6/9Udk/z56EzPACEwAQMVMZACBiqgwAEDFVBgCImCoDAERMlQEAIqbKAAARU2UAgIipMgBAxFQZACBiqgwAEDFVBgCImCoDAERMlQEAIqbKAAAR+//byhNyVzUQGgAAAABJRU5ErkJggg==",
+        "alt": "Two thermometers with 2°C intervals; P reads 34°C and Q reads 48°C."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is the temperature shown on thermometer P?",
+        "marks": 1,
+        "answer": "34°C."
+      },
+      {
+        "label": "b",
+        "prompt": "What is the temperature shown on thermometer Q?",
+        "marks": 1,
+        "answer": "48°C."
+      },
+      {
+        "label": "c",
+        "prompt": "Which reading indicates a hotter object?",
+        "marks": 1,
+        "answer": "Q."
+      }
+    ],
+    "misconception": "Read intervals, not just numbered ticks.",
+    "concept": "Temperature and scale reading",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=33",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=39",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Define temperature, infer effect of insulation thickness, choose cold-drink protection.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE09"
+    },
+    "skills": [
+      "Observe",
+      "Measure",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat and temperature"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-03",
+    "number": 3,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat and temperature",
+    "title": "Heat or temperature?",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A digital thermometer reads 38°C in a cup of warm water."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What does the reading measure?",
+        "marks": 1,
+        "answer": "Temperature (degree of hotness of the water)."
+      },
+      {
+        "label": "b",
+        "prompt": "State what heat is.",
+        "marks": 1,
+        "answer": "A form of energy."
+      },
+      {
+        "label": "c",
+        "prompt": "What unit is used in the thermometer reading?",
+        "marks": 1,
+        "answer": "Degrees Celsius (°C)."
+      }
+    ],
+    "misconception": "Do not say heat is measured in °C.",
+    "concept": "Distinguish heat and temperature",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=33",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=39",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Define temperature, infer effect of insulation thickness, choose cold-drink protection.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE09"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat and temperature"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-04",
+    "number": 4,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat and temperature",
+    "title": "Using a temperature probe",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAxsAAAF8CAIAAAAo0jFVAAAVw0lEQVR4nO3dd5hV9Z348e8UpCkgzbJ2RUSlWCiCCBHb2teIUePa1kQTTX6J62pWUzTGVUz82UtWLLGvolGCRqmCYMBRBCkiKB1pQxkUGGCYu39MMmEBgfCZmQtzX6/H5/Fw7p3j5+Lc7/Oec8+9k5fJZBIAAAH52R4AAGCnp6gAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQVZjtAaghHU8/P9sjVK+it/plewSgaliv2Bk5R5UTav3ylHLjMUIuyIXnci48xhykqGq/3Hnq5s4jhdoqd57FufNIc0deJpPJ9gxUow2ftANfejp7g1SvUy68vHLb6XTYSVmv2Kk5R5UravHylGr7o4NcU7uf0bX70eUyRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAEBUYbYHYGdVumbNky++MvwvH+Tl5fXs2vmK75xft+4uG91n8ZKlr7896KNPJi5cXLxuXdnuTRq3aNa0U4d2Pbt23rNli6yMDeQg6xU1QFGxnR588tl58xc8cMevUibzm/sfefSZ53/yvSs2vMM77773wBN/WLeurHLPwsXFCxcXT5wy9c3Bw5596J4aHxnIUdYraoCiYnuUrV8/bNTou39+4x7Nm6WUvnfxBTffec+Prry0oKCg4g7D/zLmnseeSCkdd8xR55x20qEHHVB3l7pLS0qKlywtGvfJ5KmfZ3N6IJdYr6gZiortksmkTKbyT/n5+eWZTOZve1avLr2/7zMppYvPO/vyC86rvNsezZvt0bzZEa1b1fCwQE6zXlEjXJnO9igsLOzW6dgnXnxlUfGShcVL+r7w8re6di4s/GugDx75/tcrVx60376X9f6X7M4JYL2iZjhHxXb66fcv/+/nXrr25lvzUl6P4zr928W9K28aN/HTlFKvE7rm5eVlb0CAv7JeUQMUFdupQf36P/neFRtd3Vlh/sJFKaWD99+vxocC2AzrFTXAq35UvVWlpSml+vXqZXsQgK2wXlFVFBVVr0G9eiml1aWl2R4EYCusV1QVRUXV22uPlimlL2bNzvYgAFthvaKqKCqqXocj26SUhrz3fmaDdywD7ICsV1QVRUXVO+n4rrs2bDB91pznXn0j27MAbIn1iqqiqKh69evX+9GVl6aUnu33+q33PPDxxMlfr1xVVla2qHjJ5KmfP/3yazfe3ifbMwKkZL2i6vj0BKrFt7p1WV265qGnnn2/aOz7RWM3urXid0EA7AisV1QJRUV1Ob1Xj2PaH/nG24PGfjJpweLidWXrmjZp0rJ5s47t2/bs2jnb0wH8nfWKOEVFNdqjebPvX3JhtqcA2DrrFUGuowIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCmqXHHKhZdne4RqVLsfHeSa2v2Mrt2PLpflZTKZbM9A9ep4+vnZHqHmFL3VL9sjANvPesXOyzmq2i93nrS580ihtsqdZ3HuPNLcoahyQi48dXPhMUIuyIXnci48xhzkVT+q0sU//s/N7n/hgTtreBKALbNeUbWcowIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiCrM9gDZ1PH08yu3i97ql8VJYKt8u+Y43wDsRHLz29U5KgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIKsz3AjqLf1CXZHqE289cLVcgTqlr562X7OEcFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgqjDbA1CrnHfdDdkeAQCywDkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABReZlMJtszZE3H08/P9giwPYre6pftEahp1qsq1+qQVpvdP+3zaTU8Se2WO+uVc1QAAFE5fY4q+bGPnVDu/MDHRqxX7HRyar1yjgoAICrXz1EBAMQ5RwUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGF2R6AqlSeyQwaPmrgiFGffTFjWUlJQX5+86a7t2jWtMMRbboc3aFdm0MLCgq278g3/LrP8NFFvc887cYfXlW1M1eVFV+v/OfvXrV23bqU0mt9H9x3772yPRGwJbm2Xt3f95nnXuu/0c56deu2aNa0XZtDzzv9lHZtWmdlMKqKoqo9lpWsuP7WOyd+Nm3DnXO+XDDnywVjJ0x+8qVXf/XTa888+VvZGq+6vT1sREVOpZT6Dxx67eXfze48wBbk+HpVqXTNmjlfzp/z5fw3hwy/6uLeV1/ynWxPxPZTVLXHLXfdO/Gzafl5eWef2uvsk0/cZ+89Gzaov2TZ8oWLl4ybNPn9D8cV1qnN/7vfeGdISung/ff7YtbsAYPf/cGlF+Xne1EbdlA5u141brTb4Jeeqtguz2SWLS+Z+Nm0h59+fsbsuX1feKXzUe07HHFYdidku9XOb9kcNH3WnKLxE1JKP7z8u5f1Prdy/14tW+zVskWHIw67/ILzsjZc9Zvy+fSp02fm5+f3ueWGS//fjcVLl4368OPunY7J9lzAZuT4elUpPy+v2e5NenTp2PrgA8+67JqU0ogxRYpq56WoaokZc+ZWbJzQ5dh/6AsXLC5+8fUBo8eOX7Bo8fr15Xvv0fKELsf+67fPadxot4o7DBn5l5/91z0V268MePuVAW9Xfu0z9/dp0+rglNLZl/9g/qLFmz1Lf9Mdvxs6avRGFzT88ObbisZNuKz3uZeef+7Tr/xxxOiiBYuK69QpbNPq4O/+y1ndOh79Dz769MbAISml447psP8+e5/UvWv/gUP7vzNEUcGOKcfXq03t2aJ50yaNly4vKS1dEz8a2aKoaol6detWbEyfNefAfffZxq8aOHzUbfc+tHbtuso9M+bMnTFn7oDB7z74m1+0OnD/qh90AwsWF1907b8vKl5S8cc1a9cWjZtQNG7CP3oxwdq1694ZNjKldM4pvVJK55zaq//Aoe998NHS5cubNmlSDYMDIbm8Xm3WwsXFS5eXpJQO3G9b/zbYASmqWqL94Yc1qF9v1erSPg8//vXKVT2P61T5Q9s3KRo/4Rd331eeyRzd9vCrLup9ROtWBQX54ydNua/vH6bNmHXD7X1efPj/N6hfr9fxxxW91a863jvzzrsj8/Pyrrq497mn9tq9SeMZs+c+9uxLIz/4qO8Lr7Q55KATunTcxuMMHTX6q5Urd2/cqHvnY1NK7dq0PnDffWbMmfvWkBGXfPvsqpoWqCq5vF5tqDyTWV6yYtJn0x5++oWU0p4tmp/Rq2dVDUzNc+luLbFrwwY3Xfu9/Pz8ZSUrfnP/oydfdOW5V1570x2/e6bf659+Pn3T+5dnMn0efrw8k2nXpvWjd97asUPbBvXr1d1ll05HtXvsrtsaN9rtywWL/vj2oOoe+7orLrn6ku/s0aL5LnXqtD74wHt+edMx7Y5IKT309PPbfpCKa9JPP7FHYeFf32t99qknpr+9FAjsaHJ5vSpZ8VXH08+v+KfzGb1Pvfjfrr/trsVLlvQ+87Q/3H9Xg/r1qm18qp2iqj1OP7HH0/fe2fO4TnUKCzOZzLwFC4eOGv3gk89d+uMbL/zB9WM+Hr/hncdN/HTW3C9TShXr2oY3Ndpt14vPPTOlNGzUmGodePfGjS4698wN9+Tn51/zrxellGbMnvv5zNnbcpB5CxZ+NGFSSumcU3tV7jyjV8/CwoKZc+Z98ulnVToyUDVyc736Jiu+XvnFrNnz5i8KjUi2edWvVmnT6uDf/uLGVatLJ02dNmXa9KnTZ374ycTipcu+mDX7xz//zS+vv+6MXj0q7jl+8pSU0u6NGx160AGbHuewQw5KKU2dPqNapz267RGVZ5UqtTu8db26dUvXrPl02heHHLDfVg/Sf+DQTCbT9rBDN7z+oOIVwGGjxvQfONSH5sGOKQfXq/R/Pz0hpVS6Zs0XM+c891r/we+9f81//uqeX/6sy9Htq3JuapCiqoUa1K/XsX3bju3bppTKM5mBw0fe+eDvV60uvfuRvt07H9to14YppUVLlqSUlpWs6HzmBSmllMmklDKpYrPi32l16Zq169btUqdONc3ZsnmzTXfm5+U1b7r73PkLKq7T3LLyTGbA4HdTSmefcuJGN51zSq9ho8YMGjHq+u9f4UQ67LByZ73arHp16x7R+pD/+tlPly5fPnbC5Nvve6T/U49s94fFk12KqpbLz8s7rWf3khVf/e6xJ1etXj1m7LiTT+iWUiovL6+4Q+XGZpWVra++FSovL3qE0R+Nq3jrzR0PPHbHA49teodVq0sHv/f+pr0F7IBq93q1xYPnnXXSt8ZOmLyoeMnEz6a1P9xHUu2UFFVO6HJ0h4qNBYuKKzYqPlbg8EMP+cN9d8WPn5efl1Jav7nFbs3atd/0VQsXL9l0Z3kmU7x0WUqpaZPGW/3vVlyTvmX9Bw5VVLATqa3r1Zbt0bJ5xcb8RYsV1U5KUeWEymWi/t9e/6r4WN6p02csXV6yLWtBfkF+Sinz1xPtG2tYv35KqfKTWiqVZzJTp8/8pmOOnTCprGz9RpcmfDL5s9I1a1JKFZ/FtwXLSlaMGFOUUrr/17d0PfaoTe8wY/bcC675yfjJU2bOmXfAvv+05aMBO4hauV5tVWU+NqjnKoWdlff61RIffjLxwSefW7lq9WZvffGNNys2jmzdqmLj2HZH7rPXnmVl63/32JPlmc2vOxtq2KBBSml5yVebvfWAffdJKb035sON9r/+58GLlyz9pmMuK1nx4usDNtxTXl7++2dfSikduO8+W73M862hw8vK1u/WsGGnDu02e4cD99un4nL1/oOGbvlQQE3KwfVqyzKZzJ8GDavYjscZ2aKoaol169Y90+/1My79/m8ffeIvH41burxkXVnZouIl73/48XW33D5g0LCUUscObSveFJNSKigouPlHVxcUFAwaMerqG38xfHTR0uUl69evX7q8ZOr0mQMGv3vjHb994sV+lcevWC/GjB0/dsLkTU+M9zq+S0rp08+n33bvw7PnfbmurGzegoWPPvNin0ce3/LYDz313O+f+59FxUvWlZVNnT7zhl/3+fCTiSmlH1520VYfcv+BQ1NKPbp22vQNOJVO6t41pfTm4OHr16/f6gGBmpGD69U3WbN27eSpn9/S576PJ05OKZ18QrcWzZpu99HILq/61SorV61++U9/fvlPf970pvaHH3bnz67fcE/HDm3vuvnfb73nwXGTpoybNGXTL9lv770qt085odvjz7/81cqVV9/0y8qdlb8n68RuXY7vdMzIDz4aMGjYgL/9pJVSatemdYP69UaP/T8fLfP3Y/bo9vHET/u+8ErfF17ZcP+VF367Z9fOW36kE6ZMnT5rTkrppOOP28LdTjr+uMeff3np8uUji8b22K4PNQaqSe6sVxuq+ITPzd501JFtbvnxNdt+KHY0iqqW6Hx0h2cfuPujCZM+njB53oKFS5eXlHz1dd1d6jRv2rRNq4NO6t61R5eOeZu8WaXncZ3++MTDr775zqiisbPnfbmqtLRJo0bNdm/S+uADu3c+tvNRf/9YlBbNmv733bc/+dKr4ydPWVayYqNTPnl5eXf//D+ef+1Pfx42Yu78BYUFBfvv80+n9ex+wVn/fEufe79p5r1atviPh6966n9eHfnB2IWLiwsLC9occvDF5521Lb/huP87Q1JKuzZs0Omozb/kV+Gg/fet+I00b7wzRFHBDiLX1qstqFNY2KRxo8MOOejUHsef3KNbfrW+pZBqlpfZhtekoWpV/i736664JNuzAGyJ9Ypt5DoqAIAoRQUAEKWoAACiFBUAQJQr0wEAopyjAgCIUlQAAFGKCgAgSlEBAEQpKgCAKEUFABClqAAAohQVAECUogIAiFJUAABRigoAIEpRAQBEKSoAgChFBQAQpagAAKIUFQBAlKICAIhSVAAAUYoKACBKUQEARCkqAIAoRQUAEKWoAACiFBUAQJSiAgCIUlQAAFGKCgAgSlEBAET9L0zmxm2MN2OzAAAAAElFTkSuQmCC",
+        "alt": "Two probes: A suspended in water without touching the container; B touches the bottom."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which setup gives a better measurement of the water temperature?",
+        "marks": 1,
+        "answer": "A."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the other setup is less suitable.",
+        "marks": 1,
+        "answer": "The probe touches the bottom of the container, so the reading may be affected by its temperature."
+      },
+      {
+        "label": "c",
+        "prompt": "What should the pupil do before recording the reading?",
+        "marks": 1,
+        "answer": "Wait for it to stabilise."
+      }
+    ],
+    "misconception": "Keep the sensing part immersed without touching container.",
+    "concept": "Correct temperature measurement",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 76–77",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "marks": "Not applicable",
+      "skills": [
+        "Observe",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Observe",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat and temperature"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-05",
+    "number": 5,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat and temperature",
+    "title": "Equal temperature",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two sealed bottles contain different amounts of water. Both have been left in the same room long enough to reach 28°C."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Compare the temperatures of the water in the bottles.",
+        "marks": 1,
+        "answer": "They are the same (28°C)."
+      },
+      {
+        "label": "b",
+        "prompt": "Can the pupil conclude that the bottle with more water has a higher temperature? Explain.",
+        "marks": 1,
+        "answer": "No. Both were measured at 28°C."
+      }
+    ],
+    "misconception": "Avoid equating amount of water with temperature.",
+    "concept": "Temperature is not total thermal energy",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 76–77",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat and temperature"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-06",
+    "number": 6,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat flow and temperature change",
+    "title": "Two touching blocks",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Two blocks touching. A at 55°C; B at 25°C."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Draw an arrow showing the direction of heat flow between the blocks.",
+        "marks": 1,
+        "answer": "A → B."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why heat flows in that direction.",
+        "marks": 1,
+        "answer": "A is hotter than B."
+      },
+      {
+        "label": "c",
+        "prompt": "What happens to their temperatures after a long time?",
+        "marks": 1,
+        "answer": "They reach the same temperature."
+      }
+    ],
+    "misconception": "Cold does not flow; net heat flows from higher to lower temperature.",
+    "concept": "Heat direction and equal temperature",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 76–77",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "marks": "Not applicable",
+      "skills": [
+        "Draw",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Draw",
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat flow and temperature change"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-07",
+    "number": 7,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat flow and temperature change",
+    "title": "Cooling a drink",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A lidded cup of water at 55°C is left in a room maintained at 28°C, away from sunlight and other sources of heat."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why its temperature decreases.",
+        "marks": 1,
+        "answer": "The water loses heat to the cooler surroundings."
+      },
+      {
+        "label": "b",
+        "prompt": "Predict its temperature after sufficient time.",
+        "marks": 1,
+        "answer": "28°C."
+      },
+      {
+        "label": "c",
+        "prompt": "Why does net heat transfer stop at that temperature?",
+        "marks": 1,
+        "answer": "The water and surroundings have the same temperature."
+      }
+    ],
+    "misconception": "Without another cooling mechanism it does not cool below room temperature.",
+    "concept": "Heat loss and room temperature",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q36(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=36",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Interpret data",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use comparative cooling to choose material and explain trapped air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE10"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat flow and temperature change"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-08",
+    "number": 8,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat flow and temperature change",
+    "title": "Warming a chilled bottle",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A sealed bottle of water at 8°C is placed in a classroom at 29°C."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the direction of heat flow.",
+        "marks": 1,
+        "answer": "From the warmer surroundings to the colder water."
+      },
+      {
+        "label": "b",
+        "prompt": "How does the temperature of the water change?",
+        "marks": 1,
+        "answer": "It increases."
+      },
+      {
+        "label": "c",
+        "prompt": "What temperature will it eventually approach?",
+        "marks": 1,
+        "answer": "29°C."
+      }
+    ],
+    "misconception": "A cold object gains heat; it does not give out cold.",
+    "concept": "Heat gain from surroundings",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=37",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=41",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Interpret data",
+        "Explain"
+      ],
+      "pattern": "Match warming curves to wrapped and unwrapped containers.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE06"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat flow and temperature change"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-09",
+    "number": 9,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat flow and temperature change",
+    "title": "Water in contact",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two equal portions of water are separated by a thin metal divider in an insulated container. One starts at 50°C, the other at 20°C."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Time (min)",
+            "Warm side (°C)",
+            "Cool side (°C)"
+          ],
+          [
+            "0",
+            "50",
+            "20"
+          ],
+          [
+            "5",
+            "42",
+            "28"
+          ],
+          [
+            "10",
+            "38",
+            "32"
+          ],
+          [
+            "20",
+            "35",
+            "35"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which side gains heat initially?",
+        "marks": 1,
+        "answer": "Cool side."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the temperatures change in opposite directions.",
+        "marks": 2,
+        "answer": "Warmer water loses heat [1] and cooler water gains heat [1]."
+      },
+      {
+        "label": "c",
+        "prompt": "At which recorded time is there no net heat flow between them?",
+        "marks": 1,
+        "answer": "20 min."
+      }
+    ],
+    "misconception": "Equal temperature means no net heat transfer, not absence of energy.",
+    "concept": "Energy transfer until equilibrium",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 76–77",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "marks": "Not applicable",
+      "skills": [
+        "Interpret data",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat flow and temperature change"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-10",
+    "number": 10,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Heat flow and temperature change",
+    "title": "A warm lunch box",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A warm lunch box at 48°C is set on a metal tray at 27°C."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which object loses heat initially?",
+        "marks": 1,
+        "answer": "Lunch box."
+      },
+      {
+        "label": "b",
+        "prompt": "Describe how the tray temperature changes initially and why.",
+        "marks": 2,
+        "answer": "It increases [1] because the tray gains heat from the warmer lunch box [1]."
+      }
+    ],
+    "misconception": "Specify both the source and destination of heat.",
+    "concept": "Heat loss to cooler object",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q41(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=41",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "2",
+      "skills": [
+        "Explain",
+        "Interpret data"
+      ],
+      "pattern": "Explain slower cooling using air gaps or reduced metal contact.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE03"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Heat flow and temperature change"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-11",
+    "number": 11,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Conductors of heat",
+    "title": "Sorting material samples",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Four samples are made of aluminium, wood, rubber and plastic."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name a good conductor of heat.",
+        "marks": 1,
+        "answer": "Aluminium."
+      },
+      {
+        "label": "b",
+        "prompt": "Name two poor conductors of heat.",
+        "marks": 2,
+        "answer": "Any two: wood, rubber, plastic [1 each]."
+      }
+    ],
+    "misconception": "Poor conductors still conduct some heat.",
+    "concept": "Metal versus poor conductors",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q41(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=40",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "1",
+      "skills": [
+        "Identify"
+      ],
+      "pattern": "Define materials that allow rapid heat transfer.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE02"
+    },
+    "skills": [
+      "Classify",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Conductors of heat"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-12",
+    "number": 12,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Conductors of heat",
+    "title": "A serving spoon",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A serving spoon has a metal bowl and a heat-resistant plastic handle. It is used to stir warm soup."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why the metal bowl warms quickly.",
+        "marks": 1,
+        "answer": "Metal is a good conductor of heat, so heat passes through it quickly."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the plastic handle may stay cooler for longer.",
+        "marks": 2,
+        "answer": "Plastic is a poor conductor [1], so heat from the warm spoon reaches the hand more slowly [1]."
+      }
+    ],
+    "misconception": "Poor conductors reduce risk but do not guarantee safe touch.",
+    "concept": "Material choice and heat conduction",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q39(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Explain why different cooking parts use different materials and why trapped air reduces heat loss.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE11"
+    },
+    "skills": [
+      "Apply",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Conductors of heat"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-13",
+    "number": 13,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Conductors of heat",
+    "title": "Comparing heat transfer along strips",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Equal-sized strips start at the same temperature. Identical wax dots are placed the same distance from the heated end. The same warm water bath heats each strip."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Strip",
+            "Time for wax dot to melt (s)"
+          ],
+          [
+            "M",
+            "45"
+          ],
+          [
+            "N",
+            "110"
+          ],
+          [
+            "O",
+            "80"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which strip transferred heat to the wax dot most quickly?",
+        "marks": 1,
+        "answer": "M."
+      },
+      {
+        "label": "b",
+        "prompt": "Give evidence.",
+        "marks": 1,
+        "answer": "The wax dot on M melted in the shortest time, 45 s."
+      },
+      {
+        "label": "c",
+        "prompt": "Which is the best choice for carrying heat quickly along a tool in this test?",
+        "marks": 1,
+        "answer": "M."
+      }
+    ],
+    "misconception": "The comparison is under matched test conditions; do not memorise rankings of metals.",
+    "concept": "Evidence for comparative heat conduction",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=36",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Identify heat source and select material using wax-melt evidence.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE07"
+    },
+    "skills": [
+      "Interpret data",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Conductors of heat"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-14",
+    "number": 14,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Conductors of heat",
+    "title": "A warmer-feeling desk",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A metal plate and wooden board have been in a room at 27°C for many hours. A pupil briefly touches both with hands warmer than 27°C."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Compare their temperatures before touching.",
+        "marks": 1,
+        "answer": "Same (27°C)."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the metal feels cooler.",
+        "marks": 2,
+        "answer": "Metal is a better conductor of heat than wood [1], so heat flows from the hand into the metal faster [1]."
+      }
+    ],
+    "misconception": "Feeling cooler does not prove lower temperature.",
+    "concept": "Heat transfer between hand and surfaces",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 76–77",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Compare"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Compare"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Conductors of heat"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-15",
+    "number": 15,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Conductors of heat",
+    "title": "Heating two identical water cups",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A metal cup and a heat-resistant plastic cup of the same shape and wall thickness are each filled with equal volumes of water at 25°C. Their bases contact identical warm surfaces at 45°C."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which cup is expected to warm its water faster?",
+        "marks": 1,
+        "answer": "Metal cup."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 2,
+        "answer": "Metal is a better conductor of heat [1], so heat passes from the warm surface to the water through the base faster [1]."
+      }
+    ],
+    "misconception": "Do not heat unsuitable plastic; this is a model comparison.",
+    "concept": "Conduction through base",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q39(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=40",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use conduction and trapped air to explain different heat gains and eventual melting.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE04"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Conductors of heat"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-16",
+    "number": 16,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Keeping things warm or cool",
+    "title": "Picking a thermal cover",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three identical lidded bottles each contain 200 mL water at 60°C. The covers differ only in material."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Cover",
+            "Temperature after 20 min (°C)"
+          ],
+          [
+            "A",
+            "43"
+          ],
+          [
+            "B",
+            "53"
+          ],
+          [
+            "C",
+            "48"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which cover keeps water warm best in this test?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using evidence and heat transfer.",
+        "marks": 2,
+        "answer": "B has the highest final temperature or smallest decrease (7°C) [1], so water lost heat to its cooler surroundings most slowly [1]."
+      }
+    ],
+    "misconception": "Compare change from the same starting temperature.",
+    "concept": "Insulation and slower cooling",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q36(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=36",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Interpret data",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use comparative cooling to choose material and explain trapped air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE10"
+    },
+    "skills": [
+      "Interpret data",
+      "Apply",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Keeping things warm or cool"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-17",
+    "number": 17,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Keeping things warm or cool",
+    "title": "An insulated delivery pouch",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A cold drink in a delivery pouch starts at 6°C. The outside air is at 31°C. The pouch has a thick foam lining containing trapped air."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State which way heat flows.",
+        "marks": 1,
+        "answer": "From warmer outside air towards the colder drink."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how the foam helps keep the drink cool.",
+        "marks": 2,
+        "answer": "Trapped air is a poor conductor [1], slowing heat gain by the drink [1]."
+      }
+    ],
+    "misconception": "Insulation slows heat transfer in either direction.",
+    "concept": "Insulation slows heat gain",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=33",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=39",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Define temperature, infer effect of insulation thickness, choose cold-drink protection.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE09"
+    },
+    "skills": [
+      "Apply",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Keeping things warm or cool"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-18",
+    "number": 18,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Keeping things warm or cool",
+    "title": "Cooling curves",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Cooling graph: at 0, 5, 10, 15, 20 min P is 70, 61, 54, 48, 44°C and Q is 70, 55, 45, 38, 34°C."
+      },
+      {
+        "type": "text",
+        "text": "Identical bottles of warm water were left in the same cooler room. Bottle P has a cover, bottle Q does not."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What was the initial temperature?",
+        "marks": 1,
+        "answer": "70°C."
+      },
+      {
+        "label": "b",
+        "prompt": "Which bottle cooled more slowly?",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "c",
+        "prompt": "Use the graph to support your answer.",
+        "marks": 1,
+        "answer": "At 20 min P is 44°C, compared with Q at 34°C (or P has smaller decrease)."
+      },
+      {
+        "label": "d",
+        "prompt": "Explain how a cover can slow cooling.",
+        "marks": 1,
+        "answer": "A poor conductor reduces heat loss to the surroundings."
+      }
+    ],
+    "misconception": "Compare temperatures at a common time and initial value.",
+    "concept": "Compare cooling rates",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q36(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=36",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Interpret data",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use comparative cooling to choose material and explain trapped air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE10"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Keeping things warm or cool"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-19",
+    "number": 19,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Keeping things warm or cool",
+    "title": "Air pockets under a mat",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A warm container sits on a mat with small sealed air pockets rather than directly on a metal bench at a lower temperature."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the material inside the pockets.",
+        "marks": 1,
+        "answer": "Air."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why they help the container stay warm for longer.",
+        "marks": 2,
+        "answer": "Trapped air is a poor conductor [1], so heat from the container reaches the cooler bench more slowly [1]."
+      }
+    ],
+    "misconception": "Still air slows heat transfer; avoid claiming air cannot conduct heat.",
+    "concept": "Reduced direct contact and trapped air",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q41(c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=41",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "2",
+      "skills": [
+        "Explain",
+        "Interpret data"
+      ],
+      "pattern": "Explain slower cooling using air gaps or reduced metal contact.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE03"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Keeping things warm or cool"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-20",
+    "number": 20,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Keeping things warm or cool",
+    "title": "A bird on a chilly morning",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A bird fluffs its feathers in a cold environment. The space between its feathers holds more still air."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How does the trapped air help the bird?",
+        "marks": 2,
+        "answer": "Air is a poor conductor [1]; it slows heat loss from the bird to cooler surroundings [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Does the trapped air produce heat?",
+        "marks": 1,
+        "answer": "No."
+      }
+    ],
+    "misconception": "Insulation does not generate heat.",
+    "concept": "Trapped air insulation",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q39(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Explain why different cooking parts use different materials and why trapped air reduces heat loss.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE11"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Keeping things warm or cool"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-21",
+    "number": 21,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Keeping things warm or cool",
+    "title": "Comparing lining thickness",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Identical cold-water bottles have foam covers of the same material and varying thickness. Start temperature 10°C, surroundings 30°C."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Thickness (cm)",
+            "Temperature at 15 min (°C)"
+          ],
+          [
+            "1",
+            "21"
+          ],
+          [
+            "2",
+            "17"
+          ],
+          [
+            "3",
+            "14"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the relationship shown.",
+        "marks": 1,
+        "answer": "As the lining thickness increases, the final water temperature decreases."
+      },
+      {
+        "label": "b",
+        "prompt": "Which thickness best limits warming in this test?",
+        "marks": 1,
+        "answer": "3 cm."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain using heat transfer.",
+        "marks": 1,
+        "answer": "The water gained heat from the surroundings most slowly."
+      }
+    ],
+    "misconception": "Limit conclusions to tested thicknesses and conditions.",
+    "concept": "Effect of insulation thickness",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=33",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=39",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Define temperature, infer effect of insulation thickness, choose cold-drink protection.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE09"
+    },
+    "skills": [
+      "Interpret data",
+      "Conclude"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Keeping things warm or cool"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-22",
+    "number": 22,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Expansion and contraction",
+    "title": "Gaps in a walkway",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAzQAAAEiCAIAAACgAACPAAAYe0lEQVR4nO3deZxVZeE/8GcWlpkBBNxCQQEZ9kUUEAEVEQhREw0tU8sWs7T8tZiZfl1wKclMTU3NzOWrWUIJhAQKCpWlDiLDJouCpl8XFGRfZhju74/JaQRkGWbOPGd4v/+6nDnn3M/R1+vcz/Occ+7NymQyAQCAOGTXdgAAAP5LOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKinAEAREQ5AwCIiHIGABAR5QwAICLKGQBARJQzAICIKGcAABFRzgAAIqKcAQBERDkDAIiIcgYAEBHlDAAgIsoZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKinAEAREQ5AwCIiHIG1IKrb7mj9/CRN95xT20H2dYOg1185ajew0fe9eCjtZUK2Kfk1nYAoOru+O0jj/55Qvnrn1/1oxP7H7PD1b51xbUvz5lf/nrCg79ucfBBVXu7y64fPeOForNOHXb5xd+o2h4A2CUzZ1BHPDl56g6Xv/XOu7PmLkg4DABVppxB6h24f/P8vIYvzpr93gcfbv/XJydPzWQyrVsdmnwwAKpAOYPUy89rOPT4/lszmfFTpm3zpy1byp6aOj2EcPpnT6qFZADsOfecQV0wYtiQcVOmTXj62Qu/dFZ29n8HXTNeeGnlqtXdOrU/4vBWO9n8vQ8+fHzcxBdmFb+3/IOysq2HHHzQ8X17nf/50/dr0rh8hWn/+NcVP721/PWYiZPHTJxcse0jd4zuVHhECGHT5s0vzCqe8a+XFr2+7P0PV2zcuKnpfk26diz8/PChx/TsUeVD+8K3v7/0zbd+9O2vn33ayRUL5766+Gs/vDKEMKh/39FXXVaxfMuWskFnf3njps2//tm1vXt0q7lU5Z6e8fx1t95ZumXLl0eO+O7XztvLqLufdtWataec/82S0tJb/udHA/vt4EbDux967KEnnmzd6tAx992xl8cIJE85g7qgS4d2hW0OX7LszX/OfGVAn6Mrlj/516khhDOGDdnJtk/PeH7UbXeVlJRWLFn21tvL3np74tTpd954dWGbw3czwyNjx9//2BOVl3ywYuVzz7/43PMvXnD2GZdccO4eHE8lvXt0W/rmW0XF8yo3nqLiueUvXp47P5PJZGVllf9z/uIlGzdtrl+vXvdOHWo0VQjh8XETb7v/4RDCD755wTkjTt37qLuftmmTxoP69508/e/jpkzbvpyVlZVNnDo97Or/OxAt5QzqiBHDBt9yzwPjJk+tKGfvvr/8pdlzCvLzBh/Xb/b8HT8TUFQ89+qf3741kzmqW+dvnHNWlw6FOTnZxfMX3v7bh5cse/OyG0Y/fvcv8/ManjTg2KJJY3f+tGZegwZDT+g/5Pj+rVseetAB+28pK3v7nXfHPjXlL88899ATT/bs2rlfr55VOK5e3bv8ccKkWXPmbc1ksj9uNjPnzAshFOTnrV6zdsmyN9u3bf2f5cXzQghdOxY2qF+/5lJlMpm7HnzskbHjcnNzrvvBdz87cEC1RN2jtGcOHzJ5+t//9fLs5R+uOOiA/SvH+0fRrA9XflS/fr1TBw/c00MDYqCcQR1x8qDjf/XA/5Z/MB/QvFn4+FGAYQOPy2vYYIebbM1kRt99/9ZMpnunDvf87LqK66F9ena/9+ZRZ1743XfeW/7k5GfOPeO03Qlw/sjTt1nSuX27a9q3K8jP/8P4p8ZMnFy1cnZU967ZWVlr1q1f/Pqyju3ahhBKSkvnLFjUsEGDM04e8uifJhQVz92m8fTq3rXmUm3ZUnbD7b+e9OyM/LyGt/zP5X16dq+uqHuUtmfXzm0Oa7ns32//5Znnvn7OyMqbjJ88NYQwqH/fJo0b7dGhAZHwQADUEY0LCgYfd2xZWdlfnnkuVLq2NWLY4E/bZPa8V998+50Qwo8vubDynWohhCaNG31pxKkhhOeef3Evgw3q3zeEMHfh4qpt3qRRQWHb1uHjNhNCmLdwyeaSkh6dO/Y7umfl5SWlpXMWLgoh9OrRdcf72utUGzdt/sGon016dkbzpvvdO/r6ys2s5qJ+WtozTx4SQpjwzLOZTKZi4QcrVj4/85UQwpknD92jQwPiYeYM6o4Rw4Y8NW3G+CnTLjj7jH8UzfpgxcqO7dqWT+HsUPGChSGEZvs1qZjOqax8w8VLl+1+gHffXz7mqSkzZ899+93312/YsLVSaVi9Zm1ZWVlOTs7u761C7x7dFr2+rKh47nmf/1z4+C6uXj26du/coX69erPmLijf85xXF5WUlDaoX79Lh8KaSPXR6jXfuuLaBYtfO/QzB99109UtW3ym2qPuUdpTBg+868HH3nlvedHsuRU18S/PPLd169Y2rVr27Nppdw4KiJByBnXHkV06tmnVctlbbxfNnvvkX58JO502CyEsX7EihPDR6jXHnHp2CCFkMiGE8i5QMRmzcdPmktLS+vXq7fLdZ7xQdOXNv6z8YME2NpeU5udVpZwd3b3Lo3+eMHv+q+XV5OU580IIvXt0a1C/fteOhbPmLliw5PVuHdu/XDwvhFBeg2oi1YSnnw0h5Obm3P3Taw79zMHVHnVP0zYuKBhyfL+JU6ePf3paeTnLZDLlIc8c7lEASDHlDOqUEcMG33b/Q799fEzx/IUNGzQYNvC4nay8devWbV7s0JYtZbssZ6vXrL3u1jtLSko7tWv75bPO6NL+iObNmtavVy8rK2v+otcu+P4Ve3oglR3VrXNOTs6GjZvmL36tfdvW8xYuaVSQ36mwbQihd49us+YumFk8r1vH9kXF/2lCNZSqX6+e8xYtWbN23ahf3nX7qKvy8xpWY9SqpT1z+NCJU6dP/+dLa9aua9K40czief/33vv169cbftLAPTo0ICrKGdQpp5x0wt0PPfbKvFdDCEOO71eQn7eTlZs3bRpC6Ny+3cO337yX7/v8zFnr1m9oXFBwz82jtnnTlatX7+XO8/PyOrVrO2/RkqLZczds3FS6ZUvfo48sv0nu6O5dQ/hjUfHcL55+yvzFS8Inb7Gv3lSFbQ7/zgXnXnzlqFfmvXrp1Tf+6oar8vO2/c9b5ahVS9utY/vCtq2XLH1j0rMzvnj6KeOmTA0hDB7Qr0mjgj09OiAeHgiAOmW/Jo0H9utT/nrn1zRDCEd26RhCWLx02cpVu9VUsnOyQwiZkNn+T+9/sCKEcHjLQ7avgy+9Urw7O9+58hvnZxbP+/hC4X9qTbeO7Rs2aDBnwaKi2XO2bCnLz2vYuf0RNZeqsG3re24e1Wy/JsULFn7nqhvWb9hYXVGrnLb8sYDxU6atWbtu+j9fCq5pQvopZ1DX3PTj7xdNGls0aWzlbzfdoV7du7Zs8ZktW8p+ce/vKt94/mkK8vNDCKtWr93+T40K8kMIb779zoaNmyovX/rmW+Mmb/ujUlVQ3njmLFxU/ihir48vCObm5vTo3HFzScmDf/xzCKFH506V7+6viVTtWh923+jrmzdtOnfh4kuuGrV2/fpqiVrltCefeHxewwavvfHvW+59oKS0tM1hLXt07li1QwMioZzBvisnJ+fK716Uk5PzzN+ev+jyq2e8ULRy1eqysrKVq1YvXvrGxKnTL7/plgceH1uxfrvWh4UQXpxVPGvugs0lJZV31feoHtlZWWvXr7/shtGvvra0pKR05arV4yZP/eaPr9m0efPeR+3RuWO93NySktIlS99o2qRxeZJy5WVo3qIlIYRePbokkKrNYS3vGz3qgObN5i967ZKfjFqz7hP9rGpRq5y2ID/vsycMCCFMfu7vwTdoQJ3gnjPYp/U+stvNV/7wulvvnD1/4ez5C7df4bBDWlS8Hnp8//sfe2Lt+vUX/fiaioXlv63Z6pAW5488/eEx44pmz/3ypZdX/DUnJ+crZ414eMy4vczZsEGDrh0Ly++l69Wja8WPIIVPflXYNndx1Vyq1q0OvW/0qG9dcd2rry29+CfX3X3TNRW/Q1q1qHuT9sxTPjtuyrQQQoP69YefdEKVDwqIhJkz2NcNPLbPkw/cfdF5X+jaobBJo4Lc3JwDmjfrcESbzw0ddMvVl3/9nLMq1jxw/+a/+fkNJw049oDmzbb/brDvfPW86y+7tPzOqvr167U4+KBTh5z4+N23njTg2GrJefTHbabXJx9y7Fx4RPlNWgX5edt/qVvNpTrs0EN+8/PrDz7wgEWvL/v2T65btea/V3urFrXKaTu1a9vmsJYhhCHHexQA6oKszG7caAJAtNasW3/yed8oKSl94NabdnmjIRA/M2cA6fbEhEklJaWFbQ7XzKBucM8ZQFqVlJa+OKv4oSeeDCGce+bnajsOUD2UM4D0KSsr63vaFyr+2a1j+5NP3NmvQQApopwBpNgBzZsN6H3UJV89r/x3CIA6wAMBAAARMdICAIiIcgYAEBHlDAAgIsoZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIifbyJleg8fWdsRgPQpmjS2tiPA7jJzBgAQEeUMACAiyhkAQESyMplMbWeA2lFx+1rRpLGVX9deol2TORkyJyONmSEBZs4AACKinLGP2maYXjFYj/lpUJmTIXMy0pgZkqGcAQBERDljX7TDu1siH7jLnAyZk5HGzJAY5QwAICLKGfucnTwUFu3AXeZkyJyMNGaGJCln7FvS+Li+zMmQORlpzAwJU87gE9I4cJc5GTInI42ZoXopZ+xD0jhklzkZMicjjZkhecoZbCuNA3eZkyFzMtKYGaqRcsa+Yo+G7JF8NsicDJmTkcbMUCuUMwCAiChn7BOqcKdLrQ/cZU6GzMlIY2aoLcoZdV8a70GWORkyJyONmaEWKWfwqdI4cJc5GTInI42ZYe8pZ9RxaRyyy5wMmZORxsxQu5Qz2Jk0DtxlTobMyUhjZthLyhl1WRqH7DInQ+ZkpDEz1DrlDHYhjQN3mZMhczLSmBn2hnJGnZXGIbvMyZA5GWnMDDFQzmDX0jhwlzkZMicjjZmhypQz6qZqH7InMPSXuRr3sxMyV+N+diKNmSESyhl1UI1eTKmhgbvMn7bzGtqtzNvsvIZ2m6LMEA/lDHZXGi+syJwMmZORxsxQBcoZdU0a70GWORkyJyONmSEqyhnsgTQO3GVOhszJSGNm2FPKGXVKGofsMidD5mSkMTPERjmDPZPGgbvMyZA5GWnMDHtEOaPuSOOQXeZkyJyMNGaGCClnsMfSOHCXORkyJyONmWH3KWfUEWkcssucDJmTkcbMECfljLog+U+FvR+4y7w7ZK6eTLuyb2aGaClnAAARUc5Ivdq6mLI3A3eZd5/MydjXMkPMlDOoujR+NsicDJmTkcbMsEvKGemWxnuQZU6GzMlIY2aInHIGeyWNA3eZkyFzMtKYGXZOOSPF0jhklzkZMicjjZkhfsoZaRXPp8LuD9xl3hsyJ6NuZ4ZUUM4AACKinJFK8QzZy+3OwF3mvSdzMupqZkgL5QwAICLKGekT25C93M4H7jJXF5mTUfcyQ4ooZwAAEVHOSJk4h+zlPm3gLnP1kjkZdSkzpItyBgAQkaxMJlPbGWBnjICBahfhtB9UMHMGABAR5QwAICK5tR0Adtc5555b2xGAdHv8scdqOwLsmpkzAICIKGcAABFRzgAAIqKcAQBERDkDAIiIcgYAEBHlDAAgIsoZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKSW9sBYHc9/thjtR0BAGqcmTMAgIgkN3PWe/jIxN6L+BVNGlvbEQB2zYcXlSXz4eWyJrFT4wDYp7isCQAQkVqYORv1/y5K/k2JxLV33FfbEQCqwofXvizhDy8zZwAAEVHOiEXv4SPdeAvUImchIqGcAQBERDkDAIiIcgYAEBHlDAAgIsoZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKinAEAREQ5AwCIiHIGABAR5QwAICLKGQBARJQzAICIKGcAABFRzgAAIqKcAQBERDkDAIiIcgYAEBHlDAAgIsoZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKinAEAREQ5AwCIiHIGABAR5QwAICLKGQBARJQzAICIKGcAABFRzgAAIqKcAQBERDkDAIiIcgYAEBHlDAAgIsoZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKinAEARCQ3+be89o77kn9TANgbPrxIjJkzAICIKGcAABFJ7rJm0aSxib0XAFQLH14kz8wZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESyMplMbWcAAOA/zJwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiOTWdgDqpq1bt/5+3MRxk6e++/4HzZvuN+zE4y489+zh538zv2HDCQ/dU7HawteWjp8ybda8Be+8tzw3N6ewTesvnj58UP++FSssXvrGud+57NTBA7/xpbPueOCRl+fMLykp7VTY9sJzz+7do1ttHBmQDs5CpJfvOaNG3HD7ryc8/WzlJQP6HD3n1UUFeXmVT4u9h4/cftvvXfiVc884rfx1+Wnx2KOPXPT6spWrVlesk52dPfqqywYe26dm4gOp5yxEepk5o/oVzZ474eln8xo2uPTrXz6x3zFZWVl/e6Hotvsf2rBxU0FeXuU1u3Yo/MLpw7u0Lzz4wP3Xrlv/fNGsW+978N5H/vC5oYMaFxRUrPavl2cfdughN17+vS4d2n248qMHHv/TpGdn3HTHPX2P6tGwQYPEjw+InbMQqaacUf2emjY9hHDxV7408pTPli8ZMWzwli1lo399/zZrPnjbzype79+s6eeGDvpo9Zq7Hnx09vyFx/U5uuJPubk5t4/6SatDWoQQDjs0b9Rl3/2/994vXrDw7y/OHHJ8/5o+HCB1nIVINeWM6rfo9WUhhKEnDKi8cNiJx21/Wnz73fceHjNuZvG85StWlJSUVixf/uGKyqt17VBYfk6sMHzQCcULFi56fZnTIrA9ZyFSTTmj+q3fsDEnJ6d50/0qL2xUkL/N5P+yf7/9tR9euW79hu33UFJSUvmfB+6//zYrHLh/sxDCDrcFcBYi1ZQzql9Bfl7Z8rKVq1ZXPjOuW79h0+bNlVd7ZOy4des3DB90wnlnnnZoi4MbNmyYnZX1p0lP33zXb7bZ4QcrVmy35KMQQqOC/Jo5AiDdnIVINd9zRvVr37ZNCOHpGc9XXjh5+t+3We2td94LIfzwoq8Wtm2dn5eXnZUVQvjHSy9vv8N5i5aUr1xpb38LIXQ4ok21BgfqCGchUk05o/qdctIJIYR7Hvn9k399ZuWq1R+tXjN+yrQ7f/foNqu1OOjAEML9vx/zwYqVJSWlr73x72t/cecOT4tbtpT9YNTPZs6Zt2Hjprfeeff62+5+Zd6rTZs0Pu6YXgkcDpA6zkKkmsuaVL8+PbufOnjgxKnTf3rnfT+9877yhQP6HF08f2Fubk7FamedNuzpGf/4w/in/jD+qfIl2dnZ5Rtus8O+R/VY9Pqyb19xXcWS7Ozsqy79lifYgR1yFiLVzJxRI67+3sWXfu38Voe0qJebe/CBB3zlrBHXfP+StevXN2ncqGKd7p06/OrG/+nRuWNBfl6jgvw+Pbvfe/OoPkd2335vBzRv9sCtPz2hb+8mjQoa1K9/ZJeOd9149cB+xyR4QEDKOAuRXmbOqBHZ2dnnjzz9/JGnVywp/6ruwjatK692TM8ex/Ts8clNO5086Pjtd9jqkM/84pof10BSoG5yFiK9lDNqxO/+8Kf8vIZ9jzqyxcEHrvxo1YwXZt77v4+HEIae4AuBgCQ4C5Feyhk14sOVH42ZOHmbhacOHuh3goFkOAuRXsoZNeLr54ysX6/eC7OK312+PITQulXL04aceObwobWdC9hXOAuRXlmZTKa2MwAA8B+e1gQAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKinAEAREQ5AwCIiHIGABAR5QwAICLKGQBARJQzAICIKGcAABFRzgAAIqKcAQBERDkDAIiIcgYAEBHlDAAgIsoZAEBElDMAgIgoZwAAEVHOAAAiopwBAEREOQMAiIhyBgAQEeUMACAiyhkAQESUMwCAiChnAAARUc4AACKinAEAREQ5AwCIiHIGABAR5QwAICLKGQBARJQzAICIKGcAABH5/8Vh6cD/v6StAAAAAElFTkSuQmCC",
+        "alt": "Metal walkway has a gap at each end between deck and fixed supports."
+      },
+      {
+        "type": "text",
+        "text": "The metal walkway is colder in the morning and warmer in the afternoon."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What happens to the length of the metal when it gains heat?",
+        "marks": 1,
+        "answer": "It increases as the metal expands."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the gaps are left.",
+        "marks": 2,
+        "answer": "They provide space for the metal to expand [1], helping prevent bending or damage [1]."
+      }
+    ],
+    "misconception": "Gaps allow expansion; expansion does not add material.",
+    "concept": "Solid expansion",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=35",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=37",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Interpret data",
+        "Explain"
+      ],
+      "pattern": "Compare length increases and explain expansion allowance in bridge.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE12"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Expansion and contraction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-23",
+    "number": 23,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Expansion and contraction",
+    "title": "Liquid in a narrow tube",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Same liquid-filled bottle and narrow tube before/after warming. Liquid level rises in tube."
+      },
+      {
+        "type": "text",
+        "text": "The bottle contains coloured cooking oil at room temperature. The same bottle is placed in warm water; the narrow tube is open above the liquid."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why the oil level rises.",
+        "marks": 2,
+        "answer": "The oil gains heat from the warm water [1] and expands [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Predict what happens when the bottle is cooled back to its original temperature.",
+        "marks": 1,
+        "answer": "The oil level falls back towards its initial level as it contracts."
+      }
+    ],
+    "misconception": "Use a liquid that expands over the tested range; tube is not sealed.",
+    "concept": "Liquid expansion and contraction",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=35",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=40",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Conclude",
+        "Explain",
+        "Suggest"
+      ],
+      "pattern": "Compare liquid rise and use change from starting level.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE05"
+    },
+    "skills": [
+      "Observe",
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Expansion and contraction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-24",
+    "number": 24,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Expansion and contraction",
+    "title": "Air moves a flexible cover",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A flexible balloon is attached securely over the mouth of an empty bottle containing air at 27°C. The bottle is put in warm water, and the balloon inflates slightly."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why the balloon inflates.",
+        "marks": 2,
+        "answer": "Air in the bottle gains heat from the warm water [1] and expands into the balloon [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "What happens when the bottle is returned to a cool water bath?",
+        "marks": 1,
+        "answer": "The balloon becomes smaller as the air loses heat and contracts."
+      }
+    ],
+    "misconception": "No new air is created; flexible cover lets the gas change volume.",
+    "concept": "Gas expansion and contraction",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q35(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=28",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Compare",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Interpret indicator movement when air is warmed or cooled.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE01"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Expansion and contraction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-25",
+    "number": 25,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Expansion and contraction",
+    "title": "The metal cylinder and opening",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A metal cylinder just fits through a fixed opening at room temperature. The cylinder is cooled, while the opening is kept at room temperature."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Will the cylinder fit more easily?",
+        "marks": 1,
+        "answer": "Yes."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 2,
+        "answer": "The cylinder loses heat [1] and contracts, decreasing its diameter [1]."
+      }
+    ],
+    "misconception": "Only the cylinder changes temperature.",
+    "concept": "Solid contraction",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=30",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=39",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Explain effects of heating/cooling solids and different expansion across a surface.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE08"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Expansion and contraction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-26",
+    "number": 26,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Expansion and contraction",
+    "title": "Which rod length changed most?",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Equal-length rods are heated by the same controlled temperature increase. A digital gauge measures their lengths."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Rod",
+            "Before (mm)",
+            "After (mm)"
+          ],
+          [
+            "J",
+            "400.0",
+            "400.3"
+          ],
+          [
+            "K",
+            "400.0",
+            "400.6"
+          ],
+          [
+            "L",
+            "400.0",
+            "400.4"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which rod expanded the most?",
+        "marks": 1,
+        "answer": "K."
+      },
+      {
+        "label": "b",
+        "prompt": "State the increase in length of K.",
+        "marks": 1,
+        "answer": "0.6 mm."
+      },
+      {
+        "label": "c",
+        "prompt": "If the rods return to their starting temperature without permanent damage, what will happen to their lengths?",
+        "marks": 1,
+        "answer": "They will decrease back towards their original lengths."
+      }
+    ],
+    "misconception": "Realistic solid expansion is usually small and may need precise measurement.",
+    "concept": "Compare measured length changes",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=35",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_StHilda_Exam_Papers.pdf#page=37",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Interpret data",
+        "Explain"
+      ],
+      "pattern": "Compare length increases and explain expansion allowance in bridge.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE12"
+    },
+    "skills": [
+      "Calculate",
+      "Interpret data"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Expansion and contraction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-27",
+    "number": 27,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Expansion and contraction",
+    "title": "Comparing two liquids",
+    "marks": 4,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two equal volumes of liquid in identical bottles and tubes undergo the same temperature increase. Their reference levels differ because the rulers are placed differently."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Liquid",
+            "Initial ruler reading (cm)",
+            "Final ruler reading (cm)"
+          ],
+          [
+            "R",
+            "3",
+            "8"
+          ],
+          [
+            "S",
+            "6",
+            "9"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Calculate the rise in each tube.",
+        "marks": 2,
+        "answer": "R: 5 cm [1]; S: 3 cm [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Which liquid expanded more under the stated conditions?",
+        "marks": 1,
+        "answer": "R."
+      },
+      {
+        "label": "c",
+        "prompt": "Why is the final height alone not a fair comparison?",
+        "marks": 1,
+        "answer": "The starting ruler readings were different."
+      }
+    ],
+    "misconception": "Equal tube bore and initial liquid volume matter.",
+    "concept": "Compare change rather than final level",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=35",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=40",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Conclude",
+        "Explain",
+        "Suggest"
+      ],
+      "pattern": "Compare liquid rise and use change from starting level.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE05"
+    },
+    "skills": [
+      "Calculate",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Expansion and contraction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-28",
+    "number": 28,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Changes of state",
+    "title": "An ice cube melts",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A cube of ice is left in a dish in a warm room. Later a puddle of water is seen."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the change of state.",
+        "marks": 1,
+        "answer": "Melting."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why it occurs.",
+        "marks": 1,
+        "answer": "The ice gains heat from the warmer surroundings and changes from solid to liquid."
+      }
+    ],
+    "misconception": "Ice does not disappear; liquid water remains.",
+    "concept": "Heat gain and solid to liquid",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q39(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=40",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use conduction and trapped air to explain different heat gains and eventual melting.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE04"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Changes of state"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-29",
+    "number": 29,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Changes of state",
+    "title": "Making ice",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A tray of liquid water is placed in a freezer. The water turns into ice."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the change of state.",
+        "marks": 1,
+        "answer": "Freezing."
+      },
+      {
+        "label": "b",
+        "prompt": "Does the water gain or lose heat to its surroundings?",
+        "marks": 1,
+        "answer": "It loses heat."
+      }
+    ],
+    "misconception": "Do not say cold enters water.",
+    "concept": "Heat loss and liquid to solid",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 76–77",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "marks": "Not applicable",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Changes of state"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-30",
+    "number": 30,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Changes of state",
+    "title": "Softening and setting wax",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "In a teacher demonstration, a small piece of wax melts in a warm water bath. The teacher removes the container and allows it to cool until the wax is solid again."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What happens to the state of wax when heated sufficiently?",
+        "marks": 1,
+        "answer": "It changes from solid to liquid."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why it becomes solid again.",
+        "marks": 1,
+        "answer": "The liquid wax loses heat to the cooler surroundings and solidifies."
+      }
+    ],
+    "misconception": "Heating or cooling may cause a state change; a temperature change is not always required during the change itself.",
+    "concept": "Reversible changes of state",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=32",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=36",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Identify heat source and select material using wax-melt evidence.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE07"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Changes of state"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-31",
+    "number": 31,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Changes of state",
+    "title": "A cool snack pouch",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two identical ice cubes are placed in separate sealed leakproof bags in a warm room. Bag A is wrapped in foam, B is unwrapped."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which cube is expected to melt more slowly?",
+        "marks": 1,
+        "answer": "A."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 2,
+        "answer": "Foam contains trapped air, a poor conductor [1], which slows heat gain by the ice from its warmer surroundings [1]."
+      }
+    ],
+    "misconception": "Insulation delays melting, not prevents it indefinitely.",
+    "concept": "Slowing melting",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q39(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=34",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=40",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use conduction and trapped air to explain different heat gains and eventual melting.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE04"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Changes of state"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-32",
+    "number": 32,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Investigations and data",
+    "title": "A fair cooling test",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A class compares coverings for identical bottles containing warm water."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What should the pupils change?",
+        "marks": 1,
+        "answer": "Type of covering material."
+      },
+      {
+        "label": "b",
+        "prompt": "What should they measure after a fixed time?",
+        "marks": 1,
+        "answer": "Temperature of the water (or decrease in temperature)."
+      },
+      {
+        "label": "c",
+        "prompt": "Name two factors to keep the same.",
+        "marks": 2,
+        "answer": "Any two: starting water temperature, volume of water, bottle size/material, cover thickness, room conditions or time [1 each]."
+      }
+    ],
+    "misconception": "To compare material, do not change thickness at the same time.",
+    "concept": "Controlled variables",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q36(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=36",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Interpret data",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use comparative cooling to choose material and explain trapped air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE10"
+    },
+    "skills": [
+      "Fair test",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-33",
+    "number": 33,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Investigations and data",
+    "title": "Warming graphs",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Warming graph: at 0, 5, 10, 15, 20 min R is 5, 12, 17, 21, 24°C; S is 5, 8, 11, 13, 15°C."
+      },
+      {
+        "type": "text",
+        "text": "Two identical cold bottles are placed in a room at 30°C; one is wrapped with insulating foam and one is not."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which line shows the wrapped bottle?",
+        "marks": 1,
+        "answer": "S."
+      },
+      {
+        "label": "b",
+        "prompt": "What is the difference in recorded temperatures at 20 min?",
+        "marks": 1,
+        "answer": "9°C."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why S warms more slowly.",
+        "marks": 2,
+        "answer": "Insulating foam is a poor conductor of heat [1], so the cold water gains heat from warmer surroundings more slowly [1]."
+      }
+    ],
+    "misconception": "Insulation works in both directions.",
+    "concept": "Compare heat gain rates",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=37",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=41",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Interpret data",
+        "Explain"
+      ],
+      "pattern": "Match warming curves to wrapped and unwrapped containers.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE06"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-34",
+    "number": 34,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Investigations and data",
+    "title": "Spot the unfair comparison",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Bottle A holds 100 mL water at 55°C. Bottle B holds 200 mL water at 65°C. They have different sleeves. A pupil measures both temperatures after 10 min to compare the sleeves."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State two reasons why this is not a fair test.",
+        "marks": 2,
+        "answer": "Different initial temperatures [1]; different amounts of water [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "How should the test be changed?",
+        "marks": 1,
+        "answer": "Use equal volumes and the same starting temperature in identical bottles, changing only the sleeve material."
+      }
+    ],
+    "misconception": "A lower final temperature alone does not prove faster heat loss when initial conditions differ.",
+    "concept": "Confounding variables",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=33",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_NanChiau_Exam_Papers.pdf#page=39",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Identify",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Define temperature, infer effect of insulation thickness, choose cold-drink protection.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE09"
+    },
+    "skills": [
+      "Evaluate",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-35",
+    "number": 35,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Investigations and data",
+    "title": "Temperature sensor records",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Time (min)",
+            "Temperature (°C)"
+          ],
+          [
+            "0",
+            "58"
+          ],
+          [
+            "5",
+            "49"
+          ],
+          [
+            "10",
+            "43"
+          ],
+          [
+            "15",
+            "57"
+          ],
+          [
+            "20",
+            "35"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A lidded cup is cooling in a room at 28°C with no extra heating."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which reading should be checked?",
+        "marks": 1,
+        "answer": "57°C at 15 minutes."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "It is an unexpected increase during cooling."
+      },
+      {
+        "label": "c",
+        "prompt": "Suggest what to do.",
+        "marks": 1,
+        "answer": "Check sensor placement and repeat the measurement or experiment."
+      }
+    ],
+    "misconception": "Do not silently discard unexpected data.",
+    "concept": "Read data and identify unusual measurement",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 76–77",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "marks": "Not applicable",
+      "skills": [
+        "Interpret data",
+        "Suggest"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Interpret data",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-36",
+    "number": 36,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Investigations and data",
+    "title": "Testing expansion fairly",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Pupils compare how different liquids expand when warmed in identical bottles with narrow tubes."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is the changed variable?",
+        "marks": 1,
+        "answer": "Type of liquid."
+      },
+      {
+        "label": "b",
+        "prompt": "What should be measured?",
+        "marks": 1,
+        "answer": "Rise in liquid level in the narrow tube."
+      },
+      {
+        "label": "c",
+        "prompt": "State two variables to keep the same.",
+        "marks": 2,
+        "answer": "Any two: initial liquid volume, rise in temperature, tube bore, bottle shape or initial temperature [1 each]."
+      }
+    ],
+    "misconception": "Same bath duration alone does not guarantee the same change in temperature.",
+    "concept": "Changed, measured and controlled variables",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=35",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_HenryPark_Exam_Papers.pdf#page=40",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Conclude",
+        "Explain",
+        "Suggest"
+      ],
+      "pattern": "Compare liquid rise and use change from starting level.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE05"
+    },
+    "skills": [
+      "Fair test",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-HE-37",
+    "number": 37,
+    "level": "P4",
+    "topic": "Heat Energy",
+    "subtopic": "Investigations and data",
+    "title": "Heat loss over intervals",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A cup of warm water cools in a room at 28°C."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Time (min)",
+            "Temperature (°C)"
+          ],
+          [
+            "0",
+            "70"
+          ],
+          [
+            "5",
+            "58"
+          ],
+          [
+            "10",
+            "49"
+          ],
+          [
+            "15",
+            "43"
+          ],
+          [
+            "20",
+            "39"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Find the temperature decrease from 5 to 10 minutes.",
+        "marks": 1,
+        "answer": "9°C."
+      },
+      {
+        "label": "b",
+        "prompt": "During which five-minute interval was the decrease greatest?",
+        "marks": 1,
+        "answer": "0 to 5 min (12°C)."
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the decrease generally becomes smaller.",
+        "marks": 1,
+        "answer": "The temperature difference between water and room becomes smaller, so the water loses heat more slowly."
+      }
+    ],
+    "misconception": "Compare equal time intervals; do not assume a constant cooling rate.",
+    "concept": "Compare changes over time",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q36(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=36",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Interpret data",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Use comparative cooling to choose material and explain trapped air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "HE10"
+    },
+    "skills": [
+      "Calculate",
+      "Interpret data"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Heat) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=77",
+      "printedPage": 76,
+      "scope": "Heat is energy; temperature measures hotness; heat transfer from hotter to cooler; temperature measurement, conductors, expansion/contraction, and introductory changes of state."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
   }
 ];
