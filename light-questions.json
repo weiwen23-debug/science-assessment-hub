@@ -1,0 +1,2699 @@
+[
+  {
+    "id": "P4-LS-01",
+    "number": 1,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Light sources and seeing",
+    "title": "Lights at an evening fair",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fair has a glowing LED sign, an unlit lantern, a shiny spoon and a lit torch."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name two light sources.",
+        "marks": 2,
+        "answer": "Glowing LED sign [1]; lit torch [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the spoon is not a light source.",
+        "marks": 1,
+        "answer": "It does not produce its own light; it reflects light from other sources."
+      }
+    ],
+    "misconception": "A shiny object is not necessarily a light source.",
+    "concept": "Sources produce their own light",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=28",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=44",
+      "marks": "2",
+      "skills": [
+        "Identify"
+      ],
+      "pattern": "Identify light-emitting objects from a set of illustrations.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS04"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Light sources and seeing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-02",
+    "number": 2,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Light sources and seeing",
+    "title": "The Moon and the Sun",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Nura sees the Sun in the day and the Moon at night."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which of the two gives out its own light?",
+        "marks": 1,
+        "answer": "The Sun."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why Nura can see the Moon.",
+        "marks": 2,
+        "answer": "Light from the Sun falls on the Moon and is reflected by it [1] into her eyes [1]."
+      }
+    ],
+    "misconception": "Never look directly at the Sun. The Moon is not a source of visible light.",
+    "concept": "Natural source versus reflected light",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=28",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=44",
+      "marks": "2",
+      "skills": [
+        "Identify"
+      ],
+      "pattern": "Identify light-emitting objects from a set of illustrations.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS04"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Light sources and seeing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-03",
+    "number": 3,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Light sources and seeing",
+    "title": "Finding a pencil in the dark",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pencil lies on a desk in a completely dark room. Iman turns on a lamp aimed at the desk."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why could Iman not see the pencil before the lamp was switched on?",
+        "marks": 1,
+        "answer": "No light from the pencil entered his eyes."
+      },
+      {
+        "label": "b",
+        "prompt": "Describe the path of light that allows him to see it after switching on the lamp.",
+        "marks": 2,
+        "answer": "Light from the lamp falls on the pencil and is reflected [1] into his eyes [1]."
+      }
+    ],
+    "misconception": "Eyes do not emit light.",
+    "concept": "Seeing a non-light-emitting object",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Light sources and seeing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-04",
+    "number": 4,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Light sources and seeing",
+    "title": "A glowing exit sign",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "In darkness, a battery-powered exit sign glows next to a printed direction sign. No light from the exit sign reaches the printed sign."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sign can be seen? Explain.",
+        "marks": 2,
+        "answer": "The glowing exit sign [1] because its own light enters the eyes [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest how to make the printed sign visible without replacing it.",
+        "marks": 1,
+        "answer": "Shine a lamp on the printed sign so reflected light can reach the eyes."
+      }
+    ],
+    "misconception": "Do not assume all signs emit light.",
+    "concept": "Direct and reflected paths",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Light sources and seeing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-05",
+    "number": 5,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Light sources and seeing",
+    "title": "Light reaching the eye",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small LED is lit inside a dark box. A viewing hole faces the LED. A solid card can slide across the hole."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why a pupil can see the LED when the hole is open.",
+        "marks": 1,
+        "answer": "Light from the LED travels through the hole into the pupil’s eyes."
+      },
+      {
+        "label": "b",
+        "prompt": "What happens when the solid card covers the hole completely? Explain.",
+        "marks": 2,
+        "answer": "The LED cannot be seen [1] because its light is blocked from reaching the eyes [1]."
+      }
+    ],
+    "misconception": "The source continues to emit light even if unseen.",
+    "concept": "Seeing a source through a clear path",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q36",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=30",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "2",
+      "skills": [
+        "Explain"
+      ],
+      "pattern": "Explain visibility through openings aligned with source and eye.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS08"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Light sources and seeing"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-06",
+    "number": 6,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Reflection",
+    "title": "Choosing a reflective bag tag",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three equal-sized samples are tested using the same lamp and sensor positions in a dark room."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sample",
+            "Reflected light reading (units)"
+          ],
+          [
+            "P",
+            "24"
+          ],
+          [
+            "Q",
+            "85"
+          ],
+          [
+            "R",
+            "43"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sample should be used on a tag intended to be more visible under the same lamp and viewing conditions?",
+        "marks": 1,
+        "answer": "Q."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using the data.",
+        "marks": 2,
+        "answer": "Q gave the highest reflected light reading [1], so more light can reach the observer’s eyes under those conditions [1]."
+      }
+    ],
+    "misconception": "Reflective tags do not produce light.",
+    "concept": "Use reflection evidence for selection",
+    "source": {
+      "school": "Red Swastika",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q12(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_RedSwastika_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_RedSwastika_Exam_Papers.pdf#page=11",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Explain",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Relate blocking to shadows and use reflection readings to justify a material choice.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS06"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Reflection"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-07",
+    "number": 7,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Reflection",
+    "title": "The reflection detector",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Lamp and sensor on same side of sample, sensor receives light reflected from sample, not the direct beam."
+      },
+      {
+        "type": "text",
+        "text": "The sensor detects only light reflected towards it by the sample."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the process occurring at the sample.",
+        "marks": 1,
+        "answer": "Reflection."
+      },
+      {
+        "label": "b",
+        "prompt": "Why should the lamp not shine directly into the sensor?",
+        "marks": 1,
+        "answer": "The reading should measure reflected light only, not direct light from the lamp."
+      },
+      {
+        "label": "c",
+        "prompt": "State one variable to keep the same when replacing the sample.",
+        "marks": 1,
+        "answer": "Distance from lamp to sample, OR sample to sensor, OR lamp brightness, OR sample size/orientation."
+      }
+    ],
+    "misconception": "Reflection is not transmission through the material.",
+    "concept": "Distinguish reflected and transmitted light",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q12(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Rank",
+        "Predict"
+      ],
+      "pattern": "Rank sensor readings and predict effect of replacing material.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS03"
+    },
+    "skills": [
+      "Observe",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Reflection"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-08",
+    "number": 8,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Reflection",
+    "title": "Comparing painted tiles",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Paint on same tile type",
+            "Reflected light reading (units)"
+          ],
+          [
+            "Pale green",
+            "67"
+          ],
+          [
+            "Dark green",
+            "26"
+          ],
+          [
+            "Pale purple",
+            "53"
+          ],
+          [
+            "Dark purple",
+            "19"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Compare pale and dark green.",
+        "marks": 1,
+        "answer": "Pale green reflected more light towards the sensor than dark green."
+      },
+      {
+        "label": "b",
+        "prompt": "Make a conclusion about the tested pairs.",
+        "marks": 1,
+        "answer": "For both tested colours, the paler shade reflected more light towards the sensor."
+      }
+    ],
+    "misconception": "Do not generalise to every fabric, colour or type of surface.",
+    "concept": "Compare tested colours only",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q37(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=37",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Interpret data",
+        "Apply",
+        "Fair test",
+        "Conclude"
+      ],
+      "pattern": "Choose material using measured reflection, explain dark room control, interpret colour comparisons.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS09"
+    },
+    "skills": [
+      "Interpret data",
+      "Conclude"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Reflection"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-09",
+    "number": 9,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Reflection",
+    "title": "Why the board can be seen",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A whiteboard is not glowing. The classroom lamp is switched on."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain how a pupil sees the whiteboard.",
+        "marks": 2,
+        "answer": "Light from the lamp is reflected by the whiteboard [1] into the pupil’s eyes [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "If the room becomes completely dark, can the pupil still see the board?",
+        "marks": 1,
+        "answer": "No."
+      }
+    ],
+    "misconception": "Even non-shiny surfaces can reflect light.",
+    "concept": "Reflection from ordinary surfaces",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Reflection"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-10",
+    "number": 10,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Reflection",
+    "title": "Comparing two light paths",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "In a dark room, Kay sees a small lit bulb directly and a sheet of paper lit by the bulb."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe the path of light from the bulb to Kay’s eye.",
+        "marks": 1,
+        "answer": "Bulb → eye."
+      },
+      {
+        "label": "b",
+        "prompt": "Describe the path for seeing the paper.",
+        "marks": 1,
+        "answer": "Bulb → paper → eye."
+      },
+      {
+        "label": "c",
+        "prompt": "Which object is the light source?",
+        "marks": 1,
+        "answer": "The lit bulb."
+      }
+    ],
+    "misconception": "A reflector does not become a light source merely because it looks bright.",
+    "concept": "Direct versus reflected light",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Reflection"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-11",
+    "number": 11,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Straight-line travel",
+    "title": "Three small openings",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Two side-view arrangements. A has three aligned holes between lamp and eye; B has the middle hole raised."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "In which setup can the pupil see the lamp directly?",
+        "marks": 1,
+        "answer": "A."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using a property of light.",
+        "marks": 2,
+        "answer": "Light travels in straight lines [1]; the aligned openings allow light from the lamp to reach the eye [1]."
+      }
+    ],
+    "misconception": "Light does not bend around the blocking card in this classroom model.",
+    "concept": "Aligned apertures",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q36",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=30",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "2",
+      "skills": [
+        "Explain"
+      ],
+      "pattern": "Explain visibility through openings aligned with source and eye.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS08"
+    },
+    "skills": [
+      "Observe",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Straight-line travel"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-12",
+    "number": 12,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Straight-line travel",
+    "title": "Looking through a tube",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil looks at a small lamp through a straight cardboard tube. She then replaces it with a bent tube of the same length with a matt black interior."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Through which tube can the pupil see the lamp directly?",
+        "marks": 1,
+        "answer": "The straight tube."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the lamp cannot be seen directly through the bent tube.",
+        "marks": 1,
+        "answer": "Light travels in straight lines and the tube wall blocks the direct path."
+      }
+    ],
+    "misconception": "Do not claim reflected light can never travel through a bent tube.",
+    "concept": "Straight-line travel",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q36",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=30",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "2",
+      "skills": [
+        "Explain"
+      ],
+      "pattern": "Explain visibility through openings aligned with source and eye.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS08"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Straight-line travel"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-13",
+    "number": 13,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Straight-line travel",
+    "title": "The misplaced opening",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two black screens have small openings. The lamp and light detector are fixed on a straight line through the first opening. The second opening is 3 cm above that line."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest how to increase the light reaching the detector without changing the lamp.",
+        "marks": 1,
+        "answer": "Lower the second screen by 3 cm to align its opening."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain your suggestion.",
+        "marks": 1,
+        "answer": "Light travels in straight lines, so the aligned holes allow light to reach the detector."
+      }
+    ],
+    "misconception": "Specify which object moves and in which direction.",
+    "concept": "Restore a straight light path",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q36",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=30",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "2",
+      "skills": [
+        "Explain"
+      ],
+      "pattern": "Explain visibility through openings aligned with source and eye.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS08"
+    },
+    "skills": [
+      "Suggest",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Straight-line travel"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-14",
+    "number": 14,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Straight-line travel",
+    "title": "Marking the light path",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small lamp and detector are 40 cm apart with nothing between them."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Draw a line with an arrow to show how light travels from the lamp to the detector.",
+        "marks": 1,
+        "answer": "A straight line with arrow pointing from lamp to detector."
+      },
+      {
+        "label": "b",
+        "prompt": "What property of light does the line represent?",
+        "marks": 1,
+        "answer": "Light travels in straight lines."
+      }
+    ],
+    "misconception": "Arrows indicate direction of light travel, not direction of looking.",
+    "concept": "Represent straight travel",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Draw",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Draw",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Straight-line travel"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-15",
+    "number": 15,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Formation of shadows",
+    "title": "A shaded patch",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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Rz0yc9bcMKhJd3Xn/Q+tXLV6yKADj/23I7p17dyiRYtmFRWjxjyZ+mSKHCrMgRYvrb34t3jp8hBCg793Qr7ts1e/p16YMOaZ54f92xH1//5E5k+VZs1q3882rVvNX7S45owjhLBi1aq169bl6HEApWrTS2eb1q3mhzB/4eKdu+9Yzw1rvdSkLiiP3nFDl061/98yi90olsT9rdg5H34cQmix9VZNvJ8P5y0IIZw14vjKXj1btWzZrKIihPDCq5OafoZFOdDUGTNTB0p7/NnnQwi77bJzbg9EYw0ZdECb1q1nzppz89/uq3/PpjxVUv+ixz7zj5obR49/LsuTBuJS69K5R59dQwh/f3Rso+5kjz6VIYRRo5/MyW4US9HC7o833n7BVdc8/eLLsz/8aPWaNavXrH131pxLr/5L6jr3zf57NvH+u27fKYRw09/uW7x02fr1G96b88F/XXVtPsKuMAfauPGzMy+87LU3p65es/bDefMv+tP1k6dOa7dtm+8M3Ce3B6KxWrVsmXp78o33/P0/L75y4htvrVi1asPGjQsWL3lz2owb7rr3P869MLVnU54qhw0+KIRww5333v/YE8uqqpZVffLAmHEj77gnX48KSKQML51DDz+0WbNmo8Y8eek1N7w354O169bNW7DooSeeuuTq+v684TFHDNliiy3uuO/BK0fePHP23NVr1n7y6Ypp78269d5RZ110RWN3o1iKNopdsXLl2KefH/v085v+aOhhh/Tv17eJ93/0EYc++dwL9z48+t6HR6e2NGvW7PDBBz02/tkm3nNRDrTv3nvNeH/2yb/5XXpLs2bNzj/9F95ilQSHHLT/mrVrrxx587MTXn12wqu1fprqudC0p8o+e/Y78tDBDz0+/oqRN10x8qbUxv0G7J16izRQJjK8dPbu2f0/T/7Z70fe/NDj4x96fHx6n733qO/a2qvHTr894+RLr/nLfY89ft9jj9f6UWN3o1iKFnZnjThh4N57Pf/ya+/Nmbtw8dINGza0a7tt38pdvn/woAP2HdD0+99z992uueS3N91z33tz5lZUVPTdtffPf3z0gkWLcx52hTlQx+3an/MfJ1598x2Tp76zbv2G3St7nTTsmAFf95cnkuLIQwcP3Huvvz8y9pXJU+YtXLRhw8YO27Xv0qnjt/f5+sEH7J/ap4lPlXNPG7HzTjuOGvPk/IWL2rdre/CB+508/MdDfnJSHh8VkDCZXzqHHnZI5c497h71yJR3pq9avaZzp44Dvt7vJ0OPrP/+Dx980G69et7z4KOT3nx76fKqbVq36tp5+2/v0/+Iwf+SxW4URYVPrk+49B9m+a8zTy32uQAAiZa4X54AACA7wg4AIBLCDgAgEt5jBwAQCSt2AACREHYAAJEQdgAAkRB2AACREHYAAJEQdgAAkRB2AACREHYAAJEQdgAAkRB2AACR+D/LSNKWWROkaAAAAABJRU5ErkJggg==",
+        "alt": "Side view: small lamp, upright card and screen aligned; blocked region widens towards screen."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why the dark patch forms on the screen.",
+        "marks": 1,
+        "answer": "The card blocks light from the lamp from reaching that part of the screen."
+      },
+      {
+        "label": "b",
+        "prompt": "State what happens to the patch when the card is removed.",
+        "marks": 1,
+        "answer": "It disappears because light can reach that part of the screen."
+      }
+    ],
+    "misconception": "A shadow is a region with less light, not a substance.",
+    "concept": "Light blocked by object",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q11(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Explain",
+        "Predict",
+        "Interpret data"
+      ],
+      "pattern": "Explain shadow creation and predict change from distance data.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS02"
+    },
+    "skills": [
+      "Explain",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Formation of shadows"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-16",
+    "number": 16,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Formation of shadows",
+    "title": "Comparing three sheets",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A lamp shines through equal-sized sheets towards a sensor. No other light enters."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sheet",
+            "Light reaching sensor (units)"
+          ],
+          [
+            "A",
+            "90"
+          ],
+          [
+            "B",
+            "35"
+          ],
+          [
+            "C",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sheet blocks the most light from reaching the sensor?",
+        "marks": 1,
+        "answer": "C."
+      },
+      {
+        "label": "b",
+        "prompt": "Which sheet allows some, but less light than A, to reach the sensor?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "c",
+        "prompt": "Which sheet is likely to give the darkest shadow in the same setup? Explain.",
+        "marks": 2,
+        "answer": "C [1], because it allows the least light to reach the screen [1]."
+      }
+    ],
+    "misconception": "Use plain descriptions; specialist transmission labels are not required.",
+    "concept": "Amount of transmitted light",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q34(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Rank",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Rank transmitted light, explain blocking, choose screen material for viewing from opposite side.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS07"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Formation of shadows"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-17",
+    "number": 17,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Formation of shadows",
+    "title": "The screen for a light display",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil views a shadow display from the side opposite the lamp."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Screen material",
+            "Observation"
+          ],
+          [
+            "J",
+            "No light passes through"
+          ],
+          [
+            "K",
+            "Some light passes through and spreads"
+          ],
+          [
+            "L",
+            "Almost all light passes through clearly"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which material is best for viewing a shadow image on the screen?",
+        "marks": 1,
+        "answer": "K."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "It allows some light through and spreads it, so the brighter and shadowed regions can be seen from the other side."
+      }
+    ],
+    "misconception": "An opaque screen can be used for front viewing, but not for this rear-view setup.",
+    "concept": "Screen transmits some light",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q34(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Rank",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Rank transmitted light, explain blocking, choose screen material for viewing from opposite side.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS07"
+    },
+    "skills": [
+      "Apply",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Formation of shadows"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-18",
+    "number": 18,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Formation of shadows",
+    "title": "A shade for a reading corner",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A lamp shines towards a wall. Minh wants to reduce the light reaching one part of the wall using a sheet that blocks light completely."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Where should she place the sheet?",
+        "marks": 1,
+        "answer": "Between the lamp and that part of the wall."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the wall becomes darker there.",
+        "marks": 1,
+        "answer": "The sheet blocks light from the lamp from reaching that area."
+      }
+    ],
+    "misconception": "Placement must intercept the light path.",
+    "concept": "Link blocking to reduced illumination",
+    "source": {
+      "school": "Red Swastika",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q12(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_RedSwastika_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_RedSwastika_Exam_Papers.pdf#page=11",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Explain",
+        "Interpret data",
+        "Apply"
+      ],
+      "pattern": "Relate blocking to shadows and use reflection readings to justify a material choice.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS06"
+    },
+    "skills": [
+      "Apply",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Formation of shadows"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-19",
+    "number": 19,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Formation of shadows",
+    "title": "Two desk lamps",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two small lamps shine on a screen from different positions. A card blocks one lamp from reaching region X but light from the other lamp still reaches X."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Is X completely unlit by the lamps? Explain.",
+        "marks": 2,
+        "answer": "No [1]; the other lamp still sends light to X [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest why another region where both lamps are blocked looks darker.",
+        "marks": 1,
+        "answer": "Less light reaches that region because both lamps are blocked."
+      }
+    ],
+    "misconception": "Extension within light blocking; do not require umbra/penumbra terminology.",
+    "concept": "More than one source",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Formation of shadows"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-20",
+    "number": 20,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow shape and position",
+    "title": "The house cut-out",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "House-outline non-transparent card with circular cut-out and painted rectangle; blank screen."
+      },
+      {
+        "type": "text",
+        "text": "The card is flat, held face-on, and blocks light completely except at the round cut-out. The rectangle is painted on the card."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Sketch the shadow on paper, showing the bright region.",
+        "marks": 2,
+        "answer": "House-shaped dark outline [1] with a circular bright region [1]; painted rectangle not represented."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the painted rectangle does not produce a separate bright patch.",
+        "marks": 1,
+        "answer": "It does not allow light through the solid card."
+      }
+    ],
+    "misconception": "A coloured marking does not necessarily appear in a shadow.",
+    "concept": "Outline and opening",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q6(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_Nanyang_Exam_Papers.pdf#page=9",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Interpret projected outline and changes to shadow.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS01"
+    },
+    "skills": [
+      "Draw",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow shape and position"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-21",
+    "number": 21,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow shape and position",
+    "title": "The cylinder turns",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAwwAAAFACAIAAACeGGwSAAAY5klEQVR4nO3deXxU5aHw8SeBhE0BBQTrvqBCQXGJS9WCQF2CqG1RbK1LW6vX3rZ2tcttb3vb+lpbvX3bWpfS3lqrfX0VxQWiIigo1iUgYADBIiBQoGwi+9bk/WPqvDF5MjMhQzLL9/vhjzCZOec5JzMnv3nmzKSkrq4uAADwQaVtPQAAgFwkkgAAIkQSAECESAIAiBBJAAARIgkAIEIkAQBEiCQAgAiRBAAQIZIAACJEEgBAhEgCAIgQSQAAESIJACBCJAEARIgkAIAIkQQAECGSAAAiRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIJACACJEEABAhkgAAIkQSAECESAIAiBBJAAARIgkAIEIkAQBEiCQAgAiRBAAQIZIAACLat/UA9kRF5ai2HgIUneqqsW09hBZx3IDWl+/HDTNJAAARIgkAICIvX25Lyvd5PMh9hfcqleMG7G0Fc9wwkwQAECGSAAAiRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIJACACJEEABAhkgAAIkQSAECESAIAiBBJAAARIgkAIEIkAQBEiCQAgAiRBAAQIZIAACJEEgBAhEgCAIgQSQAAESIJACBCJAEARIgkAIAIkQQAECGSAAAiRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIJACACJEEABAhkgAAItq39QAoTBWVo5p1/eqqsXtpJMBe1dwHe25yCCJKJJEFLT9KNl6CYxYAbUsksSda4bljg1VoJgBamUiiGTJvoxu+eEOzlnzXnXdluGq1BLmpuY/6XJD2yEORE0mkl7aNWn5wbLyEpg5eagmA1iGSSCVFHu3tZ431lx8NpsTYpBIAe4lIIqKpNmqr6fQUwWRiCYC9RCTxAbmWR40lRtJ4bsnEEgDZJZL4l2ge5U4bNZAcWHRiSSoB0HIiiRBihZSzedRAdGKponKUTgKghURSscvfPKqvcSqZUgKghURS8SqMPKpPKgGQRSKpSDUopHzPo/qiqaSTAGiu0rYeAG2ggAspqcFGFcbf4ASgNZlJKi7FkEdJDaaUvPQGQLOYSSoiRVVISaaUANgzZpKKRf04KJI8Smo8pWQ+CYC0zCQVhWIupKT6G24+CYC0RFKBq6gcpZCSGnSSVAIgBS+3FTJ51JiX3gDIkJmkgqWQUvDSGwBpiaTCpJDS0kkApCaSCpBCypBOAiAFkVRoFFKz6CQAmiKSCpZCypAdBUCUSCooybkQv/ibJbm7TCYBkCSSCodCagmdBEADIqlA+NWeRXYmAEEkFQYna2eFk7gBqE8kFRSF1EJ2IABJIinvORUpu5ycBECCSMpvfpHvVXYvQDETSXnMqUh7iZOTAAgiqTAopKyzSwEQSfnKDEersasBipNIynvmPPYSOxagyImkvOQdba3DO90AiplIyj9+YbcJux2g2IikPGYaqRXYyQBFSyTlGfMZbcjOBygqIilfmeFoNXY1QHESSfnETEab8yMAKB4iKS+Z22hldjhAERJJAAARIilv+GyktuUzkwCKjUgCAIgQSfnB7EVO8eMAKAYiKc94ra0N2fkARUUkAQBEiKQ84JTt3OH0bYDiIZIAACJEEgBAhEjKdV7WyVl+NACFTSTlDSck5Qg/CIAiIZIAACJEEgBAhEgCAIgQSTnNJyTlJp+WBFAMRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIpNzlrW25zBvcAAqeSAIAiBBJAAARIgkAIEIkAQBEiCQAgAiRBAAQIZIAACJEEgBAhEgCAIgQSQAAESIJACBCJAEARIgkAIAIkQQAECGSAAAiRFLuqq4am/jirjvvatuR0Fjyh5L8MQFQYEQSAECESAIAiBBJAAARIgkAIEIkAQBEiKSc5g1uuclb2wCKgUgCAIgQSQAAESIJACBCJOUNpyXlCD8IgCIhknKdU4Nzlh8NQGETSQAAESIJACBCJOUBn5aUO3xCEkDxEEkAABEiKc+YTGpDdj5AURFJ+cGLOznFjwOgGIgkAIAIkZQ3nL7dtpyyDVBsRBIAQIRIyksmk1qZHQ5QhERSPvFCT5vzIwAoHiIpX5nbaDV2NUBxEkl5xkxGG7LzAYqKSMpjZjhagZ0MULREUv4xn9Em7HaAYiOS8pLPTGodPhsJoJiJpLynk/YSOxagyImkfGVuo9XY1QDFSSQVAnMeWWeXAiCS8lj9GQ6/1LOo/s40jQRQtERSfvMrfK+yewGKmUjKe97pll3e0QZAgkgqKDqphexAAJJEUiFwclJWOBUJgPpEUoHwSz2L7EwAgkgqJE5OagmnIgHQgEgqKDppzygkABoTSQVLJ2XIjgIgSiQVGidxN4uTtQFoikgqQDopQwoJgBREUmHSSWkpJABSE0kFSyeloJAASKt9Ww+Avai6amxF5ajE14ksuOGLN7TpiNpeg15USAA0xUxSgauuGmtKKanBBJJCAiAFkVQUdFLwEhsAzeTltmJRzC+9eYkNgD1gJqmINIiDIplSUkgA7BkzScUlkQhFMqUkjwBoCTNJxagYppQUEgAtZCapSNU/RSkU1pRS4+ZTSADsAZFUvBq89BbyP5XkEQBZJJKKXWGkkjwCIOtEEiE0evUt5E8qRU+oUkgAtJxI4l8aTymFegmSa7XU1Mnm8giAbBFJfEA0lUIuTSzJIwBah0giIhkcTU0shdYNphQfUqCNANhLRBKpNDWxFPZ+MKX99CZ5BMBeJZJIr6mJpaTGQdPcbMr8Ay21EQCtQyTRDGlrKSnrn+KtjSDHFeRn91PkRBJ7okGypG2mlq8CAFqZSCILGgdNc7NJEgGQa0QSe4XogSLhwU4BK23rAQAA5CKRBAAQIZIAACJEEgBAhEgCAIgQSQAAESIJACBCJAEARIgkAIAIkQQAECGSAAAiRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIJACACJEEABAhkgAAIkQSAECESAIAiBBJAAARIgkAIEIkAQBEiCQAgAiRBAAQIZIAACJEEgBAhEgCAIgQSQAAESIJACBCJAEARIgkAIAIkQQAECGSAAAiRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIJACACJEEABAhkgAAIkQSAECESAIAiBBJAAARIgkAIKJ9Ww+gRSoqR7X1EIA847gBZMhMEgBAhEgCAIgoqaura+sxAADkHDNJAAARIgkAIEIkAQBEiCQAgAiRBAAQIZIAACJEEgBAhEgCAIgQSQAAESIJACBCJAEARIgkAIAIkQQAECGSAAAiRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIJACACJHUIt+95b8rKkeNe+rZpq7wlR/cXFE5avK0l1evXVdROeqbP761NYfX2L0PjauoHFVROWr5ylV7aRWtvKWts7q6urq/jBt/2fVfPfOST1VUjnroyaf26upgb8iL49XOnbsSx6jkvzMv/tQnrv3y7ff8cf2G97K+usy3dPjln73omhuyPgBynEhqkQuHDwkhTJg8Nfrdde9ueHXm7K77dDn7tFNadVhNq3p/qE2Nmajxk6b8csy9i5ct37lzV1uPBfZQ3h2vEnbu2rVsxcoHH59w9Y3ffve9jW09HIpL+7YeQH474+RBPfbrPnve/OUrVx18YJ8G333q+Rdqa2vPHXxWeVnZAT17VFeNbZNBJs17a+HiZctPHNBv7oKFEyZPve6Ky0pKSrK+llzY0qx7/qVXQgj//cPvnHHyie3bt2vr4cCeyKPj1T5dOj//8H2Jrzdu3lLz5oKbf333qjVrH3qi6vorL8/iitp8S8lxZpJapLS09IJzPhpCqHruhcbfTUzbjBg+pJVH1ZTxk6aEEC4+b/gZJw9a+Y/VM+e82dYjyhur1q4rLS09+7RTFBL5K7+OV0ld9+lyZsVJ139mdAhh0dLlbT0ciouZpJYaMXzI/Y8+UTV56nVXXFb/8oVLlv5t8TuHHfyhAcf2DSGsXrtuxFXXDz694rb//Hb9q9W8+dafH3189twFGzdv2q9bt9NOPP7aT196UJ/eIYSt27YPG311/75H/+H2mxNX3rFz59BLr965a9d/ffPLlUMHJy4cO/6ZW+8c84OvfvGic4emGOeu3bsnvvBSeVnZ4NMr2rdrN/WV6vGTnj9pYP892+qa+W/9ZdyTs+bO37hpc+9ePU4+fsDVl16SeG7aeEvfWrTkii9988LhQ677zOjf3vvAazPf2LBx0x9uv3ngccekXtSLr834+o9u+cIVlzXYt+dcelX3rl3H/eGOpoY3f+Gix5+Z/PqceStWrW7fvl3fIw6//OLKoWeenrxC6iHV96vf33f/o08kvq6oHBXqPcdNu5a0++pfV2j6PgDZlS/Hq6Z077bvHtzqr9NnPjDuyUXvLNu0eUufA3qe0P+4Kz4+8sjDDmlqS2vr6v7v4xMeferZFatW79+92/nnnP2FD+6uBI/cYiCSWuroww899qgjFry9ePa8+Sf0Py55+YRJU8L7JwE05bGnJ93ym3tq6+oS/12zbv34SVOmvlw95rafHHXYoZ07dfzwMX3nLPjb1m3bOnfqFEKYPXf+zl27QgjVs2qSB53q2TUhhIpBA1OPc9qrM97buGnIGafu06Xz2aed0qG8fPK0V2764rUdO3RIXud7P/vlsy+89J0vXffJynNTLOqRqok//+2Y5LCXrVi1bMWqpX9fcc+tP05xq3Xvbrjmq99dv2FDyxeV1pVfuen//2dHmDln3sw58776hauv+PjItEPK7lrSbmDq+8CeDQyaki/Hq/o2b9laM/+tMX95OIQw/OyP1P9WJoesCZOn/uj23yT/+87yFe8sX/F6zbwUz7J+dsfvkqe3r1qz9t6Hxi1csrTu/Q3PZG9kvnXkOJGUBRcOH7Lg7cUTJk9NHnRqa2ufnvJiaUlJYnI7avGy5bfeOWa/7t2+/LkrTzvx+K777rNm3fqxE565/5EnfnbH78b84qchhIoTBsyeN//1mnlnnXpyCKF6dk1paelJA/q/NqvmXyuqq5tRM/egPr0PPKBX6kGOnzwlhPCxj54ZQujcqeOZFSc999Irz7/06gVDmxxh1N8Wv/PzO39fF8Il5w0bffGIg/r0Xr9hQ/WsmjkL/pb6hi/PmHX04Yfe/J2v9u97dOdOHVuyqLQGHNt39MWVHz6mb+9ePTZt3vJS9eu33/PHu+978KJzh+7bpUuKITV247VX3XjtVaNv+NqSZX9/dfxDzVpL2g3M5D4A2ZUXx6vNW7YmJm6TjjzskFu++/WKE5pRVwmPVk0MIfzblZdfdO7Qbl33Xb123ay586e+/FpT15/xxtxxTz3bobz8K5+/cthZZ5SUhOemvfqrP9y3fceOLp06Zb43KAzOScqC84ac3b59u0kv/DXxtCmE8OrM2WvXv3vKoIG9e/Vs6lZjxz+ze/c/f/a9b44YNrjn/vuVl5Ud1Kf3jZ+/6qxTT541d35ieqNi0PHh/edeIYTXZtX063vk0LNOX7123dK/rwghvPX24vc2bkr7tOzd9zb+dfrrHTt0SL5vJVFLiXJK+l/f+Vp11dg000gTnqmtrf1k5bn/ceMNRx9+aKeOHQ7q0/uS84d//8Y0b47tUF7+v//re6ccPyCZI3u8qLT++Mtbzh9y9iEf6lNeVtZjv+4XnTv0c5d/cvuOHbPmzk89pOyuJe0GZnIfgOzK/eNV1IpVq2fOeXP37n/WvzCTQ1YIoby87HOXf7JXj/3Ly8oOPrDPhcOH/OIHNzV15fGTng8h/NuVl1828oIe+3Xfv3v3URee9+/XfLq5e4PCYCYpC/br1vUjp5z0wivVL7wyffjZZ4T332R74bAhKW5V8+aCEML13/7PEEKoqwsh1IWQnNFd+Y+1+3fvPrDfMR3Ky6tn1YQQNm/ZOn/hoqtGXXLKCQNCCK/Nqjn0oA9Nnz0nhJD22dUzU17cvfufQ844tVPHf724dtapJ3Xq2GH6rJrVa9cd0LNH5htbM/+tEMJlIy/I/CYJA47r2+AQvMeLSmv5ylV/evix6bPnrF63rv6b9levXZd6SNldS9oNzOQ+sMfDg6jcP16FD767bdv2HUuWLb/rvv/z0JNPbd2+/Ydf+/dmbe/HPvqRN95c8K2f/Pzi84Yd3+/Ybl3TnNW04O3FIYTKYR+YVBsxfMjt9/wx+V+P3OJhJik7EseXquemhhC2bts29eXqzp06nnPmaSlusmHT5hBCbUJdXW1dXf3XvHft3h1CKGvfftCH+y1csnT9hvdm1Mytra09ddDAIw45uFeP/RNHotdm1ZSUlCQOQykk3teWmD1KSMwq1dbVJcacuU1btoYQDuydZra8sd49G+bIHi8qtcVLl1/5lZsee3rS8pWrGnys0c6dO1MPKbtrSbuBmdwHIOty/HjVQKeOHfr1PerW//hW504dqyZNWbNufbNuPvqiyh9948vr3t3wzR/fOvzyz37881/61e/vW/fuhqauv3nL1nbt2jWonH27dKl/+qZHbvEwk5QdZ512ctd993l5xsx339s47bUZ23fsGPmxc+o/qBrbp0vnEMKTf7q7T8rJjFNOGPDqzNnTZ895480F5WVlidMITj7+w3+dPnPnrl2z5s478tBD9u/eLcUSFi5Zmnhu9O2bb2v83fGTplxz2Scy2caEfbt0XhnCyn+sOeLQgzO/VQihtLThZzKlXVS70tIQwq5dHzji7Ny5a+u27d27dm1qRfeNfWzzlq2VQwd/5hMjDzqwd8eOHUtLSh6pmvizO36XdkiZy2QtaTcww/sAZFcuH6+a0qljhwMPOODtd5YuXrq8V4/9M79hSUnJiGGDRwwbvHXbtgVvL5k+u+Yvj42fPO3lB357W/0zFJP26dJ55eo16zdsqN9Jm7Zs2b5jR/3rBI/c4mAmKTvK2rc/b/BZu3f/85kp0yZMnhJCuHD4OalvMvC4viGERyZMTH21UwcNDCFUz3qjenbNCf2PKy8vCyGcOuj4jZs2PzLhmW3bd6R9gT/xvpWmvLN8RbNOlE68ST4rf5cj7aL23adLCGHR0mX1L5xWPaO2tjbFYpetWBVC+Mb1n+175OGdO3UqLSkJIUx7bUbLB9zctaTdwAzvA5BduXy8asq27TtWrl4dQigrK9uzJXTu1OnEAf2+cMVlV426ZOXqNX+tnhm92rFHHRFCeOr5F+tfOGHSB2bcPXKLh0jKmsS7Zx98fMLrNfMO7H3AiQP6pb7+6JGV7dq1+9PD435+5+//tvidrdu2v7dx05sLF/3Pg498o94fEjqu71H7duky9ZXqRe8sSx5fEl/c+9C4EEJFyrnr2trap55/IYRwy3e/Xl01tsG/8885O6SrqAZGXXh+aWnpI1UTb/713QuXLN2+Y8eKVasfe2byT391V+YLyXBRfY84rEN5+bRXpz9a9eymLVvWb3hv/LPP3/zru1MvNvHGmTF/eXjNuvU7d+5auGTpD2/7TdYjKZO1pN3ADO8DkHW5ebyK2rZ9x5sLF3375tu2btu+b5cu/Y85qlk3v+6mH/x57ONvLVqyZeu27Tt21Mx/a+LUaaHeKUQNJD5O8+77Hhw7/pn1Gzas3/Deo1XP3vmnB+pfxyO3eHi5LWv6H3P0EYccvHjZ8hDCiGGD0/7FjyMPO+T7N95w86/venj80w+Pf7rBt5Jfl5aUnDSw/9RXqkO9Dxfp06vnwQf2Wb5yVWlp6UkDP5xiLS/PmLXu3Q19evU85yOREw6u+PjIp59/ceLUaV+77prysrJMPnTk6MMP/dYNn//Fnb9/7OlJjz09KXn5HnwuZdpFdezQ4bKLLvjz2MdvueOeW+64J3Hhxz565ssz4k8BEy4def7EqdMefHzCg49PSFxSWlp64fAh45vTgmllspa0G5jhfQCyLjePV0mNPwIgsfCbvnhth/Ly5CWZHLIWLV0+c86b4X/+XP/Cgw/s89HT43+i7pTjB1xy/vDHnp50651jbr1zTOLCMytOSrwPI7nJHrlFQiRl04jhQ+744/0hhBHDBmdy/QuHDzn2yMMfGPfkjDfmrnt3wz5dOh/Y+4CPnHLiyA9OfVcMGjj1leounTv173tU/QuXr1zVr++RiVfHm5L4nT36osp27SJ/T+O4o488cUD/mXPmvfjq9GFnnZHJmEMIo0ac1/eIw+5/5InZ8+Zv2bqtd6+eFYMGXDXqkgxv3qxFfemaKzp37PjExOfWrF/fq0ePiz52zmdHf2L45Z9Nsczj+x37659+f8wDDy9c8k5JSUn/Y46+9lOXrlq9JruRlOFa0m5ghvcByLocPF5FtWvXbv/u3U7of+ynLxk5sF/Dz8RPa8wvfjL+2Smvzpy9fOWqkpKS3j17Dj3r9NEjL+j8/oceNfbdL19/xCEHP1I1ceU/Vu/Xvdu5g8+84cpPVV51Xf3reOQWiZKmphwBAIqZc5IAACJEEgBAhEgCAIgQSQAAESIJACBCJAEARIgkAIAIkQQAECGSAAAiRBIAQIRIAgCIEEkAABEiCQAgQiQBAESIJACACJEEABAhkgAAIv4fi1kHu5TYIUAAAAAASUVORK5CYII=",
+        "alt": "A cylinder viewed end-on has circular outline; side-on has rectangular outline."
+      },
+      {
+        "type": "text",
+        "text": "An upright solid cylinder is turned so the lamp shines directly at its circular end in A, then at its curved side in B."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the expected shadow shapes A and B.",
+        "marks": 2,
+        "answer": "A: circle [1]; B: rectangle [1]."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why they differ.",
+        "marks": 1,
+        "answer": "The outline blocking light differs when the cylinder is viewed from the direction of the lamp."
+      }
+    ],
+    "misconception": "Use the stated orientation, not the pupil’s own viewing direction.",
+    "concept": "View direction changes outline",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=38",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Explain",
+        "Draw",
+        "Suggest"
+      ],
+      "pattern": "Explain shadow formation, represent outline, suggest a change to make shadow larger.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS05"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow shape and position"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-22",
+    "number": 22,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow shape and position",
+    "title": "Moving a shape sideways",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small lamp faces a large screen. A flat card stands between them. From behind the lamp facing the screen, a pupil slides the card to the left without turning it."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which way will its shadow move on the screen?",
+        "marks": 1,
+        "answer": "Left."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 1,
+        "answer": "The card now blocks the light travelling towards a region farther left on the screen."
+      }
+    ],
+    "misconception": "Specify a common viewing direction.",
+    "concept": "Object position and shadow position",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=39",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=49",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Suggest",
+        "Identify"
+      ],
+      "pattern": "Match projected sizes and positions, suggest smaller shadows, identify light property.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS10"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow shape and position"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-23",
+    "number": 23,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow shape and position",
+    "title": "A star and a missing point",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A flat cardboard star blocks light from a small lamp. A pupil removes one of the five star points, keeping the card at the same position and orientation."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How will the shadow outline change?",
+        "marks": 1,
+        "answer": "It will have four points rather than five (with the cut-off region)."
+      },
+      {
+        "label": "b",
+        "prompt": "Why?",
+        "marks": 1,
+        "answer": "Light can reach the part of the screen previously blocked by the removed point."
+      }
+    ],
+    "misconception": "A shadow changes when its blocking outline changes.",
+    "concept": "Changing the blocking outline",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q6(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_Nanyang_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_Nanyang_Exam_Papers.pdf#page=9",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Interpret projected outline and changes to shadow.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS01"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow shape and position"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-24",
+    "number": 24,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow shape and position",
+    "title": "Two shapes in line",
+    "marks": 2,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small lamp shines towards a screen. A wide solid square card is nearer the lamp than a small solid circular card. Their centres lie on the same straight line. The circular card is entirely inside the square card’s shadow region."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe the combined shadow outline on the screen.",
+        "marks": 1,
+        "answer": "Square."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why no separate circular outline appears.",
+        "marks": 1,
+        "answer": "The square already blocks the light that the circular card would block."
+      }
+    ],
+    "misconception": "Ensure the second card is fully within the first shadow; not every overlap gives a square.",
+    "concept": "Overlapping shadows",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=38",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Explain",
+        "Draw",
+        "Suggest"
+      ],
+      "pattern": "Explain shadow formation, represent outline, suggest a change to make shadow larger.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS05"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow shape and position"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-25",
+    "number": 25,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow size and distance",
+    "title": "Moving the card towards the light",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small lamp and screen are held fixed. A pupil moves a flat card towards the lamp along the line joining lamp and screen."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How does the shadow size change?",
+        "marks": 1,
+        "answer": "It becomes larger."
+      },
+      {
+        "label": "b",
+        "prompt": "State one other factor kept the same.",
+        "marks": 1,
+        "answer": "Size or shape of card, or position of screen/lamp."
+      }
+    ],
+    "misconception": "Specify fixed lamp and screen.",
+    "concept": "Object distance and shadow size",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q40(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=38",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Explain",
+        "Draw",
+        "Suggest"
+      ],
+      "pattern": "Explain shadow formation, represent outline, suggest a change to make shadow larger.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS05"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow size and distance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-26",
+    "number": 26,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow size and distance",
+    "title": "Moving the screen",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small lamp and card are fixed. A pupil moves a large screen farther away from the card along the light path."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How does the shadow size change?",
+        "marks": 1,
+        "answer": "It becomes larger."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest how to make it smaller without moving the lamp or card.",
+        "marks": 1,
+        "answer": "Move the screen closer to the card."
+      }
+    ],
+    "misconception": "Assume a spreading beam from a small source.",
+    "concept": "Object-screen distance",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=39",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=49",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Suggest",
+        "Identify"
+      ],
+      "pattern": "Match projected sizes and positions, suggest smaller shadows, identify light property.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS10"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow size and distance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-27",
+    "number": 27,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow size and distance",
+    "title": "Moving the lamp",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small lamp, a solid card and a screen are aligned. The card and screen remain fixed."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest how to make the shadow smaller by moving only the lamp.",
+        "marks": 1,
+        "answer": "Move the lamp farther away from the card."
+      },
+      {
+        "label": "b",
+        "prompt": "What happens if the lamp instead moves closer to the card?",
+        "marks": 1,
+        "answer": "The shadow becomes larger."
+      }
+    ],
+    "misconception": "Brightness alone does not set shadow size.",
+    "concept": "Light source-object distance",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=39",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=49",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Suggest",
+        "Identify"
+      ],
+      "pattern": "Match projected sizes and positions, suggest smaller shadows, identify light property.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS10"
+    },
+    "skills": [
+      "Predict",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow size and distance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-28",
+    "number": 28,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow size and distance",
+    "title": "Reading shadow heights",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A 4 cm tall card is placed between a small lamp and screen 60 cm apart. The lamp and screen remain fixed."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Lamp-card distance (cm)",
+            "Shadow height (cm)"
+          ],
+          [
+            "10",
+            "24"
+          ],
+          [
+            "15",
+            "16"
+          ],
+          [
+            "20",
+            "12"
+          ],
+          [
+            "30",
+            "8"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "At which tested distance is the shadow tallest?",
+        "marks": 1,
+        "answer": "10 cm."
+      },
+      {
+        "label": "b",
+        "prompt": "State the relationship shown.",
+        "marks": 1,
+        "answer": "As lamp-card distance increases, shadow height decreases."
+      },
+      {
+        "label": "c",
+        "prompt": "Predict whether the shadow at 25 cm will be taller or shorter than at 20 cm.",
+        "marks": 1,
+        "answer": "Shorter."
+      }
+    ],
+    "misconception": "Do not extrapolate a constant numerical decrease from these data.",
+    "concept": "Distance data and trend",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q11(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Explain",
+        "Predict",
+        "Interpret data"
+      ],
+      "pattern": "Explain shadow creation and predict change from distance data.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS02"
+    },
+    "skills": [
+      "Interpret data",
+      "Predict",
+      "Conclude"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow size and distance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-29",
+    "number": 29,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow size and distance",
+    "title": "Two identical cut-outs",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two identical cut-outs are tested one at a time. The lamp and screen stay fixed. Cut-out R is 12 cm from the small lamp; cut-out S is 24 cm from it."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which casts the larger shadow?",
+        "marks": 1,
+        "answer": "R."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using its location.",
+        "marks": 1,
+        "answer": "R is closer to the lamp, so the blocked region spreads out more before reaching the screen."
+      }
+    ],
+    "misconception": "Keep object size and source-screen distance constant.",
+    "concept": "Compare object positions",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q38(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=39",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=49",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Interpret information",
+        "Suggest",
+        "Identify"
+      ],
+      "pattern": "Match projected sizes and positions, suggest smaller shadows, identify light property.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS10"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow size and distance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-30",
+    "number": 30,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Shadow size and distance",
+    "title": "A larger card",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A small lamp and screen stay fixed. A 3 cm square card and a 6 cm square card are tested at the same position, face-on."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which card casts a larger shadow?",
+        "marks": 1,
+        "answer": "The 6 cm square card."
+      },
+      {
+        "label": "b",
+        "prompt": "Why must both cards be tested at the same position?",
+        "marks": 1,
+        "answer": "So differences in shadow size can be attributed to card size rather than distance."
+      }
+    ],
+    "misconception": "Do not change size and position together.",
+    "concept": "Object size and shadow size",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Predict",
+        "Fair test"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Predict",
+      "Fair test"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Shadow size and distance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-31",
+    "number": 31,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Investigations and data",
+    "title": "Reading the reflection graph",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAzQAAAFyCAIAAACsjgh4AAAw/ElEQVR4nO3dZ3wUZdfH8bMhPaSSSgk1NBEISBMhSDe0qFSBiIgCihQVaaIoRcWCIEoUBYxivKUrXVBAipCEgLQAIZBCiKmbBmSXsM+LvZ+9YyguIexOdn/fV9lrz15zZuYT8mdmdkal0+kEAAAAymBj7gYAAADwP4QzAAAABSGcAQAAKAjhDAAAQEEIZwAAAApCOAMAAFAQwhkAAICCEM4AAAAUhHAGAACgIIQzAAAABSGcAQAAKAjhDAAAQEEIZwAAAApia+4GLJlGo+0YNszw0kalquriXL9OYGjXkP69utmoVPc0202dLnLNhs279lzJyNRotIbxDq1bLpn7ZoU1/WB0H/qcs6Pjz6uW3akgIyu7T/jYkPZtPnpr2p1GjHEu8dLwCa/37d7l7Vcn3G/TZlVmi5Vva9y/2R8uPhJ3YtPKzx0dHCp88gpZqaTUtMHjJk98fuTwJ/tVYG8AYEYcOTOdmzpdfmFR3Mkz85dEzF98x5hyJ2s3b/981Q9JqWmlk9mDkJKW3iZ04Mz3Fz3QpZiXNazj/TuTkLhjz/5nB4U9iGR2q/LtlNo1q/fq8tiKqLX5hUUPqDEAMDGOnD1wVV2cf18TKSIlJSUZWdk/bd7+/bqff975W/jAsNo1qxs/z/4jsSLyydvTO7QOtrWtIiLq/IIeQ597QG2bna93teita83dhVKYZWss+zaqqrPz0316PqD5K2qlnh0Utu23fT9s+GXcyKH3PxsAmB1HzkynSpUqAX6+k54PD6pXR0TOX7x0Tx/PzM6xsbHp1O4RfTIDHqjUK+l/Hj3WrVMHB3t7c/fyL+rXDmxYr86mHbtLSkrM3QsAVACOnJmNk6Nj6Zcnzpz7bv2m46fO5hcWeLq7twtuPuaZQTX8/URk8deR36//WV/WJnSglDoad1t3mep/NfHnftjwy7FT8fkFhX4+1Vo3b/bsoLCaAf6rftrw+arVIvLrvgO/7jugL3739YlPdO1s5OQ3dbr/bNqyftuvaekZXh7uvR/v9MLwweXYPre9IOnmzZs/bNy8cfuuK39nGiYPHfnirRe0ZeXkLlnx3cGYuGvXr9evHTh2xJCObVrp3/rXdSzNcBHbiyOGfL5q9ZG4v9T5Bd98PP/hxg2N2RrxCYmbduw+evJ0WnqGrW2VoLp1hg4I7dqxfelFGLPFbt0ahsZeHjX8Tmt6T1usjJ93/qbT6Xp27lh68I8jsa/Oee+F4YNf/GeHjw8K93Bz2/DN0nvqrfRK3X2nHIyJW73hl8SklILCIn9f7xZNGw9/sl+92rUMU/UMeWzpyu8PxsR1avfIXVYKACoFwpnplJSUZGTn/PTLtvOJl1xdXFo0bWx4a+P2Xe999uVNnU7/MjM7Z/OuPXsPRS//aG792oH3tBRjplq3defCz5cbalLS0lPS0pMvp335wbv3P/n7S7/asO1X/c/pmVmrftqQcClZ9/8fuU/zl0T8vPO3f508R503asqMvzOz9C/PnL/w6pz3Ij54N7hZk/ItNztXPWryjBy1uvSgMVtj5MQ3/veBYok7eTru5OnJLzxb+ur1+9li/7qmRm6xW/159LiNSvVQoyBj2ihfb0basnvvnI8/M7xMSk1LSk07euK0IQuKiP636c+jxwlnACwA4eyBKyy6qj/cZeBTzevdqROrujjrX15MSf3gi+WeHu6vjB7ZLri5m2vVzOyctVt2fL/u5/eXfrX8w3mTxoRPGhM+ZPyUSymXD2/+6S7L+tepROT8xaSFX3ytEwnr1W3IgD41/P1y1OroYydOnj0vIqMGP9ntsQ5PjZnQo3PHBdOn3OvksX+d2rDtVwd7+4nPj+z2WAeVSn7bf3jxN5HXi4tdnJzuc0tGHzvx887fnBwdJj4f/vij7VQq1b4/oxctX3X12vUykx+MiWvcoN67r09s3KBeXkHBZyu+/3XfgdXrf9bHgrus450cij3WoE7g/OmTmwY1cHZyNHJriEizRkFDBoQ+1DDIz6daQWHRgeijH3+5MiLyx/49u7q6uNz/Frv7mhq/xcq4dr34XOKlOoE19StbPnfvrYy77JT1W3eKyLiRQ/v37Oru5pqRlX3sVPzeQ0dK1zQJqmdjYxN38nS5uwUA5SCcmZqNSvXCM4Mead7MMLJ2844bN0ren/l6y4f+eyythr/fpOfDL6Vc3n8kNket9vLwMHJyY6Zat2XHzZs3B/bpNe3lFww1NXr7hfXufv+Tb971u4iMGzl0cL8n9DUD+/a6UXLj4y9XGrkKd7Fl9x4ReenZZwb26aUfCevd/caNkg++WF6m0tXFZfG7s7w83EXE2cnxzUnj9/0ZrU+f5eNgb//pOzP9fLwNI0butZWL3jN8pJqnR/+eXXPz8peu/P7YqfhObVuLyH1usbuvqfFbrIz0zMySkhIfLy9jeihfb/fE3t5u9NCnVSqViNQM8K8Z4N+3e5fSBQ729m5VXS6n/30/DQOAQhDOHjjD9WFFV6/9efTYgs++fG/pV9X9fdsFt9AXnDhzVkTGTntLRESnExGdiOHE05W/s4wPZ8ZMdSL+nIgYooDxjJn87IWLIhLa7R8Xb/Xp3qVCwpl+8p4hj5Ue7P14p1ujRvOmjfSZQM/ZybG6n2/qlfRyL7pZ46DSyUyM3mupV9K/XbMx5vjJjOzs0vdAycjKLr1S5d5id19T47dYGeq8fBFxc61qTA/l6814PTo/+teZs1PnLhzQq1vzJo3c3VxvW+bu5pqUmlas0Sj/GwwAcHeEM9NxcXbq9lgHO1vb19794OOIlT9GLNLfh1ZdUCgiN2/evO2ntDduGL8IY6YqKLoqIgF+PvfYvlGTFxZdrVKlSpk06eriUiE3yiq6eq1KlSql/96LSFUX51sn93R3KzNia2dbcofOjeHn7V1mxJitcTE5dfRrMwuLrt5aoNFo9D/c5xa7+5oav8Vu6z6vFKyovTCkf6hr1aprN29//d0Pbup0NQP8u3RoO+Lp/tU8PUqX3bypExGV3Nu9nQFAgQhnpta5fZuHmzQ8cebc3oNHHu/YTkT0F5/98m2Ev0/ZBHCvjJnK1cX5isiVvzPrBtas8Mmrujhfycgscyq2oKjoenHxPS3rtlycnUoySnLUeaXTRmHR1QqZ/O5sbMr+yTdma0Su3VhYdDW0a8iIp/rVCPBzdHS0UanWbd35/tKvSs+jwC3m4e4mIvmFhWXGq9jYiIhW+4//MGg02qvXrnu4lY1iFUWlUvXpFtKnW8jVa9fOXrgUc/zEDxs3795/aPXnH+mv29PLLyx0dnK0t7d7QG0AgMlwnzMzeCasn4gY7o7xcOMgEVm3Zef9z2zMVPp7QPz0y7Y7FdhW0f8BLvscAmMmb1S/rohs+/2P0oNbdu29e9tGalivrojs3Hug9OD2PX/cofxu7rSOxjNma6SkpYvIa2OfC6pXx9nJSX+gVH8zYQNlbjF/Hx8bGxvDuVcD16ouIpKYnFJ6cH907J2OIN6Tf90pzk5Owc2avDB8cPjAsCsZmQej4wxvXS8uLigoLHO/GACopAhnZtC1Yzt/H++/zpzVXxw9pF9olSpVvl2zYeEXX5+/mHT12vW8/IIzCYkrflz32rsf3NPMxkw1sG9vGxubdVt3zl8SkXAp+XpxcVp6xsYdu+f9/xOlPD3cVSrVybPnU9Ku3Cx1YsuYyft07yIiEZE/rt28I0etzlHnrd/66xffrr7vbSYi0qdbiIgsi/xhw7Zfc9R5uXn5m3bs/mzF9+WY6k7raDxjtkaAr4+ILP9hTWZ2jkajTbiU/PZHn5UJZ8rcYk6ODo3q101KTSu6eq30eFDd2g729vsPx6zf+mtBUVGOOm/zr7/PXxJRId3eaae8+Mbs79ZuOpd4qejqtevFxSfiz+3cu1/+edb1zPnEmzpdcLOmFdIJAJgXpzXNwMbGZnC/J5as+G71+l/em/Fqvdq13pw0fv6SZWs2b1+zeXvpytK32TSGMVM1qBM4dfzzH37x9cbtuzZu32UoaPXwf/+wOTo4tHq4aexfp54a84p+RH8vUGMmf6R5s7De3Tdu3/XBF8sNV513bNNK/y2E+9Q2uHnf7l0279qz4LMvF3z2pX7wsbatj5+Kv9enJtxpHY2fwZitMahf75179/+4acuPm7boR2xsbPSrYChW7BZrF9zizPkLf52J79A62DDo6OAwuP8T363d9N7SL99b+t8Je3TueCg27g7T3IM77ZTE5NS4k2dkxXeli2sG+Hdu/79bmh0/HS8i7YKb338bAGB2HDkzj7Anujs5Ovx24M/0zCwR6du9S+SnH/TpFuLv421na+vp7ta0YYMxzwxa9PaMe53ZmKkG9un11Ydzu3Ro6+nuZm9nV6t6wFOhPd6a8rKh4O1XJ3R5tJ2ba1X9zQvuafIZr4yd8sKowBrV7Wxtfb2rjXi6/8JZU8vMU26zJ780cfTIWtUD7Gxt/Xy8nx0U9taUlwuKisrxvcI7raPx/nVrNG/SaMm8N1s0bezi7FTVxbltcPOI999p27JsgFDmFuvfs6tKpdq572CZ8Qmjho8dMSTA18fWtkqAn+/YEUPmTp1YIa3KHXbK8g/nhg8Ma1S/rn4z1q8d+MLwwasWvedc6lZtO/cdqObpUfrxAwBQeakq6tbtgFn8vPO3uZ9+Eda7+6yJ48zdS+Vg/BZ75c25f505t+OHryvky7YPzoWk5KHjXx099Onx4cPM3QsAVABOa1YMwzMAoreuNW8nlm3Fj+ucnRzbt2oZ4OeTk6ve+2dMxHdRItIzpOO/ftY63c8We+nZZ56dPH3tlh0jnur/4Dstv1U/bXCr6lL6iVgAUKkRzlCZZOXklrnAS0T6du/SpsXDZulH+e5nizUJqt+ry2Pfrf15YJ9eij14lnw5befeAxOfH3mft8wFAOXgtGbF4MiZaWTnqr9bu+nPo8evZGSISJ1aNfv1ePyp0J42FXSFluVhiwFApUM4qxiEMwAAUCH4tiYAAICCEM4AAAAUhHAGAACgIIQzAAAABSGcAQAAKAjhDAAAQEEIZwAAAApCOAMAAFAQwhkAAICCEM4AAAAUhHAGAACgIIQzAAAABSGcAQAAKAjhDAAAQEEIZwAAAApCOAMAAFAQwhkAAICCEM4AAAAUxNbcDZRHjlp9MObYwZi4w0eP5RcW9ejcccH0KbetzMzOWRYZdTAmrqCwKMDPJ7RrSPjAMFvbKvdaAwAAYBqVMpxNfmvBmYTEfy1Lz8waNXl6dq5a/zIpNW1ZZNTx0/GL5sywsbExvgYAAMBkKmX+qObl2adbyPxpU+a89spdyhZ+vjw7V93yocY/RXx6YGPUkrmzvDzcD8bEbdqx+55qAAAATKZShrNFc2bMee2VniEd3Vyr3qnmSkbmH0dinZ0cP5o9rW5gTXt7uw6tg2dOHCciazZvN74GAADAlCplODPG4aPHRSSkQ1t3N1fDYOd2j3i4uZ6/mKQ/j2lMDQAAgClZbDhLTE4VkaZB9UsPqlSqJkH1RSQxOcXIGgAAAFOy2HCWq84TEW8vrzLj3l6eIqLOyzeyBgAAwJQsNpwVazUiYm9X9uuo9nZ2IlJcrDGyBgAAwJQq5a00jOFgZy8iGu2NMuMarVZEHBzsjawxXlTEYhFJSL5czo4BAIDCNAisYfqFWmw48/RwF5GsnJwy41k5uSLi4e5mZI3xho2bJCLRW9eWs2MAAAALPq1ZL7CmiJw+f6H0oE6ni09IFJF6gbWMrAEAADAliw1n7Vq1EJG9h6Lz8gsMg/sOx+Tm5QfVrV3N08PIGgAAAFOy2HAW4OvTqW3rq9euTZ238GJKqkarPRR7bMGSCBEZ1Le38TUAAACmpNLpdObu4Z4ti4xa8eO6W8cDfH1+XrXM8PJKRuaoyTNy1OrSNR1aB3/6zv+em2lMjTHahA7U/8A1ZwAA4H5Y7JEzEQnw9fn+s4V9ezzu5eFhZ2tbq3rAuJFDP357WunUZUwNAACAyVTKI2cKxJEzAABQITg+BAAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFMTW3A08WIdi41av33wxJTUvv8DPx7t5k4bPDXkqsEb1MmWZ2TnLIqMOxsQVFBYF+PmEdg0JHxhma1vFLD0DAABrptLpdObu4UH5fNUPq35aX2bQ3s5u8dxZjzRvZhhJz8waNXl6dq66dNmjjwQvmjPDxsbYI4ttQgfqf4jeurb8HQMAAKtnsac1M7NzItdsEJHnhw3c+t1XBzZG/fD5xx1aB2u02k+Xf1u6cuHny7Nz1S0favxTxKcHNkYtmTvLy8P9YEzcph27zdQ7AACwXhYbzi4mp97U6Vo0bTxu5FCfal729nZBdWvPnz7ZRqVKuJRsKLuSkfnHkVhnJ8ePZk+rG1jT3t6uQ+vgmRPHiciazdvN1z4AALBSFhvOfKp53fEtL0/Dz4ePHheRkA5t3d1cDYOd2z3i4eZ6/mJSmXOdAAAAD5rFhrO6gTXbt2px/HR8xHc/ZmbnaLTahEvJs97/9KZONyysr6EsMTlVRJoG1S/9WZVK1SSovogkJqeYuG0AAGDlLPnbmh/OfmNZZFTUxi3fRP33Iv0AP9+Zr4x98okehppcdZ6IeHuVPczm7eUpIuq8fFM1CwAAIGLBR85EJCsn98KllGvXrxtGctV5Zy9cLNZoDCPFWo2I2NuVDan2dnYiUlysEQAAABOy2CNnBUVFz7/2Zm5e3osjhvTt3sXT3S358pWvVv+0buvOzJzcj9+api9zsLMXEY32RpmPa7RaEXFwsDd+iVERi0UkIflyxawAcO+GjZtk7hZMTf97BwAPSIPAGqZfqMWGs03bd+eo1U+F9hgz7L93IAuqW/v9Ga8OGT9l35/RiUkp9WrXEhFPD3cRycrJKfPxrJxcEfFwdzN+ifq/i9znDDAls/y7CQAPlMWGs6TUyyLSJKhB6cEqVao0rFc3KTXtUuplfTirF1hTRE6fv1C6TKfTxSckiki9wFqm6xioIL3Dx5u7BVPYHrnM3C0AwANhsdecuTg7i0j8P1NXSUnJ2QsXRaSqs7N+pF2rFiKy91B0Xn6BoWzf4ZjcvPygurWreXqYrGEAAACx4HDWvnVLEdmw7deV/1mfkZWt0WgTLiVPf++T5MtpLs5OzRo31JcF+Pp0atv66rVrU+ctvJiSqtFqD8UeW7AkQkQG9e1txv4BAIB1stjTmu1btegZ0nHn3gNffPvDF9/+YBhXqVSvjx3t7ORoGJn60phT5y7EnTwzeOxkw2CH1sEDenUzZcMAAABiweFMROa9MblNy+abf/094VLS9WKNu6tr8yYNn3myX3CzJqXLAnx9vv9s4ReRUQej4woKC/19ffp0CwkfFGb8U88BAAAqiiWHM5VKFdarW5gRB8B8qnm9PeVlE7QEAABwdxwcAgAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACkI4AwAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACkI4AwAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACkI4AwAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACmJr7gYeuJNnz69e/3PcyTOFRVdrVffv0bnj4H5PVHVxLl2TmZ2zLDLqYExcQWFRgJ9PaNeQ8IFhtrZVzNUzAACwWhYezv7z89ZPvlx5U6fTv0y4lJxwKblYoxkfPsxQk56ZNWry9Oxctf5lUmrassio46fjF82ZYWPDkUUAAGBSlhzOjsT99VHEChF5KrTHM2H9qvv7ZmRlb961x8XZqXTZws+XZ+eqWz7UeOYr42r4+8WeODnn46UHY+I27dj95BM9zNQ7AACwUpZ8ZGjR8lUi8nRozxkTxtauWd3O1raGv9/YEUNGPNXfUHMlI/OPI7HOTo4fzZ5WN7Cmvb1dh9bBMyeOE5E1m7ebq3MAAGC1LDacnUlITLiUbGdrW/oM5q0OHz0uIiEd2rq7uRoGO7d7xMPN9fzFJMO5TgAAANOw2HD21+l4EWnd/KHSqetWicmpItI0qH7pQZVK1SSovogkJqc8yB4BAADKsthrztIzskSkcYP6p84mfLbyu1NnE+xsbZs2bDDi6f7tW7UwlOWq80TE28urzMe9vTxFRJ2Xb8KWAQAALDecXb1+TUSyc3NfnDZbo9GKyPXi4sNxxw/HHZ/20gsD+/bSlxVrNSJib1d2O9jb2YlIcbHGpE0DAACrZ7HhzN7OXkQ279rTvlWLCc+NqF2zelZO7ndrN63bunPR16u6PtbOy8NDRBzs7EVEo71R5uMarVZEHBzsjV9iVMRiEUlIvlxBawDg3/EbBysxbNwkc7dgavq/qmbXILCG6RdqseHMy8NdRNxdqy58c6qjg4OI1PD3mz7hxQtJycdOxR8++tcTXTuLiKeHu4hk5eSU+XhWTq6IeLi7Gb9E/W9O9Na1FbQGAP6dWf7dBGAC1vzbbbHhrF7tWiJSp1YNfTIzaNyg/rFT8Tl5ef8tC6wpIqfPXyhdo9Pp4hMSRaReYC0TtQsAwL/pHT7e3C2YwvbIZeZuwcws9tuajzRvZmdreynl8vXi4tLj8QkXRMTb01P/sl2rFiKy91B0Xn6BoWbf4ZjcvPygurWreXqYrmMAAAALDmcuzk79ej6uzi94Y95H5xMvFWs0l9P/fn/pV8dOxTs7Obb7/y9sBvj6dGrb+uq1a1PnLbyYkqrRag/FHluwJEJEBvXtbdY1AAAA1shiT2uKyMujRsSdOHMoNu5QbJxh0EaleuOlFzxK3fxs6ktjTp27EHfyzOCxkw2DHVoHD+jVzZTdAgAAiGWHM7eqLis+WfBN1NrdB/7MzM52cXZu3qTRs4PCWjRtXLoswNfn+88WfhEZdTA6rqCw0N/Xp0+3kPBBYTz1HAAAmJ4lhzMRqeriPGlM+KQx4Xcv86nm9faUl03TEgAAwF1wcAgAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACiIrbkbMJHDcccnzJorIqOHPj0+fFiZdzOzc5ZFRh2MiSsoLArw8wntGhI+MMzWtoo5OgUAAFbNKsKZRqv94POvbVSqmzrdre+mZ2aNmjw9O1etf5mUmrYsMur46fhFc2bY2HBkEQAAmJRVhI/ItZuuZGT079Xttu8u/Hx5dq665UONf4r49MDGqCVzZ3l5uB+Midu0Y7eJ+wQAALD8cJaWnrHqP+uHP9mvXmDNW9+9kpH5x5FYZyfHj2ZPqxtY097erkPr4JkTx4nIms3bTd4sAACwdpYfzj6M+MbD3e35YYNu++7ho8dFJKRDW3c3V8Ng53aPeLi5nr+YZDjXCQAAYBoWHs72HDqy/0js62Ofc3J0uG1BYnKqiDQNql96UKVSNQmqLyKJySkmaBIAAMDAksPZ9eLiT75c2bFNqy6PtrtTTa46T0S8vbzKjHt7eYqIOi//gXYIAABQhiWHs2+i1mar1VPHP3+XmmKtRkTs7cp+a9Xezk5Eios1D649AACAW1nsrTQupVxevf6X0cMG1vD3u0uZg529iGi0N8qMa7RaEXFwsDd+iVERi0UkIfnyPfcKoLys+Tdu2LhJ5m7B1PT/zMJKKOS3u0FgDdMv1GLD2cIvvvb39QkfOODuZZ4e7iKSlZNTZjwrJ1dEPNzdjF+i/h/K6K1r761RAPfBLP9uwlzY3VbFmne3ZYazkpKS6OMnRKTjgLIPA1jx47oVP64b0Kvbm5PGi4j+/hqnz18oXaPT6eITEkWkXmAtE3UMAOXSO3y8uVswhe2Ry8zdAmA6lnzNmTHatWohInsPReflFxgG9x2Oyc3LD6pbu5qnh9k6AwAAVskyj5xVqVLl1tOLURs3f/LVqjLP1gzw9enUtvUfR2Knzls445WxNfz9Yv86tWBJhIgM6tvbpE0DAABYaji7J1NfGnPq3IW4k2cGj51sGOzQOnjAHR73BAAA8OBY+2lNEQnw9fn+s4V9ezzu5eFhZ2tbq3rAuJFDP357Gk89BwAApmdFR86GhfUdFtb3tm/5VPN6e8rLJu4HAADgVhwcAgAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACkI4AwAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACkI4AwAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACkI4AwAAUBDCGQAAgIIQzgAAABSEcAYAAKAghDMAAAAFIZwBAAAoCOEMAABAQQhnAAAACmJr7gYeFI1GezA2btcfB89euHjl70w7O9ugurUH9Ooe2rWzSqUqU5yZnbMsMupgTFxBYVGAn09o15DwgWG2tlXM0jkAALBmFhvO1m3d8clXqwwvizWauJNn4k6eORx3/N3XJ5auTM/MGjV5enauWv8yKTVtWWTU8dPxi+bMsLHhyCIAADApiw1nDvYOXR5t16PTow3r1fH39VbnF6zfunPlf9Zv+21fj84dO7Vtbahc+Pny7Fx1y4caz3xlXA1/v9gTJ+d8vPRgTNymHbuffKKHGVcBAABYIYs9MvRUaI8P35zaM6RjnVo1HB0c/H28X3r2mf49u4rIn7HHDGVXMjL/OBLr7OT40expdQNr2tvbdWgdPHPiOBFZs3m7uZoHAABWy2LD2W01b9JIRLQ3bhhGDh89LiIhHdq6u7kaBju3e8TDzfX8xSTDuU4AAADTsK5wlnApSUQebtzQMJKYnCoiTYPqly5TqVRNguqLSGJyimkbBAAA1s6KwtnF5NT1236t4e/Xq8tjhsFcdZ6IeHt5lSn29vIUEXVevik7BAAAsJZwlqNWT5nznuhk3rTJ9nZ2hvFirUZE7O3KfjFCX1NcrDFlkwAAABb7bc3ScvPyX5rx7t9ZWR/MfL1Zo6DSbznY2YuIRnujzEc0Wq2IODjYG7+UqIjFIpKQfPl+261Qw8ZNMncLpqbfEbASSvuNwwPF7rYqCtndDQJrmH6hlh/OctTq8TPeSUpNmz9tcuf2bcq86+nhLiJZOTllxrNyckXEw93N+AXpY1D01rX31S7um1l+kWAu7G6rwu62Kta8uy08nGVm54yfMSclLX3+tMndHutwa0G9wJoicvr8hdKDOp0uPiFRROoF1jJNnw9a7/Dx5m7BFLZHLjN3CwAA3C9Lvubsyt8ZL0ydnZKWPnfqpO6dHr1tTbtWLURk76HovPwCw+C+wzG5eflBdWtX8/QwTasAAAB6FhvOUq+kv/jGW1cyMt95/ZWeIR3vVBbg69Opbeur165NnbfwYkqqRqs9FHtswZIIERnUt7cJ+wUAABCx4NOaG7fvSs/MEpHZCxfPXviPK8Q7tG65ZO6bhpdTXxpz6tyFuJNnBo+dXKomeECvbqZqFgAA4L8s9siZ8QJ8fb7/bGHfHo97eXjY2drWqh4wbuTQj9+exlPPAQCA6VnskbMJz42Y8NwII4t9qnm9PeXlB9oPAACAMTg4BAAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFMTW3A2YX2Z2zrLIqIMxcQWFRQF+PqFdQ8IHhtnaVjF3XwAAwBpZezhLz8waNXl6dq5a/zIpNW1ZZNTx0/GL5sywseGwIgAAMDVrzx8LP1+enatu+VDjnyI+PbAxasncWV4e7gdj4jbt2G3u1gAAgDWy6nB2JSPzjyOxzk6OH82eVjewpr29XYfWwTMnjhORNZu3m7s7AABgjaw6nB0+elxEQjq0dXdzNQx2bveIh5vr+YtJhnOdAAAAJmPV4SwxOVVEmgbVLz2oUqmaBNUXkcTkFPO0BQAArJhVh7NcdZ6IeHt5lRn39vIUEXVevhl6AgAA1s2qv61ZrNWIiL1d2Y1gb2cnIsXFmnLM2SZ04P03VuG2Ry4zdwumo8xdYErsbqvC7rYq7G7Ti9661vQLtepw5mBnLyIa7Y0y4xqtVkQcHOzvabaoiMUV1VgFGjZukrlbMDVl7gjTYHdbFXa3VWF3WxWrDmeeHu4ikpWTU2Y8KydXRDzc3YyfKnrrWoVkfFjhP2HWjN1tVdjdVkUhu5sjZ6ZWL7CmiJw+f6H0oE6ni09IFJF6gbXuaTaz7D8AAGBhrPoLAe1atRCRvYei8/ILDIP7Dsfk5uUH1a1dzdPDbJ0BAABrZdXhLMDXp1Pb1levXZs6b+HFlFSNVnso9tiCJREiMqhvb3N3BwAArJFKp9OZuwdzupKROWryjBy1uvRgh9bBn77DszUBAIAZWHs4E5HM7JwvIqMORscVFBb6+/r06RYSPijMztaqr8YDAADmQjgDAABQEM7cAQAAKAjhDAAAQEEIZwAAAApCOAMAAFAQwhkAAICCEM4AAAAUhHAGAACgIIQzVDCNRtsmdODjg8LN3QgelDvt4pS0K32fHdcmdOBXq38yS2N4QPiltgb6vdwmdGC7voOzcnJvLRg6/lV9wR9HYk3fnrUhnAGoABdTUl98462/M7MmPDfixeGDzd0OgPJQqVQ3b97c9tu+MuPxCYkXkpJVKpVZurJChDMA9+v8xaSxb7yVlZP72tjnnh0UZu52AJSTn3e16v6+W3bvLTO+ZfcelUoV3KyJWbqyQoQzAPflTELiuOlvq/MLZkwYO3RAH3O3A6D8VCpVaNeQC0nJZy9cNAyWlJTs2LM/uFmT6n6+ZuzNqhDOAJTfifhzL82YU1hY9Nbkl54K7WHudgDcrz7dQkSk9MGzA9FHc/Py+3TrYraerA/hDEA5xZ08PWHW3GvXi9+dOqlvj8fN3Q6AClAzwL/lQ4137PmjpKREP7Jl914He/tuj3Uwb2NWhXAGoDyuFxdPnD1fo9W8N/3VXl0eM3c7ACpMn25dctR5B2OPiUh+YdH+I7FdHm3r4uxk7r6sCOEMQHncLLmp0WhUonJwsDd3LwAqUvdOj9rb223dvUdEdu7dr9FqOadpYoQzAOXh7Ow0e8rLN0pKps5bGH3shLnbAVBhqro4d+nQdt/hmIKioi279nh7ebYLbm7upqwL4QxAOfXt3mXGhBc1Gu2r77wfd/KMudsBUGH6dOui0WhXRK07efZ878c72diQFkyKzQ2g/J58osdrY0dfLy6e/PaCE/HnzN0OgIrRvlULby/P1Rt+ERHOaZoe4QzAfRk6IHTi6JFXr12bOHvemYREc7cDoALY2Nj0fryTTqdrWK9OgzqB5m7H6hDOANyvkQMHjB05tLDo6oRZ756/mGTudgBUgEnPh0dvXbt66UfmbsQa2Zq7AVgmlfAINusyZthArVa74sd1E2a9G/HBO3Vr1TR3R6hghUVX24QOvHX8wMYoe3s70/cDWDCOnKGCXb1+XUQcHR3M3QhMbXz4sBFP9c9R5700452UtCvmbgcAKiuVTqczdw+wKLF/nRo3/e2HGzdc8ckCc/cCAEDlw2lNVJibN28mJqd++vW3ItKyWRNztwMAQKVEOEPF0Gi0HcOG6X92cXYa3O8J8/YDAEAlRThDRXJ1cWn5UOPxzz7j7+Nt7l4AAKiUuOYMAABAQThyBsAS6HS6Lbv2/LLr9/OJSdeLi328vQKrB4R0aNvtsQ6e7m7m7u5/MrKy+4SPDWnf5qO3ppm7FwAKRTgDUOnpdLrpCz7+7cCfhpG09Iy09Iw/jx4/EH100ZwZZuwNAO4V4QxApbd7/6HfDvxpa1tl3MhhPTo96l3NU52Xn3Q57fcDh4s1GnN3BwD3hnAGoNI7GBMnIs8NefrZQWH6EV/var7e1dq0eNicbQFAuRDOAFR6N2/eFJHAGgH/WhmfkLhpx+6jJ0+npWfY2lYJqltn6IDQrh3bGwrOJV4aPuH1vt27vDh88OJvvos+fuLGjZJWDzd99cXnalX3z1Grl65cfSA6rvBqUdOg+q+NHd24Qb0yHxzzzKDF30TG/nVKo9E2Car3wvDBxmTEE2fOfbd+0/FTZ/MLCzzd3dsFNx/zzKAa/n7l3SQAKjEe3wSg0guqV0dENmz7tbDo6t0rR058Y+2WHYlJKdeLiwuLrsadPD1t/kerN/xSpiw7N++5V2fu3n8ov6Dw6rVr+4/Ejp8xJz0za9SUmb/8+nuOWq3RaI+din951rtllpidqx796szfDxzOLyi8Xlwcd/LMhFlz9xw6cveuNm7fNeb1Wb8fOJyjVt+4UZKZnbN5156Rr7xxISn5nrcFgMqPI2cAKr2nQ3uu27Lz6InTT4x4IbhZ04ca1m8SVD/44aauLi5lKps1ChoyIPShhkF+PtUKCosORB/9+MuVEZE/9u/ZtXTxodi4Zo2CPpz9RoM6tS+n//3WR0vOJ156dtJ0Lw+3iPffaRJUPysnZ+6nXxw7Fb9h268jBw4o9cFjgTWqz3tj8kONGmTl5H4TtW7rb3vnL17WvlULR4fbP3D2YkrqB18s9/Rwf2X0yHbBzd1cq2Zm56zdsuP7dT+/v/Sr5R/OexBbDICSEc4AVHqODg4rPlnwTdSabb//cSg27lBsnIjY2dr26vLYlBdGublWNVSuXPSe4edqnh79e3bNzctfuvL7Y6fiO7VtbXjLrarLp+/MdHdzFZEGdQInjBo+6a35hVeLvl38vv4Gy4E1qr82dvTIiW+cTbxYuhNb2yqfvjOjVvUAEQms4fTO669cTv/7+On4Pw7H9Ojc8bbNr92848aNkvdnvt7yocb6kRr+fpOeD7+Ucnn/kdgctdrLw6OCthOAyoFwBsASeLi5vjZ29JQXn7twKfnshYtxJ0/v3n9o8649Z84nRi75wN7OTl+WeiX92zUbY46fzMjO1mi0ho9nZGWXnq1508b6ZKZXu2Z1EWlYt07pR1/UqVXj1g82axSkT2YGoV1Djp+OP3vh4p3C2YkzZ0Vk7LS3RER0OhHRiRhuD37l7yzCGWBtCGcALIeNShVUt3ZQ3dp9u3d5edTw516dcSEpedcfB0O7hojIxeTU0a/NvO11aZp/3nHDo1QyExE7W1sR8fjnzWz1g1rtjdKDPtWqlZnZp5qniNzlYjh1QaH8/3cabqW9ceO24wAsGOEMgGXy8nDv2rH99+t+Pp+YJF1FRCLXbiwsuhraNWTEU/1qBPg5OjraqFTrtu58f+lXFbXQzOzsW0ZyRaSqi/OdPqJ/65dvI3giLQA9vq0JwGJdSrksIo4O9vqXKWnpIvLa2OeC6tVxdnKyUalEZP+R2Apc4smz5/VLMdi+Z5+INKpf904febhxkIis27KzAtsAUKlx5AxApffJV6vU+fldOrStG1jTz7uaiCr1SvqaX7bpg1fb4Ob6sgBfn+On45f/sCZ84AB3V9fktCvfrd1UseHsxo2SV995b9rLLzQNapCdm7vyP+vjTp7xcHPt1O6RO31kSL/QTTt++3bNhqKrV598okcNfz+tVpuWkXkoJu7UuYSPeQQnYH0IZwAqvYLCwm2/7dv2275b3xrYp1dws6b6nwf1671z7/4fN235cdMW/YiNjU3f7l0279pTUZ20b9Xi7IWL46fPMYzY2NjMmjjuTvfREJF6tWu9OWn8/CXL1mzevmbz9jJvVVRjACoRwhmASu+1saPbtWqx78+YhEtJf2dma7VaD3e3pkH1+/fs2rl9G0NZ8yaNlsx7c/nqNQmXklQqVdOGDcYMG5SekVmB4czby/ONl15Y/PW3cSdPF2u0TYLqvTh8SJuW//KEgL7duzSqV2f1hl9i/zqVnauu6uIc4Of76CPB/bo/XlGNAahEVIYvbAMAys3w+Ka3X51g7l4AVG58IQAAAEBBCGcAAAAKQjgDAABQEK45AwAAUBCOnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCCEMwAAAAUhnAEAACgI4QwAAEBBCGcAAAAKQjgDAABQEMIZAACAghDOAAAAFIRwBgAAoCD/B3Xt4LhSc/kcAAAAAElFTkSuQmCC",
+        "alt": "Bar graph: J 20, K 80, L 40, M 60 units of reflected light at sensor."
+      },
+      {
+        "type": "text",
+        "text": "Samples of equal size were tested in the same positions with a light sensor collecting reflected light."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which sample gave the lowest reading?",
+        "marks": 1,
+        "answer": "J."
+      },
+      {
+        "label": "b",
+        "prompt": "How much greater was the reading for K than L?",
+        "marks": 1,
+        "answer": "40 units."
+      },
+      {
+        "label": "c",
+        "prompt": "Which sample is most appropriate for a brightly visible marker under the same lighting and viewing conditions? Explain.",
+        "marks": 2,
+        "answer": "K [1], because it gave the highest reflected light reading [1]."
+      }
+    ],
+    "misconception": "Sensor readings are condition-dependent.",
+    "concept": "Graph interpretation and evidence",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q37(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=37",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Interpret data",
+        "Apply",
+        "Fair test",
+        "Conclude"
+      ],
+      "pattern": "Choose material using measured reflection, explain dark room control, interpret colour comparisons.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS09"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-32",
+    "number": 32,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Investigations and data",
+    "title": "A fair shadow investigation",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A group wants to find out how lamp-card distance affects shadow height. The lamp and screen will remain fixed while the card is moved."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What should the group change?",
+        "marks": 1,
+        "answer": "The distance between lamp and card."
+      },
+      {
+        "label": "b",
+        "prompt": "What should the group measure?",
+        "marks": 1,
+        "answer": "Height of the shadow on the screen."
+      },
+      {
+        "label": "c",
+        "prompt": "State two other factors to keep the same.",
+        "marks": 2,
+        "answer": "Any two: card size, card shape, card orientation, source-screen distance, lamp used or ambient lighting [1 each]."
+      }
+    ],
+    "misconception": "Object-screen distance necessarily changes here; do not list it as controlled.",
+    "concept": "Change one variable",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q11(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Explain",
+        "Predict",
+        "Interpret data"
+      ],
+      "pattern": "Explain shadow creation and predict change from distance data.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS02"
+    },
+    "skills": [
+      "Fair test",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-33",
+    "number": 33,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Investigations and data",
+    "title": "An unfair comparison",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil tests sample A in a brightly lit room and sample B in a dark room. The same lamp and sensor are used."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is the comparison unfair?",
+        "marks": 1,
+        "answer": "Different background light may affect the readings."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest how to improve it.",
+        "marks": 1,
+        "answer": "Test both samples in the same dark room with the same lamp and detector positions."
+      },
+      {
+        "label": "c",
+        "prompt": "What should be measured?",
+        "marks": 1,
+        "answer": "The light reflected towards the sensor by each sample."
+      }
+    ],
+    "misconception": "Control ambient light and avoid direct illumination of the sensor.",
+    "concept": "Control ambient light",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q37(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=37",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=48",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Interpret data",
+        "Apply",
+        "Fair test",
+        "Conclude"
+      ],
+      "pattern": "Choose material using measured reflection, explain dark room control, interpret colour comparisons.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS09"
+    },
+    "skills": [
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-34",
+    "number": 34,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Investigations and data",
+    "title": "Two changing factors",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil compares a small card close to the lamp with a larger card farther from the lamp. The shadows are different sizes."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Explain why the pupil cannot conclude that only card size caused the difference.",
+        "marks": 1,
+        "answer": "Both card size and distance from the lamp changed."
+      },
+      {
+        "label": "b",
+        "prompt": "Describe a fair comparison.",
+        "marks": 2,
+        "answer": "Use cards of different sizes [1] at the same position with the same lamp and screen locations [1]."
+      }
+    ],
+    "misconception": "Do not infer causation when multiple factors vary.",
+    "concept": "Confounded variables",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Fair test",
+        "Evaluate"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Fair test",
+      "Evaluate"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-35",
+    "number": 35,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Investigations and data",
+    "title": "Checking repeated readings",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Three readings of shadow height were taken without deliberately changing the setup."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Trial",
+            "Height (cm)"
+          ],
+          [
+            "1",
+            "12"
+          ],
+          [
+            "2",
+            "12"
+          ],
+          [
+            "3",
+            "20"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which reading should the group check again?",
+        "marks": 1,
+        "answer": "20 cm."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a possible cause that should be checked.",
+        "marks": 1,
+        "answer": "The card or screen may have moved, or the ruler may have been read incorrectly."
+      },
+      {
+        "label": "c",
+        "prompt": "What should the group do before drawing a conclusion?",
+        "marks": 1,
+        "answer": "Check the setup and repeat the measurement."
+      }
+    ],
+    "misconception": "Do not silently discard a reading merely because it is unexpected.",
+    "concept": "Reliability of data",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 75",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "marks": "Not applicable",
+      "skills": [
+        "Interpret data",
+        "Suggest"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Interpret data",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-LS-36",
+    "number": 36,
+    "level": "P4",
+    "topic": "Light and Shadows",
+    "subtopic": "Investigations and data",
+    "title": "Testing light through a sheet",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A lamp faces a light sensor. A sheet is inserted between them. The group wants to compare the light passing through different sheets."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What should the group change?",
+        "marks": 1,
+        "answer": "The material of the sheet."
+      },
+      {
+        "label": "b",
+        "prompt": "What should the group measure?",
+        "marks": 1,
+        "answer": "The amount of light reaching the sensor through each sheet."
+      },
+      {
+        "label": "c",
+        "prompt": "Name two factors to keep the same.",
+        "marks": 2,
+        "answer": "Any two: sheet size/thickness, lamp brightness, positions of lamp/sheet/sensor, ambient light [1 each]."
+      }
+    ],
+    "misconception": "This measures transmitted light, unlike a sensor on the lamp side.",
+    "concept": "Fair test and transmission",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q34(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=26",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=33",
+      "marks": "4 (1+1+2)",
+      "skills": [
+        "Rank",
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Rank transmitted light, explain blocking, choose screen material for viewing from opposite side.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "LS07"
+    },
+    "skills": [
+      "Fair test",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Energy",
+      "topic": "Energy Forms and Uses (Light) (P4)",
+      "properties": [
+        "Investigations and data"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=76",
+      "printedPage": 75,
+      "scope": "Objects are seen when they emit or reflect light into eyes; light travels in straight lines; shadows form when light is partially or completely blocked; investigate shadow shape and size."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  }
+]

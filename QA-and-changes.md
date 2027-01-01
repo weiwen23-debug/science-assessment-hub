@@ -81,3 +81,6 @@ Versioned assets and entrypoint, footer version, non-destructive network-optiona
 
 ## V1.11 (1 Jan 2027)
 35 original groups, 76 parts, 91 marks; total 280/714/853. Prior 245 records and all prior versioned assets unchanged. 17 references from 10 selected papers; two further keys screened, one paper not retrieved, no 2026 paper verified. 4 syllabus supplements, 4 original diagrams. Automated schema, regression tests; no live deployment or physical print/cache verification.
+
+## V1.12 (1 Jan 2027)
+36 original groups, 81 parts, 97 marks; total 316/795/950. Prior 280 records and all prior versioned assets unchanged. 10 selected references from 6 papers; four further papers screened at key level. 9 syllabus supplements, 6 original diagrams/graphs; 2026 index inaccessible. Automated schema/regression tests; no live deployment, physical print or browser-cache verification.

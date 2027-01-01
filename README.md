@@ -143,9 +143,16 @@ Adds 32 original groups / 74 subquestions / 89 suggested marks. Combined bank: 2
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.10.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.10.0; verify Version 1.10.0 and 245 groups. Do not clear local storage.
 
-## Release 1.11 — P4 States of Matter (current)
+## Release 1.11 — P4 States of Matter (previous)
 Adds 35 original groups / 76 subquestions / 91 suggested marks. Combined bank: 280 groups, 714 parts, 853 marks. All prior 245 records unchanged. Seven subtopic tabs; 17 references across 10 papers; 4 syllabus supplements. States of Matter precedes Human System and Plant System. P5 Water excluded. Source audit records 2026 access limitations and PLMGS WA2 2025 not retrieved.
 - Files: matter-questions.json, matter-source-references.csv/.json, matter-source-audit.csv, matter-teacher-reference.md.
 - Topic link: index.html?level=P4&topic=States%20of%20Matter; sample question index.html?question=P4-SM-01.
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.11.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.11.0; verify Version 1.11.0 and 280 groups. Do not clear local storage.
+
+## Release 1.12 — P4 Light and Shadows (current)
+Adds 36 original groups / 81 parts / 97 suggested marks. Combined bank: 316 groups, 795 parts, 950 marks. All prior 280 records unchanged. Seven subtopic tabs; 10 selected references across 6 papers; four further papers screened at answer-key level; 9 syllabus supplements. No 2026 paper verified.
+- Files: light-questions.json, light-source-references.csv/.json, light-source-audit.csv, light-teacher-reference.md.
+- Topic link: index.html?level=P4&topic=Light%20and%20Shadows; sample index.html?question=P4-LS-01.
+- Extract ZIP and upload contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
+- Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.12.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.12.0; verify Version 1.12.0 and 316 groups. Do not clear local storage.
