@@ -20095,5 +20095,2578 @@
     "moduleId": "zps-science-assessment",
     "schemaVersion": "1.0.0",
     "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-01",
+    "number": 1,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Recognising matter",
+    "title": "Matter or not matter?",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A classroom contains air, a desk, water in a bottle, a shadow and light from a lamp."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "List the three examples of matter.",
+        "marks": 1,
+        "answer": "Air, desk and water (all three)."
+      },
+      {
+        "label": "b",
+        "prompt": "State the two characteristics of matter.",
+        "marks": 2,
+        "answer": "Has mass (1) and occupies space (1)."
+      }
+    ],
+    "misconception": "Light and shadows are not matter; air is matter even though it cannot normally be seen.",
+    "concept": "Definition of matter",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 48",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "marks": "Not applicable",
+      "skills": [
+        "Classify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Classify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Recognising matter"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-02",
+    "number": 2,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Recognising matter",
+    "title": "Two observations",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A sealed ball becomes larger when air is pumped into it. Its mass increases when the air is added."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What does the increase in size show about air?",
+        "marks": 1,
+        "answer": "Air occupies space."
+      },
+      {
+        "label": "b",
+        "prompt": "What does the increase in mass show?",
+        "marks": 1,
+        "answer": "Air has mass."
+      },
+      {
+        "label": "c",
+        "prompt": "What can you conclude about air?",
+        "marks": 1,
+        "answer": "Air is matter."
+      }
+    ],
+    "misconception": "State both evidence links, not just air is invisible.",
+    "concept": "Evidence for matter",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q13(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=14",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Link inflation, mass increase and compressibility to properties of air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM08"
+    },
+    "skills": [
+      "Observe",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Recognising matter"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-03",
+    "number": 3,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Recognising matter",
+    "title": "A box of air",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A sealed transparent container appears empty. It has ordinary air inside."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Is the air matter?",
+        "marks": 1,
+        "answer": "Yes."
+      },
+      {
+        "label": "b",
+        "prompt": "Give two reasons.",
+        "marks": 2,
+        "answer": "Air has mass (1) and occupies space (1)."
+      }
+    ],
+    "misconception": "An apparently empty container is not a vacuum.",
+    "concept": "Matter and empty space",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 48",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Identify"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Recognising matter"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-04",
+    "number": 4,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Recognising matter",
+    "title": "A sound and a bell",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A metal bell produces sound when struck."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which is matter, the bell or the sound?",
+        "marks": 1,
+        "answer": "The bell."
+      },
+      {
+        "label": "b",
+        "prompt": "Give a reason why the bell is matter.",
+        "marks": 1,
+        "answer": "It has mass and occupies space."
+      }
+    ],
+    "misconception": "Do not identify sound as matter simply because it can be heard.",
+    "concept": "Matter and energy",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 48",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "marks": "Not applicable",
+      "skills": [
+        "Classify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Classify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Recognising matter"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-05",
+    "number": 5,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Properties of solids, liquids and gases",
+    "title": "Property cards",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Sample",
+            "Definite shape?",
+            "Definite volume?"
+          ],
+          [
+            "X",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Y",
+            "No",
+            "Yes"
+          ],
+          [
+            "Z",
+            "No",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the state of each sample.",
+        "marks": 3,
+        "answer": "X solid (1); Y liquid (1); Z gas (1)."
+      }
+    ],
+    "misconception": "A gas has neither definite shape nor definite volume, not no volume.",
+    "concept": "Shape and volume",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q15(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Identify"
+      ],
+      "pattern": "Use a property key to distinguish states of matter.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM14"
+    },
+    "skills": [
+      "Classify",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Properties of solids, liquids and gases"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-06",
+    "number": 6,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Properties of solids, liquids and gases",
+    "title": "Pouring into a new container",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "120 mL of fruit juice is transferred from a narrow cylinder into a wide bowl. No juice is spilled or left behind."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What happens to the shape of the juice?",
+        "marks": 1,
+        "answer": "It changes to take the shape of the bowl where it occupies space."
+      },
+      {
+        "label": "b",
+        "prompt": "What is the volume of juice in the bowl?",
+        "marks": 1,
+        "answer": "120 mL."
+      },
+      {
+        "label": "c",
+        "prompt": "State the property explaining the unchanged volume.",
+        "marks": 1,
+        "answer": "A liquid has a definite volume."
+      }
+    ],
+    "misconception": "Different water height does not mean a different volume.",
+    "concept": "Liquid volume and shape",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q16(a,c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_Rosyth_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_Rosyth_Exam_Papers.pdf#page=27",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Predict shape and volume on transfer; account for different container masses.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM13"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Properties of solids, liquids and gases"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-07",
+    "number": 7,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Properties of solids, liquids and gases",
+    "title": "Compare a block and water",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A wooden block and some water are transferred into different containers without changing either amount."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity in their properties.",
+        "marks": 1,
+        "answer": "Both have definite volume (accept both have mass or occupy space)."
+      },
+      {
+        "label": "b",
+        "prompt": "State one difference in their shapes.",
+        "marks": 1,
+        "answer": "The block has a definite shape but water has no definite shape."
+      }
+    ],
+    "misconception": "For compare prompts, explicitly mention both materials.",
+    "concept": "Solid-liquid comparison",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=42",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Compare",
+        "Suggest"
+      ],
+      "pattern": "Distinguish shape properties; design a displacement comparison.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM11"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Properties of solids, liquids and gases"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-08",
+    "number": 8,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Properties of solids, liquids and gases",
+    "title": "A sealed syringe",
+    "marks": 4,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Sealed syringe contains 36 mL of air before pushing, 18 mL afterwards."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "By how much did the volume of trapped air decrease?",
+        "marks": 1,
+        "answer": "18 mL."
+      },
+      {
+        "label": "b",
+        "prompt": "State the property of air illustrated.",
+        "marks": 1,
+        "answer": "Air can be compressed (has no definite volume)."
+      },
+      {
+        "label": "c",
+        "prompt": "Has the mass of the trapped air changed? Explain.",
+        "marks": 2,
+        "answer": "No (1); no air entered or escaped from the sealed syringe (1)."
+      }
+    ],
+    "misconception": "Volume decreases without loss of mass; do not say air disappears.",
+    "concept": "Gas compressibility",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q9(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "1",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Relate further inflation to ability of air to be compressed.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM03"
+    },
+    "skills": [
+      "Interpret information",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Properties of solids, liquids and gases"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-09",
+    "number": 9,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Properties of solids, liquids and gases",
+    "title": "Sand in a jar",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Dry sand takes the shape of the lower part of a jar when poured into it. Each grain retains its own shape."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is the state of matter of each sand grain?",
+        "marks": 1,
+        "answer": "Solid."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the sand can take the shape of the jar.",
+        "marks": 1,
+        "answer": "Many separate solid grains can move and rearrange to fit the container."
+      }
+    ],
+    "misconception": "Flowing granular solids are not liquids.",
+    "concept": "Granular solids",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q10(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Explain water entering gaps and overflowing when a solid is immersed.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM04"
+    },
+    "skills": [
+      "Classify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Properties of solids, liquids and gases"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-10",
+    "number": 10,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Properties of solids, liquids and gases",
+    "title": "Gas fills available space",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A sealed flexible bag contains air. The bag is gradually expanded without adding or removing air."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What happens to the volume of the air?",
+        "marks": 1,
+        "answer": "It increases."
+      },
+      {
+        "label": "b",
+        "prompt": "State the property of gas explaining this.",
+        "marks": 1,
+        "answer": "Gas has no definite volume and fills available space."
+      }
+    ],
+    "misconception": "Expansion of available space does not add air.",
+    "concept": "Gas shape and volume",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q9(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=7",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "1",
+      "skills": [
+        "Explain",
+        "Apply"
+      ],
+      "pattern": "Relate further inflation to ability of air to be compressed.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM03"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Properties of solids, liquids and gases"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-11",
+    "number": 11,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring mass",
+    "title": "Read a balance",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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VVXVvVvXwYMGfP7Tnzp81IiioqLaL3vo0cdenjuvbO26muqant27jT1q9BlfPKljh/ZN3TgoMEIHUqMmFvvZTbdNfW564pF3li57Z+myZ//5Qo+uXZM//p//8ujv/vxQ7UfWbdg4beasaTNnnfWlCd+eeGaGD75m3fqzzrt4zbr1iUdisZrE12vXrf/q+ZeUrV0X/8ddFRVz5r82d8HCKy793359el/8k6s3bymPP1VRUTlt5qw58xfec8v1fXr1bOKC16xb/9XzL167fkPi+K/OW/DqvAVf/8qXvnnml5M8tTqad4R1GzZOvOC7K1atTjzy5tvvvPn2O+8tX3HhOWfXefHU56Zfd9uvKyoqE48sX/n+8pXvPz1txh9+ddOBA/rHH3x2+gs/u/n22i97b8XK91asfOrZ52/+2ZWD+vfd47lAARI6kBoPPfpYvHLGjzv+rFMn9OrZfc3adQ8+8tiUJ6YuXbYi+eO3ad163LFjx33imL69e3fbr0tVddXKVWVTnpj6xDPP3Td5yqjhQ48+vO7FjLQe/JlpM1q1annBN7427tix+3XZt7jWVYcoip6eNmOf0tLvXXDucWOOatO69cJFb19/+52rytbcete9rVq1bN2q1c9+eOkRh46KotjLc+fdcPtdWz/44Ff3/OH6K37QxAU/M21GcVHR17/ypS+cMG7fTh2XLl959333vzh7zr33Tz540MCPHzU6hfvWvCP847npbdu2ufjcbxw/9ugO7dsvW7ny9nv+8Oq8BQ8+8tjnP/3Jgf0+ipKXXpl7zU23xWKxgf36fuOML40aMay0Tduydevefufdx55+tqjowxsM5sx/7aobbq6JxQ4ZMezs008ddvBBxSXFC15fdPs9v39n6bIfXHPdfXfc3LZtmyZuIBQOoQON2VK+dcz4CQ0+VXsUtauiYtIDf4mi6LOfPPbHl3wn/mDvXj0vPf9/oiia8sTU5Fdyxikn1XlkyEGDfnTQBfuUlk7+2+N/ffypZEKneQe/8tKLjh979O6OeeNVl48aPjT+9ehDRl72nW//74+u2lxeXtq27X2/vrln927xpz718WM2bd7yyzvvefGVORUVla1atWzimr999lmJZR80sP8NV/zwwsuvmrtg4W8m/al26CS/b80+wo1XXn7oyOHxrw8c0P+6n1x2ytnf3lxePm3mrEToVFdX33Tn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",
+        "alt": "Equal-arm balance with P lower than Q; both blocks are the same size."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which block has a greater mass?",
+        "marks": 1,
+        "answer": "P."
+      },
+      {
+        "label": "b",
+        "prompt": "What observation supports your answer?",
+        "marks": 1,
+        "answer": "The P side of the equal-arm balance is lower than the Q side."
+      }
+    ],
+    "misconception": "Objects of equal size may have different masses.",
+    "concept": "Relative mass",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "2",
+      "skills": [
+        "Compare",
+        "Interpret information"
+      ],
+      "pattern": "Compare equal-volume objects using balance and displaced water.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM09"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-12",
+    "number": 12,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring mass",
+    "title": "Mass of water alone",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Item",
+            "Mass (g)"
+          ],
+          [
+            "Empty cup",
+            "36"
+          ],
+          [
+            "Cup with water",
+            "161"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Calculate the mass of the water.",
+        "marks": 1,
+        "answer": "161 − 36 = 125 g."
+      },
+      {
+        "label": "b",
+        "prompt": "Name a suitable apparatus to measure mass.",
+        "marks": 1,
+        "answer": "Electronic balance or beam/lever balance."
+      }
+    ],
+    "misconception": "Grams measure mass; mL measures volume.",
+    "concept": "Subtract container mass",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q16(a,c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_Rosyth_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_Rosyth_Exam_Papers.pdf#page=27",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Predict shape and volume on transfer; account for different container masses.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM13"
+    },
+    "skills": [
+      "Calculate",
+      "Measure"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-13",
+    "number": 13,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring mass",
+    "title": "Same size, different mass",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Object",
+            "Mass (g)",
+            "Volume (cm³)"
+          ],
+          [
+            "A",
+            "42",
+            "20"
+          ],
+          [
+            "B",
+            "85",
+            "20"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Compare the masses of A and B.",
+        "marks": 1,
+        "answer": "B has greater mass than A."
+      },
+      {
+        "label": "b",
+        "prompt": "Compare their volumes.",
+        "marks": 1,
+        "answer": "They have the same volume."
+      },
+      {
+        "label": "c",
+        "prompt": "Can size alone tell which has greater mass?",
+        "marks": 1,
+        "answer": "No; these equal-volume objects have different masses."
+      }
+    ],
+    "misconception": "Do not introduce density calculations.",
+    "concept": "Mass versus volume",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(a)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "2",
+      "skills": [
+        "Compare",
+        "Interpret information"
+      ],
+      "pattern": "Compare equal-volume objects using balance and displaced water.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM09"
+    },
+    "skills": [
+      "Compare",
+      "Interpret information"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-14",
+    "number": 14,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring mass",
+    "title": "Mass after cutting",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A piece of modelling clay has mass 75 g. It is divided into five pieces without losing any clay."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What is the total mass of all five pieces?",
+        "marks": 1,
+        "answer": "75 g."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain.",
+        "marks": 1,
+        "answer": "No clay was added or removed."
+      }
+    ],
+    "misconception": "The number of pieces does not change total mass.",
+    "concept": "Conservation of mass",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q7(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=5",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Predict unchanged displaced volume after cutting; devise comparison of irregular solids.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM05"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-15",
+    "number": 15,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring mass",
+    "title": "Container matters",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Container",
+            "Empty mass (g)",
+            "With same amount of water (g)"
+          ],
+          [
+            "A",
+            "28",
+            "108"
+          ],
+          [
+            "B",
+            "63",
+            "143"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Calculate the mass of water in A.",
+        "marks": 1,
+        "answer": "80 g."
+      },
+      {
+        "label": "b",
+        "prompt": "Why is B with water heavier?",
+        "marks": 1,
+        "answer": "Empty container B has a greater mass than empty container A."
+      }
+    ],
+    "misconception": "Subtract empty container when measuring contents.",
+    "concept": "Total mass versus liquid mass",
+    "source": {
+      "school": "Rosyth",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q16(a,c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_Rosyth_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_Rosyth_Exam_Papers.pdf#page=27",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Predict shape and volume on transfer; account for different container masses.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM13"
+    },
+    "skills": [
+      "Interpret information",
+      "Calculate"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-16",
+    "number": 16,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring volume",
+    "title": "Read the measuring cylinders",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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",
+        "alt": "Two cylinders graduated every 2 mL. Before 42 mL, after 68 mL, stone fully submerged."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State the initial volume of water.",
+        "marks": 1,
+        "answer": "42 mL."
+      },
+      {
+        "label": "b",
+        "prompt": "State the final reading.",
+        "marks": 1,
+        "answer": "68 mL."
+      },
+      {
+        "label": "c",
+        "prompt": "Calculate the volume of the stone.",
+        "marks": 1,
+        "answer": "68 − 42 = 26 cm³ (accept 26 mL)."
+      }
+    ],
+    "misconception": "The final reading includes water and submerged solid, not the solid alone.",
+    "concept": "Displacement and scale reading",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q3(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_HenryPark_Exam_Papers.pdf#page=2",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_HenryPark_Exam_Papers.pdf#page=5",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Measure",
+        "Calculate"
+      ],
+      "pattern": "Read initial cylinder scale and subtract to obtain solid volume.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM02"
+    },
+    "skills": [
+      "Measure",
+      "Calculate"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring volume"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-17",
+    "number": 17,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring volume",
+    "title": "A fully submerged object",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A tall plastic rod rests on the bottom of a cylinder, with 3 cm sticking above the water surface."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is the measured displacement not its full volume?",
+        "marks": 1,
+        "answer": "Only the submerged portion displaces water."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest a way to measure its whole volume using water.",
+        "marks": 1,
+        "answer": "Use a larger cylinder and sufficient water to fully submerge it without overflow."
+      }
+    ],
+    "misconception": "Do not claim the protruding section occupies no space at all.",
+    "concept": "Accurate displacement",
+    "source": {
+      "school": "Tao Nan",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(b)(i–ii)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=25",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_TaoNan_Exam_Papers.pdf#page=32",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Calculate",
+        "Explain"
+      ],
+      "pattern": "Subtract balance readings and identify inaccurate volume measurement.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM10"
+    },
+    "skills": [
+      "Explain",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring volume"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-18",
+    "number": 18,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring volume",
+    "title": "A floating cork",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A cork floats partly above the water in a graduated container. The reading increases by 8 mL."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What volume has been measured?",
+        "marks": 1,
+        "answer": "The volume of the submerged part of the cork."
+      },
+      {
+        "label": "b",
+        "prompt": "Is the total volume of the cork greater than, less than or equal to 8 cm³? Explain.",
+        "marks": 2,
+        "answer": "Greater (1), because part of the cork is above water and has not displaced water (1)."
+      }
+    ],
+    "misconception": "Floating objects do displace water; the reading is not their full volume.",
+    "concept": "Partial immersion",
+    "source": {
+      "school": "Henry Park",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q2(b)(iii)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_HenryPark_Exam_Papers.pdf#page=2",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_HenryPark_Exam_Papers.pdf#page=5",
+      "marks": "1",
+      "skills": [
+        "Explain"
+      ],
+      "pattern": "Explain why a floating object cannot be measured directly by displacement.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM01"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring volume"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-19",
+    "number": 19,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring volume",
+    "title": "Clay reshaped",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A solid lump of clay displaces 32 mL of water. It is reshaped into a long solid cylinder with no trapped air or clay lost, then fully submerged."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Predict the volume displaced now.",
+        "marks": 1,
+        "answer": "32 mL."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain the prediction.",
+        "marks": 1,
+        "answer": "The volume of the same amount of clay remains unchanged despite the change in shape."
+      }
+    ],
+    "misconception": "Definite shape means retains shape unless force is applied.",
+    "concept": "Volume conservation",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q7(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=5",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Predict unchanged displaced volume after cutting; devise comparison of irregular solids.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM05"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring volume"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-20",
+    "number": 20,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring volume",
+    "title": "Comparing unequal starting volumes",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Object",
+            "Initial water (mL)",
+            "With fully submerged object (mL)"
+          ],
+          [
+            "J",
+            "40",
+            "68"
+          ],
+          [
+            "K",
+            "65",
+            "87"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Calculate the volumes of J and K.",
+        "marks": 2,
+        "answer": "J: 28 cm³ (1); K: 22 cm³ (1)."
+      },
+      {
+        "label": "b",
+        "prompt": "Which object has greater volume?",
+        "marks": 1,
+        "answer": "J."
+      }
+    ],
+    "misconception": "Compare rises rather than final readings when initial volumes differ.",
+    "concept": "Volume by differences",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=42",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Compare",
+        "Suggest"
+      ],
+      "pattern": "Distinguish shape properties; design a displacement comparison.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM11"
+    },
+    "skills": [
+      "Interpret information",
+      "Calculate"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring volume"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-21",
+    "number": 21,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring volume",
+    "title": "Displacement can method",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A measuring cylinder, displacement can and irregular stone are available. The stone will sink and does not absorb water."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe how to prepare the displacement can before adding the stone.",
+        "marks": 1,
+        "answer": "Fill until water flows from the spout; wait for dripping to stop."
+      },
+      {
+        "label": "b",
+        "prompt": "Describe how to measure the stone volume.",
+        "marks": 2,
+        "answer": "Fully submerge the stone and collect all displaced water in a measuring cylinder (1); read the collected volume (1)."
+      }
+    ],
+    "misconception": "Only collect overflow caused by immersion, not initial excess water.",
+    "concept": "Overflow method",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q17(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Observe",
+        "Identify"
+      ],
+      "pattern": "Predict overflow and identify the measured property.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM16"
+    },
+    "skills": [
+      "Sequence",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring volume"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-22",
+    "number": 22,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Measuring volume",
+    "title": "Same final height",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two identical containers each contain a fully submerged non-absorbent solid. Water is added to the same marked level in both. After the solids are removed carefully, the water level in container M is lower than in N."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which solid has greater volume?",
+        "marks": 1,
+        "answer": "Solid M."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain using the observation.",
+        "marks": 2,
+        "answer": "The water level fell more in M when its solid was removed (1), showing that solid M previously occupied more space/displaced more water (1)."
+      }
+    ],
+    "misconception": "Identical containers and same starting combined level; no water lost.",
+    "concept": "Compare volumes by removal",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q7(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=5",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Predict unchanged displaced volume after cutting; devise comparison of irregular solids.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM05"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Measuring volume"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-23",
+    "number": 23,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air occupies space",
+    "title": "Inverted cups",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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y9atM2bP7XdX//GTPgshXHv5hZmtkF2aj7x3T59NmzFn3oLwTWTclh7djn98wMBVawoLPppw4nGdt7NmpvTpfeaiJcuee3nImPfHjnn/W/ck69C+zR0335CbjXY+4vDf/eKnd97714lTpk2cMq38Cgfuv1/GygWiJW9sXuFDRxzWrt+N11RlMRkZ9zIyClWikp7du078bNoTzw584tmBpZdf0fcHJx3fJeMVsusSKHdPyctx6tbZs/M2Pu9Oan7wgcmvYXxt+KiqCZQhhJuuvrxbl6MHDhn26dTPC9eurV2rVqtmh5xxSrezep4cfxePnddo9+OOeeHvDwwaOvz9cRPmLVz81caNDerXb7RXgzYtmnc79uhjjuy4kyoH4tWoXr1hg/ptWzY/7aQTTu3eNT+1K5czKCPjXkZGoXQr2bdpk5/955VP//ulgo/GL12+snr1am1btbjovN4ndOm0kypkF5WXcK4DAPBtN91257iJky/tc+71V1yc7VrYBTiHEgCAKAIlAABRBEoAAKIIlAAARHFRDgAAUcxQAgAQRaAEACCKQAkAQBSBEgCAKAIlAABRBEoAAKIIlAAARBEoAQCIIlACABBFoAQAIIpACQBAFIESAIAoAiUAAFEESgAAogiUAABEESgBAIgiUAIAEEWgBAAgikAJAEAUgRIAgCgCJQAAUf4/EykWtRMCRwgAAAAASUVORK5CYII=",
+        "alt": "Both upside-down cups are fully below the water surface. A contains trapped air and a dry tissue; B has an open hole at top with air bubbles escaping, so water fills it."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which tissue is expected to become wet when the setups are fully submerged?",
+        "marks": 1,
+        "answer": "B."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the tissue in B becomes wet.",
+        "marks": 2,
+        "answer": "Air escapes through the open hole (1), so water enters and occupies the space previously occupied by the air (1)."
+      }
+    ],
+    "misconception": "Air in A can compress slightly; do not claim water never enters at all.",
+    "concept": "Trapped air and water",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q16(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Explain water entering gaps and predict effect of a vent in submerged cup.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM15"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air occupies space"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-24",
+    "number": 24,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air occupies space",
+    "title": "Air in a closed bottle",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A funnel is sealed tightly into the neck of a rigid empty bottle. When water is poured in, very little enters. The teacher loosens the seal and water flows in easily."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why did only a little water enter at first?",
+        "marks": 1,
+        "answer": "Air trapped in the bottle occupies space."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why loosening the seal helps.",
+        "marks": 2,
+        "answer": "Air can escape through the gap (1), allowing water to occupy the space left by the escaping air (1)."
+      }
+    ],
+    "misconception": "The bottle already contains air.",
+    "concept": "Air blocks entry",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q8(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Explain",
+        "Fair test"
+      ],
+      "pattern": "Explain restricted inflation and venting, identify controlled variable.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM06"
+    },
+    "skills": [
+      "Explain",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air occupies space"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-25",
+    "number": 25,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air occupies space",
+    "title": "Gaps between beads",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A container holds 90 cm³ of solid glass beads and air in the spaces between them. Its capacity is 140 cm³. Water is added to fill all gaps without spilling."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Calculate the volume of water added.",
+        "marks": 1,
+        "answer": "50 cm³ (accept 50 mL)."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why water can be added although the beads reach the top.",
+        "marks": 2,
+        "answer": "There are spaces between beads occupied by air (1); water fills these spaces as air escapes (1)."
+      }
+    ],
+    "misconception": "Bulk volume includes air spaces; solids themselves are not compressed.",
+    "concept": "Air spaces among solids",
+    "source": {
+      "school": "Maha Bodhi",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q10(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_MahaBodhi_Exam_Papers.pdf#page=12",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Explain water entering gaps and overflowing when a solid is immersed.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM04"
+    },
+    "skills": [
+      "Explain",
+      "Calculate"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air occupies space"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-26",
+    "number": 26,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air occupies space",
+    "title": "Air pushed into a bag",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A flexible bag is attached airtight to the top opening of a rigid tube. Its bottom is open. The teacher lowers the bottom of the tube into water."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Predict what happens to the bag as water rises inside the tube.",
+        "marks": 1,
+        "answer": "It inflates."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why.",
+        "marks": 2,
+        "answer": "Water enters and occupies space inside the tube (1), pushing air into the bag where the air occupies space (1)."
+      }
+    ],
+    "misconception": "Air moves; it is not produced by water.",
+    "concept": "Water displaces air",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q12(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=13",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Explain movement of air into balloon and lower internal water level when sealed.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM07"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air occupies space"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-27",
+    "number": 27,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air occupies space",
+    "title": "Testing the effect of an air vent",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Setup",
+            "Bottle capacity (mL)",
+            "Balloon type",
+            "Vent"
+          ],
+          [
+            "P",
+            "500",
+            "A",
+            "Closed"
+          ],
+          [
+            "Q",
+            "500",
+            "A",
+            "Open"
+          ],
+          [
+            "R",
+            "750",
+            "B",
+            "Open"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which two setups should be compared to test the effect of the vent?",
+        "marks": 1,
+        "answer": "P and Q."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the changed variable.",
+        "marks": 1,
+        "answer": "Whether the vent is open or closed."
+      },
+      {
+        "label": "c",
+        "prompt": "State one condition to keep the same.",
+        "marks": 1,
+        "answer": "Bottle capacity, balloon type or same pump method/force (any one)."
+      }
+    ],
+    "misconception": "Do not compare P and R because bottle size and balloon type also differ.",
+    "concept": "Fair test",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q8(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=6",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanHua_Exam_Papers.pdf#page=7",
+      "marks": "4 (1+2+1)",
+      "skills": [
+        "Explain",
+        "Fair test"
+      ],
+      "pattern": "Explain restricted inflation and venting, identify controlled variable.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM06"
+    },
+    "skills": [
+      "Fair test",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air occupies space"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-28",
+    "number": 28,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air has mass",
+    "title": "Mass of trapped air",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A teacher measures a rigid closed vessel before and after adding air. The vessel has the same external volume."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Condition",
+            "Mass (g)"
+          ],
+          [
+            "Before adding air",
+            "224"
+          ],
+          [
+            "After adding air",
+            "226"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Calculate the mass of the added air.",
+        "marks": 1,
+        "answer": "2 g."
+      },
+      {
+        "label": "b",
+        "prompt": "What property of air is supported by this result?",
+        "marks": 1,
+        "answer": "Air has mass."
+      }
+    ],
+    "misconception": "Use a rigid vessel or model data to minimise buoyancy effects; no classroom pressurising instructions.",
+    "concept": "Air has mass",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q13(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=14",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Link inflation, mass increase and compressibility to properties of air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM08"
+    },
+    "skills": [
+      "Calculate",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air has mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-29",
+    "number": 29,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air has mass",
+    "title": "Air escapes",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A sealed rigid vessel releases some air. No other material enters or leaves. The vessel is measured again."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Predict whether the mass increases, decreases or stays the same.",
+        "marks": 1,
+        "answer": "Decreases."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain.",
+        "marks": 1,
+        "answer": "Air has mass; some air has left the vessel."
+      }
+    ],
+    "misconception": "Air cannot be seen but has mass.",
+    "concept": "Mass of gas",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q13(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=14",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Link inflation, mass increase and compressibility to properties of air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM08"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air has mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-30",
+    "number": 30,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Air has mass",
+    "title": "Volume changes, mass remains",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Air is trapped in a syringe with a sealed tip. The plunger is pushed in gently and the air occupies a smaller volume."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Does the mass of the air change? Explain.",
+        "marks": 2,
+        "answer": "No (1), because no air enters or leaves the syringe (1)."
+      },
+      {
+        "label": "b",
+        "prompt": "Name the property of air shown by the smaller volume.",
+        "marks": 1,
+        "answer": "Air can be compressed."
+      }
+    ],
+    "misconception": "More compressed does not mean more air was added.",
+    "concept": "Compression versus amount of air",
+    "source": {
+      "school": "Nan Chiau",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q13(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_NanChiau_Exam_Papers.pdf#page=14",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Link inflation, mass increase and compressibility to properties of air.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM08"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Air has mass"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-31",
+    "number": 31,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Applying matter concepts",
+    "title": "A full container",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A measuring cup is filled to the brim with water. A clean metal nut is fully lowered into it."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Predict what is observed.",
+        "marks": 1,
+        "answer": "Some water overflows."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why it happens.",
+        "marks": 1,
+        "answer": "The nut occupies space and displaces water from the full cup."
+      }
+    ],
+    "misconception": "Water does not increase in volume.",
+    "concept": "Displacement in familiar setting",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2025,
+      "exam": "WA2",
+      "question": "Q13(b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_StHilda_Exam_Papers.pdf#page=14",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_WA2_2025_StHilda_Exam_Papers.pdf#page=19",
+      "marks": "1",
+      "skills": [
+        "Explain"
+      ],
+      "pattern": "Explain overflow when an object is inserted into a full container.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM12"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Applying matter concepts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-32",
+    "number": 32,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Applying matter concepts",
+    "title": "Saving space in a tank",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A demonstration tank holds 800 mL when filled to a mark. A solid waterproof block of volume 150 cm³ is secured fully below the mark. Water is then poured to the same mark."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Calculate the water needed with the block present.",
+        "marks": 1,
+        "answer": "650 mL."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why less water is needed.",
+        "marks": 1,
+        "answer": "The block occupies some of the space below the mark that water would otherwise occupy."
+      }
+    ],
+    "misconception": "Capacity of the tank itself is unchanged.",
+    "concept": "Capacity and occupied volume",
+    "source": {
+      "school": "Ai Tong",
+      "year": 2024,
+      "exam": "EOY",
+      "question": "Q41(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=44",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_EOY_2024_AiTong_Exam_Papers.pdf#page=50",
+      "marks": "3 (2+1)",
+      "skills": [
+        "Apply",
+        "Explain"
+      ],
+      "pattern": "Explain less water needed to fill a tank containing an object and water following a pipe.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM17"
+    },
+    "skills": [
+      "Calculate",
+      "Apply"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Applying matter concepts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-33",
+    "number": 33,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Applying matter concepts",
+    "title": "Two student claims",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Kim says a liquid has no definite volume because it takes the shape of its container. Jia says the volume stays the same when all the liquid is transferred."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which pupil is correct?",
+        "marks": 1,
+        "answer": "Jia."
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why Kim’s claim is wrong.",
+        "marks": 2,
+        "answer": "Liquid has no definite shape (1), but it has a definite volume if no liquid is added or removed (1)."
+      }
+    ],
+    "misconception": "Shape and volume are different properties.",
+    "concept": "Definite volume",
+    "source": {
+      "school": "St Hilda’s",
+      "year": 2024,
+      "exam": "WA1",
+      "question": "Q15(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=10",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2024/primary_4_science/P4_Science_WA1_2024_StHilda_Exam_Papers.pdf#page=13",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Classify",
+        "Identify"
+      ],
+      "pattern": "Use a property key to distinguish states of matter.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM14"
+    },
+    "skills": [
+      "Evaluate",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Applying matter concepts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-34",
+    "number": 34,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Applying matter concepts",
+    "title": "Choose the correct instrument",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A pupil needs to measure the mass of a rubber stopper, the volume of some water and the volume of an irregular stone."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name a suitable apparatus for mass.",
+        "marks": 1,
+        "answer": "Electronic balance or beam/lever balance."
+      },
+      {
+        "label": "b",
+        "prompt": "Name an apparatus for water volume.",
+        "marks": 1,
+        "answer": "Measuring cylinder."
+      },
+      {
+        "label": "c",
+        "prompt": "Describe how to use the measuring cylinder for the stone.",
+        "marks": 1,
+        "answer": "Subtract the initial water reading from the reading with the stone fully submerged."
+      }
+    ],
+    "misconception": "Do not use a balance to measure volume.",
+    "concept": "Apparatus and measurement",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "p. 48",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "marks": "Not applicable",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Applying matter concepts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P4-SM-35",
+    "number": 35,
+    "level": "P4",
+    "topic": "States of Matter",
+    "subtopic": "Applying matter concepts",
+    "title": "Unfair displacement test",
+    "marks": 2,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two stones are compared. Stone A is fully submerged in water, but half of stone B remains above water. A student says A has greater volume because the water level rose more."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is the conclusion not supported?",
+        "marks": 1,
+        "answer": "B was only partly submerged, so its full volume was not measured."
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest one improvement.",
+        "marks": 1,
+        "answer": "Fully submerge both stones in suitable measuring cylinders; compare the increase in water readings."
+      }
+    ],
+    "misconception": "Keep volume measurement method consistent.",
+    "concept": "Experimental validity",
+    "source": {
+      "school": "Nanyang",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q42(a–b)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=42",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_4_science/P4_Science_EOY_2025_Nanyang_Exam_Papers.pdf#page=45",
+      "marks": "3 (1+2)",
+      "skills": [
+        "Compare",
+        "Suggest"
+      ],
+      "pattern": "Distinguish shape properties; design a displacement comparison.",
+      "status": "Question, printed marks and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "SM11"
+    },
+    "skills": [
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Cycles in Matter and Water (Matter) (P4)",
+      "properties": [
+        "Applying matter concepts"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=49",
+      "printedPage": 48,
+      "scope": "Matter has mass and occupies space; distinguish solid, liquid and gas by shape and volume; measure mass and volume using appropriate apparatus. Changes of state and water cycle deferred to P5."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
   }
 ]

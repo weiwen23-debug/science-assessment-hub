@@ -136,9 +136,16 @@ Adds 28 original groups / 79 subquestions / 91 suggested marks. Combined bank: 2
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.9.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.9.0; verify Version 1.9.0 and 213 groups. Do not clear local storage; previous releases show an update notification when metadata refreshes.
 
-## Release 1.10 — P4 Human System (current)
+## Release 1.10 — P4 Human System (previous)
 Adds 32 original groups / 74 subquestions / 89 suggested marks. Combined bank: 245 groups, 638 parts, 762 marks. All prior 213 records unchanged. Six subtopic tabs and 13 selected references across 9 papers; 5 syllabus supplements. Human System precedes Plant System in P4 navigation. Detailed P5 respiratory/circulatory processes excluded. Source audit records 2026 access limitations and Catholic High WA1 2025 inaccessible.
 - Files: human-system-questions.json, human-system-source-references.csv/.json, human-system-source-audit.csv, human-system-teacher-reference.md.
 - Topic link: index.html?level=P4&topic=Human%20System; sample question index.html?question=P4-HS-01.
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.10.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.10.0; verify Version 1.10.0 and 245 groups. Do not clear local storage.
+
+## Release 1.11 — P4 States of Matter (current)
+Adds 35 original groups / 76 subquestions / 91 suggested marks. Combined bank: 280 groups, 714 parts, 853 marks. All prior 245 records unchanged. Seven subtopic tabs; 17 references across 10 papers; 4 syllabus supplements. States of Matter precedes Human System and Plant System. P5 Water excluded. Source audit records 2026 access limitations and PLMGS WA2 2025 not retrieved.
+- Files: matter-questions.json, matter-source-references.csv/.json, matter-source-audit.csv, matter-teacher-reference.md.
+- Topic link: index.html?level=P4&topic=States%20of%20Matter; sample question index.html?question=P4-SM-01.
+- Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
+- Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.11.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.11.0; verify Version 1.11.0 and 280 groups. Do not clear local storage.

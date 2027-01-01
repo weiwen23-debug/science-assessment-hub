@@ -106,7 +106,7 @@ $('printStudent').addEventListener('click',()=>printWorksheet(false));$('printTe
 update();
 
  // Release freshness: unique asset files prevent mixed-version scripts; check latest metadata only on hosted pages.
- const currentRelease='1.10.0';
+ const currentRelease='1.11.0';
  const isNewer=(latest,current)=>{if(!/^\d+\.\d+\.\d+$/.test(latest))return false;const a=latest.split('.').map(Number),b=current.split('.').map(Number);for(let i=0;i<3;i++){if(a[i]!==b[i])return a[i]>b[i];}return false;};
  if(window.fetch&&/^https?:$/.test(window.location.protocol)){
    let checkTime=0;
