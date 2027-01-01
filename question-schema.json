@@ -139,13 +139,35 @@
             "answer": {
               "type": "string",
               "minLength": 1
+            },
+            "responseType": {
+              "enum": [
+                "text",
+                "drawing",
+                "arrow",
+                "graph",
+                "labelling"
+              ]
+            },
+            "responseImageIndex": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "responseImageWidth": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "responseImageHeight": {
+              "type": "integer",
+              "minimum": 1
             }
           },
           "required": [
             "label",
             "prompt",
             "marks",
-            "answer"
+            "answer",
+            "responseType"
           ],
           "additionalProperties": true
         },

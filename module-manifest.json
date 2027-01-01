@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.0",
   "moduleId": "zps-science-assessment",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "title": "ZPS Science Assessment Hub",
   "description": "Teacher-facing source-informed open-ended question bank and worksheet builder.",
   "audience": "teacher",
@@ -47,6 +47,13 @@
         "Plant System",
         "Light and Shadows",
         "Heat Energy"
+      ],
+      "P5": [
+        "Reproduction in Plants and Animals",
+        "Water and Changes of State",
+        "Human Respiratory and Circulatory Systems",
+        "Plant Respiratory and Transport Systems",
+        "Electrical System"
       ]
     },
     "topicOrderBasis": {
@@ -277,6 +284,25 @@
       "sourceAudit": "heat-source-audit.csv",
       "teacherReference": "heat-teacher-reference.md",
       "topicData": "heat-questions.json"
+    },
+    {
+      "level": "P5",
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "questionGroups": 34,
+      "subquestions": 74,
+      "marks": 86,
+      "sourceYears": [
+        2025,
+        2026
+      ],
+      "sourcePaperCount": 3,
+      "sourceReferenceCount": 6,
+      "syllabusReference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "sourceReferences": "reproduction-source-references.csv",
+      "sourceAudit": "reproduction-source-audit.csv",
+      "teacherReference": "reproduction-teacher-reference.md",
+      "topicData": "reproduction-questions.json"
     }
   ],
   "requiresBackend": false,
@@ -285,12 +311,27 @@
   "studentDataCollected": false,
   "release": {
     "versionFile": "release.json",
-    "versionedEntrypoint": "index.v1.13.0.html",
+    "versionedEntrypoint": "index.v1.14.0.html",
     "assets": [
-      "styles.v1.13.0.css",
-      "bank.v1.13.0.js",
-      "app.v1.13.0.js"
+      "styles.v1.14.0.css",
+      "bank.v1.14.0.js",
+      "app.v1.14.0.js",
+      "practice.v1.14.0.js"
     ],
     "updatePolicy": "Unique filenames per release; network-optional update notification. No service worker or storage clearing."
+  },
+  "responseTypes": {
+    "text": "Typed response",
+    "drawing": "Freehand drawing",
+    "arrow": "Directional arrow",
+    "graph": "Plot on axes",
+    "labelling": "Label diagram"
+  },
+  "practice": {
+    "deepLink": "?practice=P4-HE-06,P5-RP-08",
+    "responseInventory": "response-type-inventory.csv",
+    "storage": "zps-science-practice-v1",
+    "export": "Browser print / Save as PDF; manual SLS upload",
+    "security": "Formative practice only; teacher answers remain in static site source."
   }
 }

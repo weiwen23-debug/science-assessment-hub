@@ -21,19 +21,22 @@
         "label": "a",
         "prompt": "Name the parts labelled A and B.",
         "marks": 2,
-        "answer": "A: Mouth (1); B: gullet (1)."
+        "answer": "A: Mouth (1); B: gullet (1).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Arrange C, D and E in the order food passes through them.",
         "marks": 1,
-        "answer": "C, D, E."
+        "answer": "C, D, E.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State the function of B.",
         "marks": 1,
-        "answer": "It transports food from the mouth to the stomach."
+        "answer": "It transports food from the mouth to the stomach.",
+        "responseType": "text"
       }
     ],
     "misconception": "Food does not pass from the stomach directly to the large intestine.",
@@ -96,13 +99,15 @@
         "label": "a",
         "prompt": "Name the missing part.",
         "marks": 1,
-        "answer": "Stomach."
+        "answer": "Stomach.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one function of the missing part.",
         "marks": 1,
-        "answer": "It produces digestive juices that break food down into simpler substances. Accept churning and mixing food with digestive juices."
+        "answer": "It produces digestive juices that break food down into simpler substances. Accept churning and mixing food with digestive juices.",
+        "responseType": "text"
       }
     ],
     "misconception": "Stomach does not absorb most digested food.",
@@ -190,13 +195,15 @@
         "label": "a",
         "prompt": "List the letters of the three main parts where food is digested.",
         "marks": 1,
-        "answer": "L, M and N."
+        "answer": "L, M and N.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "In which of these parts does digestion of digestible food finish?",
         "marks": 1,
-        "answer": "L (small intestine)."
+        "answer": "L (small intestine).",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not confuse passage of food with digestion.",
@@ -259,13 +266,15 @@
         "label": "a",
         "prompt": "State one function of the gullet.",
         "marks": 1,
-        "answer": "Carries food from mouth to stomach."
+        "answer": "Carries food from mouth to stomach.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one function of the large intestine.",
         "marks": 1,
-        "answer": "Absorbs remaining water from undigested food."
+        "answer": "Absorbs remaining water from undigested food.",
+        "responseType": "text"
       }
     ],
     "misconception": "Tube shape does not mean same function.",
@@ -328,13 +337,15 @@
         "label": "a",
         "prompt": "Correct the first mistake.",
         "marks": 1,
-        "answer": "Digestion begins in the mouth."
+        "answer": "Digestion begins in the mouth.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Correct the second mistake.",
         "marks": 1,
-        "answer": "Food passes into the small intestine before the large intestine."
+        "answer": "Food passes into the small intestine before the large intestine.",
+        "responseType": "text"
       }
     ],
     "misconception": "Digestion begins before swallowing.",
@@ -397,13 +408,15 @@
         "label": "a",
         "prompt": "Name the organ.",
         "marks": 1,
-        "answer": "Stomach."
+        "answer": "Stomach.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how mixing food with digestive juices helps.",
         "marks": 1,
-        "answer": "The digestive juices break food down into simpler substances."
+        "answer": "The digestive juices break food down into simpler substances.",
+        "responseType": "text"
       }
     ],
     "misconception": "Mixing is not the same as absorption.",
@@ -466,13 +479,15 @@
         "label": "a",
         "prompt": "What is digestion?",
         "marks": 1,
-        "answer": "The breakdown of food into simpler substances."
+        "answer": "The breakdown of food into simpler substances.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Why is cutting alone not enough?",
         "marks": 1,
-        "answer": "Cutting makes smaller pieces but does not itself break the food down into simpler substances that can be absorbed."
+        "answer": "Cutting makes smaller pieces but does not itself break the food down into simpler substances that can be absorbed.",
+        "responseType": "text"
       }
     ],
     "misconception": "Distinguish physical pieces from simpler substances.",
@@ -537,13 +552,15 @@
         "label": "a",
         "prompt": "Which sample has the greater total exposed surface area?",
         "marks": 1,
-        "answer": "Y."
+        "answer": "Y.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why Y is expected to be digested faster under the same conditions.",
         "marks": 2,
-        "answer": "Y has a larger total surface area in contact with digestive juices (1), so the food is broken down into simpler substances faster (1)."
+        "answer": "Y has a larger total surface area in contact with digestive juices (1), so the food is broken down into simpler substances faster (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Each individual piece is smaller, but their total exposed area is larger.",
@@ -606,13 +623,15 @@
         "label": "a",
         "prompt": "State one role of the teeth.",
         "marks": 1,
-        "answer": "Break food into smaller pieces."
+        "answer": "Break food into smaller pieces.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why chewing thoroughly helps digestion.",
         "marks": 2,
-        "answer": "Smaller pieces have a greater total surface area exposed to digestive juices (1), so digestion occurs faster (1)."
+        "answer": "Smaller pieces have a greater total surface area exposed to digestive juices (1), so digestion occurs faster (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not credit merely “easier to swallow” for digestion rate.",
@@ -675,13 +694,15 @@
         "label": "a",
         "prompt": "Predict which takes longer to digest.",
         "marks": 1,
-        "answer": "The large piece."
+        "answer": "The large piece.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain your prediction.",
         "marks": 2,
-        "answer": "The large piece has a smaller total exposed surface area (1), so less food is in contact with digestive juice at a time and digestion is slower (1)."
+        "answer": "The large piece has a smaller total exposed surface area (1), so less food is in contact with digestive juice at a time and digestion is slower (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Equal mass, not equal number of pieces.",
@@ -745,13 +766,15 @@
         "label": "a",
         "prompt": "Name one of the five main parts where digestive juices are produced.",
         "marks": 1,
-        "answer": "Mouth, stomach or small intestine (accept any one)."
+        "answer": "Mouth, stomach or small intestine (accept any one).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State what digestive juices do to food.",
         "marks": 1,
-        "answer": "Break it down into simpler substances."
+        "answer": "Break it down into simpler substances.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not require named enzymes.",
@@ -815,13 +838,15 @@
         "label": "a",
         "prompt": "Has crushing alone shown that the food has been broken down into simpler substances?",
         "marks": 1,
-        "answer": "No."
+        "answer": "No.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how the crumbs could help digestion later.",
         "marks": 2,
-        "answer": "Their greater total exposed surface area allows more contact with digestive juices (1), allowing faster digestion (1)."
+        "answer": "Their greater total exposed surface area allows more contact with digestive juices (1), allowing faster digestion (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Breaking into crumbs alone is not evidence of chemical digestion.",
@@ -884,13 +909,15 @@
         "label": "a",
         "prompt": "Name X.",
         "marks": 1,
-        "answer": "Small intestine."
+        "answer": "Small intestine.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State two functions of X.",
         "marks": 2,
-        "answer": "Digestion of food is completed here (1); digested food is absorbed into the bloodstream (1)."
+        "answer": "Digestion of food is completed here (1); digested food is absorbed into the bloodstream (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Both digestion and absorption are assessed.",
@@ -953,13 +980,15 @@
         "label": "a",
         "prompt": "Name the main organ where digested food enters the blood.",
         "marks": 1,
-        "answer": "Small intestine."
+        "answer": "Small intestine.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how digested food reaches other body parts.",
         "marks": 1,
-        "answer": "Blood transports the digested food to different parts of the body."
+        "answer": "Blood transports the digested food to different parts of the body.",
+        "responseType": "text"
       }
     ],
     "misconception": "Digested food is not transported through the gullet to muscles.",
@@ -1022,19 +1051,22 @@
         "label": "a",
         "prompt": "Name the next part.",
         "marks": 1,
-        "answer": "Large intestine."
+        "answer": "Large intestine.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What substance is absorbed from the undigested food here?",
         "marks": 1,
-        "answer": "Water."
+        "answer": "Water.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What happens to the remaining undigested material?",
         "marks": 1,
-        "answer": "It is removed from the body as faeces."
+        "answer": "It is removed from the body as faeces.",
+        "responseType": "text"
       }
     ],
     "misconception": "The large intestine absorbs remaining water; water is also absorbed earlier.",
@@ -1114,19 +1146,22 @@
         "label": "a",
         "prompt": "How much water was removed in this model?",
         "marks": 1,
-        "answer": "35 units."
+        "answer": "35 units.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which digestive organ is represented?",
         "marks": 1,
-        "answer": "Large intestine."
+        "answer": "Large intestine.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why water decreases in the material.",
         "marks": 1,
-        "answer": "Water is absorbed from the undigested material."
+        "answer": "Water is absorbed from the undigested material.",
+        "responseType": "text"
       }
     ],
     "misconception": "Model data are not measured human values; do not equate water loss with digestion.",
@@ -1188,13 +1223,15 @@
         "label": "a",
         "prompt": "Name the process shown.",
         "marks": 1,
-        "answer": "Absorption."
+        "answer": "Absorption.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how this differs from digestion.",
         "marks": 1,
-        "answer": "Digestion breaks food down into simpler substances; absorption moves digested food into the blood."
+        "answer": "Digestion breaks food down into simpler substances; absorption moves digested food into the blood.",
+        "responseType": "text"
       }
     ],
     "misconception": "Absorption does not mean breakdown.",
@@ -1292,19 +1329,22 @@
         "label": "a",
         "prompt": "Which two setups best test the effect of cutting food into smaller pieces?",
         "marks": 1,
-        "answer": "A and B."
+        "answer": "A and B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why this comparison is fair.",
         "marks": 1,
-        "answer": "They have the same food mass and juice volume; only the size/number of pieces differs."
+        "answer": "They have the same food mass and juice volume; only the size/number of pieces differs.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which of the selected setups is likely to digest faster?",
         "marks": 1,
-        "answer": "B."
+        "answer": "B.",
+        "responseType": "text"
       }
     ],
     "misconception": "One changed factor; equal total mass.",
@@ -1373,19 +1413,22 @@
         "label": "a",
         "prompt": "How much shorter is the digestion time for R than P?",
         "marks": 1,
-        "answer": "20 minutes."
+        "answer": "20 minutes.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Describe the relationship shown.",
         "marks": 1,
-        "answer": "As the number of pieces increases, the time taken to digest decreases."
+        "answer": "As the number of pieces increases, the time taken to digest decreases.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why R takes the shortest time.",
         "marks": 2,
-        "answer": "R has the greatest total surface area exposed to digestive juice (1), so digestion occurs faster (1)."
+        "answer": "R has the greatest total surface area exposed to digestive juice (1), so digestion occurs faster (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Shorter duration means faster digestion for equal masses.",
@@ -1449,19 +1492,22 @@
         "label": "a",
         "prompt": "State the changed variable.",
         "marks": 1,
-        "answer": "Size of the food pieces (accept number of pieces given equal total mass)."
+        "answer": "Size of the food pieces (accept number of pieces given equal total mass).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the measured variable.",
         "marks": 1,
-        "answer": "Time taken for the food to be completely digested."
+        "answer": "Time taken for the food to be completely digested.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one variable to keep the same.",
         "marks": 1,
-        "answer": "Mass/type of food, volume/type/concentration of digestive juice or temperature (any one)."
+        "answer": "Mass/type of food, volume/type/concentration of digestive juice or temperature (any one).",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not give time as the changed variable.",
@@ -1545,19 +1591,22 @@
         "label": "a",
         "prompt": "State the aim of the investigation.",
         "marks": 1,
-        "answer": "To find out how the number/size of food pieces affects the time taken for digestion."
+        "answer": "To find out how the number/size of food pieces affects the time taken for digestion.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the relationship shown in the results.",
         "marks": 1,
-        "answer": "As the number of pieces increases, the time taken for digestion decreases."
+        "answer": "As the number of pieces increases, the time taken for digestion decreases.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Give a reason for the relationship.",
         "marks": 2,
-        "answer": "More, smaller pieces expose a greater total surface area to digestive juice (1), so digestion is faster (1)."
+        "answer": "More, smaller pieces expose a greater total surface area to digestive juice (1), so digestion is faster (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Aim must link changed and measured variables.",
@@ -1643,19 +1692,22 @@
         "label": "a",
         "prompt": "Why is the conclusion not supported?",
         "marks": 1,
-        "answer": "Both the mass and size of the food pieces differ."
+        "answer": "Both the mass and size of the food pieces differ.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one change to make this comparison fair.",
         "marks": 1,
-        "answer": "Use the same total mass of food in both setups."
+        "answer": "Use the same total mass of food in both setups.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name one other condition to keep the same.",
         "marks": 1,
-        "answer": "Same food type, juice type/concentration or temperature."
+        "answer": "Same food type, juice type/concentration or temperature.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not attribute the result to one variable when two changed.",
@@ -1736,19 +1788,22 @@
         "label": "a",
         "prompt": "Which portion was digested faster during the first 10 minutes?",
         "marks": 1,
-        "answer": "Chopped."
+        "answer": "Chopped.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Use the data to support your answer.",
         "marks": 1,
-        "answer": "12 g of chopped food was digested compared with 5 g of whole food in the same time."
+        "answer": "12 g of chopped food was digested compared with 5 g of whole food in the same time.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why the chopped portion was digested faster.",
         "marks": 2,
-        "answer": "Chopped food has more total surface area in contact with digestive juice (1), so digestion is faster (1)."
+        "answer": "Chopped food has more total surface area in contact with digestive juice (1), so digestion is faster (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Amount digested is not the same measurement as time to completion.",
@@ -1829,19 +1884,22 @@
         "label": "a",
         "prompt": "State function A.",
         "marks": 1,
-        "answer": "Takes in oxygen and removes carbon dioxide."
+        "answer": "Takes in oxygen and removes carbon dioxide.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State function B.",
         "marks": 1,
-        "answer": "Transports substances such as oxygen and digested food around the body."
+        "answer": "Transports substances such as oxygen and digested food around the body.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State function C.",
         "marks": 1,
-        "answer": "Breaks food into simpler substances and absorbs digested food into the blood."
+        "answer": "Breaks food into simpler substances and absorbs digested food into the blood.",
+        "responseType": "text"
       }
     ],
     "misconception": "Only overview, not detailed respiratory or circulatory mechanisms.",
@@ -1904,13 +1962,15 @@
         "label": "a",
         "prompt": "Which body system provides support and gives the body its shape?",
         "marks": 1,
-        "answer": "Skeletal system."
+        "answer": "Skeletal system.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which system helps move body parts?",
         "marks": 1,
-        "answer": "Muscular system."
+        "answer": "Muscular system.",
+        "responseType": "text"
       }
     ],
     "misconception": "No names of bones or muscle mechanisms required.",
@@ -1989,7 +2049,8 @@
         "label": "a",
         "prompt": "Name the systems described by J, K and L.",
         "marks": 3,
-        "answer": "J circulatory (1); K respiratory (1); L digestive (1)."
+        "answer": "J circulatory (1); K respiratory (1); L digestive (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Functions distinguish systems, not merely locations.",
@@ -2052,13 +2113,15 @@
         "label": "a",
         "prompt": "State a function of the skeletal system.",
         "marks": 1,
-        "answer": "Supports the body (accept gives shape or protects internal organs)."
+        "answer": "Supports the body (accept gives shape or protects internal organs).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State a function of the digestive system.",
         "marks": 1,
-        "answer": "Breaks food into simpler substances (accept absorbs digested food)."
+        "answer": "Breaks food into simpler substances (accept absorbs digested food).",
+        "responseType": "text"
       }
     ],
     "misconception": "Each body system has a different main function.",
@@ -2120,13 +2183,15 @@
         "label": "a",
         "prompt": "Name the system.",
         "marks": 1,
-        "answer": "Skeletal system."
+        "answer": "Skeletal system.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Besides protection, state one function.",
         "marks": 1,
-        "answer": "Supports the body or gives the body its shape."
+        "answer": "Supports the body or gives the body its shape.",
+        "responseType": "text"
       }
     ],
     "misconception": "Specific bone names or detailed structures not required.",
@@ -2188,19 +2253,22 @@
         "label": "a",
         "prompt": "Which system breaks food down into simpler substances?",
         "marks": 1,
-        "answer": "Digestive system."
+        "answer": "Digestive system.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which system carries these substances to the leg muscles?",
         "marks": 1,
-        "answer": "Circulatory system."
+        "answer": "Circulatory system.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name the main organ where digested food enters the bloodstream.",
         "marks": 1,
-        "answer": "Small intestine."
+        "answer": "Small intestine.",
+        "responseType": "text"
       }
     ],
     "misconception": "Digestive system supplies digested food; circulatory system transports it.",
@@ -2263,13 +2331,15 @@
         "label": "a",
         "prompt": "Which system brings oxygen into the body?",
         "marks": 1,
-        "answer": "Respiratory system."
+        "answer": "Respiratory system.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which system transports oxygen around the body?",
         "marks": 1,
-        "answer": "Circulatory system."
+        "answer": "Circulatory system.",
+        "responseType": "text"
       }
     ],
     "misconception": "No lung details or blood vessel types required.",
@@ -2332,13 +2402,15 @@
         "label": "a",
         "prompt": "Name the two body systems mainly involved in support and movement.",
         "marks": 2,
-        "answer": "Skeletal system (1); muscular system (1)."
+        "answer": "Skeletal system (1); muscular system (1).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "How do their general functions differ?",
         "marks": 2,
-        "answer": "Skeletal system supports the body (1); muscular system enables movement (1)."
+        "answer": "Skeletal system supports the body (1); muscular system enables movement (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Avoid detailed antagonistic muscle mechanisms.",
@@ -2417,13 +2489,15 @@
         "label": "a",
         "prompt": "Identify P, Q and R.",
         "marks": 3,
-        "answer": "P digestive (1); Q respiratory (1); R circulatory (1)."
+        "answer": "P digestive (1); Q respiratory (1); R circulatory (1).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why P and R work together.",
         "marks": 1,
-        "answer": "P makes digested food available for absorption; R transports it to different parts of the body."
+        "answer": "P makes digested food available for absorption; R transports it to different parts of the body.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not imply oxygen is made by the respiratory system.",

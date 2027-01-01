@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "Which animal group does it belong to?",
         "marks": 1,
-        "answer": "Mammals."
+        "answer": "Mammals.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State two observations that support your answer.",
         "marks": 2,
-        "answer": "It has hair [1]; its young feed on milk from the mother [1]."
+        "answer": "It has hair [1]; its young feed on milk from the mother [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Flight alone does not identify a bird.",
@@ -109,13 +111,15 @@
         "label": "a",
         "prompt": "Identify the group of A and B.",
         "marks": 2,
-        "answer": "A: mammals [1]; B: fish [1]."
+        "answer": "A: mammals [1]; B: fish [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why living in water is not enough to place both in the fish group.",
         "marks": 1,
-        "answer": "Both live in water, but A feeds its young with milk / uses lungs while B has gills. Accept a valid distinguishing comparison."
+        "answer": "Both live in water, but A feeds its young with milk / uses lungs while B has gills. Accept a valid distinguishing comparison.",
+        "responseType": "text"
       }
     ],
     "misconception": "Habitat and body shape are not sufficient for classification.",
@@ -178,19 +182,22 @@
         "label": "a",
         "prompt": "Name the animal group K belongs to.",
         "marks": 1,
-        "answer": "Birds."
+        "answer": "Birds.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which observation about its body covering supports your answer?",
         "marks": 1,
-        "answer": "It has feathers."
+        "answer": "It has feathers.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Does the inability to fly mean K cannot belong to that group? Explain.",
         "marks": 1,
-        "answer": "No. K has feathers even though it cannot fly."
+        "answer": "No. K has feathers even though it cannot fly.",
+        "responseType": "text"
       }
     ],
     "misconception": "Not all birds can fly.",
@@ -279,19 +286,22 @@
         "label": "a",
         "prompt": "Give one similarity between P and Q.",
         "marks": 1,
-        "answer": "Both have wings."
+        "answer": "Both have wings.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Identify the animal group of each.",
         "marks": 2,
-        "answer": "P: birds [1]; Q: insects [1]."
+        "answer": "P: birds [1]; Q: insects [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Compare their number of legs.",
         "marks": 1,
-        "answer": "P has two legs while Q has six."
+        "answer": "P has two legs while Q has six.",
+        "responseType": "text"
       }
     ],
     "misconception": "Compare the same feature in both animals.",
@@ -354,13 +364,15 @@
         "label": "a",
         "prompt": "Name the animal group it belongs to.",
         "marks": 1,
-        "answer": "Fish."
+        "answer": "Fish.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give two observed features supporting your answer.",
         "marks": 2,
-        "answer": "It has fins [1]; it breathes through gills throughout its life [1]."
+        "answer": "It has fins [1]; it breathes through gills throughout its life [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Water habitat alone is not a distinguishing feature.",
@@ -444,13 +456,15 @@
         "label": "a",
         "prompt": "Which animal is a fish? Give evidence.",
         "marks": 2,
-        "answer": "X [1]; it breathes using gills and does not feed its young milk [1]."
+        "answer": "X [1]; it breathes using gills and does not feed its young milk [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare how X and Y breathe.",
         "marks": 1,
-        "answer": "X uses gills whereas Y uses lungs."
+        "answer": "X uses gills whereas Y uses lungs.",
+        "responseType": "text"
       }
     ],
     "misconception": "Distinguish habitat from breathing organs and other recorded evidence.",
@@ -513,13 +527,15 @@
         "label": "a",
         "prompt": "Identify its animal group.",
         "marks": 1,
-        "answer": "Amphibians."
+        "answer": "Amphibians.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State two observations that support the classification.",
         "marks": 2,
-        "answer": "Moist bare skin [1]; eggs are laid in water / young live in water / adult lives on land and in water [1]."
+        "answer": "Moist bare skin [1]; eggs are laid in water / young live in water / adult lives on land and in water [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Use multiple recorded features, not water habitat alone.",
@@ -598,13 +614,15 @@
         "label": "a",
         "prompt": "Which animal is more likely to belong to the amphibians? Explain.",
         "marks": 2,
-        "answer": "A [1]; it has moist skin without scales [1]."
+        "answer": "A [1]; it has moist skin without scales [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "A pupil says A and B are in the same animal group because both live on land and in water. Explain why this is not sufficient evidence.",
         "marks": 1,
-        "answer": "Their skin differs: A has moist skin without scales whereas B has dry scaly skin."
+        "answer": "Their skin differs: A has moist skin without scales whereas B has dry scaly skin.",
+        "responseType": "text"
       }
     ],
     "misconception": "A shared habitat does not establish the same animal group.",
@@ -667,13 +685,15 @@
         "label": "a",
         "prompt": "Identify the most likely animal group.",
         "marks": 1,
-        "answer": "Reptiles."
+        "answer": "Reptiles.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which body-covering feature helps you identify the group?",
         "marks": 1,
-        "answer": "Dry scales on its skin / dry scaly skin."
+        "answer": "Dry scales on its skin / dry scaly skin.",
+        "responseType": "text"
       }
     ],
     "misconception": "Some reptiles have no legs; do not classify by leg count alone.",
@@ -762,19 +782,22 @@
         "label": "a",
         "prompt": "Classify M and N.",
         "marks": 2,
-        "answer": "M: reptiles [1]; N: fish [1]."
+        "answer": "M: reptiles [1]; N: fish [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give one similarity.",
         "marks": 1,
-        "answer": "Both have no legs / both have scales."
+        "answer": "Both have no legs / both have scales.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Compare how they breathe.",
         "marks": 1,
-        "answer": "M uses lungs while N uses gills."
+        "answer": "M uses lungs while N uses gills.",
+        "responseType": "text"
       }
     ],
     "misconception": "Both fish and reptiles may have scales. Use the supplied distinguishing features.",
@@ -856,13 +879,15 @@
         "label": "a",
         "prompt": "Which animal is an insect?",
         "marks": 1,
-        "answer": "R."
+        "answer": "R.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give two observed features supporting your answer.",
         "marks": 2,
-        "answer": "It has six legs [1]; three main body sections [1]. Accept antennae as an alternative recorded feature with six legs or three sections."
+        "answer": "It has six legs [1]; three main body sections [1]. Accept antennae as an alternative recorded feature with six legs or three sections.",
+        "responseType": "text"
       }
     ],
     "misconception": "Count legs, not wings; spiders are not insects.",
@@ -951,19 +976,22 @@
         "label": "a",
         "prompt": "Which two animals are insects?",
         "marks": 1,
-        "answer": "A and C."
+        "answer": "A and C.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State two shared features that support the choice.",
         "marks": 2,
-        "answer": "Both have six legs [1] and three main body sections [1]."
+        "answer": "Both have six legs [1] and three main body sections [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why having wings is not a suitable rule for identifying all the insects shown.",
         "marks": 1,
-        "answer": "A is an insect but has no wings."
+        "answer": "A is an insect but has no wings.",
+        "responseType": "text"
       }
     ],
     "misconception": "Not every adult insect has wings.",
@@ -1051,19 +1079,22 @@
         "label": "a",
         "prompt": "State a similarity among A, B and C.",
         "marks": 1,
-        "answer": "All three lay eggs."
+        "answer": "All three lay eggs.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the group each most likely belongs to.",
         "marks": 3,
-        "answer": "A: birds [1]; B: reptiles [1]; C: amphibians [1]."
+        "answer": "A: birds [1]; B: reptiles [1]; C: amphibians [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why laying eggs alone cannot identify one animal group here.",
         "marks": 1,
-        "answer": "All three lay eggs despite belonging to different groups."
+        "answer": "All three lay eggs despite belonging to different groups.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not equate a shared feature with the same animal group.",
@@ -1152,19 +1183,22 @@
         "label": "a",
         "prompt": "State one similarity in how D and E reproduce.",
         "marks": 1,
-        "answer": "Both lay eggs."
+        "answer": "Both lay eggs.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare their number of legs and their body coverings.",
         "marks": 2,
-        "answer": "D has six legs but E has four [1]; D has a hard outer covering while E has dry scales [1]."
+        "answer": "D has six legs but E has four [1]; D has a hard outer covering while E has dry scales [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which animal is the insect? Explain.",
         "marks": 1,
-        "answer": "D, because it has six legs and/or three main body sections."
+        "answer": "D, because it has six legs and/or three main body sections.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not write two unrelated features as a comparison.",
@@ -1248,7 +1282,8 @@
         "label": "a",
         "prompt": "State the animal group for each card.",
         "marks": 4,
-        "answer": "W: birds [1]; X: fish [1]; Y: mammals [1]; Z: insects [1]."
+        "answer": "W: birds [1]; X: fish [1]; Y: mammals [1]; Z: insects [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Classify by recorded features rather than memorising an unusual animal’s name.",
@@ -1328,19 +1363,22 @@
         "label": "a",
         "prompt": "Which animal does not belong to the same broad group as the other two?",
         "marks": 1,
-        "answer": "L."
+        "answer": "L.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using a distinguishing body feature.",
         "marks": 1,
-        "answer": "L has dry scales while J and K have feathers."
+        "answer": "L has dry scales while J and K have feathers.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one feature common to all three that is shown in the table.",
         "marks": 1,
-        "answer": "All three lay eggs / all three have legs."
+        "answer": "All three lay eggs / all three have legs.",
+        "responseType": "text"
       }
     ],
     "misconception": "State the criterion for an odd-one-out response.",
@@ -1430,19 +1468,22 @@
         "label": "a",
         "prompt": "Sort A to D into two groups using body covering. Write both groups.",
         "marks": 2,
-        "answer": "Feathers: A and D [1]; dry scales: B and C [1]."
+        "answer": "Feathers: A and D [1]; dry scales: B and C [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one other recorded feature to separate B from C.",
         "marks": 1,
-        "answer": "Number of legs."
+        "answer": "Number of legs.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why the second rule does not place B and C in the same group.",
         "marks": 1,
-        "answer": "B has four legs while C has none."
+        "answer": "B has four legs while C has none.",
+        "responseType": "text"
       }
     ],
     "misconception": "A classification criterion must separate entries consistently; it need not always describe a scientific animal group.",
@@ -1510,19 +1551,22 @@
         "label": "a",
         "prompt": "Which animal has legs but does not have six legs?",
         "marks": 1,
-        "answer": "B."
+        "answer": "B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State all recorded characteristics of C shown by its path.",
         "marks": 2,
-        "answer": "Has no legs [1]; has fins [1]."
+        "answer": "Has no legs [1]; has fins [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one feature shared by A and B.",
         "marks": 1,
-        "answer": "Both have legs."
+        "answer": "Both have legs.",
+        "responseType": "text"
       }
     ],
     "misconception": "Read every branch on a path, including negative answers.",
@@ -1611,19 +1655,22 @@
         "label": "a",
         "prompt": "Which card matches Q?",
         "marks": 1,
-        "answer": "Card 1."
+        "answer": "Card 1.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using both features along the path.",
         "marks": 2,
-        "answer": "Has feathers [1]; cannot fly [1]."
+        "answer": "Has feathers [1]; cannot fly [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which letter represents card 2?",
         "marks": 1,
-        "answer": "R."
+        "answer": "R.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not stop after the first branch.",
@@ -1693,19 +1740,22 @@
         "label": "a",
         "prompt": "State all features of X shown in the key.",
         "marks": 2,
-        "answer": "Has scales [1]; does not have fins [1]."
+        "answer": "Has scales [1]; does not have fins [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one similarity between W and X.",
         "marks": 1,
-        "answer": "Both have scales."
+        "answer": "Both have scales.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Compare whether Y and Z have feathers.",
         "marks": 1,
-        "answer": "Y has feathers while Z does not."
+        "answer": "Y has feathers while Z does not.",
+        "responseType": "text"
       }
     ],
     "misconception": "A key lists features of these recorded animals, not every animal in a scientific group.",
@@ -1774,25 +1824,29 @@
         "label": "a",
         "prompt": "Which letter has no legs and dry scales?",
         "marks": 1,
-        "answer": "L."
+        "answer": "L.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give one feature common to J and K.",
         "marks": 1,
-        "answer": "Both have legs."
+        "answer": "Both have legs.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State all features of M shown in the key.",
         "marks": 2,
-        "answer": "Has no legs [1]; does not have dry scales [1]."
+        "answer": "Has no legs [1]; does not have dry scales [1].",
+        "responseType": "text"
       },
       {
         "label": "d",
         "prompt": "Can the key tell whether K has feathers? Explain.",
         "marks": 1,
-        "answer": "No; feathers are not recorded anywhere in its path."
+        "answer": "No; feathers are not recorded anywhere in its path.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not infer features omitted from a classification key.",
@@ -1886,19 +1940,22 @@
         "label": "a",
         "prompt": "Write the letters in the Yes branch and No branch.",
         "marks": 2,
-        "answer": "Yes: P and Q [1]; No: R and S [1]."
+        "answer": "Yes: P and Q [1]; No: R and S [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest a yes/no question using a recorded feature that separates R from S.",
         "marks": 1,
-        "answer": "Does it have four legs? / Does it have two legs?"
+        "answer": "Does it have four legs? / Does it have two legs?",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Can any recorded feature separate P from Q? Explain.",
         "marks": 1,
-        "answer": "No; both recorded features are the same for P and Q."
+        "answer": "No; both recorded features are the same for P and Q.",
+        "responseType": "text"
       }
     ],
     "misconception": "Questions in a two-branch key must have clear yes/no answers based on available evidence.",
@@ -1962,13 +2019,15 @@
         "label": "a",
         "prompt": "Which animal group does it belong to?",
         "marks": 1,
-        "answer": "Mammals."
+        "answer": "Mammals.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "A pupil puts it in the fish group because it swims. Explain using one clear observation why the pupil should change the classification.",
         "marks": 2,
-        "answer": "Swimming is not limited to fish [1]; the sea lion feeds its young with milk, a characteristic of mammals [1]."
+        "answer": "Swimming is not limited to fish [1]; the sea lion feeds its young with milk, a characteristic of mammals [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "No prior knowledge of a named species is needed.",
@@ -2047,13 +2106,15 @@
         "label": "a",
         "prompt": "A pupil says that both are fish because they have scales. Do you agree? Explain.",
         "marks": 2,
-        "answer": "No [1]; A has fins and gills while B has lungs and no fins [1]."
+        "answer": "No [1]; A has fins and gills while B has lungs and no fins [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the most likely group for B.",
         "marks": 1,
-        "answer": "Reptiles."
+        "answer": "Reptiles.",
+        "responseType": "text"
       }
     ],
     "misconception": "Having scales alone is not sufficient to identify fish.",
@@ -2116,13 +2177,15 @@
         "label": "a",
         "prompt": "Is the information enough to confirm that Z is a bird? Explain.",
         "marks": 1,
-        "answer": "No; two legs and moving on land are not unique to birds."
+        "answer": "No; two legs and moving on land are not unique to birds.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one observation of Z’s body covering that would help confirm it is a bird.",
         "marks": 1,
-        "answer": "Check whether it has feathers."
+        "answer": "Check whether it has feathers.",
+        "responseType": "text"
       }
     ],
     "misconception": "A conclusion should not go beyond the available evidence.",
@@ -2216,19 +2279,22 @@
         "label": "a",
         "prompt": "Which classification is incorrect?",
         "marks": 1,
-        "answer": "B as a mammal."
+        "answer": "B as a mammal.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the correct group for B and give evidence.",
         "marks": 2,
-        "answer": "Reptiles [1]; dry scales [1]."
+        "answer": "Reptiles [1]; dry scales [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State a better recorded feature to distinguish A from B.",
         "marks": 1,
-        "answer": "Body covering: A has hair while B has dry scales. Accept the feature body covering alone."
+        "answer": "Body covering: A has hair while B has dry scales. Accept the feature body covering alone.",
+        "responseType": "text"
       }
     ],
     "misconception": "Reject the incorrect rule without rejecting correct classifications.",

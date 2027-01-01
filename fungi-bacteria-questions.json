@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "Which group of living things does the mushroom belong to?",
         "marks": 1,
-        "answer": "Fungi."
+        "answer": "Fungi.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one characteristic from the record that distinguishes it from a familiar green plant.",
         "marks": 1,
-        "answer": "It cannot make its own food, whereas a familiar green plant can."
+        "answer": "It cannot make its own food, whereas a familiar green plant can.",
+        "responseType": "text"
       }
     ],
     "misconception": "A mushroom is not a plant even if it grows in the ground or stays in one place.",
@@ -89,13 +91,15 @@
         "label": "a",
         "prompt": "Name the broad group to which the mould belongs.",
         "marks": 1,
-        "answer": "Fungi."
+        "answer": "Fungi.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Why is the fruit a source of food for the mould?",
         "marks": 1,
-        "answer": "The mould breaks down the material in the fruit and absorbs nutrients from it."
+        "answer": "The mould breaks down the material in the fruit and absorbs nutrients from it.",
+        "responseType": "text"
       }
     ],
     "misconception": "Mould is a living thing; it does not make its own food.",
@@ -179,19 +183,22 @@
         "label": "a",
         "prompt": "Identify the three specimens belonging to fungi.",
         "marks": 1,
-        "answer": "A, B and C."
+        "answer": "A, B and C.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which specimen belongs to plants?",
         "marks": 1,
-        "answer": "D."
+        "answer": "D.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State a shared characteristic of A, B and C.",
         "marks": 1,
-        "answer": "They cannot make their own food / they need food and water to survive."
+        "answer": "They cannot make their own food / they need food and water to survive.",
+        "responseType": "text"
       }
     ],
     "misconception": "Yeast is a fungus even though individual yeast cells are too small to see without magnification.",
@@ -274,19 +281,22 @@
         "label": "a",
         "prompt": "Which two living things cannot make their own food?",
         "marks": 1,
-        "answer": "Mushroom and cat."
+        "answer": "Mushroom and cat.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the broad group of the mushroom.",
         "marks": 1,
-        "answer": "Fungi."
+        "answer": "Fungi.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why the two characteristics in the table are more useful than colour for identifying the mushroom.",
         "marks": 1,
-        "answer": "They describe how it obtains food and its features; colour alone does not identify its group."
+        "answer": "They describe how it obtains food and its features; colour alone does not identify its group.",
+        "responseType": "text"
       }
     ],
     "misconception": "Reference FB08 is a transferable key-reading pattern, not a fungi-specific school item. Food-making alone does not identify fungi.",
@@ -349,13 +359,15 @@
         "label": "a",
         "prompt": "Name the structures released for reproduction.",
         "marks": 1,
-        "answer": "Spores."
+        "answer": "Spores.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one similarity in how these two fungi reproduce.",
         "marks": 1,
-        "answer": "Both can reproduce by spores."
+        "answer": "Both can reproduce by spores.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not say fungi reproduce by seeds or that every type of fungus reproduces in exactly the same way.",
@@ -418,19 +430,22 @@
         "label": "a",
         "prompt": "Does this fungus make its own food?",
         "marks": 1,
-        "answer": "No."
+        "answer": "No.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how this fungus obtains food.",
         "marks": 1,
-        "answer": "It breaks down the wood and absorbs nutrients from it."
+        "answer": "It breaks down the wood and absorbs nutrients from it.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which living characteristic is shown when the mushroom becomes larger?",
         "marks": 1,
-        "answer": "Living things grow."
+        "answer": "Living things grow.",
+        "responseType": "text"
       }
     ],
     "misconception": "A mushroom does not take food from wood in the same way an animal eats; simple absorption language is sufficient.",
@@ -493,19 +508,22 @@
         "label": "a",
         "prompt": "Which of the two is a living thing?",
         "marks": 1,
-        "answer": "Mould."
+        "answer": "Mould.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one difference in their need for food.",
         "marks": 1,
-        "answer": "Mould needs food to survive, while the plastic decoration does not."
+        "answer": "Mould needs food to survive, while the plastic decoration does not.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which characteristic does the increase in size of the mould show?",
         "marks": 1,
-        "answer": "Growth."
+        "answer": "Growth.",
+        "responseType": "text"
       }
     ],
     "misconception": "Mould is living despite not walking from place to place.",
@@ -585,19 +603,22 @@
         "label": "a",
         "prompt": "What change in the patch is shown?",
         "marks": 1,
-        "answer": "The area covered by the patch increases."
+        "answer": "The area covered by the patch increases.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which characteristic of living things does this provide evidence for?",
         "marks": 1,
-        "answer": "Growth."
+        "answer": "Growth.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Does the measured area alone show that new individual fungi have formed? Explain.",
         "marks": 1,
-        "answer": "No. The patch increased in size, but the record does not show new individual fungi forming."
+        "answer": "No. The patch increased in size, but the record does not show new individual fungi forming.",
+        "responseType": "text"
       }
     ],
     "misconception": "A larger patch is direct evidence of growth, not direct evidence of reproduction.",
@@ -680,13 +701,15 @@
         "label": "a",
         "prompt": "Which record shows more mould growth?",
         "marks": 1,
-        "answer": "Q."
+        "answer": "Q.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Use the results to explain why moisture matters.",
         "marks": 2,
-        "answer": "Q has more area covered than P (8 compared with 2) [1]. Mould needs water to grow [1]."
+        "answer": "Q has more area covered than P (8 compared with 2) [1]. Mould needs water to grow [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Lower moisture can reduce growth; it does not mean all mould is dead.",
@@ -769,19 +792,22 @@
         "label": "a",
         "prompt": "Which record has the greater visible mould coverage?",
         "marks": 1,
-        "answer": "B."
+        "answer": "B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Support your choice with the recorded values.",
         "marks": 1,
-        "answer": "B has 12 squares covered compared with A’s 3."
+        "answer": "B has 12 squares covered compared with A’s 3.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What conclusion about temperature can be drawn from these two records?",
         "marks": 1,
-        "answer": "Under the conditions compared, more mould growth occurred at the warmer temperature."
+        "answer": "Under the conditions compared, more mould growth occurred at the warmer temperature.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not conclude that hotter conditions always cause more growth.",
@@ -845,13 +871,15 @@
         "label": "a",
         "prompt": "Explain why less visible mould was found on the drier sample.",
         "marks": 2,
-        "answer": "Mould needs water to grow [1]. The drier sample contained less water available for growth [1]."
+        "answer": "Mould needs water to grow [1]. The drier sample contained less water available for growth [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Can we conclude that the drier sample will never develop mould? Explain.",
         "marks": 1,
-        "answer": "No. Its conditions may change / some mould may grow later even if less was visible during the report."
+        "answer": "No. Its conditions may change / some mould may grow later even if less was visible during the report.",
+        "responseType": "text"
       }
     ],
     "misconception": "Avoid absolute claims that dried food cannot spoil.",
@@ -919,19 +947,22 @@
         "label": "a",
         "prompt": "On day 3, how many more squares were covered in the warmer record than the cooler record?",
         "marks": 1,
-        "answer": "4 squares (8 − 4)."
+        "answer": "4 squares (8 − 4).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare the visible coverage on day 4.",
         "marks": 1,
-        "answer": "The warmer record had 14 squares covered; the cooler record had 6."
+        "answer": "The warmer record had 14 squares covered; the cooler record had 6.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What trend is shown in both records?",
         "marks": 1,
-        "answer": "The area covered by visible mould increases over time."
+        "answer": "The area covered by visible mould increases over time.",
+        "responseType": "text"
       }
     ],
     "misconception": "Read the axes and match the day. The graph measures visible area, not the number of individual fungi.",
@@ -1030,13 +1061,15 @@
         "label": "a",
         "prompt": "Which two records are best for investigating whether moisture affected visible mould coverage?",
         "marks": 1,
-        "answer": "A and B."
+        "answer": "A and B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why this is the fairest comparison.",
         "marks": 2,
-        "answer": "Only moisture differs [1]; food type and temperature are the same [1]."
+        "answer": "Only moisture differs [1]; food type and temperature are the same [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Select a pair differing in only the factor of interest, not the pair with the greatest difference in results.",
@@ -1118,13 +1151,15 @@
         "label": "a",
         "prompt": "A pupil says that temperature alone caused the difference. Is this supported? Explain.",
         "marks": 2,
-        "answer": "No. Both temperature and moisture differ [1], so we cannot tell which caused the difference [1]."
+        "answer": "No. Both temperature and moisture differ [1], so we cannot tell which caused the difference [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the other factor that would need to be the same in the two records for a fair temperature comparison.",
         "marks": 1,
-        "answer": "Moisture."
+        "answer": "Moisture.",
+        "responseType": "text"
       }
     ],
     "misconception": "A difference between two results does not identify a cause when more than one factor differs.",
@@ -1200,19 +1235,22 @@
         "label": "a",
         "prompt": "Explain why these records make an exact comparison difficult.",
         "marks": 1,
-        "answer": "The descriptions do not give a measured amount of visible coverage."
+        "answer": "The descriptions do not give a measured amount of visible coverage.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one more useful measurement that could be made from existing photographs.",
         "marks": 1,
-        "answer": "Count the equal-sized grid squares covered by mould / estimate the percentage covered."
+        "answer": "Count the equal-sized grid squares covered by mould / estimate the percentage covered.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What feature of the photographs should match for a meaningful size comparison?",
         "marks": 1,
-        "answer": "Same scale / same size of grid squares / same area shown."
+        "answer": "Same scale / same size of grid squares / same area shown.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use measurable evidence. This task uses existing photographs, not a live culture.",
@@ -1296,19 +1334,22 @@
         "label": "a",
         "prompt": "Is the warmer record greater in every comparison?",
         "marks": 1,
-        "answer": "Yes."
+        "answer": "Yes.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give evidence from two comparisons.",
         "marks": 2,
-        "answer": "Any two: 9 > 3 [1]; 10 > 4 [1]; 8 > 2 [1]."
+        "answer": "Any two: 9 > 3 [1]; 10 > 4 [1]; 8 > 2 [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why are several comparable records more useful than only one?",
         "marks": 1,
-        "answer": "They show whether the pattern is consistent and reduce the influence of an unusual result."
+        "answer": "They show whether the pattern is consistent and reduce the influence of an unusual result.",
+        "responseType": "text"
       }
     ],
     "misconception": "Repeated measurements support reliability; they do not automatically make a test fair.",
@@ -1371,19 +1412,22 @@
         "label": "a",
         "prompt": "What kind of instrument helps us see individual bacteria?",
         "marks": 1,
-        "answer": "A microscope."
+        "answer": "A microscope.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Are bacteria living things?",
         "marks": 1,
-        "answer": "Yes."
+        "answer": "Yes.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why not seeing individual bacteria with the unaided eye does not make them non-living.",
         "marks": 1,
-        "answer": "Living things can be very small; size does not determine whether something is living."
+        "answer": "Living things can be very small; size does not determine whether something is living.",
+        "responseType": "text"
       }
     ],
     "misconception": "Individual bacteria are microscopic; a visible colony may contain many bacteria.",
@@ -1445,19 +1489,22 @@
         "label": "a",
         "prompt": "State one useful role of bacteria from the information.",
         "marks": 1,
-        "answer": "Some bacteria help make yoghurt."
+        "answer": "Some bacteria help make yoghurt.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one harmful effect mentioned.",
         "marks": 1,
-        "answer": "Some bacteria cause food to spoil."
+        "answer": "Some bacteria cause food to spoil.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "A pupil says all bacteria are harmful. Use the information to explain why this is incorrect.",
         "marks": 1,
-        "answer": "Some bacteria are useful, such as those that help make yoghurt."
+        "answer": "Some bacteria are useful, such as those that help make yoghurt.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not equate all bacteria with disease. Uses are supplied as context, not advanced microbiology recall.",
@@ -1540,19 +1587,22 @@
         "label": "a",
         "prompt": "How many more bacteria were observed later?",
         "marks": 1,
-        "answer": "8."
+        "answer": "8.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which characteristic of living things is shown by new bacteria forming?",
         "marks": 1,
-        "answer": "Reproduction."
+        "answer": "Reproduction.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is the extra information about new bacteria forming helpful?",
         "marks": 1,
-        "answer": "It shows the increase is due to new bacteria forming rather than bacteria entering the area."
+        "answer": "It shows the increase is due to new bacteria forming rather than bacteria entering the area.",
+        "responseType": "text"
       }
     ],
     "misconception": "Increase in number can support reproduction if the relevant evidence is provided.",
@@ -1614,19 +1664,22 @@
         "label": "a",
         "prompt": "Name the broad group for each living thing.",
         "marks": 2,
-        "answer": "Fern: plants [1]. Mushroom: fungi [1]."
+        "answer": "Fern: plants [1]. Mushroom: fungi [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one similarity in how they reproduce.",
         "marks": 1,
-        "answer": "Both can reproduce by spores."
+        "answer": "Both can reproduce by spores.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Compare how they obtain food.",
         "marks": 1,
-        "answer": "The fern makes its own food while the mushroom obtains food from other material / the log."
+        "answer": "The fern makes its own food while the mushroom obtains food from other material / the log.",
+        "responseType": "text"
       }
     ],
     "misconception": "Spore reproduction alone does not make a living thing a fungus.",
@@ -1689,19 +1742,22 @@
         "label": "a",
         "prompt": "Which of the two belongs to fungi?",
         "marks": 1,
-        "answer": "Yeast."
+        "answer": "Yeast.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one similarity based on the information.",
         "marks": 1,
-        "answer": "Individual yeast cells and bacteria are both too small to see with the unaided eye."
+        "answer": "Individual yeast cells and bacteria are both too small to see with the unaided eye.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Do they belong to the same broad group of living things? Explain.",
         "marks": 1,
-        "answer": "No. Yeast belongs to fungi while the other organisms belong to bacteria."
+        "answer": "No. Yeast belongs to fungi while the other organisms belong to bacteria.",
+        "responseType": "text"
       }
     ],
     "misconception": "Microscopic size does not make an organism a bacterium.",
@@ -1784,19 +1840,22 @@
         "label": "a",
         "prompt": "A pupil says every fungus is large enough to see individually without a microscope. Which recorded example challenges that claim?",
         "marks": 1,
-        "answer": "Yeast."
+        "answer": "Yeast.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "A pupil says bacteria and fungi are non-living because some are too small to see. Explain the error.",
         "marks": 1,
-        "answer": "They are living things; size or visibility does not determine whether an organism is living."
+        "answer": "They are living things; size or visibility does not determine whether an organism is living.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which example shows that bacteria can be useful?",
         "marks": 1,
-        "answer": "Certain bacteria help make yoghurt."
+        "answer": "Certain bacteria help make yoghurt.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not assess bacterial species, cell structure, reproduction mechanisms, or advanced microbiology.",

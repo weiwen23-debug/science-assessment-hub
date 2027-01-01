@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "Classify A, B, C and D into living and non-living things.",
         "marks": 2,
-        "answer": "Living A and C [1]; non-living B and D [1]. Both correctly placed per group."
+        "answer": "Living A and C [1]; non-living B and D [1]. Both correctly placed per group.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give one characteristic shared by A and C.",
         "marks": 1,
-        "answer": "They grow / reproduce / respond to changes / need air, water and food to survive. Accept one valid characteristic."
+        "answer": "They grow / reproduce / respond to changes / need air, water and food to survive. Accept one valid characteristic.",
+        "responseType": "text"
       }
     ],
     "misconception": "Classify by life characteristics, not colour or location.",
@@ -89,19 +91,22 @@
         "label": "a",
         "prompt": "Which is a living thing?",
         "marks": 1,
-        "answer": "The caterpillar."
+        "answer": "The caterpillar.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Use two observations about the caterpillar to support your answer.",
         "marks": 2,
-        "answer": "It feeds on leaves (needs food) [1]; it becomes larger over days (grows) [1]."
+        "answer": "It feeds on leaves (needs food) [1]; it becomes larger over days (grows) [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why movement alone cannot be used to decide whether something is living.",
         "marks": 1,
-        "answer": "Non-living things can move too, such as the windmill moved by wind."
+        "answer": "Non-living things can move too, such as the windmill moved by wind.",
+        "responseType": "text"
       }
     ],
     "misconception": "Movement alone is not evidence that something is alive.",
@@ -164,13 +169,15 @@
         "label": "a",
         "prompt": "Classify the four things as living or non-living.",
         "marks": 2,
-        "answer": "Living A and D [1]; non-living B and C [1]."
+        "answer": "Living A and D [1]; non-living B and C [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why B is not a living thing now.",
         "marks": 1,
-        "answer": "It is dead and no longer carries out life processes (e.g. it no longer grows or needs food to survive)."
+        "answer": "It is dead and no longer carries out life processes (e.g. it no longer grows or needs food to survive).",
+        "responseType": "text"
       }
     ],
     "misconception": "Dead material was once living but is no longer alive; avoid assuming every dry seed is dead.",
@@ -267,19 +274,22 @@
         "label": "a",
         "prompt": "Which two things are living?",
         "marks": 1,
-        "answer": "K and N; both required."
+        "answer": "K and N; both required.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give two pieces of evidence from the table that support your choice.",
         "marks": 2,
-        "answer": "Both K and N grow by themselves over time [1] and can produce young/new living things [1]."
+        "answer": "Both K and N grow by themselves over time [1] and can produce young/new living things [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is L not necessarily living even though it moves?",
         "marks": 1,
-        "answer": "Movement alone is not sufficient; L does not grow or reproduce as shown in the table."
+        "answer": "Movement alone is not sufficient; L does not grow or reproduce as shown in the table.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use evidence provided instead of assuming unnamed things are animals or plants.",
@@ -343,19 +353,22 @@
         "label": "a",
         "prompt": "Match the four things to A, B, C and D.",
         "marks": 2,
-        "answer": "A mint plant and B ant [1]; C steel spoon and D rubber ball [1]."
+        "answer": "A mint plant and B ant [1]; C steel spoon and D rubber ball [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one similarity between A and B.",
         "marks": 1,
-        "answer": "Both are living / need air, water and food / can grow / can reproduce / respond to changes."
+        "answer": "Both are living / need air, water and food / can grow / can reproduce / respond to changes.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State the difference between C and D used in this key.",
         "marks": 1,
-        "answer": "C is made of metal while D is not."
+        "answer": "C is made of metal while D is not.",
+        "responseType": "text"
       }
     ],
     "misconception": "Follow the key in order; do not treat leaf presence as a universal test of life.",
@@ -418,13 +431,15 @@
         "label": "a",
         "prompt": "Group the four items by colour. Name both groups.",
         "marks": 2,
-        "answer": "Green: A and B [1]; brown: C and D [1]."
+        "answer": "Green: A and B [1]; brown: C and D [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Now regroup them by whether they are living.",
         "marks": 2,
-        "answer": "Living B and D [1]; non-living A and C [1]."
+        "answer": "Living B and D [1]; non-living A and C [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "An item can be classified differently when the criterion changes.",
@@ -487,13 +502,15 @@
         "label": "a",
         "prompt": "Which of J, K and L is living?",
         "marks": 1,
-        "answer": "K."
+        "answer": "K.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State why J should be classified as non-living even though it came from a plant.",
         "marks": 1,
-        "answer": "It is dead and no longer carries out life processes."
+        "answer": "It is dead and no longer carries out life processes.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not classify solely by origin or resemblance.",
@@ -580,13 +597,15 @@
         "label": "a",
         "prompt": "Describe how the height changes from week 1 to week 4.",
         "marks": 1,
-        "answer": "The height increases over the four weeks."
+        "answer": "The height increases over the four weeks.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which characteristic of living things is shown?",
         "marks": 1,
-        "answer": "Living things grow."
+        "answer": "Living things grow.",
+        "responseType": "text"
       }
     ],
     "misconception": "An observation describes the measured change; the characteristic is growth.",
@@ -669,19 +688,22 @@
         "label": "a",
         "prompt": "What is the difference in height between day 3 and day 9?",
         "marks": 1,
-        "answer": "6 cm."
+        "answer": "6 cm.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Predict a possible height on day 12 if the same pattern continues.",
         "marks": 1,
-        "answer": "13 cm (pattern increases by 3 cm each three days)."
+        "answer": "13 cm (pattern increases by 3 cm each three days).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State the characteristic shown by the measurements.",
         "marks": 1,
-        "answer": "Living things grow."
+        "answer": "Living things grow.",
+        "responseType": "text"
       }
     ],
     "misconception": "Prediction assumes the trend continues; living things do not always grow at a constant rate.",
@@ -766,13 +788,15 @@
         "label": "a",
         "prompt": "State the change in its body length.",
         "marks": 1,
-        "answer": "Its body length increases (from 12 cm to 24 cm)."
+        "answer": "Its body length increases (from 12 cm to 24 cm).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Use the results to explain which characteristic is shown.",
         "marks": 2,
-        "answer": "The body length increased from 12 cm to 24 cm [1], showing that living things grow [1]."
+        "answer": "The body length increased from 12 cm to 24 cm [1], showing that living things grow [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "State the measured variable, not just that the animal changed.",
@@ -856,13 +880,15 @@
         "label": "a",
         "prompt": "Which plant grew more in height? Show how you know.",
         "marks": 2,
-        "answer": "Plant B [1]; B increased by 8 cm while A increased by 5 cm [1]."
+        "answer": "Plant B [1]; B increased by 8 cm while A increased by 5 cm [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What characteristic do both plants show?",
         "marks": 1,
-        "answer": "Living things grow."
+        "answer": "Living things grow.",
+        "responseType": "text"
       }
     ],
     "misconception": "Compare the increase in height, not only the final height.",
@@ -925,13 +951,15 @@
         "label": "a",
         "prompt": "On which side of the plant is the window most likely to be?",
         "marks": 1,
-        "answer": "Right."
+        "answer": "Right.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain your answer using the characteristic of living things.",
         "marks": 2,
-        "answer": "The shoot grew towards the light from the right [1], showing living things respond to changes around them [1]."
+        "answer": "The shoot grew towards the light from the right [1], showing living things respond to changes around them [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Plants can respond even though they do not usually move from place to place.",
@@ -994,13 +1022,15 @@
         "label": "a",
         "prompt": "After several days, in which direction is the new shoot growth likely to bend?",
         "marks": 1,
-        "answer": "Towards the window."
+        "answer": "Towards the window.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain your prediction.",
         "marks": 1,
-        "answer": "The shoot responds to light by growing towards it."
+        "answer": "The shoot responds to light by growing towards it.",
+        "responseType": "text"
       }
     ],
     "misconception": "The shoot responds by growing towards light; do not say the whole pot moves.",
@@ -1063,13 +1093,15 @@
         "label": "a",
         "prompt": "Which characteristic of living things is shown by the bird?",
         "marks": 1,
-        "answer": "Living things respond to changes around them."
+        "answer": "Living things respond to changes around them.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which characteristic is shown by the sunflower?",
         "marks": 1,
-        "answer": "Living things grow."
+        "answer": "Living things grow.",
+        "responseType": "text"
       }
     ],
     "misconception": "Name the characteristic rather than repeating the observation.",
@@ -1132,19 +1164,22 @@
         "label": "a",
         "prompt": "State one observation about the snail’s position.",
         "marks": 1,
-        "answer": "It moved from the exposed path to the shaded area."
+        "answer": "It moved from the exposed path to the shaded area.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which characteristic of living things may be shown?",
         "marks": 1,
-        "answer": "Living things respond to changes around them."
+        "answer": "Living things respond to changes around them.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why should we not conclude from this observation alone that the snail needs shade to survive?",
         "marks": 1,
-        "answer": "Only its movement was observed; survival was not investigated / there is insufficient evidence."
+        "answer": "Only its movement was observed; survival was not investigated / there is insufficient evidence.",
+        "responseType": "text"
       }
     ],
     "misconception": "Distinguish observation from inference; do not claim a survival requirement based only on movement.",
@@ -1207,19 +1242,22 @@
         "label": "a",
         "prompt": "Name the basic need provided by the openings.",
         "marks": 1,
-        "answer": "Air."
+        "answer": "Air.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which basic need is missing from the plan?",
         "marks": 1,
-        "answer": "Food (suitable food)."
+        "answer": "Food (suitable food).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why the missing item must be provided before an animal is brought in.",
         "marks": 1,
-        "answer": "Living things need food to survive."
+        "answer": "Living things need food to survive.",
+        "responseType": "text"
       }
     ],
     "misconception": "Never withhold food, water or air from live animals to test survival.",
@@ -1283,13 +1321,15 @@
         "label": "a",
         "prompt": "What basic need is most likely insufficient for the drooping plant?",
         "marks": 1,
-        "answer": "Water."
+        "answer": "Water.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why supplying this need is important.",
         "marks": 1,
-        "answer": "Living things need water to survive."
+        "answer": "Living things need water to survive.",
+        "responseType": "text"
       }
     ],
     "misconception": "Refer to the dry soil; do not list unrelated needs or claim that wilting always proves lack of water.",
@@ -1352,13 +1392,15 @@
         "label": "a",
         "prompt": "Why is a well-ventilated habitat needed?",
         "marks": 1,
-        "answer": "To provide air for the animal to breathe/survive."
+        "answer": "To provide air for the animal to breathe/survive.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the other two basic needs provided by the plan.",
         "marks": 2,
-        "answer": "Food [1] and water [1]."
+        "answer": "Food [1] and water [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Use air, water and food; shelter is important for animal care but not the three syllabus basic needs.",
@@ -1457,19 +1499,22 @@
         "label": "a",
         "prompt": "Which two plans allow the effect of water on growth to be investigated?",
         "marks": 1,
-        "answer": "A and B; both required."
+        "answer": "A and B; both required.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why this is a fair comparison.",
         "marks": 2,
-        "answer": "Only the amount of water differs [1]; light and air remain the same [1]."
+        "answer": "Only the amount of water differs [1]; light and air remain the same [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What is the aim when comparing A and C?",
         "marks": 1,
-        "answer": "To find out how light affects plant growth."
+        "answer": "To find out how light affects plant growth.",
+        "responseType": "text"
       }
     ],
     "misconception": "Choose a pair differing only in the factor being investigated. A simulation illustrates experimental design; its output is not independent biological evidence.",
@@ -1568,13 +1613,15 @@
         "label": "a",
         "prompt": "Which two models compare the effect of air availability fairly?",
         "marks": 1,
-        "answer": "P and R."
+        "answer": "P and R.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name two factors that must be kept the same for this comparison.",
         "marks": 2,
-        "answer": "Food availability [1]; water availability [1]."
+        "answer": "Food availability [1]; water availability [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Avoid choosing a pair in which both air and food or water change. This is a model comparison, not an animal experiment.",
@@ -1636,13 +1683,15 @@
         "label": "a",
         "prompt": "Which characteristic of living things is shown by both examples?",
         "marks": 1,
-        "answer": "Living things reproduce."
+        "answer": "Living things reproduce.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What evidence shows that the bird has reproduced?",
         "marks": 1,
-        "answer": "New chicks hatch from its eggs / new living things are produced."
+        "answer": "New chicks hatch from its eggs / new living things are produced.",
+        "responseType": "text"
       }
     ],
     "misconception": "Reproduction is production of new living things, not simply growing larger. Do not require detailed life-cycle stages.",
@@ -1704,19 +1753,22 @@
         "label": "a",
         "prompt": "Name the characteristic shown by A.",
         "marks": 1,
-        "answer": "Growth (living things grow)."
+        "answer": "Growth (living things grow).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the characteristic shown by B.",
         "marks": 1,
-        "answer": "Reproduction (living things reproduce)."
+        "answer": "Reproduction (living things reproduce).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain the difference between the two observations.",
         "marks": 1,
-        "answer": "In A the same living thing grows larger; in B new living things are produced. Both for 1 mark."
+        "answer": "In A the same living thing grows larger; in B new living things are produced. Both for 1 mark.",
+        "responseType": "text"
       }
     ],
     "misconception": "Avoid saying that becoming an adult is reproduction. Not every individual needs to reproduce to be alive.",

@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "Which broad group of plants does P belong to?",
         "marks": 1,
-        "answer": "Flowering plants."
+        "answer": "Flowering plants.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using the observation.",
         "marks": 1,
-        "answer": "P bears fruits, and fruits develop from flowers."
+        "answer": "P bears fruits, and fruits develop from flowers.",
+        "responseType": "text"
       }
     ],
     "misconception": "Even when flowers are not visible, fruits show that the plant has produced flowers.",
@@ -103,19 +105,22 @@
         "label": "a",
         "prompt": "Which group does R belong to?",
         "marks": 1,
-        "answer": "Flowering plants."
+        "answer": "Flowering plants.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give one observation that supports your answer.",
         "marks": 1,
-        "answer": "It had flowers in March / it had fruits in May, which develop from flowers."
+        "answer": "It had flowers in March / it had fruits in May, which develop from flowers.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why it still belongs to the same group in May.",
         "marks": 1,
-        "answer": "It produced flowers earlier; a flowering plant does not have flowers all the time."
+        "answer": "It produced flowers earlier; a flowering plant does not have flowers all the time.",
+        "responseType": "text"
       }
     ],
     "misconception": "Flowering status does not change just because flowers have fallen.",
@@ -199,13 +204,15 @@
         "label": "a",
         "prompt": "Which two plants belong to the flowering group?",
         "marks": 1,
-        "answer": "A and C."
+        "answer": "A and C.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give a reason for each choice.",
         "marks": 2,
-        "answer": "A has flowers [1]. C has fruits; fruits develop from flowers [1]."
+        "answer": "A has flowers [1]. C has fruits; fruits develop from flowers [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not classify by leaf shape or plant size; use flowers or fruit.",
@@ -268,13 +275,15 @@
         "label": "a",
         "prompt": "Do you agree with the pupil? Explain.",
         "marks": 1,
-        "answer": "No. X also produces flowers, even though they are small and green."
+        "answer": "No. X also produces flowers, even though they are small and green.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State a similarity between the two plants based on the information.",
         "marks": 1,
-        "answer": "Both have flowers."
+        "answer": "Both have flowers.",
+        "responseType": "text"
       }
     ],
     "misconception": "Flowers need not be large or colourful to be flowers.",
@@ -338,19 +347,22 @@
         "label": "a",
         "prompt": "Which broad plant group does the fern belong to?",
         "marks": 1,
-        "answer": "Non-flowering plants."
+        "answer": "Non-flowering plants.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State how this fern reproduces.",
         "marks": 1,
-        "answer": "By spores."
+        "answer": "By spores.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which observation supports this answer?",
         "marks": 1,
-        "answer": "It has spore-producing structures on the underside of its leaves."
+        "answer": "It has spore-producing structures on the underside of its leaves.",
+        "responseType": "text"
       }
     ],
     "misconception": "Distinguish spores from the structures that produce them; do not call every brown dot a spore.",
@@ -413,13 +425,15 @@
         "label": "a",
         "prompt": "Name the broad group of M and N.",
         "marks": 2,
-        "answer": "M: non-flowering plants [1]. N: flowering plants [1]."
+        "answer": "M: non-flowering plants [1]. N: flowering plants [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare how these two plants reproduce.",
         "marks": 1,
-        "answer": "M reproduces by spores while N can reproduce by seeds."
+        "answer": "M reproduces by spores while N can reproduce by seeds.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use specified examples rather than saying every non-flowering plant reproduces by spores.",
@@ -483,19 +497,22 @@
         "label": "a",
         "prompt": "Which plant belongs to the non-flowering group?",
         "marks": 1,
-        "answer": "L."
+        "answer": "L.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give two pieces of information that support your choice.",
         "marks": 2,
-        "answer": "L produces spores [1]; it does not produce flowers [1]."
+        "answer": "L produces spores [1]; it does not produce flowers [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is the first visit insufficient to identify the non-flowering plant?",
         "marks": 1,
-        "answer": "Neither had visible flowers that day; K produces flowers later."
+        "answer": "Neither had visible flowers that day; K produces flowers later.",
+        "responseType": "text"
       }
     ],
     "misconception": "Absence of flowers at one time is not proof.",
@@ -576,19 +593,22 @@
         "label": "a",
         "prompt": "Identify the non-flowering plant.",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why Q and R are in the same broad group.",
         "marks": 1,
-        "answer": "Q bears fruit which develops from flowers, and R has flowers, so both are flowering plants."
+        "answer": "Q bears fruit which develops from flowers, and R has flowers, so both are flowering plants.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name what P uses to reproduce.",
         "marks": 1,
-        "answer": "Spores."
+        "answer": "Spores.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not use seeds alone to identify all flowering plants; fruit/flowers provide direct evidence.",
@@ -651,19 +671,22 @@
         "label": "a",
         "prompt": "State one shared characteristic shown by both plants.",
         "marks": 1,
-        "answer": "Both make their own food."
+        "answer": "Both make their own food.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare whether each produces flowers.",
         "marks": 1,
-        "answer": "The hibiscus produces flowers while the fern does not."
+        "answer": "The hibiscus produces flowers while the fern does not.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Compare how they reproduce.",
         "marks": 1,
-        "answer": "The hibiscus can reproduce by seeds whereas the fern reproduces by spores."
+        "answer": "The hibiscus can reproduce by seeds whereas the fern reproduces by spores.",
+        "responseType": "text"
       }
     ],
     "misconception": "A difference must refer to both plants and the same feature.",
@@ -747,19 +770,22 @@
         "label": "a",
         "prompt": "State one similarity using habitat.",
         "marks": 1,
-        "answer": "Both grow on land / in soil."
+        "answer": "Both grow on land / in soil.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare the observation of flowers.",
         "marks": 1,
-        "answer": "Flowers were seen on A, but none were seen on B that day."
+        "answer": "Flowers were seen on A, but none were seen on B that day.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Can you conclude B is non-flowering from this table? Explain.",
         "marks": 1,
-        "answer": "No; B may be a flowering plant that has not produced flowers at the time of observation."
+        "answer": "No; B may be a flowering plant that has not produced flowers at the time of observation.",
+        "responseType": "text"
       }
     ],
     "misconception": "Keep the observation separate from the conclusion.",
@@ -843,19 +869,22 @@
         "label": "a",
         "prompt": "State one similarity in habitat.",
         "marks": 1,
-        "answer": "Both grow in water / in a pond."
+        "answer": "Both grow in water / in a pond.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare where J and K are found in the pond.",
         "marks": 1,
-        "answer": "J floats on the surface while K is fully submerged."
+        "answer": "J floats on the surface while K is fully submerged.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which broad group do both plants belong to?",
         "marks": 1,
-        "answer": "Flowering plants."
+        "answer": "Flowering plants.",
+        "responseType": "text"
       }
     ],
     "misconception": "Not all water plants float; habitat is different from the flowering group.",
@@ -944,19 +973,22 @@
         "label": "a",
         "prompt": "Give two similarities based on the table.",
         "marks": 2,
-        "answer": "Both make their own food [1]; both need water [1]."
+        "answer": "Both make their own food [1]; both need water [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State a difference in whether they produce flowers.",
         "marks": 1,
-        "answer": "F does not produce flowers while G does."
+        "answer": "F does not produce flowers while G does.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why can both still belong to the broad group of plants?",
         "marks": 1,
-        "answer": "Both share plant characteristics, such as making their own food."
+        "answer": "Both share plant characteristics, such as making their own food.",
+        "responseType": "text"
       }
     ],
     "misconception": "Both flowering and familiar non-flowering plants such as ferns make their own food.",
@@ -1019,13 +1051,15 @@
         "label": "a",
         "prompt": "Suggest a heading for the group containing A and B.",
         "marks": 1,
-        "answer": "Water plants."
+        "answer": "Water plants.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest a heading for the group containing C and D.",
         "marks": 1,
-        "answer": "Land plants."
+        "answer": "Land plants.",
+        "responseType": "text"
       }
     ],
     "misconception": "These headings describe where the plants were growing; they are not the two broad flowering groups.",
@@ -1113,19 +1147,22 @@
         "label": "a",
         "prompt": "List the plants in each group when sorted by habitat.",
         "marks": 2,
-        "answer": "Land: P and R [1]; water: Q and S [1]."
+        "answer": "Land: P and R [1]; water: Q and S [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "List the two flowering plants.",
         "marks": 1,
-        "answer": "P and Q."
+        "answer": "P and Q.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why the same plant may be in different groups when sorted by different features.",
         "marks": 1,
-        "answer": "Habitat and flowering status are different criteria; e.g. P is both a land plant and a flowering plant."
+        "answer": "Habitat and flowering status are different criteria; e.g. P is both a land plant and a flowering plant.",
+        "responseType": "text"
       }
     ],
     "misconception": "A plant can fit different classifications when the criteria are different.",
@@ -1201,13 +1238,15 @@
         "label": "a",
         "prompt": "Give the best headings for A and B, based on habitat.",
         "marks": 2,
-        "answer": "A: land plants [1]; B: water plants [1]."
+        "answer": "A: land plants [1]; B: water plants [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "A pupil calls group B non-flowering plants. Give one reason why this is incorrect.",
         "marks": 1,
-        "answer": "R in group B has flowers."
+        "answer": "R in group B has flowers.",
+        "responseType": "text"
       }
     ],
     "misconception": "Water plants can be flowering plants.",
@@ -1274,25 +1313,29 @@
         "label": "a",
         "prompt": "Which letter represents a flowering plant growing on land?",
         "marks": 1,
-        "answer": "B."
+        "answer": "B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which letter represents a non-flowering plant growing in water?",
         "marks": 1,
-        "answer": "C."
+        "answer": "C.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one similarity between A and C.",
         "marks": 1,
-        "answer": "Both grow in water."
+        "answer": "Both grow in water.",
+        "responseType": "text"
       },
       {
         "label": "d",
         "prompt": "Compare whether B and D produce flowers.",
         "marks": 1,
-        "answer": "B produces flowers while D does not."
+        "answer": "B produces flowers while D does not.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use the whole path and distinguish the two criteria.",
@@ -1364,19 +1407,22 @@
         "label": "a",
         "prompt": "State two recorded features of J.",
         "marks": 2,
-        "answer": "J grows in water [1]; it floats on the surface [1]."
+        "answer": "J grows in water [1]; it floats on the surface [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State a similarity between L and M.",
         "marks": 1,
-        "answer": "Both grow on land."
+        "answer": "Both grow on land.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Can the key tell whether J produces flowers? Explain.",
         "marks": 1,
-        "answer": "No; its path does not record whether it produces flowers."
+        "answer": "No; its path does not record whether it produces flowers.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not infer features that were not recorded.",
@@ -1469,13 +1515,15 @@
         "label": "a",
         "prompt": "Match each card to a letter in the key.",
         "marks": 4,
-        "answer": "1: Y [1]; 2: W [1]; 3: X [1]; 4: Z [1]."
+        "answer": "1: Y [1]; 2: W [1]; 3: X [1]; 4: Z [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain the placement of card 2 using both criteria.",
         "marks": 2,
-        "answer": "It grows on land [1]; it bears fruit, which develops from flowers [1]."
+        "answer": "It grows on land [1]; it bears fruit, which develops from flowers [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Fruit can be used as flowering evidence; do not assume plants in water are all non-flowering.",
@@ -1564,19 +1612,22 @@
         "label": "a",
         "prompt": "Sort P to S by flowering status, giving the two groups.",
         "marks": 2,
-        "answer": "Flowering: P and Q [1]; non-flowering: R and S [1]."
+        "answer": "Flowering: P and Q [1]; non-flowering: R and S [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give one other yes/no question that could sort these four plants into two groups.",
         "marks": 1,
-        "answer": "Does it have a smooth leaf edge? / Does it have a toothed leaf edge?"
+        "answer": "Does it have a smooth leaf edge? / Does it have a toothed leaf edge?",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which two plants have smooth leaf edges?",
         "marks": 1,
-        "answer": "P and R."
+        "answer": "P and R.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use a consistent observable rule; other sorting criteria need not define the broad scientific group.",
@@ -1639,19 +1690,22 @@
         "label": "a",
         "prompt": "Is the evidence enough to confirm the label? Explain.",
         "marks": 1,
-        "answer": "No. A flowering plant may not have flowers or fruits at the time of the visit."
+        "answer": "No. A flowering plant may not have flowers or fruits at the time of the visit.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one observation over time that would show it is a flowering plant.",
         "marks": 1,
-        "answer": "Observe it later to see if it produces flowers or fruits."
+        "answer": "Observe it later to see if it produces flowers or fruits.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "If the plant later bears fruits, what should its label be? Explain.",
         "marks": 1,
-        "answer": "Flowering plant, because fruits develop from flowers."
+        "answer": "Flowering plant, because fruits develop from flowers.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not mistake not seeing flowers for never producing flowers.",
@@ -1715,13 +1769,15 @@
         "label": "a",
         "prompt": "Do you agree? Explain.",
         "marks": 1,
-        "answer": "No. Both the fern and sunflower can make their own food."
+        "answer": "No. Both the fern and sunflower can make their own food.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which feature would distinguish their broad plant groups?",
         "marks": 1,
-        "answer": "The sunflower produces flowers while the fern does not."
+        "answer": "The sunflower produces flowers while the fern does not.",
+        "responseType": "text"
       }
     ],
     "misconception": "Flower production is not required for the fern to make its own food.",
@@ -1805,19 +1861,22 @@
         "label": "a",
         "prompt": "Which plant is incorrectly placed?",
         "marks": 1,
-        "answer": "A."
+        "answer": "A.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give the correct group and explain using the evidence.",
         "marks": 2,
-        "answer": "Flowering plants [1]; A bears fruit, which develops from flowers [1]."
+        "answer": "Flowering plants [1]; A bears fruit, which develops from flowers [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why should the label for C remain unchanged even though it grows in water?",
         "marks": 1,
-        "answer": "It produces flowers, so it is a flowering plant; habitat is a different criterion."
+        "answer": "It produces flowers, so it is a flowering plant; habitat is a different criterion.",
+        "responseType": "text"
       }
     ],
     "misconception": "Classify using evidence, not only the absence of visible flowers or habitat.",

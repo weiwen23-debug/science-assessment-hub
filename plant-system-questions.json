@@ -21,19 +21,22 @@
         "label": "a",
         "prompt": "Name parts A, B and C.",
         "marks": 3,
-        "answer": "A: leaf [1]; B: stem [1]; C: root [1]."
+        "answer": "A: leaf [1]; B: stem [1]; C: root [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which part makes food for the plant?",
         "marks": 1,
-        "answer": "A (leaf)."
+        "answer": "A (leaf).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which part holds the plant firmly in the soil?",
         "marks": 1,
-        "answer": "C (root)."
+        "answer": "C (root).",
+        "responseType": "text"
       }
     ],
     "misconception": "The roots anchor a land plant; the stem supports its above-ground parts.",
@@ -109,19 +112,22 @@
         "label": "a",
         "prompt": "Name the part common to both descriptions.",
         "marks": 1,
-        "answer": "Roots."
+        "answer": "Roots.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one function shared by the roots of both plants.",
         "marks": 1,
-        "answer": "They absorb water (or dissolved mineral salts)."
+        "answer": "They absorb water (or dissolved mineral salts).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which plant has roots that anchor it in soil?",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       }
     ],
     "misconception": "Not all plants grow in soil; floating roots absorb water without anchoring to soil.",
@@ -201,19 +207,22 @@
         "label": "a",
         "prompt": "Name the part described by J.",
         "marks": 1,
-        "answer": "Root."
+        "answer": "Root.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the part described by K.",
         "marks": 1,
-        "answer": "Leaf."
+        "answer": "Leaf.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name the part described by L.",
         "marks": 1,
-        "answer": "Stem."
+        "answer": "Stem.",
+        "responseType": "text"
       }
     ],
     "misconception": "Mineral salts are nutrients, not the food made by the plant.",
@@ -276,19 +285,22 @@
         "label": "a",
         "prompt": "Which plant part is the trunk of the tree?",
         "marks": 1,
-        "answer": "Stem."
+        "answer": "Stem.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one similarity in their stems’ functions.",
         "marks": 1,
-        "answer": "Both support the plant or transport water and food."
+        "answer": "Both support the plant or transport water and food.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one observable difference between the stems.",
         "marks": 1,
-        "answer": "The tree has a thick woody stem while the bean plant has a slender green stem."
+        "answer": "The tree has a thick woody stem while the bean plant has a slender green stem.",
+        "responseType": "text"
       }
     ],
     "misconception": "Appearance differs, but the same part may perform similar functions.",
@@ -351,19 +363,22 @@
         "label": "a",
         "prompt": "How much water was lost from the container?",
         "marks": 1,
-        "answer": "50 mL."
+        "answer": "50 mL.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which plant part took in water?",
         "marks": 1,
-        "answer": "Roots."
+        "answer": "Roots.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why the water level fell.",
         "marks": 1,
-        "answer": "The roots absorbed water from the container, leaving less water in it."
+        "answer": "The roots absorbed water from the container, leaving less water in it.",
+        "responseType": "text"
       }
     ],
     "misconception": "The covered container reduces evaporation; do not attribute every uncovered water loss to uptake.",
@@ -426,13 +441,15 @@
         "label": "a",
         "prompt": "Which plant is more likely to be uprooted?",
         "marks": 1,
-        "answer": "X."
+        "answer": "X.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 2,
-        "answer": "X has a less developed root system [1], so it is anchored less firmly in the soil [1]."
+        "answer": "X has a less developed root system [1], so it is anchored less firmly in the soil [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "More extensive roots can improve anchorage under similar conditions; not a universal guarantee.",
@@ -495,19 +512,22 @@
         "label": "a",
         "prompt": "Which plant part absorbs the water and mineral salts?",
         "marks": 1,
-        "answer": "Roots."
+        "answer": "Roots.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "A pupil says the roots absorb food from the soil. Correct the statement.",
         "marks": 1,
-        "answer": "Roots absorb water and mineral salts; the plant makes food mainly in its leaves."
+        "answer": "Roots absorb water and mineral salts; the plant makes food mainly in its leaves.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State another function of roots in this plant.",
         "marks": 1,
-        "answer": "Anchor the plant firmly in the soil."
+        "answer": "Anchor the plant firmly in the soil.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not equate mineral salts with food.",
@@ -570,13 +590,15 @@
         "label": "a",
         "prompt": "Explain why it may wilt despite moist soil.",
         "marks": 2,
-        "answer": "Damaged roots absorb less water [1]; the plant may not receive enough water to stay firm [1]."
+        "answer": "Damaged roots absorb less water [1]; the plant may not receive enough water to stay firm [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Why should the gardener support it gently until roots recover?",
         "marks": 1,
-        "answer": "Its damaged roots may not anchor it firmly in the soil."
+        "answer": "Its damaged roots may not anchor it firmly in the soil.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not suggest cutting roots as a pupil activity.",
@@ -665,19 +687,22 @@
         "label": "a",
         "prompt": "Which plant absorbed the most water?",
         "marks": 1,
-        "answer": "A."
+        "answer": "A.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "How much water did A absorb?",
         "marks": 1,
-        "answer": "125 mL."
+        "answer": "125 mL.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Use the data and root function to explain A’s result.",
         "marks": 2,
-        "answer": "A had the least water left (175 mL) [1]; its more extensive roots absorbed the most water in this test [1]."
+        "answer": "A had the least water left (175 mL) [1]; its more extensive roots absorbed the most water in this test [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Same starting volumes; do not claim all plants with more roots always take up more water.",
@@ -741,13 +766,15 @@
         "label": "a",
         "prompt": "Why is the trellis useful?",
         "marks": 1,
-        "answer": "It supports the climbing plant as it grows upwards."
+        "answer": "It supports the climbing plant as it grows upwards.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how growing upwards may help its leaves make food.",
         "marks": 2,
-        "answer": "Leaves can receive more light if they reach an unshaded area [1], helping them make more food [1]."
+        "answer": "Leaves can receive more light if they reach an unshaded area [1], helping them make more food [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not assume that every climbing plant necessarily receives more light; context specifies access.",
@@ -810,19 +837,22 @@
         "label": "a",
         "prompt": "Compare the ability of both stems to support their plants upright.",
         "marks": 1,
-        "answer": "R has a self-supporting stem but S has a stem that cannot support itself upright."
+        "answer": "R has a self-supporting stem but S has a stem that cannot support itself upright.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one function of a stem apart from supporting a plant.",
         "marks": 1,
-        "answer": "Transport water and food to different parts of the plant."
+        "answer": "Transport water and food to different parts of the plant.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Suggest one way to support S above ground.",
         "marks": 1,
-        "answer": "Provide a trellis or stake suitable for this plant."
+        "answer": "Provide a trellis or stake suitable for this plant.",
+        "responseType": "text"
       }
     ],
     "misconception": "A soft stem can still transport substances.",
@@ -885,13 +915,15 @@
         "label": "a",
         "prompt": "Which part normally absorbs water from the soil?",
         "marks": 1,
-        "answer": "Roots."
+        "answer": "Roots.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why leaves above the damage may wilt.",
         "marks": 2,
-        "answer": "The damaged stem transports less water to the leaves [1], so the leaves do not receive enough water to remain firm [1]."
+        "answer": "The damaged stem transports less water to the leaves [1], so the leaves do not receive enough water to remain firm [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "No food-carrying or water-carrying tube names required at P4.",
@@ -953,19 +985,22 @@
         "label": "a",
         "prompt": "Which part carried coloured water towards the flower?",
         "marks": 1,
-        "answer": "Stem."
+        "answer": "Stem.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What does the observation show about the function of the stem?",
         "marks": 1,
-        "answer": "It transports water to other parts of the plant."
+        "answer": "It transports water to other parts of the plant.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Can this demonstration show that a stem also carries food? Explain.",
         "marks": 1,
-        "answer": "No; only the movement of coloured water was observed."
+        "answer": "No; only the movement of coloured water was observed.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use observed evidence, not a claim about named tubes or food transport from this specific test.",
@@ -1027,19 +1062,22 @@
         "label": "a",
         "prompt": "Which part of the plant is unable to keep it upright?",
         "marks": 1,
-        "answer": "Stem."
+        "answer": "Stem.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest how to help it stay upright without harming it.",
         "marks": 1,
-        "answer": "Provide a suitable stake or trellis and support the stem gently."
+        "answer": "Provide a suitable stake or trellis and support the stem gently.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name the part that remains responsible for anchoring the plant in soil.",
         "marks": 1,
-        "answer": "Roots."
+        "answer": "Roots.",
+        "responseType": "text"
       }
     ],
     "misconception": "Separate anchorage by roots from above-ground support by stem.",
@@ -1101,19 +1139,22 @@
         "label": "a",
         "prompt": "State the main food-making function of the leaves.",
         "marks": 1,
-        "answer": "Leaves make food for the plant."
+        "answer": "Leaves make food for the plant.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What source of energy helps leaves make food?",
         "marks": 1,
-        "answer": "Light from the Sun."
+        "answer": "Light from the Sun.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Does the plant obtain its food directly from the soil? Explain.",
         "marks": 1,
-        "answer": "No; it makes its own food mainly in its leaves."
+        "answer": "No; it makes its own food mainly in its leaves.",
+        "responseType": "text"
       }
     ],
     "misconception": "No photosynthesis equation or raw materials list required here.",
@@ -1175,19 +1216,22 @@
         "label": "a",
         "prompt": "Which plant is likely to make less food?",
         "marks": 1,
-        "answer": "M."
+        "answer": "M.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "M has less healthy leaf area to make food."
+        "answer": "M has less healthy leaf area to make food.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "How might this affect its growth?",
         "marks": 1,
-        "answer": "It may grow more slowly because less food is made for growth."
+        "answer": "It may grow more slowly because less food is made for growth.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not predict a fixed death time; plants may recover.",
@@ -1255,19 +1299,22 @@
         "label": "a",
         "prompt": "Compare the heights of J and K on day 21.",
         "marks": 1,
-        "answer": "J was 20 cm while K was 12 cm."
+        "answer": "J was 20 cm while K was 12 cm.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Calculate how much taller J became during the test.",
         "marks": 1,
-        "answer": "12 cm."
+        "answer": "12 cm.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why K may have grown more slowly.",
         "marks": 2,
-        "answer": "K had fewer healthy leaves to make food [1], so less food was available for growth [1]."
+        "answer": "K had fewer healthy leaves to make food [1], so less food was available for growth [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Use data and concept; light energy is not itself food.",
@@ -1331,19 +1378,22 @@
         "label": "a",
         "prompt": "State the aim of the investigation.",
         "marks": 1,
-        "answer": "To find out how the number of leaves affects plant growth (measured by height)."
+        "answer": "To find out how the number of leaves affects plant growth (measured by height).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one variable to keep the same.",
         "marks": 1,
-        "answer": "Plant type, starting height, amount of light, amount of water or time interval (any one)."
+        "answer": "Plant type, starting height, amount of light, amount of water or time interval (any one).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Predict which group may show more growth if leaf size is similar.",
         "marks": 1,
-        "answer": "The group with more healthy leaves, because it may make more food."
+        "answer": "The group with more healthy leaves, because it may make more food.",
+        "responseType": "text"
       }
     ],
     "misconception": "Number of leaves is not the same as total leaf area; note size condition.",
@@ -1407,19 +1457,22 @@
         "label": "a",
         "prompt": "Which plant is likely to make less food?",
         "marks": 1,
-        "answer": "The plant that lost most of its leaves."
+        "answer": "The plant that lost most of its leaves.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "It has fewer healthy leaves to make food for the plant."
+        "answer": "It has fewer healthy leaves to make food for the plant.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is losing flowers not the same as losing leaves?",
         "marks": 1,
-        "answer": "Flowers are not the main food-making parts; leaves make food for the plant."
+        "answer": "Flowers are not the main food-making parts; leaves make food for the plant.",
+        "responseType": "text"
       }
     ],
     "misconception": "Flower reproduction detail belongs to P5; green stems can also make some food.",
@@ -1482,19 +1535,22 @@
         "label": "a",
         "prompt": "Name the part that first absorbs water from the soil.",
         "marks": 1,
-        "answer": "Roots."
+        "answer": "Roots.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the part that transports the water upwards to the leaves.",
         "marks": 1,
-        "answer": "Stem."
+        "answer": "Stem.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain how these two parts work together.",
         "marks": 1,
-        "answer": "Roots absorb water, and the stem transports it to the leaves and other parts."
+        "answer": "Roots absorb water, and the stem transports it to the leaves and other parts.",
+        "responseType": "text"
       }
     ],
     "misconception": "Focus on part functions; no tube terminology.",
@@ -1557,19 +1613,22 @@
         "label": "a",
         "prompt": "Name the part that makes food.",
         "marks": 1,
-        "answer": "A (leaf)."
+        "answer": "A (leaf).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the part that transports food to other parts.",
         "marks": 1,
-        "answer": "B (stem)."
+        "answer": "B (stem).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain how parts A, B and C help the plant grow.",
         "marks": 2,
-        "answer": "C absorbs water and minerals while B transports water to the leaves [1]; A makes food and B transports food to other parts [1]."
+        "answer": "C absorbs water and minerals while B transports water to the leaves [1]; A makes food and B transports food to other parts [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Roots use food transported from leaves; roots do not absorb ready-made food from soil.",
@@ -1631,19 +1690,22 @@
         "label": "a",
         "prompt": "Explain why the plant is loose in the soil.",
         "marks": 1,
-        "answer": "Damaged roots cannot anchor it firmly."
+        "answer": "Damaged roots cannot anchor it firmly.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the leaves may wilt.",
         "marks": 2,
-        "answer": "The damaged roots absorb less water [1], so less water is transported by the stem to the leaves [1]."
+        "answer": "The damaged roots absorb less water [1], so less water is transported by the stem to the leaves [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which function of the leaves may be affected if they become badly damaged?",
         "marks": 1,
-        "answer": "Making food for the plant."
+        "answer": "Making food for the plant.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not confuse root function with stem support.",
@@ -1707,19 +1769,22 @@
         "label": "a",
         "prompt": "Can the roots still absorb water?",
         "marks": 1,
-        "answer": "Yes, if the roots remain healthy and water is available."
+        "answer": "Yes, if the roots remain healthy and water is available.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which function has been most directly affected?",
         "marks": 1,
-        "answer": "Making food in the leaves."
+        "answer": "Making food in the leaves.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why may other plant parts grow less well?",
         "marks": 1,
-        "answer": "Less food may be available to be transported to the other parts for growth."
+        "answer": "Less food may be available to be transported to the other parts for growth.",
+        "responseType": "text"
       }
     ],
     "misconception": "Some plants store food or regrow leaves; avoid saying the plant must die immediately.",
@@ -1782,19 +1847,22 @@
         "label": "a",
         "prompt": "State the changed variable.",
         "marks": 1,
-        "answer": "Amount of roots."
+        "answer": "Amount of roots.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the measured variable.",
         "marks": 1,
-        "answer": "Amount of water remaining after one day."
+        "answer": "Amount of water remaining after one day.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one other variable kept the same.",
         "marks": 1,
-        "answer": "Plant type, leaf area, light conditions or duration (any one)."
+        "answer": "Plant type, leaf area, light conditions or duration (any one).",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not confuse measured amount remaining with amount absorbed; the latter can be calculated.",
@@ -1858,19 +1926,22 @@
         "label": "a",
         "prompt": "Why is this conclusion not certain?",
         "marks": 1,
-        "answer": "Some water may have evaporated from the uncovered container."
+        "answer": "Some water may have evaporated from the uncovered container.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest a control set-up.",
         "marks": 2,
-        "answer": "Use an identical container with the same starting amount of water but no plant [1], under the same conditions for the same time [1]."
+        "answer": "Use an identical container with the same starting amount of water but no plant [1], under the same conditions for the same time [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Suggest a way to reduce direct evaporation from the containers.",
         "marks": 1,
-        "answer": "Cover the water surface or use a suitable fitted lid with a small opening for the plant."
+        "answer": "Cover the water surface or use a suitable fitted lid with a small opening for the plant.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not cover the leaves or seal plant air supply; adult-approved apparatus.",
@@ -1938,19 +2009,22 @@
         "label": "a",
         "prompt": "Which plant took in more water?",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "How much more water did P take in than Q?",
         "marks": 1,
-        "answer": "40 mL (P 120 mL, Q 80 mL)."
+        "answer": "40 mL (P 120 mL, Q 80 mL).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "How does R help interpret the results?",
         "marks": 1,
-        "answer": "The water remained at 200 mL without a plant, supporting that water loss in P and Q was mainly due to plant uptake."
+        "answer": "The water remained at 200 mL without a plant, supporting that water loss in P and Q was mainly due to plant uptake.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not confuse amount remaining with amount absorbed.",
@@ -2030,13 +2104,15 @@
         "label": "a",
         "prompt": "Can the pupil conclude that number of leaves alone caused any difference in growth? Explain.",
         "marks": 2,
-        "answer": "No [1]; the plants also received different amounts of light [1]."
+        "answer": "No [1]; the plants also received different amounts of light [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one improvement.",
         "marks": 1,
-        "answer": "Place both plants in the same light conditions while varying leaf number."
+        "answer": "Place both plants in the same light conditions while varying leaf number.",
+        "responseType": "text"
       }
     ],
     "misconception": "Only one changed variable in a fair test; other relevant variables should be controlled.",
@@ -2121,19 +2197,22 @@
         "label": "a",
         "prompt": "Describe the relationship shown by the results.",
         "marks": 1,
-        "answer": "As root development increases, the amount of water absorbed increases in this test."
+        "answer": "As root development increases, the amount of water absorbed increases in this test.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which function of roots accounts for these results?",
         "marks": 1,
-        "answer": "Roots absorb water."
+        "answer": "Roots absorb water.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why should the pupil repeat the investigation using more plants?",
         "marks": 1,
-        "answer": "To check whether the pattern is consistent and make the results more reliable."
+        "answer": "To check whether the pattern is consistent and make the results more reliable.",
+        "responseType": "text"
       }
     ],
     "misconception": "Limit the conclusion to the plants and conditions tested.",

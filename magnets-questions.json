@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "Name two objects attracted to the magnet.",
         "marks": 2,
-        "answer": "Iron washer [1]; steel paper clip [1]."
+        "answer": "Iron washer [1]; steel paper clip [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the wooden peg is not attracted.",
         "marks": 1,
-        "answer": "Wood is a non-magnetic material."
+        "answer": "Wood is a non-magnetic material.",
+        "responseType": "text"
       }
     ],
     "misconception": "Not all metals are magnetic; use a specified magnetic steel example.",
@@ -115,19 +117,22 @@
         "label": "a",
         "prompt": "Which two tokens contain magnetic material?",
         "marks": 1,
-        "answer": "J and L."
+        "answer": "J and L.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest a material for K.",
         "marks": 1,
-        "answer": "Wood, ordinary plastic or copper."
+        "answer": "Wood, ordinary plastic or copper.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What should be kept the same when testing the tokens?",
         "marks": 1,
-        "answer": "Use the same magnet and test each token at the same small distance (any one)."
+        "answer": "Use the same magnet and test each token at the same small distance (any one).",
+        "responseType": "text"
       }
     ],
     "misconception": "No movement at a great distance alone is not evidence of non-magnetic material; assume suitable close testing.",
@@ -190,13 +195,15 @@
         "label": "a",
         "prompt": "A pupil says all shiny metals are magnetic. Is this correct? Give evidence.",
         "marks": 2,
-        "answer": "No [1]; copper is a shiny metal but is not attracted to the magnet [1]."
+        "answer": "No [1]; copper is a shiny metal but is not attracted to the magnet [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the magnetic material in the test.",
         "marks": 1,
-        "answer": "Iron."
+        "answer": "Iron.",
+        "responseType": "text"
       }
     ],
     "misconception": "Distinguish magnetic from metallic.",
@@ -260,19 +267,22 @@
         "label": "a",
         "prompt": "Which tag will be attracted by a nearby magnet?",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "The iron plate inside P is made of a magnetic material and is attracted by the magnet."
+        "answer": "The iron plate inside P is made of a magnetic material and is attracted by the magnet.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is the other tag not attracted?",
         "marks": 1,
-        "answer": "Both wood and ordinary plastic are non-magnetic."
+        "answer": "Both wood and ordinary plastic are non-magnetic.",
+        "responseType": "text"
       }
     ],
     "misconception": "An object with a plastic exterior can still contain magnetic material.",
@@ -336,19 +346,22 @@
         "label": "a",
         "prompt": "Name the two poles facing each other.",
         "marks": 1,
-        "answer": "South pole of A and north pole of B."
+        "answer": "South pole of A and north pole of B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Will the two magnets attract or repel?",
         "marks": 1,
-        "answer": "Attract."
+        "answer": "Attract.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain your answer.",
         "marks": 1,
-        "answer": "Unlike poles attract each other."
+        "answer": "Unlike poles attract each other.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use facing poles, not the labels at the outer ends.",
@@ -413,19 +426,22 @@
         "label": "a",
         "prompt": "State the interaction between A and B.",
         "marks": 1,
-        "answer": "They repel."
+        "answer": "They repel.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "The two north poles face each other; like poles repel."
+        "answer": "The two north poles face each other; like poles repel.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Predict what happens if B is turned end for end.",
         "marks": 1,
-        "answer": "They attract because unlike poles now face each other."
+        "answer": "They attract because unlike poles now face each other.",
+        "responseType": "text"
       }
     ],
     "misconception": "Turning means swapping which pole faces the other magnet.",
@@ -489,19 +505,22 @@
         "label": "a",
         "prompt": "Identify pole X.",
         "marks": 1,
-        "answer": "South pole."
+        "answer": "South pole.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Identify pole Y.",
         "marks": 1,
-        "answer": "North pole."
+        "answer": "North pole.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain how you identified X.",
         "marks": 1,
-        "answer": "S faces X and they repel, so X must also be a south pole."
+        "answer": "S faces X and they repel, so X must also be a south pole.",
+        "responseType": "text"
       }
     ],
     "misconception": "A bar magnet has a north and a south pole.",
@@ -587,19 +606,22 @@
         "label": "a",
         "prompt": "Which two positions are the poles?",
         "marks": 1,
-        "answer": "P and R."
+        "answer": "P and R.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Use the results to support your answer.",
         "marks": 1,
-        "answer": "P and R attracted more clips than Q."
+        "answer": "P and R attracted more clips than Q.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What conclusion can be drawn about the strength at the poles?",
         "marks": 1,
-        "answer": "The magnet is strongest at its poles."
+        "answer": "The magnet is strongest at its poles.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not say there is no magnetic force at the middle.",
@@ -662,19 +684,22 @@
         "label": "a",
         "prompt": "In which direction will it come to rest?",
         "marks": 1,
-        "answer": "Approximately north–south."
+        "answer": "Approximately north–south.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which pole points roughly towards geographic north?",
         "marks": 1,
-        "answer": "North pole."
+        "answer": "North pole.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What would happen if it was turned again and released?",
         "marks": 1,
-        "answer": "It would return approximately to the north–south direction."
+        "answer": "It would return approximately to the north–south direction.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not require exact geographic alignment or magnetic declination at P3.",
@@ -759,19 +784,22 @@
         "label": "a",
         "prompt": "Rank the magnets from strongest to weakest.",
         "marks": 1,
-        "answer": "J, K, H, L."
+        "answer": "J, K, H, L.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why J is the strongest in this test.",
         "marks": 1,
-        "answer": "It lifted the greatest number of identical steel clips (14)."
+        "answer": "It lifted the greatest number of identical steel clips (14).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one variable that should be kept the same.",
         "marks": 1,
-        "answer": "Type/size of clip or procedure for lifting clips."
+        "answer": "Type/size of clip or procedure for lifting clips.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use same clips and procedure; ranking is based on this test.",
@@ -852,19 +880,22 @@
         "label": "a",
         "prompt": "Which magnet is the weakest in this test?",
         "marks": 1,
-        "answer": "S."
+        "answer": "S.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using evidence.",
         "marks": 1,
-        "answer": "It attracted the same clip from the shortest distance (2 cm)."
+        "answer": "It attracted the same clip from the shortest distance (2 cm).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one other variable to keep the same besides the clip.",
         "marks": 1,
-        "answer": "Same surface, orientation or method of moving the magnet (any one)."
+        "answer": "Same surface, orientation or method of moving the magnet (any one).",
+        "responseType": "text"
       }
     ],
     "misconception": "Distance is measured at first movement, not fixed as a control in this experiment.",
@@ -943,13 +974,15 @@
         "label": "a",
         "prompt": "Can the pupil conclude P is stronger from these results? Explain.",
         "marks": 2,
-        "answer": "No [1]; different clip sizes were used, so it is not a fair comparison [1]."
+        "answer": "No [1]; different clip sizes were used, so it is not a fair comparison [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one change to make the test fairer.",
         "marks": 1,
-        "answer": "Use identical steel clips for both magnets."
+        "answer": "Use identical steel clips for both magnets.",
+        "responseType": "text"
       }
     ],
     "misconception": "Many small clips may weigh less than fewer large clips.",
@@ -1034,19 +1067,22 @@
         "label": "a",
         "prompt": "Suggest a possible whole-number distance for Z.",
         "marks": 1,
-        "answer": "Any whole number from 4 to 8 cm."
+        "answer": "Any whole number from 4 to 8 cm.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why your value is possible.",
         "marks": 1,
-        "answer": "Z is stronger than X but weaker than Y, so its distance lies between 3 and 9 cm."
+        "answer": "Z is stronger than X but weaker than Y, so its distance lies between 3 and 9 cm.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Is exactly 6 cm guaranteed?",
         "marks": 1,
-        "answer": "No, the information only gives a possible range."
+        "answer": "No, the information only gives a possible range.",
+        "responseType": "text"
       }
     ],
     "misconception": "A midpoint is plausible, not guaranteed.",
@@ -1110,19 +1146,22 @@
         "label": "a",
         "prompt": "State the changed variable.",
         "marks": 1,
-        "answer": "The magnet used."
+        "answer": "The magnet used.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the measured variable.",
         "marks": 1,
-        "answer": "Distance at which the iron washer first moves."
+        "answer": "Distance at which the iron washer first moves.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one controlled variable.",
         "marks": 1,
-        "answer": "Same iron washer, tray surface or test procedure."
+        "answer": "Same iron washer, tray surface or test procedure.",
+        "responseType": "text"
       }
     ],
     "misconception": "Measured variable is a distance, not type of magnet.",
@@ -1185,13 +1224,15 @@
         "label": "a",
         "prompt": "Can the pupil be certain that the bar is a magnet? Explain.",
         "marks": 2,
-        "answer": "No [1]; an unmagnetised magnetic material can also be attracted to a magnet [1]."
+        "answer": "No [1]; an unmagnetised magnetic material can also be attracted to a magnet [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest an observation that would prove the bar is a magnet.",
         "marks": 1,
-        "answer": "One end of the bar repels one pole of a known magnet."
+        "answer": "One end of the bar repels one pole of a known magnet.",
+        "responseType": "text"
       }
     ],
     "misconception": "One attraction is not sufficient evidence.",
@@ -1280,19 +1321,22 @@
         "label": "a",
         "prompt": "Which rod is a magnet?",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "P repels a pole of a known magnet; repulsion occurs between like poles of magnets."
+        "answer": "P repels a pole of a known magnet; repulsion occurs between like poles of magnets.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Identify Q and R.",
         "marks": 2,
-        "answer": "Q: unmagnetised iron [1]; R: ordinary plastic [1]."
+        "answer": "Q: unmagnetised iron [1]; R: ordinary plastic [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Magnetic material is not necessarily a magnet.",
@@ -1356,19 +1400,22 @@
         "label": "a",
         "prompt": "What is the block?",
         "marks": 1,
-        "answer": "A magnet."
+        "answer": "A magnet.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain your answer.",
         "marks": 1,
-        "answer": "It repels the known magnet, which shows that like poles face each other."
+        "answer": "It repels the known magnet, which shows that like poles face each other.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Could the block be an unmagnetised piece of iron? Explain.",
         "marks": 1,
-        "answer": "No; an unmagnetised piece of iron is attracted by a magnet, not repelled in this test."
+        "answer": "No; an unmagnetised piece of iron is attracted by a magnet, not repelled in this test.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use the more precise conclusion magnet, not just magnetic object.",
@@ -1432,19 +1479,22 @@
         "label": "a",
         "prompt": "What pole is U?",
         "marks": 1,
-        "answer": "South."
+        "answer": "South.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What pole is the opposite end?",
         "marks": 1,
-        "answer": "North."
+        "answer": "North.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain your answer in (a).",
         "marks": 1,
-        "answer": "Like poles repel each other."
+        "answer": "Like poles repel each other.",
+        "responseType": "text"
       }
     ],
     "misconception": "The opposite pole follows because this is a bar magnet.",
@@ -1508,19 +1558,22 @@
         "label": "a",
         "prompt": "Arrange the cards in order.",
         "marks": 1,
-        "answer": "B, C, A."
+        "answer": "B, C, A.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which pole should be used for each stroke?",
         "marks": 1,
-        "answer": "The same pole."
+        "answer": "The same pole.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is the magnet removed before testing the strip?",
         "marks": 1,
-        "answer": "To check whether the strip itself has become a magnet."
+        "answer": "To check whether the strip itself has become a magnet.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not stroke back and forth in contact.",
@@ -1599,19 +1652,22 @@
         "label": "a",
         "prompt": "Describe the relationship shown.",
         "marks": 1,
-        "answer": "As the number of strokes increases, the number of clips lifted increases."
+        "answer": "As the number of strokes increases, the number of clips lifted increases.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What does this suggest about the strength of the magnetised strip?",
         "marks": 1,
-        "answer": "It becomes stronger over the tested range."
+        "answer": "It becomes stronger over the tested range.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Predict a possible result for 20 strokes.",
         "marks": 1,
-        "answer": "A whole number between 6 and 11, e.g. 8."
+        "answer": "A whole number between 6 and 11, e.g. 8.",
+        "responseType": "text"
       }
     ],
     "misconception": "No unlimited or linear relationship assumed.",
@@ -1675,19 +1731,22 @@
         "label": "a",
         "prompt": "Which strip can become a magnet?",
         "marks": 1,
-        "answer": "The steel strip."
+        "answer": "The steel strip.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the wooden strip cannot be magnetised by this method.",
         "marks": 1,
-        "answer": "Wood is non-magnetic."
+        "answer": "Wood is non-magnetic.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "How can the teacher check whether the steel strip has become a magnet?",
         "marks": 1,
-        "answer": "Test whether it attracts small steel clips after the original magnet is removed."
+        "answer": "Test whether it attracts small steel clips after the original magnet is removed.",
+        "responseType": "text"
       }
     ],
     "misconception": "The clip test demonstrates acquired attraction if the strip did not attract clips beforehand.",
@@ -1751,19 +1810,22 @@
         "label": "a",
         "prompt": "What variable is changed?",
         "marks": 1,
-        "answer": "The stroke direction/method."
+        "answer": "The stroke direction/method.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which strip is expected to become a stronger magnet?",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one way the teacher could compare their strength after removing the original magnet.",
         "marks": 1,
-        "answer": "Count the identical steel clips each strip can lift using the same procedure."
+        "answer": "Count the identical steel clips each strip can lift using the same procedure.",
+        "responseType": "text"
       }
     ],
     "misconception": "Same direction and same pole are the standard stroke method.",
@@ -1846,19 +1908,22 @@
         "label": "a",
         "prompt": "State the changed variable.",
         "marks": 1,
-        "answer": "Number of turns of wire around the core."
+        "answer": "Number of turns of wire around the core.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the measured variable.",
         "marks": 1,
-        "answer": "Number of identical clips lifted."
+        "answer": "Number of identical clips lifted.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Describe the relationship shown.",
         "marks": 1,
-        "answer": "More turns result in more clips lifted over the tested range."
+        "answer": "More turns result in more clips lifted over the tested range.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use supplied data; no student wiring or unrestricted battery changes.",
@@ -1922,19 +1987,22 @@
         "label": "a",
         "prompt": "Which core should be chosen to pick up more steel clips?",
         "marks": 1,
-        "answer": "Iron."
+        "answer": "Iron.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "Iron is a magnetic material and can be magnetised using the electrical method."
+        "answer": "Iron is a magnetic material and can be magnetised using the electrical method.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name one variable the teacher should keep the same.",
         "marks": 1,
-        "answer": "Number of turns, supply, core dimensions or clips (any one)."
+        "answer": "Number of turns, supply, core dimensions or clips (any one).",
+        "responseType": "text"
       }
     ],
     "misconception": "A coil itself can have a magnetic effect; do not claim that with wood it has absolutely none.",
@@ -1997,19 +2065,22 @@
         "label": "a",
         "prompt": "What happens to the magnetic strength when the supply is switched off?",
         "marks": 1,
-        "answer": "It decreases greatly (in this setup, enough for clips to fall)."
+        "answer": "It decreases greatly (in this setup, enough for clips to fall).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the clips fall.",
         "marks": 1,
-        "answer": "The electromagnet becomes too weak to hold the clips after the current stops."
+        "answer": "The electromagnet becomes too weak to hold the clips after the current stops.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What observation shows the electromagnet was working when switched on?",
         "marks": 1,
-        "answer": "It lifted the steel clips."
+        "answer": "It lifted the steel clips.",
+        "responseType": "text"
       }
     ],
     "misconception": "Some cores retain weak magnetism; avoid claiming all electromagnets become perfectly non-magnetic.",
@@ -2094,19 +2165,22 @@
         "label": "a",
         "prompt": "Describe the relationship between cells and clips lifted.",
         "marks": 1,
-        "answer": "Within the tested range, as the number of cells increases, more clips are lifted."
+        "answer": "Within the tested range, as the number of cells increases, more clips are lifted.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which trial produced the strongest electromagnet in this test?",
         "marks": 1,
-        "answer": "Three cells."
+        "answer": "Three cells.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one variable kept the same.",
         "marks": 1,
-        "answer": "Number of turns, iron core or identical steel clips."
+        "answer": "Number of turns, iron core or identical steel clips.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not instruct pupils to add batteries; never use mains electricity.",
@@ -2170,19 +2244,22 @@
         "label": "a",
         "prompt": "Why did the electromagnet fail to lift clips?",
         "marks": 1,
-        "answer": "No current flowed because the supply was off."
+        "answer": "No current flowed because the supply was off.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What should the teacher check before repeating the demonstration?",
         "marks": 1,
-        "answer": "That the approved supply is switched on and the equipment is correctly connected."
+        "answer": "That the approved supply is switched on and the equipment is correctly connected.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name one material suitable for the core.",
         "marks": 1,
-        "answer": "Iron."
+        "answer": "Iron.",
+        "responseType": "text"
       }
     ],
     "misconception": "Only approved teacher-operated apparatus; no live wiring.",
@@ -2246,19 +2323,22 @@
         "label": "a",
         "prompt": "Which objects are lifted by the electromagnet?",
         "marks": 1,
-        "answer": "Iron washers."
+        "answer": "Iron washers.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the other objects are not lifted.",
         "marks": 1,
-        "answer": "Ordinary plastic and aluminium are non-magnetic in this test."
+        "answer": "Ordinary plastic and aluminium are non-magnetic in this test.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "How can the teacher release the washers into a collection tray?",
         "marks": 1,
-        "answer": "Switch off the electromagnet so it becomes too weak to hold them."
+        "answer": "Switch off the electromagnet so it becomes too weak to hold them.",
+        "responseType": "text"
       }
     ],
     "misconception": "Not all metal is magnetic, and magnetic separation is not separation of all metals.",
@@ -2321,19 +2401,22 @@
         "label": "a",
         "prompt": "Suggest a suitable material for the plate.",
         "marks": 1,
-        "answer": "Iron or ordinary magnetic steel."
+        "answer": "Iron or ordinary magnetic steel.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how the plate helps keep the door closed.",
         "marks": 1,
-        "answer": "The magnet attracts the magnetic plate."
+        "answer": "The magnet attracts the magnetic plate.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Would an ordinary plastic plate work in the same way?",
         "marks": 1,
-        "answer": "No, plastic is non-magnetic."
+        "answer": "No, plastic is non-magnetic.",
+        "responseType": "text"
       }
     ],
     "misconception": "The plate need not itself be a magnet.",
@@ -2395,19 +2478,22 @@
         "label": "a",
         "prompt": "Explain why the more distant washer may not move.",
         "marks": 1,
-        "answer": "The magnetic attraction is too weak at that distance to move it."
+        "answer": "The magnetic attraction is too weak at that distance to move it.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one change using the same tool to pick up the washer.",
         "marks": 1,
-        "answer": "Bring the magnet closer to the washer."
+        "answer": "Bring the magnet closer to the washer.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is it incorrect to conclude that the distant washer is non-magnetic?",
         "marks": 1,
-        "answer": "It is made of the same iron; distance affects the observable attraction."
+        "answer": "It is made of the same iron; distance affects the observable attraction.",
+        "responseType": "text"
       }
     ],
     "misconception": "No movement may have several causes; use evidence about distance and material.",
@@ -2470,19 +2556,22 @@
         "label": "a",
         "prompt": "What force causes the clip to move?",
         "marks": 1,
-        "answer": "Magnetic force (attraction)."
+        "answer": "Magnetic force (attraction).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What does the observation show about contact?",
         "marks": 1,
-        "answer": "A magnet can attract a magnetic object without touching it."
+        "answer": "A magnet can attract a magnetic object without touching it.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Would replacing the clip with an ordinary plastic clip give the same observed movement? Explain.",
         "marks": 1,
-        "answer": "No; plastic is non-magnetic."
+        "answer": "No; plastic is non-magnetic.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not require terminology about magnetic shielding or induction.",

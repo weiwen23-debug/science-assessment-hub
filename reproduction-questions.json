@@ -1,0 +1,2584 @@
+[
+  {
+    "id": "P5-RP-01",
+    "number": 1,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Continuity and inheritance",
+    "title": "A population over time",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "An isolated group of adult butterflies has enough food, water and shelter but produces no young."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What will happen to the number of butterflies over many generations?",
+        "marks": 1,
+        "answer": "It will eventually decrease to zero.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why reproduction is important to a species.",
+        "marks": 1,
+        "answer": "It produces offspring to ensure continuity when older individuals die.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Reproduction is essential to continuity of the species, not survival of each individual.",
+    "concept": "Reproduction maintains a species",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Continuity and inheritance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-02",
+    "number": 2,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Continuity and inheritance",
+    "title": "Family resemblance",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A child has naturally curly hair like one parent and attached earlobes like the other. The child also has a scar from a fall."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Identify one inherited characteristic.",
+        "marks": 1,
+        "answer": "Naturally curly hair or attached earlobes.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the scar is not inherited.",
+        "marks": 1,
+        "answer": "It was acquired after birth because of an injury.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Avoid claiming all offspring are identical to parents.",
+    "concept": "Inherited characteristics",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Continuity and inheritance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-03",
+    "number": 3,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Continuity and inheritance",
+    "title": "Offspring and parents",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two plants of the same species have offspring with leaves of different sizes."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Must every offspring have exactly the same characteristics as its parents?",
+        "marks": 1,
+        "answer": "No.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest why leaf size alone may not show whether a trait is inherited.",
+        "marks": 1,
+        "answer": "Growing conditions such as light or water may also affect leaf size.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not require genetics terminology.",
+    "concept": "Reproduction and variation",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Continuity and inheritance"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-04",
+    "number": 4,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Flower structures",
+    "title": "Identify structures in a flower",
+    "marks": 4,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAF8CAIAAAC4wUiaAAAcMElEQVR4nO3de/RdVWHg8Z0nBBIQJAQLKKwhgjxMBcRQecgjPMQHjyKFDmq6umRQGG3RNRaHVaa0lFmFsatE1iqtk1osroCRh5IMBCugBUQgBaoDCxUQEGIoDuYFlOQ3f1y8Hu7rdx/7nLPPPZ/P8o8fv9zc3/bun+yv++x77pSJiYkAAEA8U8seAADAuBFYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgCV9Cd/ccX8hYvmL1x0y+13lD0WaCWwAKieTS+/svLbdzW+Xv6tW8sdDLQTWABUz63f+e6GjRv32H3XaVOn/st9D6xZ+0LZI4I3EFgAVM83brk1hHDWqR889N3v2rJl4saVt5c9IngDgQVAxTz7/Jp7H3ho6tQpH1h01IeOPyaEsPyW28oeFLyBwAKgYm64ZdXExMTCg941d6cdjz/qsFlbb/XEU0+vfuRHZY8LfkNgAVAxN6xYFUL48AnHhBC2mTXrmMN/J4TwDZtYpERgAVAlP1j9yM+e/flWM2ce977DGt/50PFHhxBuuf2OV159tdShwW8ILACqZPktt4YQjj584extt2l854hD373Dm7Zft37Dqjv+pdShwW8ILAAqYP7CRSGETZtebtz+qnG2vWHatGnvP+bIEMLX3RCLZEwvewAA0EGjqFqs/Oe7Nm7atP2c2Uceekj2+x864eh/Wn7zPfc/+Pwv1u6y89yixghdCSwAytcxpx6/d1XLdxon2V9at37fw09sf/yWLRM3rLj93I+fmccIYSBTJiYmyh4DALXTXlTtOdXi2efWHHXq2b2XrT3futtt1y0ddXAwMjtYABRhiKJqsfyWWycmJubN3emum66dOnVKy58+8dTTx53xB0/87JkHHv7hQe/cb6SxwsgEFgDx9XnJr38TExON21+detKi9roKIez5tt3fdcC+qx/50Te+davAonQCC4AIRt+g6u2+1Q8/8/PnQwinnnR8t8f87gdPWP3Ij1Z8+86LLvjU1lttFfGnw6AEFgDDyLuoWjSOtx/0zv322H3Xbo856dgj//yLV63fsPG2O76XvY8DFM8hdwD6UnBRQaXZwQKgAzkFoxBYAISgqCAqgQVQU4oK8iOwAGoh+n0TgB4EFsB4skEFJRJYAGNCUUE6BBZAJbnkBykTWADVYIMKKkRgASRKUUF1CSyAJLjkB+NEYAGUwwYVjDGBBVAQRQX1IbAAcuGSH9SZwAKIwwYV0CSwAIakqIBuBBaQqPd87Kh+Hvb9r3wn75E0KSqgT1MmJibKHgPA6/qMqm7ixpacAoYmsIAkjJhWWUNnlqICYhFYQMl6pNUeh+7R++8+ec+T3f6on8xSVEBOBBZQmva0mrSoemvvrWxmuW8CUBiBBZSjpa5GTKusZma9+Fjr+3jkFFAMgQWUIFtXEdPqwX94puU7O+79Wij2nYYAwW0agHKNUlftORVCOPDjuzW/7nFCCyBXdrCAojW3rwatq/aiyuZUR83GsokFFMkOFlAlkxYVQAqmlj0AgH6pK6AqBBYAQGQCCyha8zhU3ofQHcACyiKwgDLl11jeQgiUyLsIgXIUcKPRBttXQPEEFlCagj8qB6AwAgsoWYkf9gyQE4EFJKFHZg1KWgGlE1hAQkbMLGkFJEJgAYnqM7ZEFZAgH5UDJOrdB+w06WOWfPb6AkYCMCj3wQIAiExgAQBEJrAAACITWAAAkQksAIDIBBYAQGQCCwAgMoEFABCZG43CmFj6/vP6edjiFUvyHgndmCOoD4EFVdXnat37b1nLc2WOoLYEFlTMcGv2pM9mFY/IHAECCyqj97J9xkV9LerLLum8SDee3BI+InM0rn7/3AvuW/1w9jszZ8yY++Yd3/XOfc8+/cMHHrBfWQMjWVMmJibKHgPQS481u88Fu5tuC3lIYxU/7/LTJ31MIh/2XNs5qo/2wGqaMmXKf//jT3709JOLHRGpE1iQro7L9ogLdjcdF/Jyl/BKBFbN56g+GoH1ibPP+Nyn/rDxnZfWrX/08Z/81Zf+/qEfPjp9+vR/Xv6Pb5k3t9xBkhS3aYBEta/cZ1x0Xk4rd7cnj3uWaPyYozrbfs7s9xy44O+u+PNp06a99tpr99y/uuwRkRZnsCA5HZftYn504wdld0qc++nIHNGww5u232XuTs8+v+blV14peyykRWBBQkpcttt/qCW8I3NE1v976VfPr30hhLDH7ruVPRbSIrAgFS0rdynLdvsAWpbwmq/f5oimdes3PPr4Ty+/6subN2/e9+17LTzot8seEWlxyB2SkNrKndVytrqw9Tu1Q+7mqM66vYtwm1mzTj1p0WfOWbz9nNnFj4qUOeQO5cuu3Lmekh5Oy5DqearaHNHRxk2bHvrho4/9+KdlD4Tk2MGCMqW8KdKu4G2SRHawzFHNzV+46PF7V7XfpmHTy688+9zz1928cunXls+YMf1///VfukpIljNYUJqWTZESR9KnlhM/dTjuY47qY/7CRQM9ftbWW+2159su/PR/2bhx07KbVlz2N1ff+JWrchobVSSwoBx5rNzXLj+l/ZtnnXZDlCdvOuOi82qyfuddV/nNV33maDjdWurxe1cN8WxHHHrIsptW/PCxxzdtennWrK1HGxrjQ2BBCaKv3B2X6uwfxc2sOqzfudZVAfNVhzmaVI9NqeFaqovXT9q8+NJLuwosfk1gQdHirtw9lur2h0XMrPFev/OrqyLna7znKKuokOrsjrvvCyFsNXPm3DfvmPfPokIEFhQq17o69uDd2x9z+/1PZx+vsSZVWF0VMF/jN0dxr+6N4uVXXnn2uTXLblpx/c0rQwgnLXrfzBkzCh4DKfMuQihOfnXVcanOyi7bcS8XZt+2Fnf9LuVdhMXUVcHzld8c5afcTal23e6D1bD/PvP/4W/+5/bbzSlySCROYEFBSqyrhso1VvGBlUhdNdSksVILqW7aA2va1KnbbTdnn732PPHoI0//0AnTp7sixBsILChIc/GOWFd9LtVZzWU7p8Yaj8DKqa7Kna885mgg6VzdgwIILChCHnUVRluwQ/KNVXBg5V1XIYH5KqaxqrIpBbmypQm5y2nlHmK1bvyt7JodUfM8dRUPU+c0R1kpzFfcORJS0IPAgnzF/VS4US42NTXX7LhvKsyqVmPl98l9Kc/XQHPk6h4MSmBBjir3QSsjquJNAcxR9k9tSkEsAguKUIeVuyG7fldLreZowR+d3/j60raiElIQhUPukJfox3qiXG9qyunthA1RDlMXcMg916NXicxXs6VaXLjj3o0vKrHRCJVjBwtykd+xnmpJ+ULhmM1Rt5AKITz0xSvbv1m5i7lQLQIL8lWfC09Z1bpQWK05GjSkuqnWHEHlCCyIr4D3/Kcv8bs2VGKOFv119gjHbs2vBgqpHhKfI6g0gQWRjdmFpyhSW79Tm6M3htQbrPrMlMYXuZ6ZC+nNEVSdwIK8pLw1Uoz0L0KlM0fNkCpY+nMEFTW17AHAWEltayQd6bwy6Yykqay6apHgKwPVJbAgF+lsjZQr5dch5bEVyesAeRBYEE3e56abh29G/3C6vA/0ZDVfjRQ2SIo8216h+UpqjmA8CCwAgMgEFsRRibf9lyWRDRJz1EMicwRjQ2BBlUS56lTk9cGaM19QWwILIihla2S4NXv080DDKX2DpPTtq/Tnq/Q5gnEisKBiYm1j2A4phvmCehJYMKrit0ayF5763+HIPriU1brEDZJyt68qNF82sSAWgQWVlF1x+1mzs4+xF1I88wV1I7BgJCX+H/2WNbvbst3yR4ms1kW+bolsxlRuvhJ53aCifBYhxFHWtadrl5/S/MdJt0ZKr6tyP/mu9LszVGK+fDohRCGwoNoaa3B22e7oyZ0XFDIcJtGYiD1+8VDvh5WewsCIXCKE4ZX+zv+ms067oduS/OTOC5Kqq4KPUaczR1k9JqXHVBbGUXcYnR0sGB/tC/Ol37245R8vPPziQElapuPJnReYDhhXdrAAACITWDCkNK89tWjfIGnZRClFYVegkpqj9lc+5e0rVwlhRAILACAygQVjLuVtkjozLzDeBBYMI6lrT4OqyVXCpOYohdd8UK4SwigEFgBAZAILxl+aR93ro1rH24EoBBYMLKlrT9WV6xUocxSFq4QwNIEFtWATqyy2r6CeBBYAQGQCC+rCxkkKzALUhMCCwYzT4Z7SrxLmdMQnnTkq/RUenWNYMByBBQAQmcCCGnHUvUiOt0OdCSwAgMgEFgwgncM9Q0ttEyv6EZ9E5mictq8cw4IhCCwAgMgEFtROdbdSqstrDnUjsABH3SPzegICCwAgMoEF/RqnE76pHXVvGP0VTmGOxul4e7sUXmGoBIEFA6vuWwjTlMfraY7i8nrCoAQW1FSam1hVN97bV0D/BBYAQGQCC+rLJlZctq+AJoEFABCZwIJas8WSH68t1JnAAt7AVcLheN2ALIEFfXH7n2KM8jqbo2J4naEfAgsGM343BErhqHvcV7X4OarD8fbx+82HXAksAIDIBBaQxCZWddVh+woYlMACAIhMYAEh2HSJxysJBIEFdOMqYT+8SkBHAgsAIDKBBbzOUfdBOd4OdCOwAAAiE1jAb9jE6p/tK6AHgQUAEJnAAt7ANsxwvG5AlsACJuEqYTuvCdCbwAJa2YwZlFcMaCGwgMnZsMnyagCTElgAAJEJLKAD92voxt0ZgH4ILACAyAQW0JlNrHa2r4A+CSwAgMgEFtCV7ZnevD5ANwILBrPskiVlD6FMOV0ljPuq5jRHNb9CWvPffBiUwIK+LF5hdSnCKK+zOSqG1xn6IbCAXhx1b3C8HRiIwAIAiExgAZOwiWX7ChiUwAIAiExgAZOzYZPl1QAmJbCAYdTnKmF9/psCEQksGJgbAsWVx+tpjuLyesKgBBb0q+a3/yngqPvor3D0OXK8vUXN/1cA/RNYAACRCSygX3W7X4PtK2BoAgsAIDKBBQygPptYtq+AUQgsGEDzhK83VcXSfCVjnZ42R9FFnyOoA4EFDKaeGzn1/G8NDE1gAaMav6uE4/ffCCiYwAIAiExgwWAc8QnxjrrndLhnxDlyvD3LASwYjsACAIhMYAHDGNf7Ndi+AqIQWAAAkQksGJhjWA0jbu3kergn1hzVfPvKASwYmsACoin+KuGJi4+M+GzjcZUTSMH0sgcA8Lrhaqnlb61cemek4QAMb8rExETZY4BKWvr+8xpfnHHReeWOpFzDnQrPXnuKuwvVtHLpnQPNkePtLVwfhFHYwQJKc928R67rXldXXHZhP09ywecv7fj9ExcfGeaFj6w5YMjBAYxAYAEjufDwi1v2fi797sWT7v1cN++Rjt/vM6q6/ZX22Gr8oDMmexLbV0BcAguGtHjFksYVqGWXLKn5VcKBnHb1Oe3fHKKrOmo+T0tpNX7o8k/8bZSfUgeuD8KIBBYwqvZNrI7a0ypWV7XrWFr9Z5btK2BEbtMAxNfeWy11dcVlF+ZXV71/UHvnuTsDEJ3AguG542if2uuq4AFM2lhkuT4IoxNYQAQ9PpowWzOFbVy1a/nRzVE53g7kQWBBHDax2p129TktdVXiYNrH0DI8GvwmQxRuNAqjcsfRpvbdoAf+73MhjbRq0Tj8ftA73tLyfdtXrg9CFHawgHwlWFch1VEBY0NgwagcdW9q3/5p3yJKh+2rdravIBaBBQAQmcCCCGxiNTUOXVVRdUcei+0riMid3IFoOr4p79qvLD3rY4s7Pv4LV16R/ce/OP+C0cfQ53Ne+5Wl7d887epzfJwOEIUdLIjDJtagWkqo43dSeM6asH0FcQksII7m9lX7flX7dlG37hmlh/p/zvbxNMfszlhAFAILoqnzJtZAXdK7ooZrrIjPWcPGsn0F0QksyEUNG6uhcX+pfjaxytJt+6q2d8aq7e8q5EpgQUw2AKguv70QkcCCvNRnY6B5TS27CZTdxDrrY4u7vZGweC2DyX7dHH99rhLW57cUCuY2DRDZ4hVLmp9OSDpd1aIxsHQuXJbO9hXEZQcL4qvVafcemz3d6qr3/a6GuxvWcM/Zo//qsInlbDvkR2BBvurQWA0DHRLvVjyj3Gs0ynPW56h7fX4zoRQCC3JhS2BS7d0z+p3c83jOsed3FfIwZWJiouwxwNhqHsY646KxPZXV8YR7pV3w+UsbX4zxx+a4OAh5s4MFRRjXyzHjV1ehBu8lHNffRkiKwIIcZbcHrGqkIPt7aPsK8iOwIF/WMNLkNxNyJbAgd7W6awMpc/QKCiOwoAgaK30f/vDlZQ8hX+oKiuRO7lC0ZZcsGeM3FVZaprFm7vWOV8scSmzKHgrmNg1QnOxH6IxHY43luwhD227WQ1+8sqyRROFgOxTPJUIojjcVVsVe73i18Z9GWi34o/Ob/yl7aANTV1AKO1hQtLHZx1p2yZLr5j3S+HrMdrCa9xr9yJoDsnPUEljp72ypKyiLwIISjEFjNVbuOgRW6DJH6ceWuoISCSwoR6Ubq7lyjxhYX7jyiuw/RvncwCjP2RJYYbI5SjC21BWUS2BBaSraWC0r94mLj2x8PWhjtZRQw4iNFeU5m3W1cumdQ8xRCrGlrqB0AgvKlF2/Q/KZ1XIwv7FyDxdYHUuoYejGivWc2cAKo81R8bHVcY6A4gksKF8ltrK6bYoMEVjZEvq32yf2P3ZKywOGaKwedTXoc7YEVsPoc1RAbNm4gnQILEhCyltZvTdFmoEVejZWj/ukJxVYzboKbwysEHWOoseWjStIjcCCVKTZWP2s3NlNrB4hddNNn218EXG3qSl6YLXUVUMeczR6bKkrSJDAgoS0rN+h1MxqvxVqduWev3BRt7/YDKluqhtYIec5GjS2es8RUCKBBckpPbOyy/alLz7W7WGP37uq+fVAJ7GSDaxJ66qpgDnqHVvSChInsCBRBWdWjw+ByYZUN4MedU/zXYT9B1ZDYXPUMjsX7rh39h+lFSRIYEG62tfvMPIS3iOkWpbtMMjK3edR96zU7oPV43h7D3nMUTeNXauWPcV+8hconsCC1HVcwht6LOQ9Qqp5sanHB04PsSky4v0aQtl3ch90+ypruDnqR+85ajkJJ7YgHQILKqPjKt7jjFTHI9I9Fuww8sWmoe/qXrpR6iqrR2mFvmNruDkSW5AUgQXV0ONde+2X9oYQ5RzPEBcKUzDcxcEeemfW0Pqfo+xvi9KCUggsSEuPkGpZKaOs4tHPR1eusaLXVVbpc2RbC8oisKAc/YdUn/pcywt4x1m1LhTGujjYj3LnSGxBkQQW5Ct6SFVCVRqryLpKitiCvAksiKOeIdVNJS4U5npxsELEFuRBYMFghFSfEm8sddWR2IJYBBZ0JqRGl22skExmZdMqqKvuxBaMQmBRd0Iqb0ltZdm4Go7YgkEJrPr6/XMvuG/1w81/3GrmzDmzt915pzfvt8/89x5y4HFHHjZjxvQShxedkCpRCltZNq5iSSS2nnz62WU3rfj+A//6zHNr1q3fsP2c2fvuvdfxRx1+yvsXzZwxo5QhQZbAqq+WwGrx5h3e9KefPf/EY44ockhRCKk0ldtY6ionpcTW5i1bLv/S3y/92vLNW7a0/+muu8y7/H98/uAF+xcwEuhBYNVXI7A+cfYZn/vUH4YQNm/evG79hp889fTd9z34tRu/tfaFF0MIf/Lpc/7gzN8te6SdCanKaWmsUEhmtaRVUFe5KSy2/usXLln57btCCEceesiZp37gnfvuvcP2261bv+Gxnzxx63e++/Vv3rrHW3f95jV/m9NPhz4JrPpqCaysX61bf/6Fl9z9gwenTp3y9S8vOeAdby9lhA1Casy0Z1bIobTauypIqwLlF1vXXH/Tn12xJIRw0QWf+ujpJ7c/4PlfrP27r15/0R9/MtZPhOEIrPrqEVghhHXrNxz3kcUvvPjL49733i9ddnEB4xFStdIxs8LIpdWxq4K0KlXE2Hr1P/7jfSf/57X//uLJJx77V3/630YeGuRorE4xE9Gc2dv+3iknLfnyV++65/7XXntt+vRovypCivDr4mnPrGwh9Rlb3aIq+4MoUfZ/1/MXLhrlg6jv/sHqtf/+YgjhnI/+XqzhQU4EFl39zsEHLvnyV19+5ZVHf/zE/vvMH/SvCykm1S2zGnqXU59PTlJGjK0HHvq3EMK8uTvttefb8hgeRCSw6Gq339ql8cULL/6yx8OEFCNqllC30hru2UjcELG1Zu0LIYS37fZbeY8NRiew6GrbbWY1vtiwcWMQUuSvpY367C1FNQb6jK31GzaGELb59b+aIGUCi642bNzU+GL2tts0vhBSFGnl0jsP+2TXrGdc9Yitk088NoSw8df/aoKUCSy6evrnzzW+2GnHHYK6AgrXElu77Dw3hPDUMz8vb0TQr6llD4B03f2D1SGEWVtvtfd/2rPssQB19/i9qw5asH8IYc3aF378xFNlDwcmIbDo7Ffr1i+78ZYQwhGHHhLxHg0AQzv04N9ubKhffc2ysscCkxBYdNC4k/sLL/5y6tQpn1x8VtnDAQghhK1mzjz342eGEG5Yseqa62/q+Jjnf7H2kv91VbHjgg7sTPC6xmcR/vRnT9993+prb/hm47MIL/z0ufu+fa+yhwbwurNPP/n7Dz582x3f+7Mrltx1z31nnvrBBfvt86bt5qxbv+HRH//0tju+d/3N/2ePt+5a9jDBR+XUWOOjcrr96U477nDx584//qjDixwStOjnXYTfu8rbL+pl8+bNl1159TXX3bh5y5b2P931LfMuv/jzBy/Yv/iBQZYdLF43c8aMObO3nTd3p/32mX/Yew5adMR7Z8zw6wEkZ9q0aV/4zLlnnfKB625eec/9//rMc89v2Lhp+zmz9917rxOOPuKUExf5dxcpsIMFpMsOFlBRDrkDAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMimTExMlD0GAICxYgcLACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACAygQUAEJnAAgCITGABAEQmsAAAIhNYAACRCSwAgMgEFgBAZAILACCy/w+jtWIIk88W1QAAAABJRU5ErkJggg==",
+        "alt": "Flower cross-section: A points to stigma, B to anther, C to ovary wall, D to an ovule."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name parts A and B.",
+        "marks": 2,
+        "answer": "A: stigma; B: anther.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "State the function of part D.",
+        "marks": 1,
+        "answer": "It contains the female reproductive cell.",
+        "responseType": "text"
+      },
+      {
+        "label": "c",
+        "prompt": "State what part C usually develops into after fertilisation.",
+        "marks": 1,
+        "answer": "A fruit (the ovary develops into the fruit).",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Anther produces pollen grains; stigma receives pollen.",
+    "concept": "Reproductive parts",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Compare",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Compare reproductive structures and link pollinator availability to fruit production.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP05"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Flower structures"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-05",
+    "number": 5,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Flower structures",
+    "title": "Label the reproductive parts",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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/4ennvr0Rz/4vnef2qX9qx997JZld2600Zi3HX/sNltv9eNbl82Zv/jM//7uML0DJElS/KBot+02W+84ccLqRx979rnnBukRyk6BxVAe//0T7/3I3618cFXjkQd+ueqBX666dtENV8z8x51eOan+4LSDps67bskty5Y3cvO+lf/x5Jq1SZIsv/u+555/frNNN60/fsuy5UmSHH7w1MYBn3v++Y+de+ENN938xz/6uyfmXbdk4Q9/9IXPfvKUE45radLsa+Y3XxWxobah+0uYO/+6Wq12xCEHTZyw3QnHHvm5L3z5Px96+I4V9x64/7799AQwohIERbs/PPnUo4//LkmSybvs3O/vUgXeImQonzj/f618cNXWW27xhc/+7bLr5t655NqvXHTehO22fXj1Ix8994LGZ1SnHTQleTkT625ZdmeSJJMmTnh+/fqf33Vv0+PLkySZ1pSbF/7vy2646eYdJmx/waf+5sZr/nXF0nk/uOrr0099+4svvvjpCy956Ne/aWnSv1x9zesPPWjON2bec9OClbdc95d/fnr3lzB3wXVJkrzjrcclSTJ+3Ljjjnp9kiTfm7940C4BWpUgKJqtWfv0z+5YceYnPvviiy/uu/eehx98QH/dQTU4g8VLLr9i9uVXzG55cP6VX9t7j8kj/codK+796c9+niTJpRece9Thh9QfPPG4o1+14w6nv/8jd937i6U/ve2Nb5iWJMm0gw9IkuTWZXfWarUxY8YkL+fjh2ZM/9wXvnLLsuVHHHJAkiSP/vbxh379my02H7/fPnvXj7bq4dXfvXbB5uPH/+tlX9x915e2iXtM3vXv//ajGzZsuOqa+Vdcfc1nPv6h5lbtutOrvn7pRWPH9jS3f3bHil+t/s1mm276ljceWX/klBPeNO+6JfOvv/Ez//NDje0yUFfNoOj4wsePG/cXp5/yN2fO2GijMT0ehEpxBovB3fiTW5MkmbLvPo3QrJu63z7HHHFYkiRLfnJr/ZHdd915hwnbP/GHJ1c++FCSJC9u2HD78hWTd9nplBOO23ijjW59ecNa360ecsD+G2/00sxctOSmDRtqxx45rRGaDfVz/j+7Y0XL4385/bTeQ3PO/EVJkrzpqMO32Hx8/ZGjjzh02222XrP26etu/EmPBwG6KEFQdPTMunV33nP/L/7jwWEOQok5g8VLBvj09YO/+nWSJFP23bv9R6977d5Lb77twYcebjwy7eCp31/0w1t+vnzvPSbfc/8Da59+5m3HH7vF5uP322evO+/9xbp1z44b94qXTvsf9MfT/vevfDBJknmLl8xbvKRjGx5/4omWR/aYvGuP7V+37tn67a+ar8/YeOONTzrumCvnXPtv8xa97S3H9ngoqIgKBkVd8wtf9+xzqx959LvXLpz1nTnv++jffeNL/+BdQto5g8Xgnn7mmSRJJm6/XfuPJk3YvvGEusNfOvm/PHl5A1q/fmLawQe88MILy+66J/njhasHNH7rqTVru7dh/foXWh7Zbpttemz/wh/+6Jl167becov6NrrhlLe+KUmSm2//+aO/fbzHQwEjKXpQtBv3is323H23cz72wTPecdL69S98/iuXD3woSswZLAa3+fjxSZI8/vvWrWGSJL/9/e8bT6irbzdv/fldGzbUmvPxiIMP+NoVs29Ztnz3XXde/chjW26x+b5779n4rfHjxyWp3duwfiX7k2vW7nvUie0/3bChNnfB9X/9vj8P/nehUooeFF0cfcRhs/99wT2/WFk/tZblnyZ+zmAxuFfvunOSJHffv7L9RyvufSBJksZnrZMk2W3nV+24w8Qnn1pz9/0P3H7n3XvuvtuE7bZNkuSQqa8bO3bsLcuW18P00AP2b75i9DV77J4kyUjfgDaM1Y88Nuph5y7wWUIYVqGDYjQvff7xiSefzPxPEzsFFoM75g2HJUmy/O776h8Ralhx3wNLb74tSZJj3zCt+fH6TWsuv2L2unXPNm5gM27cK6a89jV33/fA9T/6afKnp/2TJDnh2CPHjBmz/O77/v0HN4Rt/Jz5i2q12qSJE37x08Urb7mu5X+LZ38jSZL//NWv629JAAMrdFB0d+NPb0uSZLNNN+34BigVp8BicAftv1/9U9Mf+8xF1y66Ye3Tz6xb9+yiJTed+cnzkiR53T57Hf2n1zbVT/4vvvHHSZIccciBjccPP+SAFzdsqN8hsPnGNkmS7PXqye865cQkST590Rcv/eo3f7nqV+vXv/DUmrUrH1w1b/GSD3/q/Kvmzhug5bVarX77q1NPPr7jR6x3322X+o1Gv+e7n2E4xQ2KkTz73HO/XPWri7/8f6++dmGSJCcf/8ZNN9kk4PEpB9dgMZQvnv+p93z4kw8+9PDZn/t88+M7vXLSVy46r6V2qW8663e4OezAKc2PXzbrylqttvWWW+yz5x4tf+KznzhrzdqnF9yw9LJZV14268qWnx56wJSkf7fdcdevf/NokiSnnnzCSM85/e1vvWPFvQtuWHre2R9+xWabDfBXgLqCBkWzjjcAS5Lkdfvsdc7HPjjkwSklBRZD2WHC9nO/+c/fvOp7C3/4o4ceXl2rJTu/ase3vPHI908/fastt2h58s6v2nGnHSetfvSx1+y5+zZbb9V4/KAp+266ySbPr19/6IFT2s8nbbrJJl++6DOnvu0tV1/7g+V33/fEH/4wfty4HSdOeO3ee5xw7FEtd9bpUf3y9oOn7Dd5l51Ges7Jbz7mwksvW/v0M4tv/HH792wAvStoUIxk44022mqrLffZc/cT33TMO09565D306KsxjS+owAAgCBcgwUAEJgCCwAgMAUWAEBgCiwAgMAUWAAAgSmwAAACU2ABAASmwAIACEyBBQAQmAILACAwBRYAQGAKLACAwBRYAACBKbAAAAJTYAEABKbAAgAI7P8D3/TDQQqkYZcAAAAASUVORK5CYII=",
+        "alt": "Two flowers of the same species, each with anthers and stigma."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "On flower A, label the anther and stigma using two label lines.",
+        "marks": 2,
+        "answer": "Label one pollen-producing anther at the end of a side filament, and the stigma at the top of the central structure.",
+        "responseType": "labelling",
+        "responseImageIndex": 0,
+        "responseImageWidth": 800,
+        "responseImageHeight": 380
+      },
+      {
+        "label": "b",
+        "prompt": "Which part contains ovules?",
+        "marks": 1,
+        "answer": "Ovary.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "A label line must end at the actual structure.",
+    "concept": "Flower anatomy",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Observe",
+        "Identify"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Observe",
+      "Identify"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Flower structures"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-06",
+    "number": 6,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Flower structures",
+    "title": "Separated flowers",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Plant M has flowers with anthers but no ovaries. Plant N of the same species has flowers with ovaries and stigmas but no anthers."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which plant can form fruits after successful fertilisation?",
+        "marks": 1,
+        "answer": "N.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how plant M helps plant N reproduce.",
+        "marks": 2,
+        "answer": "M produces pollen grains; they can be transferred to the stigmas of N for fertilisation.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Pollen is not a seed.",
+    "concept": "Male and female flower roles",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Flower structures"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-07",
+    "number": 7,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Flower structures",
+    "title": "Comparing two reproductive structures",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A sunflower produces pollen grains in its anthers. A human male produces sperm cells in his testes."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity in the function of these two structures.",
+        "marks": 1,
+        "answer": "They produce male reproductive cells (in pollen grains in the flower).",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Which female human organ produces egg cells?",
+        "marks": 1,
+        "answer": "Ovary.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not equate a pollen grain with a sperm cell.",
+    "concept": "Functional comparison",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Compare",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Compare reproductive structures and link pollinator availability to fruit production.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP05"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Flower structures"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-08",
+    "number": 8,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Pollination",
+    "title": "Pollen travels between flowers",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "image",
+        "src": "data:image/png;base64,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/4ennvr0Rz/4vnef2qX9qx997JZld2600Zi3HX/sNltv9eNbl82Zv/jM//7uML0DJElS/KBot+02W+84ccLqRx979rnnBukRyk6BxVAe//0T7/3I3618cFXjkQd+ueqBX666dtENV8z8x51eOan+4LSDps67bskty5Y3cvO+lf/x5Jq1SZIsv/u+555/frNNN60/fsuy5UmSHH7w1MYBn3v++Y+de+ENN938xz/6uyfmXbdk4Q9/9IXPfvKUE45radLsa+Y3XxWxobah+0uYO/+6Wq12xCEHTZyw3QnHHvm5L3z5Px96+I4V9x64/7799AQwohIERbs/PPnUo4//LkmSybvs3O/vUgXeImQonzj/f618cNXWW27xhc/+7bLr5t655NqvXHTehO22fXj1Ix8994LGZ1SnHTQleTkT625ZdmeSJJMmTnh+/fqf33Vv0+PLkySZ1pSbF/7vy2646eYdJmx/waf+5sZr/nXF0nk/uOrr0099+4svvvjpCy956Ne/aWnSv1x9zesPPWjON2bec9OClbdc95d/fnr3lzB3wXVJkrzjrcclSTJ+3Ljjjnp9kiTfm7940C4BWpUgKJqtWfv0z+5YceYnPvviiy/uu/eehx98QH/dQTU4g8VLLr9i9uVXzG55cP6VX9t7j8kj/codK+796c9+niTJpRece9Thh9QfPPG4o1+14w6nv/8jd937i6U/ve2Nb5iWJMm0gw9IkuTWZXfWarUxY8YkL+fjh2ZM/9wXvnLLsuVHHHJAkiSP/vbxh379my02H7/fPnvXj7bq4dXfvXbB5uPH/+tlX9x915e2iXtM3vXv//ajGzZsuOqa+Vdcfc1nPv6h5lbtutOrvn7pRWPH9jS3f3bHil+t/s1mm276ljceWX/klBPeNO+6JfOvv/Ez//NDje0yUFfNoOj4wsePG/cXp5/yN2fO2GijMT0ehEpxBovB3fiTW5MkmbLvPo3QrJu63z7HHHFYkiRLfnJr/ZHdd915hwnbP/GHJ1c++FCSJC9u2HD78hWTd9nplBOO23ijjW59ecNa360ecsD+G2/00sxctOSmDRtqxx45rRGaDfVz/j+7Y0XL4385/bTeQ3PO/EVJkrzpqMO32Hx8/ZGjjzh02222XrP26etu/EmPBwG6KEFQdPTMunV33nP/L/7jwWEOQok5g8VLBvj09YO/+nWSJFP23bv9R6977d5Lb77twYcebjwy7eCp31/0w1t+vnzvPSbfc/8Da59+5m3HH7vF5uP322evO+/9xbp1z44b94qXTvsf9MfT/vevfDBJknmLl8xbvKRjGx5/4omWR/aYvGuP7V+37tn67a+ar8/YeOONTzrumCvnXPtv8xa97S3H9ngoqIgKBkVd8wtf9+xzqx959LvXLpz1nTnv++jffeNL/+BdQto5g8Xgnn7mmSRJJm6/XfuPJk3YvvGEusNfOvm/PHl5A1q/fmLawQe88MILy+66J/njhasHNH7rqTVru7dh/foXWh7Zbpttemz/wh/+6Jl167becov6NrrhlLe+KUmSm2//+aO/fbzHQwEjKXpQtBv3is323H23cz72wTPecdL69S98/iuXD3woSswZLAa3+fjxSZI8/vvWrWGSJL/9/e8bT6irbzdv/fldGzbUmvPxiIMP+NoVs29Ztnz3XXde/chjW26x+b5779n4rfHjxyWp3duwfiX7k2vW7nvUie0/3bChNnfB9X/9vj8P/nehUooeFF0cfcRhs/99wT2/WFk/tZblnyZ+zmAxuFfvunOSJHffv7L9RyvufSBJksZnrZMk2W3nV+24w8Qnn1pz9/0P3H7n3XvuvtuE7bZNkuSQqa8bO3bsLcuW18P00AP2b75i9DV77J4kyUjfgDaM1Y88Nuph5y7wWUIYVqGDYjQvff7xiSefzPxPEzsFFoM75g2HJUmy/O776h8Ralhx3wNLb74tSZJj3zCt+fH6TWsuv2L2unXPNm5gM27cK6a89jV33/fA9T/6afKnp/2TJDnh2CPHjBmz/O77/v0HN4Rt/Jz5i2q12qSJE37x08Urb7mu5X+LZ38jSZL//NWv629JAAMrdFB0d+NPb0uSZLNNN+34BigVp8BicAftv1/9U9Mf+8xF1y66Ye3Tz6xb9+yiJTed+cnzkiR53T57Hf2n1zbVT/4vvvHHSZIccciBjccPP+SAFzdsqN8hsPnGNkmS7PXqye865cQkST590Rcv/eo3f7nqV+vXv/DUmrUrH1w1b/GSD3/q/Kvmzhug5bVarX77q1NPPr7jR6x3322X+o1Gv+e7n2E4xQ2KkTz73HO/XPWri7/8f6++dmGSJCcf/8ZNN9kk4PEpB9dgMZQvnv+p93z4kw8+9PDZn/t88+M7vXLSVy46r6V2qW8663e4OezAKc2PXzbrylqttvWWW+yz5x4tf+KznzhrzdqnF9yw9LJZV14268qWnx56wJSkf7fdcdevf/NokiSnnnzCSM85/e1vvWPFvQtuWHre2R9+xWabDfBXgLqCBkWzjjcAS5Lkdfvsdc7HPjjkwSklBRZD2WHC9nO/+c/fvOp7C3/4o4ceXl2rJTu/ase3vPHI908/fastt2h58s6v2nGnHSetfvSx1+y5+zZbb9V4/KAp+266ySbPr19/6IFT2s8nbbrJJl++6DOnvu0tV1/7g+V33/fEH/4wfty4HSdOeO3ee5xw7FEtd9bpUf3y9oOn7Dd5l51Ges7Jbz7mwksvW/v0M4tv/HH792wAvStoUIxk44022mqrLffZc/cT33TMO09565D306KsxjS+owAAgCBcgwUAEJgCCwAgMAUWAEBgCiwAgMAUWAAAgSmwAAACU2ABAASmwAIACEyBBQAQmAILACAwBRYAQGAKLACAwBRYAACBKbAAAAJTYAEABKbAAgAI7P8D3/TDQQqkYZcAAAAASUVORK5CYII=",
+        "alt": "Two flowers of the same species, each with anthers and stigma."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Draw an arrow from an anther of flower A to the stigma of flower B to show pollination.",
+        "marks": 1,
+        "answer": "Arrow starts at an anther of A and points to stigma of B.",
+        "responseType": "arrow",
+        "responseImageIndex": 0,
+        "responseImageWidth": 800,
+        "responseImageHeight": 380
+      },
+      {
+        "label": "b",
+        "prompt": "Name one possible agent of pollination.",
+        "marks": 1,
+        "answer": "Wind or an insect.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Arrow must not point to the ovary.",
+    "concept": "Pollination direction",
+    "source": {
+      "school": "Catholic High",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q10(a–b)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_CatholicHigh_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_CatholicHigh_Exam_Papers.pdf#page=10",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Link floral structures and abundant pollen to transfer success.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP04"
+    },
+    "skills": [
+      "Draw",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Pollination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-09",
+    "number": 9,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Pollination",
+    "title": "Flowers by the field",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A grass has small dull petals, exposed anthers and feathery stigmas."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest the likely pollinating agent.",
+        "marks": 1,
+        "answer": "Wind.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "How does a feathery stigma help reproduction?",
+        "marks": 1,
+        "answer": "It provides a larger area to catch pollen grains carried by wind.",
+        "responseType": "text"
+      },
+      {
+        "label": "c",
+        "prompt": "Explain why the anthers are exposed.",
+        "marks": 1,
+        "answer": "Wind can carry pollen grains away more easily.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Link each feature to pollen transfer, not seed dispersal.",
+    "concept": "Wind pollination features",
+    "source": {
+      "school": "Catholic High",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q10(a–b)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_CatholicHigh_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_CatholicHigh_Exam_Papers.pdf#page=10",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Link floral structures and abundant pollen to transfer success.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP04"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Pollination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-10",
+    "number": 10,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Pollination",
+    "title": "Visitors in the school garden",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Flower",
+            "Features"
+          ],
+          [
+            "X",
+            "Sweet scent and nectar"
+          ],
+          [
+            "Y",
+            "No nectar; exposed anthers"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which flower is more likely to be pollinated by insects?",
+        "marks": 1,
+        "answer": "X.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how an insect visiting X can help it reproduce.",
+        "marks": 2,
+        "answer": "Pollen grains stick to the insect; it transfers them to a stigma of a flower of the same species.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Nectar attracts insects; insects move pollen.",
+    "concept": "Animal pollination",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Use floral features to infer pollinator and compare ovule/seed numbers.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP01"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Pollination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-11",
+    "number": 11,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Pollination",
+    "title": "Fewer garden visitors",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fruit orchard relies mainly on bees for pollination. The number of bees visiting flowers decreases."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Predict the effect on the number of fruits produced, if other conditions remain unchanged.",
+        "marks": 1,
+        "answer": "It will likely decrease.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain the prediction.",
+        "marks": 2,
+        "answer": "Fewer pollen grains are transferred to stigmas; fewer ovules are fertilised and fewer fruits form.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not claim fruit production always stops completely.",
+    "concept": "Pollinators and fruit production",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Compare",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Compare reproductive structures and link pollinator availability to fruit production.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP05"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Pollination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-12",
+    "number": 12,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Pollination",
+    "title": "Covering flowers",
+    "marks": 3,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Group",
+            "Cover",
+            "Fruits formed from 20 flowers"
+          ],
+          [
+            "A",
+            "Fine net excluding insects",
+            "3"
+          ],
+          [
+            "B",
+            "No net",
+            "15"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Both groups are otherwise kept under similar conditions."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What variable was changed?",
+        "marks": 1,
+        "answer": "Whether insects could reach the flowers (presence of the net).",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "What conclusion is supported?",
+        "marks": 1,
+        "answer": "Flowers accessible to insects formed more fruits in this test.",
+        "responseType": "text"
+      },
+      {
+        "label": "c",
+        "prompt": "Suggest one factor to keep the same.",
+        "marks": 1,
+        "answer": "Same type of plant, number of flowers, light or water.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Net may affect other conditions; evidence supports inference rather than absolute proof.",
+    "concept": "Fair comparison of insect access",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Compare",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Compare reproductive structures and link pollinator availability to fruit production.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP05"
+    },
+    "skills": [
+      "Evaluate",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Pollination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-13",
+    "number": 13,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Fertilisation and fruit formation",
+    "title": "From flower to fruit",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "After successful fertilisation, most petals of a flower wilt while its ovary enlarges."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the process in which male and female reproductive cells fuse.",
+        "marks": 1,
+        "answer": "Fertilisation.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "What does a fertilised ovule develop into?",
+        "marks": 1,
+        "answer": "A seed.",
+        "responseType": "text"
+      },
+      {
+        "label": "c",
+        "prompt": "What does the ovary usually develop into?",
+        "marks": 1,
+        "answer": "A fruit.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Distinguish pollination from fertilisation.",
+    "concept": "Ovules become seeds",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Use floral features to infer pollinator and compare ovule/seed numbers.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP01"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Fertilisation and fruit formation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-14",
+    "number": 14,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Fertilisation and fruit formation",
+    "title": "Seeds in a fruit",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Flower X has 8 ovules and flower Y has 3. Assume all ovules in each flower are fertilised and develop normally."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How many seeds could fruit X contain?",
+        "marks": 1,
+        "answer": "8.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Why does fruit Y contain fewer seeds?",
+        "marks": 1,
+        "answer": "It has fewer ovules available to develop into seeds.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Use assumption; not all ovules necessarily develop.",
+    "concept": "Ovule number and seed number",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q7(a–b)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=8",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "2 (1+1)",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Use floral features to infer pollinator and compare ovule/seed numbers.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP01"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Fertilisation and fruit formation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-15",
+    "number": 15,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Fertilisation and fruit formation",
+    "title": "Pollination without fertilisation",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Pollen grains from a different plant species land on the stigma of a flower. They cannot lead to fertilisation in this flower."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Has pollen transfer to the stigma occurred?",
+        "marks": 1,
+        "answer": "Yes.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why this transfer cannot produce seeds in the stated flower.",
+        "marks": 1,
+        "answer": "The male and female reproductive cells do not fuse.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not teach pollen tube details as required recall.",
+    "concept": "Different processes",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Fertilisation and fruit formation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-16",
+    "number": 16,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Fertilisation and fruit formation",
+    "title": "Ordering events",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Events: seed germinates; pollen reaches stigma; fertilisation; fruit and seeds develop."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Arrange the events in order, starting from pollen transfer.",
+        "marks": 1,
+        "answer": "Pollen reaches stigma → fertilisation → fruit and seeds develop → seed germinates.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "What is the purpose of seed formation?",
+        "marks": 1,
+        "answer": "Seeds can grow into new plants, ensuring continuity.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Germination is distinct from fertilisation.",
+    "concept": "Sequence of reproduction",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Sequence",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Sequence",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Fertilisation and fruit formation"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-17",
+    "number": 17,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Seed dispersal",
+    "title": "Seeds on a sock",
+    "marks": 3,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Small dry fruits with curved hooks are found on a hiker’s socks after walking through a field."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the method of dispersal.",
+        "marks": 1,
+        "answer": "By animals (including humans).",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how the hooks help dispersal.",
+        "marks": 2,
+        "answer": "Hooks catch onto clothing or fur; the animal moves away and the fruits can fall off elsewhere.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "State feature, mechanism and movement away.",
+    "concept": "Dispersal by animals",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Infer",
+        "Interpret data"
+      ],
+      "pattern": "Explain dispersal features and describe non-monotonic temperature trend.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP06"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Seed dispersal"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-18",
+    "number": 18,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Seed dispersal",
+    "title": "Floating fruits",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Fruit A contains a fibrous outer layer with air spaces. The seed inside is protected by a waterproof covering."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Suggest the likely dispersal agent.",
+        "marks": 1,
+        "answer": "Water.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain how air spaces help dispersal.",
+        "marks": 1,
+        "answer": "They help the fruit float and be carried by water.",
+        "responseType": "text"
+      },
+      {
+        "label": "c",
+        "prompt": "How does dispersal help seedlings survive?",
+        "marks": 1,
+        "answer": "It reduces competition with the parent plant for resources.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Water dispersal is not pollination.",
+    "concept": "Water dispersal features",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Infer",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Infer",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Seed dispersal"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-19",
+    "number": 19,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Seed dispersal",
+    "title": "Dry pods",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "When a ripe pod dries, its two sides twist apart quickly and scatter its seeds."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the method of seed dispersal.",
+        "marks": 1,
+        "answer": "Explosive action.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Why may fewer seedlings grow directly underneath the parent?",
+        "marks": 1,
+        "answer": "Some seeds are scattered away from the parent.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "No need to memorise specific plant examples.",
+    "concept": "Explosive action",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Explain",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Seed dispersal"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-20",
+    "number": 20,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Seed dispersal",
+    "title": "Release height and wind",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Release height (cm)",
+            "40",
+            "70",
+            "100"
+          ],
+          [
+            "Distance travelled (cm)",
+            "55",
+            "91",
+            "138"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Identical winged seeds were released in steady moving air."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe the relationship shown.",
+        "marks": 1,
+        "answer": "As release height increases, distance travelled increases.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "State one variable kept the same.",
+        "marks": 1,
+        "answer": "Wind speed or type of seed.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Relationship is limited to the tested range.",
+    "concept": "Wind dispersal relationship",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q8(a)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=9",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "1",
+      "skills": [
+        "Interpret data"
+      ],
+      "pattern": "Relate release height to travel distance.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP02"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Seed dispersal"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-21",
+    "number": 21,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Seed dispersal",
+    "title": "Map the seed pattern",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A parent plant grows in the centre of a flat field. Wind blows from west to east. Its light seeds are mainly dispersed by wind."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Sketch a plan view showing the parent plant and at least five likely seed positions. Label east.",
+        "marks": 2,
+        "answer": "Mark parent and east; most seed marks lie east/downwind of parent.",
+        "responseType": "drawing"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why the seeds are likely to be found farther east.",
+        "marks": 1,
+        "answer": "Wind carries the light seeds eastwards.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not assume every seed travels exactly the same distance.",
+    "concept": "Visualise wind dispersal",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Draw",
+        "Predict"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Draw",
+      "Predict"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Seed dispersal"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-22",
+    "number": 22,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Germination",
+    "title": "Water and germination",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Set-up",
+            "Cotton wool",
+            "Seeds germinated out of 10"
+          ],
+          [
+            "A",
+            "Moist",
+            "8"
+          ],
+          [
+            "B",
+            "Dry",
+            "0"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Both groups have air and the same suitable temperature."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which condition is being tested?",
+        "marks": 1,
+        "answer": "Presence of water.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "What conclusion is supported?",
+        "marks": 1,
+        "answer": "Water is needed for these seeds to germinate.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not confuse germination with later healthy growth.",
+    "concept": "Need for water",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q9(a–c)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Evaluate",
+        "Interpret data"
+      ],
+      "pattern": "Select controlled variables and infer change in seed-leaf mass.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP03"
+    },
+    "skills": [
+      "Interpret data",
+      "Conclude"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Germination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-23",
+    "number": 23,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Germination",
+    "title": "Warmth for germination",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Temperature (°C)",
+            "15",
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          [
+            "Number germinated (out of 10)",
+            "2",
+            "5",
+            "9",
+            "7",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "At which tested temperature did the greatest number germinate?",
+        "marks": 1,
+        "answer": "25°C.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Describe the trend over the whole range.",
+        "marks": 2,
+        "answer": "Increases from 15°C to 25°C, then decreases from 25°C to 35°C.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not assume increasing temperature always helps.",
+    "concept": "Suitable temperature",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Infer",
+        "Interpret data"
+      ],
+      "pattern": "Explain dispersal features and describe non-monotonic temperature trend.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP06"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Germination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-24",
+    "number": 24,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Germination",
+    "title": "Plot germination results",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Temperature (°C)",
+            "15",
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          [
+            "Number germinated",
+            "1",
+            "4",
+            "8",
+            "6",
+            "2"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAGkCAIAAABGrNbYAAA5JElEQVR4nO3dZ1wU59rH8QsQKXYEROwIiF1jAbtGsEWNPbbYj4l6NDHHPDGJxuQkmpgYjZoYe+9iQ+xB7MGuFLEjKoo06QgI+7zYc/aQBQngLAvL7/vxxe49985cw824f2bunTVSqVQCAAAA5RjruwAAAABDQ8ACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEKBKwRk/7l5Obh5Obx7c+/ZV964eoNJzePJl36vPmGCqxNryFObh537j/UYw0FEHzn/gczZrfuMahe225Obh4//bZa3xXl1XeLljm5eSxavk7fhehTr+H/cHLzuHwjUNcb6jpwtJObx/XAYF2snKEEgIJR8gzWtn3eYeHPFVxhSRYbFz/u489PnPV7ERuXmanSdzkAACAfSim1IhNj4/T0V0tXb/ph1gyl1lmSnfG7HBXzwsmh9soF31a1szUx5mIuAADFhmJv2317dDUyMtp36HhI6GOl1lmSPX4WLiKtmzepbm9HuiqODm1dddfveMumjfRdCABADxQ7g+Vct847Hp29j/kuWrl+ydzZufRMTklp2qWviNw6d8TExCTrom8WLN3s6TX9gzGTx47QNLbpNSQq5sXBLasio6NXbd4VGHw77dUrpzq1Phg1tFvn9iJy+37I7+u2XrzmHxsfX6t6tdFD+g3t3zvHTZ/2u7Rmi2fQrTupael1a9ccMbDPoD49jIyMtLqpVKpDPqd2ex8NvHU3ITGpUsXyrs2bThg5uGE9p6zdNIVFxbxYt323f9Ct2Pj4z6d9OGbogFx2PyXl5fodew+fOBX6+KlKlVmjWlWPTu3HDx9UrmwZdYcVG7cvWLZG/XjLbq8tu71ExMTY+Nb5o69bZ3xC4potu/44c/5x2DMRsatiW9/RYXDfnu1av5V17/K4X/nqGf0idsmqjT5n/oyJjbWpbNW5revUCe+/SZE5ioyKWbJ644mzfi/i4mwqW3Vq23rq+PdXbNy+YcfeyWOGT/9wbAGKz2X4FPmV6zX8H3cfPNy2YpEmY2lWG5+YuGLj9uuBwUnJyTXsqw54p9uEkUO0YnRMbNzRE2eOnz4X8ujJ88goS3Pz+s6Og/v26Nu9q6bPnoPHPvv2J/XjwROmadpnTB7/waih+fppSH6GEgDwtxQLWCLy8cQxh31OHzlx5uadew2cHRVcs4js2H9o4869mqf+N29PmfnN/Nmf2lS2mvzZ1y9TU9Xt90JCZ89fnJTycvzwQVpr2Lb3wGZPL83ToNt3v5i38Hpg8NwvPsnaLTUt7aMvv/M586emJTIqxvu47+ETp3/86tOsb2//KWzfwY279mmeZqoyc9mLyOiY0VM/u/vgoablzv2Hd+4/9Drqs+nXn6pVrZLbj+A1EpOSB42fGvLoiaYlJPRxSOjjQz6nvDYur+9cN7/7lfeeYc+eD/1genhEpPrp0/CIrXsOHD99rnmjBgUrMkehT54O+3B6ZFSMZivb9nj/cfp89q3kq3i1XIbvzX/lcrT30LG12zw18+oehD5esGxNyKMnWtfWP/v2p5PnLmiexqUn+l257nflut+VG/P++hubC10MJQAgL5QMWLWq2w/q3X3H/kMLf1+3etFcBdcsIht37u3UpvVHE0c71q759HnEv3/+7fylq/OXrszIyHByqDVz2gcNnB3j4hMWLl/nddRn8aoNQ/v1KmNpmXUNmz29mjZ0mTV9coN6jtExsZs896/atGOn12HXFk2zvtN8t3CZz5k/ba0rT53wfge3lpUrVQx79nzjzn1b9xz4/LufmzasX6u6/V8K27Wvbau3/jVpnIuTQ2lT09z3YsbX8+8+eFihXNkvp0/u2qFNqVImp85f+vfPvz4Oezbty2891yw1MjL6YNTQD0YNXbJ649LVm0YO6jtnxtTc17l9r3fIoye21pW//nRqq2aNLS0tnj2PvHX3/o79h4yM/3dmKO/7lfeeM76ZHx4RaWtdec6MqR1cW6Slpx8+cXreL78fO3m2YEW+5of2Q2RUTNUqNnNmTG3b6q309PTjp859t2hZ9q3kq3i1XIbvzX/lcrR6yy7Xt5pO/3Csi2OduPjEddt3r9++Z7f30TFDB7g4Omi62Va2mjByiEenttWr2lUoXy48IurA0RO/r9+6y+uwe8e2b7d3E5EB73Qb8E63rgNHPwp7umv1kmaN6hf4p5H3oQQA5InqjQ3/8BNHV/dVm3eqVKpnzyMatO/p6Op+6XqAeqnfleuOru6NO/fW9E9KTnZ0dXd0dX/16pXWqr7+aYmjq/tvazdnbXTrOdjR1X3Q+KmZmZmaxoio6Prtezi6und8d3hyyktNe2paWpteQxxd3U+ev6C1htbdByYmJWVd86zvFzm6uvcYOl7TEvLoiXMbj6Zd+j4IfaxVm7rztwt/01rt2wNGpaen5+UHddU/SL3jp/+8lLX9emCwut33rJ+mcfGqDY6u7l//tORvV/t///7R0dV9y26vXPrkfb/y3vPyjUB12TeCbmXtttv7qLp94e9r81Vkji5e9Xd0dXdy87h5+17Wdu/jvtm3otTwvfmvnEql6jlsQtYDQbPafqMnvcrIyNpz0Pipjq7uKzdu/9ufxvrtexxd3Sf935ysjW8PGOXo6n4t4KZWZx0NJQAgLxSePW1nazN8YB8RWbh8rbJrHj2kf9aZOjaVrarbVxWRIX17WpibadpLm5o2dHESkbBn2jeMGDWkn9YJhkljhovIvZDQp+ER6pajvmcyM1Vd2rvWqVld6+Xqs1yXrgVotY8bPrBUqTydCFRf8WnSwKWDW8us7U0bunRq01pEfLNcEso7W+vKInLr3oNc+uR9v/Le8/T5iyLS3rVFkwb1snZ7t6d7NTvta515KTJHp/0uiUhHt1ZalxF7vt2pRrWqWp2VHb43/5XL0dhhA7WmW7m+1VREwv77S5gL945tRSQg+E5eNqSjoQQA5IWSlwjVJo0ZvnP/4UvXAk77Xero1kqp1daqUU2rxapC+ZAc2ytWEJGUl6la7dln9drb2VasUD42Lv5B6GN7O1sRuXX3gYh4H/P1PuabYxmRMTFaLXVr18zjLjx49EREmjRwzr6oUX3nU39efFCgD2AO6OWxdqvntj3e1wJuenRq16JJw+aNG1haWGTtk/f9ynvP+6GPJaefqomxsYuTg9Yd0fJSZI7U07ayT9IyNjZycXRQz5cvwG5q5DJ8b/4rl6M6NWtotVhbVRKRlJcvszaqVKojJ87sO3z85p37MS9i09LTNYtiXsTmZUM6GkoAQF4oH7CsKlYYM3TAsnVbFi1f18G15d+/IG/MSpfOV7tKpX1zTuvKVtm72VS2io2LT0pOVj+NT0jMvYz09FdaLVYVK+b+Eg31VmxyKqOKdWVNh/yqU6vGhl9//OnX1VcDgtTvqSYmJu1avTVl/Ii3GjdU98n7fuW9Z3JKirxmd2ysKxegyBypt6KOIFoqZ2tUdvje/FcuXy/X8slX33sfzzkYZQ1budDRUAIA8kL5gCUiE0YM3rLbK/DW3WMnz1asUF5rqZG8dlJzalqe3jkKJipa++yFiERGx4iI5tKhpaWFiEx8/71Pp0xQvAD1ViJzKiMiOjprGfnVsmmjHat+iYiKvnIj6GpA0Kk/L532u3Tu4pVNvy1o1byx5Ge/8tHTwkJeszuRUdEFKDKXrUTFvMi+KDpbo06HrzCdOOvnfdzXxNh46oT3PTq1t7eztbAwNzE2jo2Lb9V9YB5XoruhBAD8LZ3cwbJc2TIT339PRBatWJ+RoX3bgtJm//kLPjrblQ6d3qQ06PZdrZan4RGxcfEi4lDrP1dt6tWtIyIXr/nrogCHmtVFJPCWdhkiEnDzTtYyCsbWunLPrh2//HjSsR1rRw7qm5GZuXLzDvWivO9X3nvWrVVDcvqpZmRm5jLXKpcic6SePxR8575Wu0qlun0vpMDFF3HnL10VkcF9e04ZN9K5bu2yZSzV07YePg7L3vl1NxHT9VACAHKhq1uEvz+4n4211f2Hj/Yf+UNrkYmxcdUqNiJy8epf/uu/Hhh8NSBIR/WIyKZd+9WXQjSWb9wmIo51aqknYIlI9y7tjYyMrgcG7z/io3gBndq1FpHrgcHqt0+NgOA7p/68KCJd2rkqta0WTRuJyLP/zpvO+37lvWeHNq1E5OyFK1qR0euITx6ne2sVmSP1NL7Tfpe03umPnDjzKOxpgYsv4tQXAS0szLM2qlSqFRu3Z+9sYW4uIolJ2teXC3MoAQBadBWwLMzNJo8ZISL7D2sHLBHp1NZVROYtWe571i8pOTk8ItLzwJGJM2br9FuNo1/Ejpk280bQrfT0V+ERkQuWrdm2x1tENPe8FhEnh9pD+vYUkc/nLli0Yv39h4/S01/FJyTeffDQ+5jvlJlfb9/rXeAC3mrcsE3LZiLy0ay5Xkd9EpOSU1JeHvU988Gns0WkkYtTxzatC7Da6bPnfbNg6dkLVx6HPUtLT49LSDz158VfVqwXERcnh/zuV957tmzaqEWThiLy4adf/XH6fMrL1PiExB37D835aUnBisxRq+aNmzWqr1KpPpzxle9Zv5SXqQmJSXsOHvvy+4XZO+t0+AqTer75tj3eew4ei42LT0xKvuIfNGbazD9On8/euXbN6iKyy+twZHRM1nlgOhpKAEBe6GQOltp77/ZavWVnjn8BTxk7/KjvmciomIkz/velOjWr2bdu3uSo7xkd1TNiYN8tu70Gjf/LfTsHvNOtX0/3rC1fzfhnQmLSIZ9Ty9ZtWbZui9ZKWjVr8iY1LPh65vtTPn0Q+vhfc37I2l6tapUlc2cb/90tN3MUERXtfdw3603q1arYWGf9Dpm871fee/4057OhH0x/Hhk16f/maBptrK06uLbUukFlHovM0YKvZw77YHpY+POsvy021lZtWjY7dvKc1k0WdDp8haZfT/dNO/fdvh+i+SYctXHDBq3d5qnV+d0eXY+cOH3I59Qhn1PqFs1X5ehiKAEAeaHDgGVqWmrahFFa7xBqdrY2nmuWLFq+/tylq4lJSbbWlbt1bv/PcSMXrVinu3qGD+jTuW3rNVs9g27fTUtLr1u75vCBfdR/4mdV2tR08dxZA3p32+V15HpgcExsrKWFhZ2NdX3nut27dNC6hVV+2VpX3rv+t/Xb9xw+cTr0cZhKJdXt7bp1bj9++KDy5coWbJ2L5846fvKcz5k/Hzx6/DwiyqSUSa3q9l3auY4bNijrJwzyvl9571mjWtV9G5YtWb3pxJk/X8TFWVtV6ujW6qOJo7NfycpjkTmqVd1+/4bfF6/acOKcX2xcvLVVpU5tXadNeF/9jY2a73DMb/FFmVnp0luWL1y8cv3xU+cjo2PKlS3TyMXp/cH9WjZtlD1guXdsO3/2p1t2e90LeaR1EVwXQwkAyAujPH62HChq3hnxjzv3H65aOLdz24JcWgUAQHd0NQcL0KmT5y/euf+wtKlp88Z8GzEAoMjR4SVCQBEBwXfWbvPs38vDqU5tm8qVIqNfHPU9s3DFOhHp38ujQkEvrQIAoDsELBR1GRkZOX7fS8N6Tv/3z3/opSQAAHLHHCwUdRmZmYd9TnkdPXEvJPR5RFTp0qYOtWr27Npx5KC+5mZmf/96AAAKHQELAABAYUxyBwAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhpfRdQP6kp7+6ERR84eqNC1dvXAsIfpma6uLkcGDTilxecsU/aPXmnVf9gxKTkqtWsXHv2HbS2BEVypUttJoBAEBJY6RSqfRdQz6s2Lh9wbI1WVtyD1g79h/6av4vmZl/2ceqVWx2rFxctYqNrqoEAAAlWzG7RFja1LRl00aTx47YsHT+Jx+Oy73z7fshc+YvzsxU9en+ts/uDQGnvDcs/bG6vd2z55Efz5pbOAUDAIASqJhdIhw7bODYYQPVj+/cf5h759/Wbs7IzHyrccMFc2YaGxuJSNtWzVcu+LbPyA+uBgSd8bvcwa2lrgsGAAAlUDE7g5V3L1NTfc9eEJHxIwap05Wak0PtTm1bi8jBP07ma4VObh7qf4qWCQAADJDBBqzgO/dfpqaKiFuLZlqL2rm2EJFrATcLvyoAAFASGGzACnn0REQqV6pYPtsHBh1q1hCR0CdPMzIz9VAZAAAwdAYbsOLiE0TEqlLF7IsqVSwvIhkZGcnJKYVcFQAAKAkMNmClpqWJiGmpHGbxm5UurX6gvoYIAACgrGL2KcK8U6eo9Fevsi9SZy8RMTczK8Cab4WGvUlhAAAYKpda1fRdQlFhsGewKpQvJyIxL2KzL3oRGy8iJiYmlpYWhVwVAAAoCQz2DFadmtVFJPpFbHxCotY89wePHotIrer2JsYFyZfE82JEfbqRIStGGLJihyErdhiywmGwZ7BcnOqqrwD6XbmutejchSsi0rxxg8KvCgAAlAQGG7AszM3UNxRdu9Uz63cR3n3w8NT5iyLSy72T3ooDAAAGzWADloj8c9xIE2PjK/5BM7754XHYs9S0tPOXrk2cMTsjM7NZo/od3Vrpu0AAAGCYitkcrNAnT90Hjc7acuvuA83X10weM3z6h2M1i1ycHObMmDrnpyUHjp44cPSEpt3O1uaX774snIIBAEAJVMwCVn4NG9DbyaHWqs07rwUGJyUlV7G19ujYbvLY4erPGAIAAOhCMQtYtarb3/U7nq+XtGzWuGWzxjqqBwAAIDtDnoMFAACgFwQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQWCl9F6BDScnJG3bsPX7qXMijsNS0tEoVyjeq7zys3ztd2rvpuzQAAGDIDDZghUdEjpg041HYU01LZHSM71k/37N+Iwb2/frTqXqsDQAAGDaDvUQ4b/HyR2FPzUqXnv3J5LMHtgWc8j6waUX3Lh1EZMtur9N+l/RdIAAAMFgGG7BOnPETkakT3h81pH8VG2tzMzMXJ4fFc2c5160tIj6n/9RzfQAAwHAZZsDKyMh4lZEhIo3rO2dtNzE2bljPSURepqbqpzIAAFACGGbAMjExcXF0EJGA4DtZ2zMyM2/eviciDV2c9FMZAAAoAQwzYInIp1PGlypV6tc1mzd7ekVERb9MTb19P+ST2fNu3w+pW7vmkL499V0gAAAwWAb7KcJ2rVts+X3Br2s2f7Ng6TcLlqoby5axHDWk/0f/GGVuZqbf8gAAgAEz2DNYInLr7oOHj8OytiSnpNwLCQ179lxfJQEAgJLASKVS6bsGnViwbM2KjdsrVij/rw/HdmrrWrFC+UdhTzfs2LvL67CFhfnW3xc2yuc0LCc3D/WDAzvWK18uAADFn0utavouoagwzDNYj8Oerd6yS0R++faLof17V61iY2FuVq9unXlffPJuj64pKS9//HWlvmsEAAAGyzDnYF0PDM7IyChfrmy71i20Fr3j3nn/EZ+r/jczM1XGxkYFWDnxvBi5FRomDFmxwpAVOwxZscOQFQ7DPIOVlJIiIjmmJ/UF0dS0tIyMjMIsCQAAlByGGbDq1KwuInEJiecuXtFadPD4SRGpVrWKqalhnr0DAAB6Z5gBq2XTRjWr2YvIx7Pnbd93MDwi8mVq6p37D7+ct9DrqI+IDHinm75rBAAABsswz+KYmJj88t2XYz+aGRsXP/uHX7SWtmvd4sPRw/RRFwAAKBEMM2CJSOP6zoe3rl6/Y8/pPy+Fhj1NS0svX65sfae67/bo2q+nR8GmtwMAAOSFwQYsEbGxtvp0yoRPp0zQdyEAAKBkMcw5WAAAAHpEwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIWV0ncBOnfqz4s79x++HhgcGxdvZ2vTtJHLsH69WzVvrO+6AACAwTLkgPXq1avPvl3gddRH0/Io7OmjsKcHjp44f3CHTWUrPdYGAAAMmCEHrC+/X+R11MesdOmJo957t4e7fRXb+MTEC1dvbPH0MjIy0nd1AADAYBlswDp38cqeg8eMjIx+/WFO57at1Y2VK1Xs1bVTr66d9FsbAAAwbAY7yX3t1t0i0uPtDpp0BQAAUDgMM2ClvEw9d/GKiAzo1U3ftQAAgBLHMC8R3rxzLyMzU0TeatJw76HjG3fuvRfyyNS0VH2nuoP69OjX0505WAAAQHcMM2BFRkWLSIVyZZes3rhhx15148vU1IvX/C9e8z9x1m/xd7OMjclYAABAJwzzEmFyyksRSUxK3rBjbwe3lnvXL/P3PXBsx9qh/XuLyJETp9dt363vGgEAgMEyzDNYpUubikhGZqaLo8OqhXNNjI1FpE6tGt9+9lFiUpL3Md8NO/aMHz6oYCu/FRqmZK3QPYas2GHIih2GrNjR0ZC51Kqmi9UWR4Z5BqtCuXLqB4P69FCnK41h/XuLyLPnkZFRMXqoDAAAlACGeQbLoXYN9YOqVWy1FlW1tVE/iEtIsLEuyM3ciefFiPpPNIasGGHIih2GrNhhyAqHYZ7BqmZXpYqNtYg8ex6htehZRKT6QYXy5Qq7LAAAUDIYZsASkXfcO4uI54Ej6vs1aGzb6y0iNavZ812EAABARww2YP3j/SFly1jeuvdg4iezgm7fTXmZGhL6+KsfF3sf81Uv1XeBAADAYBnmHCwRsbaqtGTu7MmffX3a79Jpv0tZFw3t987Qfu/oqzAAAGDwDDZgiUgHt5YHNq9YvmHbuYtXo2JelLG0aFzfeVj/Pt06t9N3aQAAwJAZcsASkdo1qv0wa4a+qwAAACWLwc7BAgAA0BcCFgAAgMIIWAAAAAojYAEAACiMgAUAAKAwAhYAAIDCCFgAAAAKI2ABAAAojIAFAACgMAIWAACAwghYAAAACiNgAQAAKIyABQAAoDACFgAAgMIIWAAAAAojYAEAACiMgAUAAKAwAhYAAIDCCFgAAAAKI2ABAAAojIAFAACgMAIWAACAwghYAAAACiNgAQAAKIyABQAAoDACFgAAgMIIWAAAAAojYAEAACiMgAUAAKAwAhYAAIDCCFgAAAAKI2ABAAAojIAFAACgMAIWAACAwghYAAAACiNgAQAAKKykBKzLNwKd23RzcvNo0qWPvmsBAAAGrkQErLT09C/mLVSpVPouBAAAlAglImAtXb0pJPRx9y4d9F0IAAAoEQw/YN26+2DV5p3tXVu826OrvmsBAAAlgoEHrIzMzM/nLihtWurbzz7Wdy0AAKCkMPCAtXbLrsBbd6f9Y3R1ezt91wIAAEoKQw5YoU+eLlm9qYGz49hhA/VdCwAAKEEMNmCpVKov5y1MT0+f+8UnJsYGu5sAAKAIMtjksWPfwQtXb4x+b0AjFyd91wIAAEqWUvouQCeeR0b9+NvqanZVPp44WvGV3woNU3yd0CmGrNhhyIodhqzY0dGQudSqpovVFkeGeQbr3z//lpCY9M1n0ywszPVdCwAAKHGMDPL+5p37jQwLf557n0XfftHbo0ve1+nk5qF+cNfveMErQ+FS/4nGX1TFCENW7DBkxQ5DVjgM8wwWAACAHhnmHKyT+zZnbzx+6tzkz762sDD39z1Q+CUBAICSgzNYAAAACiNgAQAAKIyABQAAoDDDnIOVI49O7fgAIAAAKAScwQIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRWSt8F6IRKpQq8dffkuQt+V64/eRYeGR1jaW7u7Fint0eXIX17liplmHsNAACKCMOMGoG37g4YOyVrS1x64qVrAZeuBez2Prp28Q8VypXVV20AAMDgGWbAMjY2alzfuUs7tzYtm1W1s7W2qhQeEeV54MiqzTv9b97+6odfFs+dpe8aAQCAwTLMgNWwntOedb9lbalV3f5fk8ZZmJstWrH+qO+ZuPiECuXL6as8AABg2ErWJPd3e7qLSEZm5qOwZ/quBQAAGKySFbBMjP+zv2XLWOq3EgAAYMBKVsA65HNKROztbGvXqKbvWgAAgMEqQQEr7NnzX9dsFpFpE0YZGRnpuxwAAGCwSkrASkhMmjhjVkJiUrfO7Qf27q7vcgAAgCEzUqlU+q5B55JTUsZO+/xqQFDLpo3WLv7BwtysACtxcvNQPziwY72SxQEAYChcajED5z8M/wxWckrK+I+/uBoQ1LShy6qFcwuWrgAAAPLOMO+DpaFOV5dvBDau77xu8Q+KfHiQeF6M3AoNE4asWGHIih2GrNhhyAqHIQes5JSUcR99fsU/qIGz47ol88uVLaPvigAAQIlgsJcINenKxclh468/8uWDAACg0BhmwNKkq3p162xc+iPfigMAAAqTYV4iPHfx6hX/IBG5fT+kdY9B2TssnTe7x9sdC70uAABQIhjmGSwAAAA9MswzWB6d2t31O67vKgAAQAnFGSwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhpfRdgG5d8Q9avXnnVf+gxKTkqlVs3Du2nTR2RIVyZfVdFwAAMGSGfAZrx/5Dwz+c/sfp8zGxcWnp6aFPnq7Z6tln5MRnzyP1XRoAADBkBhuwbt8PmTN/cWamqk/3t312bwg45b1h6Y/V7e2ePY/8eNZcfVcHAAAMmcEGrN/Wbs7IzHyrccMFc2bWrGZvbmbWtlXzlQu+NTE2vhoQdMbvsr4LBAAABsswA9bL1FTfsxdEZPyIQcbGRpp2J4fandq2FpGDf5zUV20AAMDgGWbACr5z/2Vqqoi4tWimtaidawsRuRZws/CrAgAAJYRhBqyQR09EpHKliuWzfWDQoWYNEQl98jQjM1MPlQEAgBLAMANWXHyCiFhVqph9UaWK5UUkIyMjOTmlkKsCAAAlhGHeBys1LU1ETEvlsHdmpUurH7xMTS1XtkwBVu7k5vEmtQEAYKju+h3XdwlFhWGewVKnqPRXr7IvUmcvETE3MyvUmgAAQIlhmAGrQvlyIhLzIjb7ohex8SJiYmJiaWmRr3WSygEAQB4Z5iXCOjWri0j0i9j4hEStee4PHj0WkVrV7U2M8x0uyVgAACAvDPMMlotTXfUVQL8r17UWnbtwRUSaN25Q+FUBAIASwjADloW5mfqGomu3emZmqjTtdx88PHX+ooj0cu+kt+IAAIChM8yAJSL/HDfSxNj4in/QjG9+eBz2LDUt7fylaxNnzM7IzGzWqH5Ht1b6LhAAABgsI5VK9fe9iqdte7zn/LREawftbG22r1xUza6KvqoCAAAGz5ADlohcvh6wavPOa4HBSUnJVWytPTq2mzx2uPozhgAAADpi4AELAACg8BnsHCwAAAB9Mcz7YOVXevqrG0HBF67euHD1xrWA4JepqS5ODgc2rcix86Ll65at35rjorlffDKkb09dVgoREZVKFXjr7slzF/yuXH/yLDwyOsbS3NzZsU5vjy5D+vYsldNXJInIFf+g1Zt3XvUPSkxKrlrFxr1j20ljR1TI9nXg0IX8DhlHWVEQ/SLW96zfibN+9x4+Cn8eISLVqtq1a/3W2GEDXzeNlaNMv/I1ZBxlukbAEhFZu81zwbI1+q4CeRV46+6AsVOytsSlJ166FnDpWsBu76NrF/+Q/T/0HfsPfTX/F809O0KfPF2z1fOQz6kdKxdXrWJTSHWXYAUYMujdtC++vXjNP2vLvZDQeyGhO70OL/vh6/auLbT6c5TpXX6HDDpFwBIRKW1q2rJpo9ZvNXV9q8mNoNsLl6/925eMfq//rOmTC6E2ZGdsbNS4vnOXdm5tWjaramdrbVUpPCLK88CRVZt3+t+8/dUPvyyeOytr/9v3Q+bMX5yZqerT/e2PJ462ta581f/ml98vfPI0/ONZc3es+kVP+1GC5HfI1DjK9MvWpvKYoQPatW5Rp2Z1O1vr+PjEi9f9f/597eOwZ9O/mndy76YylpaazhxlRUG+hkyNo0x3CFgiImOHDRw7bKD68Z37D/VaC/5ew3pOe9b9lrWlVnX7f00aZ2FutmjF+qO+Z+LiE7J+VvS3tZszMjPfatxwwZyZxsZGItK2VfOVC77tM/KDqwFBZ/wud3BrWdj7UMLkd8hQFCz69xdZn9pYW73j3rmBs2O3IWNj4+L/vHzdvWNbzVKOsqIgX0MGXWOSOwzHuz3dRSQjM/NR2DNN48vUVN+zF0Rk/IhB6v/31Zwcaqtv93/wj5OFXSj+K8chQ1FWp2Z1q4oVRCQpOUXTyFFWlOU4ZCgEBCwYDs0XeJct87/T4MF37r9MTRURtxbNtPq3c20hItcCbhZSfcgmxyFDUfY0POJFXLyI1Heqq2nkKCvKchwyFAIuERaQz5k//zh1/nlUdBlLC+e6tXu83fG9d3uZlS6t77pKtEM+p0TE3s62do1qmsaQR09EpHKliuWzTaN2qFlDREKfPM3IzNS806Mw5ThkGhxlRYdKpXoRF38t4OaCZWtUKtWAd7o5162tWcpRVgTlPmQaHGW6Q8AqoCdPw9UP4uIT1B+G2r734LrF31exsdZvYSVW2LPnv67ZLCLTJowyMvrfRYq4+AQRsapUMftLKlUsLyIZGRnJySnlypYppELxX68bMg2OsqLA+7jv9NnzNE+r29t9+fGkUUP6Z+3DUVak5GXINDjKdIeAlW/ly5ebMHJI1/ZutWtWtzA3e/Tkmaf30W17D9x98HDyZ197rlma41sFdCohMWnijFkJiUndOrcf2Lt71kWpaWkiYprTzbE0f6W9TE3lv/5ClsuQCUdZERYV/cI/+PaLuLjKWeIUR1lRluOQCUeZ7hGw8m388EFZn9Z3rjv7k8ltWzX/8NOv/G/ePnPhcke3VvqqrWRKTkmZMP3LO/cftmzaaMHXM7WWqv9/T3/1KvsL1e8KImJuZqbrIpFV7kMmHGVFSW+PLr09umRmqiKjo68HBv+6dvOBoyeu3Aj03rxSE5g4yoqUvAyZcJTpHlfEldG1Q5tGLk4iculagL5rKVmSU1LGf/zF1YCgpg1dVi2ca2Gu/Z+4+sP/MS9is7/2RWy8iJiYmFhaWui+UvzH3w7Z63CU6ZGxsVEVG+vuXTrsWr2kdo1qT8Mj1m7z1CzlKCuCch+y1+EoUxABSzE1qlUVkRexcfoupARRv1VfvhHYuL7zusU/5PhJtDo1q4tI9IvY+IRErUUPHj0WkVrV7Zl7W2jyMmS54CjTO3Mzsx5vdxSRG0G3NI0cZUVZjkOWC44ypfAbrxj1VEFullhoklNSxn30+eUbgQ2cHdctmf+66R0uTnXV1yb8rlzXWnTuwhURad64gY4rxX/kcchywVFWFLzKyBCR9PT/XRDkKCvisg9ZLjjKlELAUsbJcxcCgu+ISKvmTfRdS4mgfqu+4h/k4uSw8dcfc/kmOwtzM/WtDtdu9dR8S5qI3H3w8NT5iyLSy71TIRSMvA/Z63CUFQWJScmH/zglIg2cHTWNHGVFWY5D9jocZQoiYOWP/83bo/75qeeBI7fuPYiLT0hOSbl178G8xcunzPxGRBrWc2JWYCHQvFXXq1tn49If//YvrX+OG2libHzFP2jGNz88DnuWmpZ2/tK1iTNmZ2RmNmtUnyErBPkaMo6youDyjcCxH83cd/iPO/cfxiUkZmRkRERFex/zHTR+alj4c7PSpYcP7JO1P0eZ3uVryDjKCoGRSqX6+16GLvTJU/dBo1+3dPKY4dM/HKt+fD0wePCEaTl2c3KovWbRPL40vhAcP3Vu8mdf59Jh6bzZ6jkHGtv2eM/5aYnWb7udrc32lYuq2VXRRZHIKl9DxlFWFFy4emPk5Bk5LipbxnLhN593ae+m1c5Rpl/5GjKOskLAbRryp0kDl23LFx72OX3FPygs/HliUnLF8uXqOTr0eLvDgHe6lTY11XeByNmwAb2dHGqt2rzzWmBwUlJyFVtrj47tJo8dzjyDIoijrCho1azJlt9/PnLi9FX/m0+fR8QnJJYtY1m3Vs0Obi3f69fLprJV9pdwlOlXvoaMo6wQcAYLAABAYczBAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhRGwAAAAFEbAAgAAUBgBCwAAQGEELAAAAIURsAAAABRGwAIAAFAYAQsAAEBhBCwAAACFEbAAAAAURsACAABQGAELAABAYQQsAAAAhZXSdwEA/iI+IbGFR/88dj7jtdXO1kan9RR9XQeOfhT2dNfqJc0a1dd3LblJSXnZddBoC3PzY7vWmRj/74/b64HB85eu9L95u1LFCqOG9Bs/YnDWpRoPH4ft2H/owpXrT549T0hMqlCubIN6jt27dOjfy6O0qammW3r6q66DRhkZGR3buc6sdOnC2DEAOeEMFgAUhtVbdkVGx0wZNyJrfrp178H7Uz59q0nD84d2Lp03e9Ou/TO//UnrhRmZmfOXruzx3rjVm3cGBN95ERv36tWr6BexZ/wuz/p+UbfBYy/fCNR0NjUt9eHoYU/DIzbu2FtIOwYgJ0YqlUrfNQDITXhEZIe+w0Xk4JZVznVr67ucIqdYnMGKiY3r0v/9ShXL+3huMDEx0bRP/2renfsh3ptXGhkZicjBP05+PGvuH54balW31/SZ9uW3h31Oi0inNq2HDejdpEG9ShXKJyQm3b4fctT3jOeBo7VrVjuwaYWmf3r6q879R75MTfXds6l8ubKFuJcA/oczWACgc54HjiSnpPTv5ZE1XYnIk6fh9Rwd1OlKRBo4O4rIw8dPNB027dqvTlez/zVl9aK5XTu0salsVapUqUoVK7i1aDZnxtTju9a1bt406zpNTUv17dE1PiFx3+HjOt8xAK/BHCyguFKpVId8Tu32Php4625CYlKliuVdmzedMHJww3pOWbu16TUkKubFwS2rIqOjV23eFRh8O+3VK6c6tT4YNbRb5/Yicvt+yO/rtl685h8bH1+rerXRQ/oN7d9ba1ualYRHRq7Z4hl0605qWnrd2jVHDOwzqE8PTT4oWGFRMS/Wbd/tH3QrNj7+82kfjhk6QERiYuOOnjhz/PS5kEdPnkdGWZqb13d2HNy3R9/uXTVr2HPw2Gf/vaA2eMI0TfuMyeM/GDU0OSWlaZe+InLr3BGtWPPNgqWbPb2mfzBm8tgReawnjzv1upHauf+QiPTt9rbWojo1qwffua95eud+iIjUsK+qfpqWnv77+q0i0q+n+6jB/XJcuZ2tzexPJms1vtu96+rNO3fsPzRqSF7n8wFQFgELKJZS09I++vI7nzN/aloio2K8j/sePnH6x68+zZpC1HbsP7Rx5/8m5fjfvD1l5jfzZ39qU9lq8mdfv0xNVbffCwmdPX9xUsrL8cMHZd/otr0HNnt6aZ4G3b77xbyF1wOD537xScEL23dw4659mqeZqkz1g8++/enkuQua9rj0RL8r1/2uXPe7cmNels0pLsd68rtTWm4E3Qp98rRu7Zp1atXQWjRu+KD+Y6YsXL52/IghoY/Dvl+yolfXTg7/7Xb+0rXI6BgR+WDU0HzthYuTQ3V7uzv3HwbfuV/fuW6+XgtAEQQsoFj6buEynzN/2lpXnjrh/Q5uLStXqhj27PnGnfu27jnw+Xc/N21YP+skHhHZuHNvpzatP5o42rF2zafPI/7982/nL12dv3RlRkaGk0OtmdM+aODsGBefsHD5Oq+jPotXbRjar1cZS0utjW729Gra0GXW9MkN6jlGx8Ru8ty/atOOnV6HXVs01YSMfBe2a1/bVm/9a9I4FyeHrJ+Gs61sNWHkEI9ObatXtatQvlx4RNSBoyd+X791l9dh945t327vJiID3uk24J1uys7ByrGe/O6UlgtXb4hI04Yu2Re5ODps+X3BT7+t2bhzv1WlCgPf6T5pzDDN0is3AkWkio21Y51a+d2Rpg1cnjwN97tynYAF6AUBCyh+Hj4O2+l1qIyl5eZlC+rUrK5urFu75jf/Ny0zM3P7voObdu2bNf0vl42aNaq/auF36mt5dWvXXPD1Z536jYiJjbO3s93y+0ILczMRKVvG8vtZ//rz8rXI6JjLNwI7tWmttV2rihU2LJ2vDl5Vq9j835QJCQmJ2/cd/H39NnXAKkBhNavZr1k0t1Qp7f+L5v71NFWt6vb/HD+yXNky3y1a5nngiDpg6UL2egqwU1ouXw8QkUYuzjkufatxw23LF+a46HlklIjknt5ep0nDegf/OHnpesDYYQML8HIAb4hJ7kDxc9T3TGamqkt7V837vYY66Fy6FqDVPnpI/6wzpWwqW1W3ryoiQ/r2VKcrtdKmpg1dnEQk7Nnz7NsdNaSf1mmtSWOGi8i9kNCn4REFK2zc8IHZ09XruHdsKyIBwXfy2L8AstdTgJ3SEvLoiYjY29nmt5jEpGQRsbS0yO8LRcS+iq1m0wAKH2ewgOLn1t0HIuJ9zNf7mG+OHSJjYrRaatWoptViVaF8SI7tFSuISMrL1OyrzT6h297OtmKF8rFx8Q9CH9vb2RagsLq1a+bYU6VSHTlxZt/h4zfv3I95EZuWnq5ZFPMiNseXKCJ7PQXYKS0xsXEiUqF8ufwWU8bSQkSSk1Py+0IRqVC+vOj4ZwUgFwQsoPiJT0jMvUN6+iutltfd1Pt17TneIc+6slX2RpvKVrFx8UnJyQUrzKpixRx7fvLV997Hcw40WcOW4rLXU4Cd0qI+EVXGIt8notS36Q998jS/LxSRsmUsRSQ+MakArwXw5ghYQPGjvmY08f33Pp0yoTC3GxWdw6ka9cfc1JcOlSrsxFk/7+O+JsbGUye879Gpvb2drYWFuYmxcWxcfKvueZ1RZCRGr1uUmpaPiPbmO1WubJn4hER1Bs2XFk0bicjzyKh7IaH5neeuTnXly5bJ70YBKII5WEDxU69uHRG5eM2/kLcbdPuuVsvT8IjYuHgRUd9ZQKnCzl+6KiKD+/acMm6kc93aZctYqr9e5uHjsOydjV6To0qb/efkXHS2y2QhoY/zXsyb71SlCuVFJDY+Ib8vbNOymbVVJRFZuWlHfl8bFx8vIlaVKub3hQAUQcACip/uXdobGRldDwzef8SnMLe7adf+5JS/zAdavnGbiDjWqaWewa1UYeqLgBYW5lkbVSrVio3bs3e2MDeX/56wycrE2LhqFRsRuXj1L9noemDw1YCgvBfz5julnh3/NDyHzw3kzqx0afVdG/YeOr5p1/4c+4RHRH67cFn29rDwCM2mARQ+AhZQ/Dg51B7St6eIfD53waIV6+8/fJSe/io+IfHug4fex3ynzPx6+15vXWw3+kXsmGkzbwTdSk9/FR4RuWDZmm17vCXLbTCVKkw9m37bHu89B4/FxsUnJiVf8Q8aM23mH6fPZ+9cu2Z1EdnldTgyOkZr6lintq4iMm/Jct+zfknJyeERkZ4HjkycMTszMx/fwfrmO9WyWWMRuRF0O+8b1Xh/cD/1Dff//fOv//jkyxNn/aJfxGZkZMTGxftduf7vn3/1GDz24rUb2V/oH3RLRFo1a1yAjQJ4c8zBAoqlr2b8MyEx6ZDPqWXrtixbt0VraatmTXSx0RED+27Z7TVo/NSsjQPe6davp7uyhfXr6b5p577b90M034SjNm7YoLXbPLU6v9uj65ETpw/5nDrkc0rdov6qHBGZMnb4Ud8zkVExE2fM1vSvWc2+dfMmR33P5KUSRXaqdfMmInIjKDjvW9QwMjJaMnfWD0tXbtq57+T5iyfPX9TqUK1qlTkzpmZ/4Y2bt0TEtUXT7IsAFAICFlAslTY1XTx31oDe3XZ5HbkeGBwTG2tpYWFnY13fuW73Lh06uLXUxUaHD+jTuW3rNVs9g27fTUtLr1u75vCBfdRnd5QtzKx06S3LFy5euf74qfOR0THlypZp5OL0/uB+LZs2yh6w3Du2nT/70y27ve6FPNK6gmlna+O5Zsmi5evPXbqamJRka125W+f2/xw3ctGKdfna8TfcqWaN6teqbh/65OndBw+dHGrna9MiYmJi8uXHk4b3773T6/Cfl68/eRaelJxSoVzZBvUce7zdsX9PD1NT7f/Jg+/cD3v23MmhtvrbowEUPqMcP4wNAFlpvgjZuW5tfddSLK3ctOOn31ZPGjPskw/HFcLm5i9duXrLrlnTJ49+jy97BvSDOVgAoHOD+/SwtLDYf8QnIyND19tKT3/ldfREubJl+vXy0PW2ALwOAQsAdK5SxQr/GDnkaXjE3kPHdb2tXQcOR0RFTxo9rEK5srreFoDXIWABQGEYP3yQjbXV7+u36fQkVnr6q+Ubttnb2Y7i4iCgV0xyB4DCYGFhft473/cLzS9T01Kn92/V9VYA/C0muQMAACiMS4QAAAAKI2ABAAAojIAFAACgMAIWAACAwghYAAAACiNgAQAAKOz/AXUgZFx9IpOzAAAAAElFTkSuQmCC",
+        "alt": "Blank graph axes: temperature 15, 20, 25, 30, 35°C; number germinated 0–10."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Plot the five points on the graph and join adjacent points using straight lines.",
+        "marks": 2,
+        "answer": "Points at (15,1), (20,4), (25,8), (30,6), (35,2); joined in order.",
+        "responseType": "graph",
+        "responseImageIndex": 1,
+        "responseImageWidth": 800,
+        "responseImageHeight": 420
+      },
+      {
+        "label": "b",
+        "prompt": "Which tested temperature gave the most germination?",
+        "marks": 1,
+        "answer": "25°C.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not extrapolate a precise optimum beyond tested points.",
+    "concept": "Graph representation",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q33(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=24",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (2+1+1)",
+      "skills": [
+        "Infer",
+        "Interpret data"
+      ],
+      "pattern": "Explain dispersal features and describe non-monotonic temperature trend.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP06"
+    },
+    "skills": [
+      "Plot",
+      "Interpret data"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Germination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-25",
+    "number": 25,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Germination",
+    "title": "A fair germination test",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Ravi compares 5 mung bean seeds on wet cotton wool with 10 bean seeds of a different species on dry cotton wool."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Why is this not a fair test of water?",
+        "marks": 1,
+        "answer": "The type and number of seeds differ as well as the presence of water.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Suggest two changes to improve the test.",
+        "marks": 2,
+        "answer": "Use the same type and number of seeds in both groups.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Control variables, not the variable being tested.",
+    "concept": "Controlling variables",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q9(a–c)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Evaluate",
+        "Interpret data"
+      ],
+      "pattern": "Select controlled variables and infer change in seed-leaf mass.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP03"
+    },
+    "skills": [
+      "Evaluate",
+      "Suggest"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Germination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-26",
+    "number": 26,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Germination",
+    "title": "Seed leaves shrink",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Day",
+            "1",
+            "3",
+            "5",
+            "7"
+          ],
+          [
+            "Mass of seed leaves (g)",
+            "2.0",
+            "1.6",
+            "1.2",
+            "0.7"
+          ]
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Describe the change in seed-leaf mass.",
+        "marks": 1,
+        "answer": "It decreases over time.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why this can happen as a seedling grows.",
+        "marks": 1,
+        "answer": "Stored food in the seed leaves is used by the growing seedling.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Not every seed has large visible seed leaves; no detailed biochemistry.",
+    "concept": "Stored food in seed leaves",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q9(a–c)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Evaluate",
+        "Interpret data"
+      ],
+      "pattern": "Select controlled variables and infer change in seed-leaf mass.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP03"
+    },
+    "skills": [
+      "Interpret data",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Germination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-27",
+    "number": 27,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Germination",
+    "title": "Air for germination",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Two groups of identical seeds receive sufficient water at the same suitable temperature. Group A has access to air; Group B is in a setup with very little oxygen."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which group is more likely to germinate successfully?",
+        "marks": 1,
+        "answer": "A.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain your answer.",
+        "marks": 1,
+        "answer": "Seeds need oxygen from air for respiration during germination.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not use submerged seeds to isolate air without controlling water.",
+    "concept": "Air and suitable conditions",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Predict",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Predict",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Germination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-28",
+    "number": 28,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Germination",
+    "title": "Light versus germination",
+    "marks": 2,
+    "difficulty": "Challenging",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "The same type of seed germinates on moist cotton wool both in a dark cupboard and in light. Later, seedlings in darkness grow weakly."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "What do the initial results show about light for this type of seed?",
+        "marks": 1,
+        "answer": "Light is not necessary for its germination.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Explain why seedlings later grow poorly without light.",
+        "marks": 1,
+        "answer": "They cannot make sufficient food by photosynthesis.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Avoid claiming all species germinate equally under all light conditions.",
+    "concept": "Germination compared with growth",
+    "source": {
+      "school": "Anglo-Chinese School (Primary)",
+      "year": 2026,
+      "exam": "WA1",
+      "question": "Q9(a–c)",
+      "url": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=11",
+      "answerKeyUrl": "https://www.etestpaper.com/primary/test_papers_2026/primary_5_science/P5_Science_WA1_2026_ACSP_Exam_Papers.pdf#page=12",
+      "marks": "3 (1+1+1)",
+      "skills": [
+        "Evaluate",
+        "Interpret data"
+      ],
+      "pattern": "Select controlled variables and infer change in seed-leaf mass.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP03"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Germination"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-29",
+    "number": 29,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Human and animal reproduction",
+    "title": "Reproductive cells",
+    "marks": 4,
+    "difficulty": "Foundation",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Human reproduction involves a male reproductive cell and a female reproductive cell."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the male and female reproductive cells.",
+        "marks": 2,
+        "answer": "Sperm cell and egg cell.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Name the organs that produce them.",
+        "marks": 2,
+        "answer": "Testes produce sperm cells; ovaries produce egg cells.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Use correct scientific terminology.",
+    "concept": "Human reproductive cells",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Compare",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Compare reproductive structures and link pollinator availability to fruit production.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP05"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Human and animal reproduction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-30",
+    "number": 30,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Human and animal reproduction",
+    "title": "Development before birth",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A sperm cell fuses with an egg cell. The fertilised egg develops into a baby in the womb."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Name the process when the cells fuse.",
+        "marks": 1,
+        "answer": "Fertilisation.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Name the organ where the baby develops.",
+        "marks": 1,
+        "answer": "Womb (uterus).",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not confuse ovaries with womb.",
+    "concept": "Fertilisation and development",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Sequence",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Sequence",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Human and animal reproduction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-31",
+    "number": 31,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Human and animal reproduction",
+    "title": "Egg-laying and live-bearing animals",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A hen lays fertilised eggs. A cat gives birth to live young."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one difference in where their young develop before hatching or birth.",
+        "marks": 1,
+        "answer": "Chick develops inside an egg outside the mother’s body; kitten develops inside the mother’s body.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "State one similarity.",
+        "marks": 1,
+        "answer": "Both produce offspring through reproduction involving male and female reproductive cells.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Avoid saying all animals lay eggs or all give birth.",
+    "concept": "Animal reproduction",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Human and animal reproduction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-32",
+    "number": 32,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Human and animal reproduction",
+    "title": "Similar roles in plants and humans",
+    "marks": 3,
+    "difficulty": "Standard",
+    "origin": "Original, source-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "Both a flowering plant and a human can reproduce sexually."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Which flower structure produces pollen grains?",
+        "marks": 1,
+        "answer": "Anther.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Name the human structure with a similar role of producing male reproductive cells.",
+        "marks": 1,
+        "answer": "Testes.",
+        "responseType": "text"
+      },
+      {
+        "label": "c",
+        "prompt": "What happens during fertilisation in both organisms?",
+        "marks": 1,
+        "answer": "A male reproductive cell fuses with a female reproductive cell.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Similar function does not mean identical structure.",
+    "concept": "Reproductive structures and cells",
+    "source": {
+      "school": "Nan Hua",
+      "year": 2025,
+      "exam": "EOY",
+      "question": "Q32(a–c)",
+      "url": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=23",
+      "answerKeyUrl": "https://www.sgtestpaper.com/primary/test_papers_2025/primary_5_science/P5_Science_EOY_2025_NanHua_Exam_Papers.pdf#page=37",
+      "marks": "4 (1+1+1+1)",
+      "skills": [
+        "Compare",
+        "Explain",
+        "Predict"
+      ],
+      "pattern": "Compare reproductive structures and link pollinator availability to fruit production.",
+      "status": "Question and accompanying website answer key inspected (1 Jan 2027)",
+      "origin": "School examination pattern reference; practice question newly authored",
+      "referenceId": "RP05"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Human and animal reproduction"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-33",
+    "number": 33,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Reproduction by spores",
+    "title": "Fern reproduction",
+    "marks": 2,
+    "difficulty": "Foundation",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A fern has small brown structures on the underside of some leaves. These release spores."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "How does this fern reproduce?",
+        "marks": 1,
+        "answer": "By spores.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "Does the fern produce flowers to form seeds?",
+        "marks": 1,
+        "answer": "No.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Do not call spore-producing structures seeds.",
+    "concept": "Spores versus seeds",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Identify",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Identify",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Reproduction by spores"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  },
+  {
+    "id": "P5-RP-34",
+    "number": 34,
+    "level": "P5",
+    "topic": "Reproduction in Plants and Animals",
+    "subtopic": "Reproduction by spores",
+    "title": "Mushroom and flowering plant",
+    "marks": 2,
+    "difficulty": "Standard",
+    "origin": "Original, syllabus-informed",
+    "stimulus": [
+      {
+        "type": "text",
+        "text": "A mushroom releases spores. A flowering plant releases seeds from fruits."
+      }
+    ],
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "State one similarity of spores and seeds in reproduction.",
+        "marks": 1,
+        "answer": "Both can give rise to new organisms of their respective species under suitable conditions.",
+        "responseType": "text"
+      },
+      {
+        "label": "b",
+        "prompt": "State one difference in the reproductive units.",
+        "marks": 1,
+        "answer": "The mushroom reproduces through spores while the flowering plant reproduces through seeds.",
+        "responseType": "text"
+      }
+    ],
+    "misconception": "Mushrooms are fungi, not plants.",
+    "concept": "Different reproductive units",
+    "source": {
+      "school": "MOE syllabus (not a school paper)",
+      "year": 2023,
+      "exam": "Syllabus",
+      "question": "pp. 43–44",
+      "url": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "marks": "Not applicable",
+      "skills": [
+        "Compare",
+        "Explain"
+      ],
+      "pattern": "Curriculum coverage supplement; no specific exam item claimed.",
+      "status": "Syllabus verified; not an authentic examination reference",
+      "origin": "Original syllabus-informed practice",
+      "referenceId": "MOE"
+    },
+    "skills": [
+      "Compare",
+      "Explain"
+    ],
+    "syllabus": {
+      "theme": "Cycles",
+      "topic": "Reproduction in Plants and Animals",
+      "properties": [
+        "Reproduction by spores"
+      ],
+      "reference": "https://www.moe.gov.sg/-/media/files/primary/syllabus/2023-primary-science.pdf#page=44",
+      "printedPage": 43,
+      "scope": "Reproduction ensures continuity; reproductive cells and structures, pollination, fertilisation, seed dispersal, germination, inheritance and reproduction by spores."
+    },
+    "misconceptionStatus": "Suggested local assessment caution; not a verified student error",
+    "difficultyStatus": "Provisional teacher judgement; not calibrated",
+    "moduleId": "zps-science-assessment",
+    "schemaVersion": "1.0.0",
+    "questionType": "Open-ended structured question"
+  }
+]

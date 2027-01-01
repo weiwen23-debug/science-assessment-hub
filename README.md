@@ -150,9 +150,25 @@ Adds 35 original groups / 76 subquestions / 91 suggested marks. Combined bank: 2
 - Extract and upload ZIP contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.11.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.11.0; verify Version 1.11.0 and 280 groups. Do not clear local storage.
 
-## Release 1.12 — P4 Light and Shadows (current)
+## Release 1.12 — P4 Light and Shadows (previous)
 Adds 36 original groups / 81 parts / 97 suggested marks. Combined bank: 316 groups, 795 parts, 950 marks. All prior 280 records unchanged. Seven subtopic tabs; 10 selected references across 6 papers; four further papers screened at answer-key level; 9 syllabus supplements. No 2026 paper verified.
 - Files: light-questions.json, light-source-references.csv/.json, light-source-audit.csv, light-teacher-reference.md.
 - Topic link: index.html?level=P4&topic=Light%20and%20Shadows; sample index.html?question=P4-LS-01.
 - Extract ZIP and upload contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
 - Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.12.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.12.0; verify Version 1.12.0 and 316 groups. Do not clear local storage.
+
+## Release 1.13 — P4 Heat Energy (previous)
+Adds 37 original groups / 92 parts / 113 suggested marks. Combined bank: 353 groups, 887 parts, 1063 marks. All prior 316 records unchanged. Seven subtopic tabs; 12 selected references across 7 papers; four further papers partly screened at key level; 7 syllabus supplements. P3 and P4 planned topic sequences complete. No 2026 paper verified.
+- Files: heat-questions.json, heat-source-references.csv/.json, heat-source-audit.csv, heat-teacher-reference.md.
+- Topic link: index.html?level=P4&topic=Heat%20Energy; sample index.html?question=P4-HE-02.
+- Extract ZIP and upload contents to existing repository root, commit and wait for GitHub Pages deployment. Keep earlier versioned files.
+- Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.13.0.html or https://weiwen23-debug.github.io/science-assessment-hub/?v=1.13.0; verify Version 1.13.0 and 353 groups. Do not clear local storage.
+
+## Release 1.14 — P5 Reproduction in Plants and Animals (current)
+34 original groups / 74 parts / 86 suggested marks. Cumulative 387 groups / 961 parts / 1149 marks. All 353 earlier question records preserved except additive response metadata. Six selected references across three papers; ten access audit entries (two inaccessible). 15 syllabus supplements. 4 original diagram instances. P5 textbook order provisional pending exact edition.
+- Response inventory: response-type-inventory.csv. Every part now has responseType; optional responseImageIndex (zero-based), responseImageWidth/Height for drawing on original stimulus.
+- Students: click Practise on a question or choose Student practice; teacher may select multiple questions and click Practise selected questions, then Copy practice link. Links contain question IDs, not responses. Example: index.v1.14.0.html?practice=P4-HE-06,P5-RP-08.
+- Pen, arrow, line, eraser, undo and clear work with mouse, touch or stylus. Blank drawing space when no relevant background; text box for explanation. Responses saved in local browser storage; not synchronised across devices. Export using Print / Save responses as PDF and upload to SLS. Practice links are not secure exams: teacher answers remain in client files. Do not collect identifiable data on shared devices; use school-approved submission channels.
+- Extract ZIP and upload contents to existing repository root; commit and allow GitHub Pages to deploy. Keep earlier versioned files. Open https://weiwen23-debug.github.io/science-assessment-hub/index.v1.14.0.html to bypass stale root cache. Do not clear storage unless intentionally deleting saved work.
+- Shared device: after PDF export, use Clear all saved student responses if another student will use the same browser (this clears all student responses there, not teacher selections).
+- Local checks: node validate-module.js and node validate-practice.js. The practice check uses a simulated DOM/canvas; actual mobile/desktop rendering and printing should be tested on school devices before rollout.

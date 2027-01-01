@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "List the three examples of matter.",
         "marks": 1,
-        "answer": "Air, desk and water (all three)."
+        "answer": "Air, desk and water (all three).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the two characteristics of matter.",
         "marks": 2,
-        "answer": "Has mass (1) and occupies space (1)."
+        "answer": "Has mass (1) and occupies space (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Light and shadows are not matter; air is matter even though it cannot normally be seen.",
@@ -88,19 +90,22 @@
         "label": "a",
         "prompt": "What does the increase in size show about air?",
         "marks": 1,
-        "answer": "Air occupies space."
+        "answer": "Air occupies space.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What does the increase in mass show?",
         "marks": 1,
-        "answer": "Air has mass."
+        "answer": "Air has mass.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What can you conclude about air?",
         "marks": 1,
-        "answer": "Air is matter."
+        "answer": "Air is matter.",
+        "responseType": "text"
       }
     ],
     "misconception": "State both evidence links, not just air is invisible.",
@@ -163,13 +168,15 @@
         "label": "a",
         "prompt": "Is the air matter?",
         "marks": 1,
-        "answer": "Yes."
+        "answer": "Yes.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give two reasons.",
         "marks": 2,
-        "answer": "Air has mass (1) and occupies space (1)."
+        "answer": "Air has mass (1) and occupies space (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "An apparently empty container is not a vacuum.",
@@ -231,13 +238,15 @@
         "label": "a",
         "prompt": "Which is matter, the bell or the sound?",
         "marks": 1,
-        "answer": "The bell."
+        "answer": "The bell.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give a reason why the bell is matter.",
         "marks": 1,
-        "answer": "It has mass and occupies space."
+        "answer": "It has mass and occupies space.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not identify sound as matter simply because it can be heard.",
@@ -320,7 +329,8 @@
         "label": "a",
         "prompt": "Name the state of each sample.",
         "marks": 3,
-        "answer": "X solid (1); Y liquid (1); Z gas (1)."
+        "answer": "X solid (1); Y liquid (1); Z gas (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "A gas has neither definite shape nor definite volume, not no volume.",
@@ -383,19 +393,22 @@
         "label": "a",
         "prompt": "What happens to the shape of the juice?",
         "marks": 1,
-        "answer": "It changes to take the shape of the bowl where it occupies space."
+        "answer": "It changes to take the shape of the bowl where it occupies space.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What is the volume of juice in the bowl?",
         "marks": 1,
-        "answer": "120 mL."
+        "answer": "120 mL.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State the property explaining the unchanged volume.",
         "marks": 1,
-        "answer": "A liquid has a definite volume."
+        "answer": "A liquid has a definite volume.",
+        "responseType": "text"
       }
     ],
     "misconception": "Different water height does not mean a different volume.",
@@ -458,13 +471,15 @@
         "label": "a",
         "prompt": "State one similarity in their properties.",
         "marks": 1,
-        "answer": "Both have definite volume (accept both have mass or occupy space)."
+        "answer": "Both have definite volume (accept both have mass or occupy space).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one difference in their shapes.",
         "marks": 1,
-        "answer": "The block has a definite shape but water has no definite shape."
+        "answer": "The block has a definite shape but water has no definite shape.",
+        "responseType": "text"
       }
     ],
     "misconception": "For compare prompts, explicitly mention both materials.",
@@ -528,19 +543,22 @@
         "label": "a",
         "prompt": "By how much did the volume of trapped air decrease?",
         "marks": 1,
-        "answer": "18 mL."
+        "answer": "18 mL.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the property of air illustrated.",
         "marks": 1,
-        "answer": "Air can be compressed (has no definite volume)."
+        "answer": "Air can be compressed (has no definite volume).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Has the mass of the trapped air changed? Explain.",
         "marks": 2,
-        "answer": "No (1); no air entered or escaped from the sealed syringe (1)."
+        "answer": "No (1); no air entered or escaped from the sealed syringe (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Volume decreases without loss of mass; do not say air disappears.",
@@ -603,13 +621,15 @@
         "label": "a",
         "prompt": "What is the state of matter of each sand grain?",
         "marks": 1,
-        "answer": "Solid."
+        "answer": "Solid.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the sand can take the shape of the jar.",
         "marks": 1,
-        "answer": "Many separate solid grains can move and rearrange to fit the container."
+        "answer": "Many separate solid grains can move and rearrange to fit the container.",
+        "responseType": "text"
       }
     ],
     "misconception": "Flowing granular solids are not liquids.",
@@ -672,13 +692,15 @@
         "label": "a",
         "prompt": "What happens to the volume of the air?",
         "marks": 1,
-        "answer": "It increases."
+        "answer": "It increases.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the property of gas explaining this.",
         "marks": 1,
-        "answer": "Gas has no definite volume and fills available space."
+        "answer": "Gas has no definite volume and fills available space.",
+        "responseType": "text"
       }
     ],
     "misconception": "Expansion of available space does not add air.",
@@ -742,13 +764,15 @@
         "label": "a",
         "prompt": "Which block has a greater mass?",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What observation supports your answer?",
         "marks": 1,
-        "answer": "The P side of the equal-arm balance is lower than the Q side."
+        "answer": "The P side of the equal-arm balance is lower than the Q side.",
+        "responseType": "text"
       }
     ],
     "misconception": "Objects of equal size may have different masses.",
@@ -824,13 +848,15 @@
         "label": "a",
         "prompt": "Calculate the mass of the water.",
         "marks": 1,
-        "answer": "161 − 36 = 125 g."
+        "answer": "161 − 36 = 125 g.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name a suitable apparatus to measure mass.",
         "marks": 1,
-        "answer": "Electronic balance or beam/lever balance."
+        "answer": "Electronic balance or beam/lever balance.",
+        "responseType": "text"
       }
     ],
     "misconception": "Grams measure mass; mL measures volume.",
@@ -909,19 +935,22 @@
         "label": "a",
         "prompt": "Compare the masses of A and B.",
         "marks": 1,
-        "answer": "B has greater mass than A."
+        "answer": "B has greater mass than A.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Compare their volumes.",
         "marks": 1,
-        "answer": "They have the same volume."
+        "answer": "They have the same volume.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Can size alone tell which has greater mass?",
         "marks": 1,
-        "answer": "No; these equal-volume objects have different masses."
+        "answer": "No; these equal-volume objects have different masses.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not introduce density calculations.",
@@ -984,13 +1013,15 @@
         "label": "a",
         "prompt": "What is the total mass of all five pieces?",
         "marks": 1,
-        "answer": "75 g."
+        "answer": "75 g.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain.",
         "marks": 1,
-        "answer": "No clay was added or removed."
+        "answer": "No clay was added or removed.",
+        "responseType": "text"
       }
     ],
     "misconception": "The number of pieces does not change total mass.",
@@ -1069,13 +1100,15 @@
         "label": "a",
         "prompt": "Calculate the mass of water in A.",
         "marks": 1,
-        "answer": "80 g."
+        "answer": "80 g.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Why is B with water heavier?",
         "marks": 1,
-        "answer": "Empty container B has a greater mass than empty container A."
+        "answer": "Empty container B has a greater mass than empty container A.",
+        "responseType": "text"
       }
     ],
     "misconception": "Subtract empty container when measuring contents.",
@@ -1139,19 +1172,22 @@
         "label": "a",
         "prompt": "State the initial volume of water.",
         "marks": 1,
-        "answer": "42 mL."
+        "answer": "42 mL.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the final reading.",
         "marks": 1,
-        "answer": "68 mL."
+        "answer": "68 mL.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Calculate the volume of the stone.",
         "marks": 1,
-        "answer": "68 − 42 = 26 cm³ (accept 26 mL)."
+        "answer": "68 − 42 = 26 cm³ (accept 26 mL).",
+        "responseType": "text"
       }
     ],
     "misconception": "The final reading includes water and submerged solid, not the solid alone.",
@@ -1214,13 +1250,15 @@
         "label": "a",
         "prompt": "Why is the measured displacement not its full volume?",
         "marks": 1,
-        "answer": "Only the submerged portion displaces water."
+        "answer": "Only the submerged portion displaces water.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest a way to measure its whole volume using water.",
         "marks": 1,
-        "answer": "Use a larger cylinder and sufficient water to fully submerge it without overflow."
+        "answer": "Use a larger cylinder and sufficient water to fully submerge it without overflow.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not claim the protruding section occupies no space at all.",
@@ -1283,13 +1321,15 @@
         "label": "a",
         "prompt": "What volume has been measured?",
         "marks": 1,
-        "answer": "The volume of the submerged part of the cork."
+        "answer": "The volume of the submerged part of the cork.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Is the total volume of the cork greater than, less than or equal to 8 cm³? Explain.",
         "marks": 2,
-        "answer": "Greater (1), because part of the cork is above water and has not displaced water (1)."
+        "answer": "Greater (1), because part of the cork is above water and has not displaced water (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Floating objects do displace water; the reading is not their full volume.",
@@ -1351,13 +1391,15 @@
         "label": "a",
         "prompt": "Predict the volume displaced now.",
         "marks": 1,
-        "answer": "32 mL."
+        "answer": "32 mL.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain the prediction.",
         "marks": 1,
-        "answer": "The volume of the same amount of clay remains unchanged despite the change in shape."
+        "answer": "The volume of the same amount of clay remains unchanged despite the change in shape.",
+        "responseType": "text"
       }
     ],
     "misconception": "Definite shape means retains shape unless force is applied.",
@@ -1436,13 +1478,15 @@
         "label": "a",
         "prompt": "Calculate the volumes of J and K.",
         "marks": 2,
-        "answer": "J: 28 cm³ (1); K: 22 cm³ (1)."
+        "answer": "J: 28 cm³ (1); K: 22 cm³ (1).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which object has greater volume?",
         "marks": 1,
-        "answer": "J."
+        "answer": "J.",
+        "responseType": "text"
       }
     ],
     "misconception": "Compare rises rather than final readings when initial volumes differ.",
@@ -1505,13 +1549,15 @@
         "label": "a",
         "prompt": "Describe how to prepare the displacement can before adding the stone.",
         "marks": 1,
-        "answer": "Fill until water flows from the spout; wait for dripping to stop."
+        "answer": "Fill until water flows from the spout; wait for dripping to stop.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Describe how to measure the stone volume.",
         "marks": 2,
-        "answer": "Fully submerge the stone and collect all displaced water in a measuring cylinder (1); read the collected volume (1)."
+        "answer": "Fully submerge the stone and collect all displaced water in a measuring cylinder (1); read the collected volume (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Only collect overflow caused by immersion, not initial excess water.",
@@ -1574,13 +1620,15 @@
         "label": "a",
         "prompt": "Which solid has greater volume?",
         "marks": 1,
-        "answer": "Solid M."
+        "answer": "Solid M.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using the observation.",
         "marks": 2,
-        "answer": "The water level fell more in M when its solid was removed (1), showing that solid M previously occupied more space/displaced more water (1)."
+        "answer": "The water level fell more in M when its solid was removed (1), showing that solid M previously occupied more space/displaced more water (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Identical containers and same starting combined level; no water lost.",
@@ -1644,13 +1692,15 @@
         "label": "a",
         "prompt": "Which tissue is expected to become wet when the setups are fully submerged?",
         "marks": 1,
-        "answer": "B."
+        "answer": "B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the tissue in B becomes wet.",
         "marks": 2,
-        "answer": "Air escapes through the open hole (1), so water enters and occupies the space previously occupied by the air (1)."
+        "answer": "Air escapes through the open hole (1), so water enters and occupies the space previously occupied by the air (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Air in A can compress slightly; do not claim water never enters at all.",
@@ -1713,13 +1763,15 @@
         "label": "a",
         "prompt": "Why did only a little water enter at first?",
         "marks": 1,
-        "answer": "Air trapped in the bottle occupies space."
+        "answer": "Air trapped in the bottle occupies space.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why loosening the seal helps.",
         "marks": 2,
-        "answer": "Air can escape through the gap (1), allowing water to occupy the space left by the escaping air (1)."
+        "answer": "Air can escape through the gap (1), allowing water to occupy the space left by the escaping air (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "The bottle already contains air.",
@@ -1782,13 +1834,15 @@
         "label": "a",
         "prompt": "Calculate the volume of water added.",
         "marks": 1,
-        "answer": "50 cm³ (accept 50 mL)."
+        "answer": "50 cm³ (accept 50 mL).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why water can be added although the beads reach the top.",
         "marks": 2,
-        "answer": "There are spaces between beads occupied by air (1); water fills these spaces as air escapes (1)."
+        "answer": "There are spaces between beads occupied by air (1); water fills these spaces as air escapes (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Bulk volume includes air spaces; solids themselves are not compressed.",
@@ -1851,13 +1905,15 @@
         "label": "a",
         "prompt": "Predict what happens to the bag as water rises inside the tube.",
         "marks": 1,
-        "answer": "It inflates."
+        "answer": "It inflates.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 2,
-        "answer": "Water enters and occupies space inside the tube (1), pushing air into the bag where the air occupies space (1)."
+        "answer": "Water enters and occupies space inside the tube (1), pushing air into the bag where the air occupies space (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Air moves; it is not produced by water.",
@@ -1945,19 +2001,22 @@
         "label": "a",
         "prompt": "Which two setups should be compared to test the effect of the vent?",
         "marks": 1,
-        "answer": "P and Q."
+        "answer": "P and Q.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the changed variable.",
         "marks": 1,
-        "answer": "Whether the vent is open or closed."
+        "answer": "Whether the vent is open or closed.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one condition to keep the same.",
         "marks": 1,
-        "answer": "Bottle capacity, balloon type or same pump method/force (any one)."
+        "answer": "Bottle capacity, balloon type or same pump method/force (any one).",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not compare P and R because bottle size and balloon type also differ.",
@@ -2037,13 +2096,15 @@
         "label": "a",
         "prompt": "Calculate the mass of the added air.",
         "marks": 1,
-        "answer": "2 g."
+        "answer": "2 g.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What property of air is supported by this result?",
         "marks": 1,
-        "answer": "Air has mass."
+        "answer": "Air has mass.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use a rigid vessel or model data to minimise buoyancy effects; no classroom pressurising instructions.",
@@ -2106,13 +2167,15 @@
         "label": "a",
         "prompt": "Predict whether the mass increases, decreases or stays the same.",
         "marks": 1,
-        "answer": "Decreases."
+        "answer": "Decreases.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain.",
         "marks": 1,
-        "answer": "Air has mass; some air has left the vessel."
+        "answer": "Air has mass; some air has left the vessel.",
+        "responseType": "text"
       }
     ],
     "misconception": "Air cannot be seen but has mass.",
@@ -2175,13 +2238,15 @@
         "label": "a",
         "prompt": "Does the mass of the air change? Explain.",
         "marks": 2,
-        "answer": "No (1), because no air enters or leaves the syringe (1)."
+        "answer": "No (1), because no air enters or leaves the syringe (1).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name the property of air shown by the smaller volume.",
         "marks": 1,
-        "answer": "Air can be compressed."
+        "answer": "Air can be compressed.",
+        "responseType": "text"
       }
     ],
     "misconception": "More compressed does not mean more air was added.",
@@ -2244,13 +2309,15 @@
         "label": "a",
         "prompt": "Predict what is observed.",
         "marks": 1,
-        "answer": "Some water overflows."
+        "answer": "Some water overflows.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why it happens.",
         "marks": 1,
-        "answer": "The nut occupies space and displaces water from the full cup."
+        "answer": "The nut occupies space and displaces water from the full cup.",
+        "responseType": "text"
       }
     ],
     "misconception": "Water does not increase in volume.",
@@ -2312,13 +2379,15 @@
         "label": "a",
         "prompt": "Calculate the water needed with the block present.",
         "marks": 1,
-        "answer": "650 mL."
+        "answer": "650 mL.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why less water is needed.",
         "marks": 1,
-        "answer": "The block occupies some of the space below the mark that water would otherwise occupy."
+        "answer": "The block occupies some of the space below the mark that water would otherwise occupy.",
+        "responseType": "text"
       }
     ],
     "misconception": "Capacity of the tank itself is unchanged.",
@@ -2381,13 +2450,15 @@
         "label": "a",
         "prompt": "Which pupil is correct?",
         "marks": 1,
-        "answer": "Jia."
+        "answer": "Jia.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why Kim’s claim is wrong.",
         "marks": 2,
-        "answer": "Liquid has no definite shape (1), but it has a definite volume if no liquid is added or removed (1)."
+        "answer": "Liquid has no definite shape (1), but it has a definite volume if no liquid is added or removed (1).",
+        "responseType": "text"
       }
     ],
     "misconception": "Shape and volume are different properties.",
@@ -2450,19 +2521,22 @@
         "label": "a",
         "prompt": "Name a suitable apparatus for mass.",
         "marks": 1,
-        "answer": "Electronic balance or beam/lever balance."
+        "answer": "Electronic balance or beam/lever balance.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name an apparatus for water volume.",
         "marks": 1,
-        "answer": "Measuring cylinder."
+        "answer": "Measuring cylinder.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Describe how to use the measuring cylinder for the stone.",
         "marks": 1,
-        "answer": "Subtract the initial water reading from the reading with the stone fully submerged."
+        "answer": "Subtract the initial water reading from the reading with the stone fully submerged.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not use a balance to measure volume.",
@@ -2524,13 +2598,15 @@
         "label": "a",
         "prompt": "Why is the conclusion not supported?",
         "marks": 1,
-        "answer": "B was only partly submerged, so its full volume was not measured."
+        "answer": "B was only partly submerged, so its full volume was not measured.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest one improvement.",
         "marks": 1,
-        "answer": "Fully submerge both stones in suitable measuring cylinders; compare the increase in water readings."
+        "answer": "Fully submerge both stones in suitable measuring cylinders; compare the increase in water readings.",
+        "responseType": "text"
       }
     ],
     "misconception": "Keep volume measurement method consistent.",

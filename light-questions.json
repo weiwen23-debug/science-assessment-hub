@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "Name two light sources.",
         "marks": 2,
-        "answer": "Glowing LED sign [1]; lit torch [1]."
+        "answer": "Glowing LED sign [1]; lit torch [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the spoon is not a light source.",
         "marks": 1,
-        "answer": "It does not produce its own light; it reflects light from other sources."
+        "answer": "It does not produce its own light; it reflects light from other sources.",
+        "responseType": "text"
       }
     ],
     "misconception": "A shiny object is not necessarily a light source.",
@@ -88,13 +90,15 @@
         "label": "a",
         "prompt": "Which of the two gives out its own light?",
         "marks": 1,
-        "answer": "The Sun."
+        "answer": "The Sun.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why Nura can see the Moon.",
         "marks": 2,
-        "answer": "Light from the Sun falls on the Moon and is reflected by it [1] into her eyes [1]."
+        "answer": "Light from the Sun falls on the Moon and is reflected by it [1] into her eyes [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Never look directly at the Sun. The Moon is not a source of visible light.",
@@ -156,13 +160,15 @@
         "label": "a",
         "prompt": "Why could Iman not see the pencil before the lamp was switched on?",
         "marks": 1,
-        "answer": "No light from the pencil entered his eyes."
+        "answer": "No light from the pencil entered his eyes.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Describe the path of light that allows him to see it after switching on the lamp.",
         "marks": 2,
-        "answer": "Light from the lamp falls on the pencil and is reflected [1] into his eyes [1]."
+        "answer": "Light from the lamp falls on the pencil and is reflected [1] into his eyes [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Eyes do not emit light.",
@@ -224,13 +230,15 @@
         "label": "a",
         "prompt": "Which sign can be seen? Explain.",
         "marks": 2,
-        "answer": "The glowing exit sign [1] because its own light enters the eyes [1]."
+        "answer": "The glowing exit sign [1] because its own light enters the eyes [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest how to make the printed sign visible without replacing it.",
         "marks": 1,
-        "answer": "Shine a lamp on the printed sign so reflected light can reach the eyes."
+        "answer": "Shine a lamp on the printed sign so reflected light can reach the eyes.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not assume all signs emit light.",
@@ -292,13 +300,15 @@
         "label": "a",
         "prompt": "Explain why a pupil can see the LED when the hole is open.",
         "marks": 1,
-        "answer": "Light from the LED travels through the hole into the pupil’s eyes."
+        "answer": "Light from the LED travels through the hole into the pupil’s eyes.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What happens when the solid card covers the hole completely? Explain.",
         "marks": 2,
-        "answer": "The LED cannot be seen [1] because its light is blocked from reaching the eyes [1]."
+        "answer": "The LED cannot be seen [1] because its light is blocked from reaching the eyes [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "The source continues to emit light even if unseen.",
@@ -381,13 +391,15 @@
         "label": "a",
         "prompt": "Which sample should be used on a tag intended to be more visible under the same lamp and viewing conditions?",
         "marks": 1,
-        "answer": "Q."
+        "answer": "Q.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using the data.",
         "marks": 2,
-        "answer": "Q gave the highest reflected light reading [1], so more light can reach the observer’s eyes under those conditions [1]."
+        "answer": "Q gave the highest reflected light reading [1], so more light can reach the observer’s eyes under those conditions [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Reflective tags do not produce light.",
@@ -456,19 +468,22 @@
         "label": "a",
         "prompt": "Name the process occurring at the sample.",
         "marks": 1,
-        "answer": "Reflection."
+        "answer": "Reflection.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Why should the lamp not shine directly into the sensor?",
         "marks": 1,
-        "answer": "The reading should measure reflected light only, not direct light from the lamp."
+        "answer": "The reading should measure reflected light only, not direct light from the lamp.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State one variable to keep the same when replacing the sample.",
         "marks": 1,
-        "answer": "Distance from lamp to sample, OR sample to sensor, OR lamp brightness, OR sample size/orientation."
+        "answer": "Distance from lamp to sample, OR sample to sensor, OR lamp brightness, OR sample size/orientation.",
+        "responseType": "text"
       }
     ],
     "misconception": "Reflection is not transmission through the material.",
@@ -552,13 +567,15 @@
         "label": "a",
         "prompt": "Compare pale and dark green.",
         "marks": 1,
-        "answer": "Pale green reflected more light towards the sensor than dark green."
+        "answer": "Pale green reflected more light towards the sensor than dark green.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Make a conclusion about the tested pairs.",
         "marks": 1,
-        "answer": "For both tested colours, the paler shade reflected more light towards the sensor."
+        "answer": "For both tested colours, the paler shade reflected more light towards the sensor.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not generalise to every fabric, colour or type of surface.",
@@ -623,13 +640,15 @@
         "label": "a",
         "prompt": "Explain how a pupil sees the whiteboard.",
         "marks": 2,
-        "answer": "Light from the lamp is reflected by the whiteboard [1] into the pupil’s eyes [1]."
+        "answer": "Light from the lamp is reflected by the whiteboard [1] into the pupil’s eyes [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "If the room becomes completely dark, can the pupil still see the board?",
         "marks": 1,
-        "answer": "No."
+        "answer": "No.",
+        "responseType": "text"
       }
     ],
     "misconception": "Even non-shiny surfaces can reflect light.",
@@ -691,19 +710,22 @@
         "label": "a",
         "prompt": "Describe the path of light from the bulb to Kay’s eye.",
         "marks": 1,
-        "answer": "Bulb → eye."
+        "answer": "Bulb → eye.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Describe the path for seeing the paper.",
         "marks": 1,
-        "answer": "Bulb → paper → eye."
+        "answer": "Bulb → paper → eye.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which object is the light source?",
         "marks": 1,
-        "answer": "The lit bulb."
+        "answer": "The lit bulb.",
+        "responseType": "text"
       }
     ],
     "misconception": "A reflector does not become a light source merely because it looks bright.",
@@ -766,13 +788,15 @@
         "label": "a",
         "prompt": "In which setup can the pupil see the lamp directly?",
         "marks": 1,
-        "answer": "A."
+        "answer": "A.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using a property of light.",
         "marks": 2,
-        "answer": "Light travels in straight lines [1]; the aligned openings allow light from the lamp to reach the eye [1]."
+        "answer": "Light travels in straight lines [1]; the aligned openings allow light from the lamp to reach the eye [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Light does not bend around the blocking card in this classroom model.",
@@ -834,13 +858,15 @@
         "label": "a",
         "prompt": "Through which tube can the pupil see the lamp directly?",
         "marks": 1,
-        "answer": "The straight tube."
+        "answer": "The straight tube.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the lamp cannot be seen directly through the bent tube.",
         "marks": 1,
-        "answer": "Light travels in straight lines and the tube wall blocks the direct path."
+        "answer": "Light travels in straight lines and the tube wall blocks the direct path.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not claim reflected light can never travel through a bent tube.",
@@ -902,13 +928,15 @@
         "label": "a",
         "prompt": "Suggest how to increase the light reaching the detector without changing the lamp.",
         "marks": 1,
-        "answer": "Lower the second screen by 3 cm to align its opening."
+        "answer": "Lower the second screen by 3 cm to align its opening.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain your suggestion.",
         "marks": 1,
-        "answer": "Light travels in straight lines, so the aligned holes allow light to reach the detector."
+        "answer": "Light travels in straight lines, so the aligned holes allow light to reach the detector.",
+        "responseType": "text"
       }
     ],
     "misconception": "Specify which object moves and in which direction.",
@@ -970,13 +998,15 @@
         "label": "a",
         "prompt": "Draw a line with an arrow to show how light travels from the lamp to the detector.",
         "marks": 1,
-        "answer": "A straight line with arrow pointing from lamp to detector."
+        "answer": "A straight line with arrow pointing from lamp to detector.",
+        "responseType": "arrow"
       },
       {
         "label": "b",
         "prompt": "What property of light does the line represent?",
         "marks": 1,
-        "answer": "Light travels in straight lines."
+        "answer": "Light travels in straight lines.",
+        "responseType": "text"
       }
     ],
     "misconception": "Arrows indicate direction of light travel, not direction of looking.",
@@ -1039,13 +1069,15 @@
         "label": "a",
         "prompt": "Explain why the dark patch forms on the screen.",
         "marks": 1,
-        "answer": "The card blocks light from the lamp from reaching that part of the screen."
+        "answer": "The card blocks light from the lamp from reaching that part of the screen.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State what happens to the patch when the card is removed.",
         "marks": 1,
-        "answer": "It disappears because light can reach that part of the screen."
+        "answer": "It disappears because light can reach that part of the screen.",
+        "responseType": "text"
       }
     ],
     "misconception": "A shadow is a region with less light, not a substance.",
@@ -1130,19 +1162,22 @@
         "label": "a",
         "prompt": "Which sheet blocks the most light from reaching the sensor?",
         "marks": 1,
-        "answer": "C."
+        "answer": "C.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which sheet allows some, but less light than A, to reach the sensor?",
         "marks": 1,
-        "answer": "B."
+        "answer": "B.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which sheet is likely to give the darkest shadow in the same setup? Explain.",
         "marks": 2,
-        "answer": "C [1], because it allows the least light to reach the screen [1]."
+        "answer": "C [1], because it allows the least light to reach the screen [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Use plain descriptions; specialist transmission labels are not required.",
@@ -1227,13 +1262,15 @@
         "label": "a",
         "prompt": "Which material is best for viewing a shadow image on the screen?",
         "marks": 1,
-        "answer": "K."
+        "answer": "K.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "It allows some light through and spreads it, so the brighter and shadowed regions can be seen from the other side."
+        "answer": "It allows some light through and spreads it, so the brighter and shadowed regions can be seen from the other side.",
+        "responseType": "text"
       }
     ],
     "misconception": "An opaque screen can be used for front viewing, but not for this rear-view setup.",
@@ -1297,13 +1334,15 @@
         "label": "a",
         "prompt": "Where should she place the sheet?",
         "marks": 1,
-        "answer": "Between the lamp and that part of the wall."
+        "answer": "Between the lamp and that part of the wall.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the wall becomes darker there.",
         "marks": 1,
-        "answer": "The sheet blocks light from the lamp from reaching that area."
+        "answer": "The sheet blocks light from the lamp from reaching that area.",
+        "responseType": "text"
       }
     ],
     "misconception": "Placement must intercept the light path.",
@@ -1367,13 +1406,15 @@
         "label": "a",
         "prompt": "Is X completely unlit by the lamps? Explain.",
         "marks": 2,
-        "answer": "No [1]; the other lamp still sends light to X [1]."
+        "answer": "No [1]; the other lamp still sends light to X [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest why another region where both lamps are blocked looks darker.",
         "marks": 1,
-        "answer": "Less light reaches that region because both lamps are blocked."
+        "answer": "Less light reaches that region because both lamps are blocked.",
+        "responseType": "text"
       }
     ],
     "misconception": "Extension within light blocking; do not require umbra/penumbra terminology.",
@@ -1440,13 +1481,15 @@
         "label": "a",
         "prompt": "Sketch the shadow on paper, showing the bright region.",
         "marks": 2,
-        "answer": "House-shaped dark outline [1] with a circular bright region [1]; painted rectangle not represented."
+        "answer": "House-shaped dark outline [1] with a circular bright region [1]; painted rectangle not represented.",
+        "responseType": "drawing"
       },
       {
         "label": "b",
         "prompt": "Explain why the painted rectangle does not produce a separate bright patch.",
         "marks": 1,
-        "answer": "It does not allow light through the solid card."
+        "answer": "It does not allow light through the solid card.",
+        "responseType": "text"
       }
     ],
     "misconception": "A coloured marking does not necessarily appear in a shadow.",
@@ -1514,13 +1557,15 @@
         "label": "a",
         "prompt": "State the expected shadow shapes A and B.",
         "marks": 2,
-        "answer": "A: circle [1]; B: rectangle [1]."
+        "answer": "A: circle [1]; B: rectangle [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why they differ.",
         "marks": 1,
-        "answer": "The outline blocking light differs when the cylinder is viewed from the direction of the lamp."
+        "answer": "The outline blocking light differs when the cylinder is viewed from the direction of the lamp.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use the stated orientation, not the pupil’s own viewing direction.",
@@ -1584,13 +1629,15 @@
         "label": "a",
         "prompt": "Which way will its shadow move on the screen?",
         "marks": 1,
-        "answer": "Left."
+        "answer": "Left.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "The card now blocks the light travelling towards a region farther left on the screen."
+        "answer": "The card now blocks the light travelling towards a region farther left on the screen.",
+        "responseType": "text"
       }
     ],
     "misconception": "Specify a common viewing direction.",
@@ -1654,13 +1701,15 @@
         "label": "a",
         "prompt": "How will the shadow outline change?",
         "marks": 1,
-        "answer": "It will have four points rather than five (with the cut-off region)."
+        "answer": "It will have four points rather than five (with the cut-off region).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Why?",
         "marks": 1,
-        "answer": "Light can reach the part of the screen previously blocked by the removed point."
+        "answer": "Light can reach the part of the screen previously blocked by the removed point.",
+        "responseType": "text"
       }
     ],
     "misconception": "A shadow changes when its blocking outline changes.",
@@ -1723,13 +1772,15 @@
         "label": "a",
         "prompt": "Describe the combined shadow outline on the screen.",
         "marks": 1,
-        "answer": "Square."
+        "answer": "Square.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why no separate circular outline appears.",
         "marks": 1,
-        "answer": "The square already blocks the light that the circular card would block."
+        "answer": "The square already blocks the light that the circular card would block.",
+        "responseType": "text"
       }
     ],
     "misconception": "Ensure the second card is fully within the first shadow; not every overlap gives a square.",
@@ -1793,13 +1844,15 @@
         "label": "a",
         "prompt": "How does the shadow size change?",
         "marks": 1,
-        "answer": "It becomes larger."
+        "answer": "It becomes larger.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State one other factor kept the same.",
         "marks": 1,
-        "answer": "Size or shape of card, or position of screen/lamp."
+        "answer": "Size or shape of card, or position of screen/lamp.",
+        "responseType": "text"
       }
     ],
     "misconception": "Specify fixed lamp and screen.",
@@ -1863,13 +1916,15 @@
         "label": "a",
         "prompt": "How does the shadow size change?",
         "marks": 1,
-        "answer": "It becomes larger."
+        "answer": "It becomes larger.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest how to make it smaller without moving the lamp or card.",
         "marks": 1,
-        "answer": "Move the screen closer to the card."
+        "answer": "Move the screen closer to the card.",
+        "responseType": "text"
       }
     ],
     "misconception": "Assume a spreading beam from a small source.",
@@ -1933,13 +1988,15 @@
         "label": "a",
         "prompt": "Suggest how to make the shadow smaller by moving only the lamp.",
         "marks": 1,
-        "answer": "Move the lamp farther away from the card."
+        "answer": "Move the lamp farther away from the card.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What happens if the lamp instead moves closer to the card?",
         "marks": 1,
-        "answer": "The shadow becomes larger."
+        "answer": "The shadow becomes larger.",
+        "responseType": "text"
       }
     ],
     "misconception": "Brightness alone does not set shadow size.",
@@ -2028,19 +2085,22 @@
         "label": "a",
         "prompt": "At which tested distance is the shadow tallest?",
         "marks": 1,
-        "answer": "10 cm."
+        "answer": "10 cm.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the relationship shown.",
         "marks": 1,
-        "answer": "As lamp-card distance increases, shadow height decreases."
+        "answer": "As lamp-card distance increases, shadow height decreases.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Predict whether the shadow at 25 cm will be taller or shorter than at 20 cm.",
         "marks": 1,
-        "answer": "Shorter."
+        "answer": "Shorter.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not extrapolate a constant numerical decrease from these data.",
@@ -2105,13 +2165,15 @@
         "label": "a",
         "prompt": "Which casts the larger shadow?",
         "marks": 1,
-        "answer": "R."
+        "answer": "R.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using its location.",
         "marks": 1,
-        "answer": "R is closer to the lamp, so the blocked region spreads out more before reaching the screen."
+        "answer": "R is closer to the lamp, so the blocked region spreads out more before reaching the screen.",
+        "responseType": "text"
       }
     ],
     "misconception": "Keep object size and source-screen distance constant.",
@@ -2175,13 +2237,15 @@
         "label": "a",
         "prompt": "Which card casts a larger shadow?",
         "marks": 1,
-        "answer": "The 6 cm square card."
+        "answer": "The 6 cm square card.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Why must both cards be tested at the same position?",
         "marks": 1,
-        "answer": "So differences in shadow size can be attributed to card size rather than distance."
+        "answer": "So differences in shadow size can be attributed to card size rather than distance.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not change size and position together.",
@@ -2248,19 +2312,22 @@
         "label": "a",
         "prompt": "Which sample gave the lowest reading?",
         "marks": 1,
-        "answer": "J."
+        "answer": "J.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "How much greater was the reading for K than L?",
         "marks": 1,
-        "answer": "40 units."
+        "answer": "40 units.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which sample is most appropriate for a brightly visible marker under the same lighting and viewing conditions? Explain.",
         "marks": 2,
-        "answer": "K [1], because it gave the highest reflected light reading [1]."
+        "answer": "K [1], because it gave the highest reflected light reading [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Sensor readings are condition-dependent.",
@@ -2325,19 +2392,22 @@
         "label": "a",
         "prompt": "What should the group change?",
         "marks": 1,
-        "answer": "The distance between lamp and card."
+        "answer": "The distance between lamp and card.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What should the group measure?",
         "marks": 1,
-        "answer": "Height of the shadow on the screen."
+        "answer": "Height of the shadow on the screen.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State two other factors to keep the same.",
         "marks": 2,
-        "answer": "Any two: card size, card shape, card orientation, source-screen distance, lamp used or ambient lighting [1 each]."
+        "answer": "Any two: card size, card shape, card orientation, source-screen distance, lamp used or ambient lighting [1 each].",
+        "responseType": "text"
       }
     ],
     "misconception": "Object-screen distance necessarily changes here; do not list it as controlled.",
@@ -2401,19 +2471,22 @@
         "label": "a",
         "prompt": "Why is the comparison unfair?",
         "marks": 1,
-        "answer": "Different background light may affect the readings."
+        "answer": "Different background light may affect the readings.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest how to improve it.",
         "marks": 1,
-        "answer": "Test both samples in the same dark room with the same lamp and detector positions."
+        "answer": "Test both samples in the same dark room with the same lamp and detector positions.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What should be measured?",
         "marks": 1,
-        "answer": "The light reflected towards the sensor by each sample."
+        "answer": "The light reflected towards the sensor by each sample.",
+        "responseType": "text"
       }
     ],
     "misconception": "Control ambient light and avoid direct illumination of the sensor.",
@@ -2478,13 +2551,15 @@
         "label": "a",
         "prompt": "Explain why the pupil cannot conclude that only card size caused the difference.",
         "marks": 1,
-        "answer": "Both card size and distance from the lamp changed."
+        "answer": "Both card size and distance from the lamp changed.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Describe a fair comparison.",
         "marks": 2,
-        "answer": "Use cards of different sizes [1] at the same position with the same lamp and screen locations [1]."
+        "answer": "Use cards of different sizes [1] at the same position with the same lamp and screen locations [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not infer causation when multiple factors vary.",
@@ -2567,19 +2642,22 @@
         "label": "a",
         "prompt": "Which reading should the group check again?",
         "marks": 1,
-        "answer": "20 cm."
+        "answer": "20 cm.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Suggest a possible cause that should be checked.",
         "marks": 1,
-        "answer": "The card or screen may have moved, or the ruler may have been read incorrectly."
+        "answer": "The card or screen may have moved, or the ruler may have been read incorrectly.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What should the group do before drawing a conclusion?",
         "marks": 1,
-        "answer": "Check the setup and repeat the measurement."
+        "answer": "Check the setup and repeat the measurement.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not silently discard a reading merely because it is unexpected.",
@@ -2641,19 +2719,22 @@
         "label": "a",
         "prompt": "What should the group change?",
         "marks": 1,
-        "answer": "The material of the sheet."
+        "answer": "The material of the sheet.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What should the group measure?",
         "marks": 1,
-        "answer": "The amount of light reaching the sensor through each sheet."
+        "answer": "The amount of light reaching the sensor through each sheet.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name two factors to keep the same.",
         "marks": 2,
-        "answer": "Any two: sheet size/thickness, lamp brightness, positions of lamp/sheet/sensor, ambient light [1 each]."
+        "answer": "Any two: sheet size/thickness, lamp brightness, positions of lamp/sheet/sensor, ambient light [1 each].",
+        "responseType": "text"
       }
     ],
     "misconception": "This measures transmitted light, unlike a sensor on the lamp side.",

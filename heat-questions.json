@@ -20,13 +20,15 @@
         "label": "a",
         "prompt": "Name two sources of heat in the description.",
         "marks": 2,
-        "answer": "Lit stove [1]; Sun [1]."
+        "answer": "Lit stove [1]; Sun [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What form of energy warms the bench?",
         "marks": 1,
-        "answer": "Heat energy."
+        "answer": "Heat energy.",
+        "responseType": "text"
       }
     ],
     "misconception": "Heat is energy; temperature is a measurement, not a form of energy.",
@@ -91,19 +93,22 @@
         "label": "a",
         "prompt": "What is the temperature shown on thermometer P?",
         "marks": 1,
-        "answer": "34°C."
+        "answer": "34°C.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What is the temperature shown on thermometer Q?",
         "marks": 1,
-        "answer": "48°C."
+        "answer": "48°C.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which reading indicates a hotter object?",
         "marks": 1,
-        "answer": "Q."
+        "answer": "Q.",
+        "responseType": "text"
       }
     ],
     "misconception": "Read intervals, not just numbered ticks.",
@@ -168,19 +173,22 @@
         "label": "a",
         "prompt": "What does the reading measure?",
         "marks": 1,
-        "answer": "Temperature (degree of hotness of the water)."
+        "answer": "Temperature (degree of hotness of the water).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State what heat is.",
         "marks": 1,
-        "answer": "A form of energy."
+        "answer": "A form of energy.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What unit is used in the thermometer reading?",
         "marks": 1,
-        "answer": "Degrees Celsius (°C)."
+        "answer": "Degrees Celsius (°C).",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not say heat is measured in °C.",
@@ -245,19 +253,22 @@
         "label": "a",
         "prompt": "Which setup gives a better measurement of the water temperature?",
         "marks": 1,
-        "answer": "A."
+        "answer": "A.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the other setup is less suitable.",
         "marks": 1,
-        "answer": "The probe touches the bottom of the container, so the reading may be affected by its temperature."
+        "answer": "The probe touches the bottom of the container, so the reading may be affected by its temperature.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What should the pupil do before recording the reading?",
         "marks": 1,
-        "answer": "Wait for it to stabilise."
+        "answer": "Wait for it to stabilise.",
+        "responseType": "text"
       }
     ],
     "misconception": "Keep the sensing part immersed without touching container.",
@@ -319,13 +330,15 @@
         "label": "a",
         "prompt": "Compare the temperatures of the water in the bottles.",
         "marks": 1,
-        "answer": "They are the same (28°C)."
+        "answer": "They are the same (28°C).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Can the pupil conclude that the bottle with more water has a higher temperature? Explain.",
         "marks": 1,
-        "answer": "No. Both were measured at 28°C."
+        "answer": "No. Both were measured at 28°C.",
+        "responseType": "text"
       }
     ],
     "misconception": "Avoid equating amount of water with temperature.",
@@ -388,19 +401,25 @@
         "label": "a",
         "prompt": "Draw an arrow showing the direction of heat flow between the blocks.",
         "marks": 1,
-        "answer": "A → B."
+        "answer": "A → B.",
+        "responseType": "arrow",
+        "responseImageIndex": 0,
+        "responseImageWidth": 820,
+        "responseImageHeight": 285
       },
       {
         "label": "b",
         "prompt": "Explain why heat flows in that direction.",
         "marks": 1,
-        "answer": "A is hotter than B."
+        "answer": "A is hotter than B.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What happens to their temperatures after a long time?",
         "marks": 1,
-        "answer": "They reach the same temperature."
+        "answer": "They reach the same temperature.",
+        "responseType": "text"
       }
     ],
     "misconception": "Cold does not flow; net heat flows from higher to lower temperature.",
@@ -464,19 +483,22 @@
         "label": "a",
         "prompt": "Explain why its temperature decreases.",
         "marks": 1,
-        "answer": "The water loses heat to the cooler surroundings."
+        "answer": "The water loses heat to the cooler surroundings.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Predict its temperature after sufficient time.",
         "marks": 1,
-        "answer": "28°C."
+        "answer": "28°C.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why does net heat transfer stop at that temperature?",
         "marks": 1,
-        "answer": "The water and surroundings have the same temperature."
+        "answer": "The water and surroundings have the same temperature.",
+        "responseType": "text"
       }
     ],
     "misconception": "Without another cooling mechanism it does not cool below room temperature.",
@@ -540,19 +562,22 @@
         "label": "a",
         "prompt": "State the direction of heat flow.",
         "marks": 1,
-        "answer": "From the warmer surroundings to the colder water."
+        "answer": "From the warmer surroundings to the colder water.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "How does the temperature of the water change?",
         "marks": 1,
-        "answer": "It increases."
+        "answer": "It increases.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "What temperature will it eventually approach?",
         "marks": 1,
-        "answer": "29°C."
+        "answer": "29°C.",
+        "responseType": "text"
       }
     ],
     "misconception": "A cold object gains heat; it does not give out cold.",
@@ -645,19 +670,22 @@
         "label": "a",
         "prompt": "Which side gains heat initially?",
         "marks": 1,
-        "answer": "Cool side."
+        "answer": "Cool side.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the temperatures change in opposite directions.",
         "marks": 2,
-        "answer": "Warmer water loses heat [1] and cooler water gains heat [1]."
+        "answer": "Warmer water loses heat [1] and cooler water gains heat [1].",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "At which recorded time is there no net heat flow between them?",
         "marks": 1,
-        "answer": "20 min."
+        "answer": "20 min.",
+        "responseType": "text"
       }
     ],
     "misconception": "Equal temperature means no net heat transfer, not absence of energy.",
@@ -719,13 +747,15 @@
         "label": "a",
         "prompt": "Which object loses heat initially?",
         "marks": 1,
-        "answer": "Lunch box."
+        "answer": "Lunch box.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Describe how the tray temperature changes initially and why.",
         "marks": 2,
-        "answer": "It increases [1] because the tray gains heat from the warmer lunch box [1]."
+        "answer": "It increases [1] because the tray gains heat from the warmer lunch box [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Specify both the source and destination of heat.",
@@ -788,13 +818,15 @@
         "label": "a",
         "prompt": "Name a good conductor of heat.",
         "marks": 1,
-        "answer": "Aluminium."
+        "answer": "Aluminium.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Name two poor conductors of heat.",
         "marks": 2,
-        "answer": "Any two: wood, rubber, plastic [1 each]."
+        "answer": "Any two: wood, rubber, plastic [1 each].",
+        "responseType": "text"
       }
     ],
     "misconception": "Poor conductors still conduct some heat.",
@@ -856,13 +888,15 @@
         "label": "a",
         "prompt": "Explain why the metal bowl warms quickly.",
         "marks": 1,
-        "answer": "Metal is a good conductor of heat, so heat passes through it quickly."
+        "answer": "Metal is a good conductor of heat, so heat passes through it quickly.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the plastic handle may stay cooler for longer.",
         "marks": 2,
-        "answer": "Plastic is a poor conductor [1], so heat from the warm spoon reaches the hand more slowly [1]."
+        "answer": "Plastic is a poor conductor [1], so heat from the warm spoon reaches the hand more slowly [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Poor conductors reduce risk but do not guarantee safe touch.",
@@ -946,19 +980,22 @@
         "label": "a",
         "prompt": "Which strip transferred heat to the wax dot most quickly?",
         "marks": 1,
-        "answer": "M."
+        "answer": "M.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Give evidence.",
         "marks": 1,
-        "answer": "The wax dot on M melted in the shortest time, 45 s."
+        "answer": "The wax dot on M melted in the shortest time, 45 s.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Which is the best choice for carrying heat quickly along a tool in this test?",
         "marks": 1,
-        "answer": "M."
+        "answer": "M.",
+        "responseType": "text"
       }
     ],
     "misconception": "The comparison is under matched test conditions; do not memorise rankings of metals.",
@@ -1022,13 +1059,15 @@
         "label": "a",
         "prompt": "Compare their temperatures before touching.",
         "marks": 1,
-        "answer": "Same (27°C)."
+        "answer": "Same (27°C).",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the metal feels cooler.",
         "marks": 2,
-        "answer": "Metal is a better conductor of heat than wood [1], so heat flows from the hand into the metal faster [1]."
+        "answer": "Metal is a better conductor of heat than wood [1], so heat flows from the hand into the metal faster [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Feeling cooler does not prove lower temperature.",
@@ -1090,13 +1129,15 @@
         "label": "a",
         "prompt": "Which cup is expected to warm its water faster?",
         "marks": 1,
-        "answer": "Metal cup."
+        "answer": "Metal cup.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 2,
-        "answer": "Metal is a better conductor of heat [1], so heat passes from the warm surface to the water through the base faster [1]."
+        "answer": "Metal is a better conductor of heat [1], so heat passes from the warm surface to the water through the base faster [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not heat unsuitable plastic; this is a model comparison.",
@@ -1180,13 +1221,15 @@
         "label": "a",
         "prompt": "Which cover keeps water warm best in this test?",
         "marks": 1,
-        "answer": "B."
+        "answer": "B.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain using evidence and heat transfer.",
         "marks": 2,
-        "answer": "B has the highest final temperature or smallest decrease (7°C) [1], so water lost heat to its cooler surroundings most slowly [1]."
+        "answer": "B has the highest final temperature or smallest decrease (7°C) [1], so water lost heat to its cooler surroundings most slowly [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Compare change from the same starting temperature.",
@@ -1251,13 +1294,15 @@
         "label": "a",
         "prompt": "State which way heat flows.",
         "marks": 1,
-        "answer": "From warmer outside air towards the colder drink."
+        "answer": "From warmer outside air towards the colder drink.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain how the foam helps keep the drink cool.",
         "marks": 2,
-        "answer": "Trapped air is a poor conductor [1], slowing heat gain by the drink [1]."
+        "answer": "Trapped air is a poor conductor [1], slowing heat gain by the drink [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Insulation slows heat transfer in either direction.",
@@ -1326,25 +1371,29 @@
         "label": "a",
         "prompt": "What was the initial temperature?",
         "marks": 1,
-        "answer": "70°C."
+        "answer": "70°C.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which bottle cooled more slowly?",
         "marks": 1,
-        "answer": "P."
+        "answer": "P.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Use the graph to support your answer.",
         "marks": 1,
-        "answer": "At 20 min P is 44°C, compared with Q at 34°C (or P has smaller decrease)."
+        "answer": "At 20 min P is 44°C, compared with Q at 34°C (or P has smaller decrease).",
+        "responseType": "text"
       },
       {
         "label": "d",
         "prompt": "Explain how a cover can slow cooling.",
         "marks": 1,
-        "answer": "A poor conductor reduces heat loss to the surroundings."
+        "answer": "A poor conductor reduces heat loss to the surroundings.",
+        "responseType": "text"
       }
     ],
     "misconception": "Compare temperatures at a common time and initial value.",
@@ -1408,13 +1457,15 @@
         "label": "a",
         "prompt": "Name the material inside the pockets.",
         "marks": 1,
-        "answer": "Air."
+        "answer": "Air.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why they help the container stay warm for longer.",
         "marks": 2,
-        "answer": "Trapped air is a poor conductor [1], so heat from the container reaches the cooler bench more slowly [1]."
+        "answer": "Trapped air is a poor conductor [1], so heat from the container reaches the cooler bench more slowly [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Still air slows heat transfer; avoid claiming air cannot conduct heat.",
@@ -1477,13 +1528,15 @@
         "label": "a",
         "prompt": "How does the trapped air help the bird?",
         "marks": 2,
-        "answer": "Air is a poor conductor [1]; it slows heat loss from the bird to cooler surroundings [1]."
+        "answer": "Air is a poor conductor [1]; it slows heat loss from the bird to cooler surroundings [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Does the trapped air produce heat?",
         "marks": 1,
-        "answer": "No."
+        "answer": "No.",
+        "responseType": "text"
       }
     ],
     "misconception": "Insulation does not generate heat.",
@@ -1567,19 +1620,22 @@
         "label": "a",
         "prompt": "State the relationship shown.",
         "marks": 1,
-        "answer": "As the lining thickness increases, the final water temperature decreases."
+        "answer": "As the lining thickness increases, the final water temperature decreases.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which thickness best limits warming in this test?",
         "marks": 1,
-        "answer": "3 cm."
+        "answer": "3 cm.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain using heat transfer.",
         "marks": 1,
-        "answer": "The water gained heat from the surroundings most slowly."
+        "answer": "The water gained heat from the surroundings most slowly.",
+        "responseType": "text"
       }
     ],
     "misconception": "Limit conclusions to tested thicknesses and conditions.",
@@ -1648,13 +1704,15 @@
         "label": "a",
         "prompt": "What happens to the length of the metal when it gains heat?",
         "marks": 1,
-        "answer": "It increases as the metal expands."
+        "answer": "It increases as the metal expands.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why the gaps are left.",
         "marks": 2,
-        "answer": "They provide space for the metal to expand [1], helping prevent bending or damage [1]."
+        "answer": "They provide space for the metal to expand [1], helping prevent bending or damage [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Gaps allow expansion; expansion does not add material.",
@@ -1722,13 +1780,15 @@
         "label": "a",
         "prompt": "Explain why the oil level rises.",
         "marks": 2,
-        "answer": "The oil gains heat from the warm water [1] and expands [1]."
+        "answer": "The oil gains heat from the warm water [1] and expands [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Predict what happens when the bottle is cooled back to its original temperature.",
         "marks": 1,
-        "answer": "The oil level falls back towards its initial level as it contracts."
+        "answer": "The oil level falls back towards its initial level as it contracts.",
+        "responseType": "text"
       }
     ],
     "misconception": "Use a liquid that expands over the tested range; tube is not sealed.",
@@ -1793,13 +1853,15 @@
         "label": "a",
         "prompt": "Explain why the balloon inflates.",
         "marks": 2,
-        "answer": "Air in the bottle gains heat from the warm water [1] and expands into the balloon [1]."
+        "answer": "Air in the bottle gains heat from the warm water [1] and expands into the balloon [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What happens when the bottle is returned to a cool water bath?",
         "marks": 1,
-        "answer": "The balloon becomes smaller as the air loses heat and contracts."
+        "answer": "The balloon becomes smaller as the air loses heat and contracts.",
+        "responseType": "text"
       }
     ],
     "misconception": "No new air is created; flexible cover lets the gas change volume.",
@@ -1863,13 +1925,15 @@
         "label": "a",
         "prompt": "Will the cylinder fit more easily?",
         "marks": 1,
-        "answer": "Yes."
+        "answer": "Yes.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 2,
-        "answer": "The cylinder loses heat [1] and contracts, decreasing its diameter [1]."
+        "answer": "The cylinder loses heat [1] and contracts, decreasing its diameter [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Only the cylinder changes temperature.",
@@ -1957,19 +2021,22 @@
         "label": "a",
         "prompt": "Which rod expanded the most?",
         "marks": 1,
-        "answer": "K."
+        "answer": "K.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "State the increase in length of K.",
         "marks": 1,
-        "answer": "0.6 mm."
+        "answer": "0.6 mm.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "If the rods return to their starting temperature without permanent damage, what will happen to their lengths?",
         "marks": 1,
-        "answer": "They will decrease back towards their original lengths."
+        "answer": "They will decrease back towards their original lengths.",
+        "responseType": "text"
       }
     ],
     "misconception": "Realistic solid expansion is usually small and may need precise measurement.",
@@ -2052,19 +2119,22 @@
         "label": "a",
         "prompt": "Calculate the rise in each tube.",
         "marks": 2,
-        "answer": "R: 5 cm [1]; S: 3 cm [1]."
+        "answer": "R: 5 cm [1]; S: 3 cm [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Which liquid expanded more under the stated conditions?",
         "marks": 1,
-        "answer": "R."
+        "answer": "R.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Why is the final height alone not a fair comparison?",
         "marks": 1,
-        "answer": "The starting ruler readings were different."
+        "answer": "The starting ruler readings were different.",
+        "responseType": "text"
       }
     ],
     "misconception": "Equal tube bore and initial liquid volume matter.",
@@ -2128,13 +2198,15 @@
         "label": "a",
         "prompt": "Name the change of state.",
         "marks": 1,
-        "answer": "Melting."
+        "answer": "Melting.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why it occurs.",
         "marks": 1,
-        "answer": "The ice gains heat from the warmer surroundings and changes from solid to liquid."
+        "answer": "The ice gains heat from the warmer surroundings and changes from solid to liquid.",
+        "responseType": "text"
       }
     ],
     "misconception": "Ice does not disappear; liquid water remains.",
@@ -2197,13 +2269,15 @@
         "label": "a",
         "prompt": "Name the change of state.",
         "marks": 1,
-        "answer": "Freezing."
+        "answer": "Freezing.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Does the water gain or lose heat to its surroundings?",
         "marks": 1,
-        "answer": "It loses heat."
+        "answer": "It loses heat.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not say cold enters water.",
@@ -2265,13 +2339,15 @@
         "label": "a",
         "prompt": "What happens to the state of wax when heated sufficiently?",
         "marks": 1,
-        "answer": "It changes from solid to liquid."
+        "answer": "It changes from solid to liquid.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why it becomes solid again.",
         "marks": 1,
-        "answer": "The liquid wax loses heat to the cooler surroundings and solidifies."
+        "answer": "The liquid wax loses heat to the cooler surroundings and solidifies.",
+        "responseType": "text"
       }
     ],
     "misconception": "Heating or cooling may cause a state change; a temperature change is not always required during the change itself.",
@@ -2335,13 +2411,15 @@
         "label": "a",
         "prompt": "Which cube is expected to melt more slowly?",
         "marks": 1,
-        "answer": "A."
+        "answer": "A.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 2,
-        "answer": "Foam contains trapped air, a poor conductor [1], which slows heat gain by the ice from its warmer surroundings [1]."
+        "answer": "Foam contains trapped air, a poor conductor [1], which slows heat gain by the ice from its warmer surroundings [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Insulation delays melting, not prevents it indefinitely.",
@@ -2404,19 +2482,22 @@
         "label": "a",
         "prompt": "What should the pupils change?",
         "marks": 1,
-        "answer": "Type of covering material."
+        "answer": "Type of covering material.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What should they measure after a fixed time?",
         "marks": 1,
-        "answer": "Temperature of the water (or decrease in temperature)."
+        "answer": "Temperature of the water (or decrease in temperature).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Name two factors to keep the same.",
         "marks": 2,
-        "answer": "Any two: starting water temperature, volume of water, bottle size/material, cover thickness, room conditions or time [1 each]."
+        "answer": "Any two: starting water temperature, volume of water, bottle size/material, cover thickness, room conditions or time [1 each].",
+        "responseType": "text"
       }
     ],
     "misconception": "To compare material, do not change thickness at the same time.",
@@ -2485,19 +2566,22 @@
         "label": "a",
         "prompt": "Which line shows the wrapped bottle?",
         "marks": 1,
-        "answer": "S."
+        "answer": "S.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What is the difference in recorded temperatures at 20 min?",
         "marks": 1,
-        "answer": "9°C."
+        "answer": "9°C.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why S warms more slowly.",
         "marks": 2,
-        "answer": "Insulating foam is a poor conductor of heat [1], so the cold water gains heat from warmer surroundings more slowly [1]."
+        "answer": "Insulating foam is a poor conductor of heat [1], so the cold water gains heat from warmer surroundings more slowly [1].",
+        "responseType": "text"
       }
     ],
     "misconception": "Insulation works in both directions.",
@@ -2560,13 +2644,15 @@
         "label": "a",
         "prompt": "State two reasons why this is not a fair test.",
         "marks": 2,
-        "answer": "Different initial temperatures [1]; different amounts of water [1]."
+        "answer": "Different initial temperatures [1]; different amounts of water [1].",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "How should the test be changed?",
         "marks": 1,
-        "answer": "Use equal volumes and the same starting temperature in identical bottles, changing only the sleeve material."
+        "answer": "Use equal volumes and the same starting temperature in identical bottles, changing only the sleeve material.",
+        "responseType": "text"
       }
     ],
     "misconception": "A lower final temperature alone does not prove faster heat loss when initial conditions differ.",
@@ -2659,19 +2745,22 @@
         "label": "a",
         "prompt": "Which reading should be checked?",
         "marks": 1,
-        "answer": "57°C at 15 minutes."
+        "answer": "57°C at 15 minutes.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "Explain why.",
         "marks": 1,
-        "answer": "It is an unexpected increase during cooling."
+        "answer": "It is an unexpected increase during cooling.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Suggest what to do.",
         "marks": 1,
-        "answer": "Check sensor placement and repeat the measurement or experiment."
+        "answer": "Check sensor placement and repeat the measurement or experiment.",
+        "responseType": "text"
       }
     ],
     "misconception": "Do not silently discard unexpected data.",
@@ -2733,19 +2822,22 @@
         "label": "a",
         "prompt": "What is the changed variable?",
         "marks": 1,
-        "answer": "Type of liquid."
+        "answer": "Type of liquid.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "What should be measured?",
         "marks": 1,
-        "answer": "Rise in liquid level in the narrow tube."
+        "answer": "Rise in liquid level in the narrow tube.",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "State two variables to keep the same.",
         "marks": 2,
-        "answer": "Any two: initial liquid volume, rise in temperature, tube bore, bottle shape or initial temperature [1 each]."
+        "answer": "Any two: initial liquid volume, rise in temperature, tube bore, bottle shape or initial temperature [1 each].",
+        "responseType": "text"
       }
     ],
     "misconception": "Same bath duration alone does not guarantee the same change in temperature.",
@@ -2838,19 +2930,22 @@
         "label": "a",
         "prompt": "Find the temperature decrease from 5 to 10 minutes.",
         "marks": 1,
-        "answer": "9°C."
+        "answer": "9°C.",
+        "responseType": "text"
       },
       {
         "label": "b",
         "prompt": "During which five-minute interval was the decrease greatest?",
         "marks": 1,
-        "answer": "0 to 5 min (12°C)."
+        "answer": "0 to 5 min (12°C).",
+        "responseType": "text"
       },
       {
         "label": "c",
         "prompt": "Explain why the decrease generally becomes smaller.",
         "marks": 1,
-        "answer": "The temperature difference between water and room becomes smaller, so the water loses heat more slowly."
+        "answer": "The temperature difference between water and room becomes smaller, so the water loses heat more slowly.",
+        "responseType": "text"
       }
     ],
     "misconception": "Compare equal time intervals; do not assume a constant cooling rate.",
